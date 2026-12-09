@@ -34,7 +34,7 @@ Much of this wiki passed through it. It carried the [Global Magnitsky Act](gloma
 
 ## Current status
 
-The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed December 18, 2025). For fiscal year 2027 the House passed H.R. 8800 on July 22, 2026; the Senate bill (S. 4784) had not passed, and final action was expected in the post-election session. Check current status.
+The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed December 18, 2025). For fiscal year 2027 the House passed H.R. 8800 on July 22, 2026; the Senate bill (S. 4784) had not passed. The Armed Services committees released a compromise text on December 8, 2026, which neither chamber had voted on as of December 9. Check current status.
 
 [Last checked November 10, 2026.]{.checked}
 
@@ -93,6 +93,7 @@ The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed Dece
 - Official government source: [GovInfo, Pub. L. 119-60 (FY2026 NDAA text)](https://www.govinfo.gov/link/plaw/119/public/60)
 - Official government source: [Congress.gov, H.R. 8800 National Defense Authorization Act for Fiscal Year 2027](https://www.congress.gov/bill/119th-congress/house-bill/8800)
 - Official government source: [CRS IN12704, FY2027 NDAA: Status of Legislative Activity](https://www.congress.gov/crs_external_products/IN/HTML/IN12704.html)
+- Secondary or status source: [SpacePolicyOnline, HASC Releases Final FY2027 NDAA (December 2026)](https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/)
 - Secondary or status source: [Wikipedia, National Defense Authorization Act for Fiscal Year 2026](https://en.wikipedia.org/wiki/National_Defense_Authorization_Act_for_Fiscal_Year_2026)
 
 Tags: defense authorization, legislative vehicle, Department of Defense, annual

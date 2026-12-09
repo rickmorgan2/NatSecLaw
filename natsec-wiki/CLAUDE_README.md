@@ -24,7 +24,7 @@ The owner is a data scientist with a PhD in political science and a background i
 The readers are congressional staff in personal and committee offices, members, and interns (D-010 in `../DECISIONS.md`). Use one register that serves both:
 
 - Neutral and nonpartisan, in the manner of a Congressional Research Service product. Describe positions and attribute them; never argue one.
-- Bottom line first: the first sentence of a summary says what the law does, or what the court held.
+- Bottom line first: the first sentence of a summary says what the law does. Cases are the exception: they show the question before the Court, then the holding (D-018).
 - Precise citations a staffer can draft from: section numbers, U.S. Code cites, public law numbers, Statutes at Large pages.
 - Plain words and short sentences. Define terms of art on first use in the study guide; statute and case pages may assume the vocabulary but link to it where they can.
 - Third person on statute and case pages; "you" only in study guide instructions.
@@ -56,7 +56,7 @@ statutes/*.qmd              GENERATED, never edit
 study/units/*.qmd           GENERATED from units.yml
 cases/*.qmd                 GENERATED from cases.yml, including cases/index.qmd
 data/manifest_*.csv, data/all_sources.csv   GENERATED (manifest_cases.csv lists the cases)
-index.qmd graph.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
+index.qmd graph.qmd ndaa.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
 study/index.qmd flashcards.qmd timeline.qmd glossary.qmd                     study pages
 docs/                       GENERATED site; committed, because GitHub Pages serves it
 styles.scss                 theme; domain colors must match R/helpers.R
@@ -149,7 +149,7 @@ Rules:
 
 ## Court cases
 
-Each entry in `data/cases.yml` has `id` (shortname-year), `name`, `short` (graph label, short enough not to collide in the layered view), `citation` ("343 U.S. 579", or "607 U.S. ___" with `opinion` set), `year`, `decided` (ISO date), `vote`, `domain`, `question`, `holding` (lead with the result), `significance`, optional `response` (how Congress responded) and `standing` (whether it is still good law), `wikipedia` (the English Wikipedia article, shown as secondary background reading), `statutes` (a list of `id` and `effect`, one sentence on what the case did to that statute), and `tags`. Verify the citation, date, vote, and holding against the opinion itself; quote dissents only as dissents.
+Each entry in `data/cases.yml` has `id` (shortname-year), `name`, `short` (graph label, short enough not to collide in the layered view), `citation` ("343 U.S. 579", or "607 U.S. ___" with `opinion` set), `year`, `decided` (ISO date), `vote`, `domain`, `question` (a "Whether ..." clause, shown first on the case page, the cases index, unit cards, flashcards, the graph, and the timeline; D-018), `holding` (lead with the result), `significance`, optional `response` (how Congress responded) and `standing` (whether it is still good law), `wikipedia` (the English Wikipedia article, shown as secondary background reading), `statutes` (a list of `id` and `effect`, one sentence on what the case did to that statute), and `tags`. Verify the citation, date, vote, and holding against the opinion itself; quote dissents only as dissents.
 
 ## Who's who
 
@@ -236,7 +236,7 @@ The owner's R skill is high. Use the native pipe, namespace-qualified calls (`dp
 These entries were in flux at last review and should be rechecked first:
 
 - `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in June 2026; no reauthorization found.
-- `ndaa-annual`: FY2027 act pending; House passed H.R. 8800, Senate had not acted.
+- `ndaa-annual`: FY2027 act pending; House passed H.R. 8800, Senate had not acted. Compromise text released December 8, 2026 (rechecked December 9); update `ndaa-annual` and the Recent acts table on `ndaa.qmd` when it is enacted.
 - `cisa-2015`: running on short extensions into December 2026.
 - `dpa-1950`: sunset September 30, 2026; later extension not confirmed.
 - `iran-sanctions-1996`: sunset December 31, 2026.

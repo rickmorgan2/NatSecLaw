@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [553 U.S. 723](https://www.govinfo.gov/content/pkg/USREPORTS-553/pdf/USREPORTS-553-723.pdf){.cite} [Decided June 12, 2008]{.cite} [5 to 4]{.cite}
 :::
 
-**Holding.** Yes, they have the privilege. Sec. 7 of the Military Commissions Act, which stripped federal courts of jurisdiction over their habeas petitions, operates as an unconstitutional suspension of the writ, and the review procedures of the Detainee Treatment Act are not an adequate substitute.
+::: {.case-brief}
+**Question before the Court.** Whether foreign nationals detained at Guantanamo Bay have the constitutional privilege of habeas corpus, and whether the Military Commissions Act could remove it.
 
-**Question.** Whether foreign nationals detained at Guantanamo Bay have the constitutional privilege of habeas corpus, and whether the Military Commissions Act could remove it.
+**Holding.** Yes, they have the privilege. Sec. 7 of the Military Commissions Act, which stripped federal courts of jurisdiction over their habeas petitions, operates as an unconstitutional suspension of the writ, and the review procedures of the Detainee Treatment Act are not an adequate substitute.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

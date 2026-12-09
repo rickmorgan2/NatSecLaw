@@ -1,11 +1,11 @@
 id,title,year,enacted,domain,layer,status,public_law,statutes_at_large,us_code,usc_titles,wiki_page
-constitution-war-powers,U.S. Constitution: War and Foreign Affairs Powers,1788,,Constitutional and code foundations,Constitution,In force,,,,,statutes/constitution-war-powers.html
+constitution-war-powers,U.S. Constitution: War and Foreign Affairs Powers,1788,,Constitutional and code foundations,Constitution,In force,,,"U.S. Const. art. I, sec. 8; art. II, secs. 2-3",,statutes/constitution-war-powers.html
 militia-acts-1792,Militia Acts of 1792,1792,1792-05-02,Constitutional and code foundations,Framework statute,Superseded,,1 Stat. 264; 1 Stat. 271,10 U.S.C. 246,10,statutes/militia-acts-1792.html
 neutrality-1794,Neutrality Act of 1794,1794,1794-06-05,Constitutional and code foundations,Framework statute,In force,,1 Stat. 381,18 U.S.C. 958-962,18,statutes/neutrality-1794.html
 alien-enemies-1798,Alien Enemies Act of 1798,1798,1798-07-06,Constitutional and code foundations,Framework statute,In force,,1 Stat. 577,50 U.S.C. 21-24,50,statutes/alien-enemies-1798.html
 logan-1799,Logan Act,1799,1799-01-30,Constitutional and code foundations,Targeted provision,In force,,1 Stat. 613,18 U.S.C. 953,18,statutes/logan-1799.html
 insurrection-1807,Insurrection Act,1807,,War powers and use of force,Framework statute,In force,,2 Stat. 443,10 U.S.C. 251-255,10,statutes/insurrection-1807.html
-declarations-of-war,Declarations of War (1812-1942),1812,,Constitutional and code foundations,Specific authorization,In force,,,,,statutes/declarations-of-war.html
+declarations-of-war,Declarations of War (1812-1942),1812,,Constitutional and code foundations,Specific authorization,In force,,"2 Stat. 755; 9 Stat. 9; 30 Stat. 364; 40 Stat. 1, 429; 55 Stat. 795-797; 56 Stat. 307",,,statutes/declarations-of-war.html
 posse-comitatus-1878,Posse Comitatus Act,1878,1878-06-18,War powers and use of force,Framework statute,In force,,20 Stat. 152,18 U.S.C. 1385,10; 18,statutes/posse-comitatus-1878.html
 dick-act-1903,Militia Act of 1903 (Dick Act),1903,1903-01-21,Constitutional and code foundations,Framework statute,Superseded,57-33,32 Stat. 775,32 U.S.C. 101 et seq.,32,statutes/dick-act-1903.html
 antideficiency,Antideficiency Act,1905,1905-03-03,Appropriations and the power of the purse,Framework statute,In force,,33 Stat. 1257,"31 U.S.C. 1341-1342, 1349-1351, 1511-1519",31,statutes/antideficiency.html

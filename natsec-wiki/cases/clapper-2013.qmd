@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [568 U.S. 398](https://www.govinfo.gov/content/pkg/USREPORTS-568/pdf/USREPORTS-568-398.pdf){.cite} [Decided February 26, 2013]{.cite} [5 to 4]{.cite}
 :::
 
-**Holding.** No. Their fear that their communications would be collected was too speculative to establish the concrete, imminent injury Article III requires, and their costs to avoid surveillance could not substitute for it.
+::: {.case-brief}
+**Question before the Court.** Whether lawyers, journalists, and human rights groups who communicate with people abroad had standing to challenge Section 702 of FISA, which authorizes surveillance targeting non-U.S. persons outside the United States.
 
-**Question.** Whether lawyers, journalists, and human rights groups who communicate with people abroad had standing to challenge Section 702 of FISA, which authorizes surveillance targeting non-U.S. persons outside the United States.
+**Holding.** No. Their fear that their communications would be collected was too speculative to establish the concrete, imminent injury Article III requires, and their costs to avoid surveillance could not substitute for it.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

@@ -92,7 +92,9 @@ A series of appropriations limits on U.S. support for the Contras fighting Nicar
 ::: {.reading-card .case-card .domain-purse}
 [Train v. New York](../../cases/train-v-ny-1975.qmd) [420 U.S. 35 (1975)]{.reading-year} [Court case]{.layer-badge}
 
-No. The statute required the Administrator to allot the full sums authorized; he had no discretion to withhold them.
+*Question:* Whether the Administrator of the Environmental Protection Agency, at President Nixon's direction, could allot to the states less than the full amounts authorized for sewage treatment grants under the Federal Water Pollution Control Act Amendments of 1972.
+
+*Held:* No. The statute required the Administrator to allot the full sums authorized; he had no discretion to withhold them.
 
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-420/pdf/USREPORTS-420-35.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="train-v-ny-1975"> I have read this</label>
 :::

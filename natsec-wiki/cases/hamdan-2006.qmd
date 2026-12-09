@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [548 U.S. 557](https://www.govinfo.gov/content/pkg/USREPORTS-548/pdf/USREPORTS-548-557.pdf){.cite} [Decided June 29, 2006]{.cite} [5 to 3]{.cite}
 :::
 
-**Holding.** No. The commissions' procedures violated the Uniform Code of Military Justice, which requires that commission rules match those of courts-martial as far as practicable, and Common Article 3 of the Geneva Conventions. The Detainee Treatment Act's jurisdiction-stripping provision did not apply to pending cases.
+::: {.case-brief}
+**Question before the Court.** Whether the military commissions the President established by order to try Guantanamo detainees were lawful.
 
-**Question.** Whether the military commissions the President established by order to try Guantanamo detainees were lawful.
+**Holding.** No. The commissions' procedures violated the Uniform Code of Military Justice, which requires that commission rules match those of courts-martial as far as practicable, and Common Article 3 of the Geneva Conventions. The Detainee Treatment Act's jurisdiction-stripping provision did not apply to pending cases.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

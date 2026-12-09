@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [561 U.S. 1](https://www.govinfo.gov/content/pkg/USREPORTS-561/pdf/USREPORTS-561-1.pdf){.cite} [Decided June 21, 2010]{.cite} [6 to 3]{.cite}
 :::
 
-**Holding.** Yes, as applied to the plaintiffs' proposed activities. The ban in 18 U.S.C. 2339B is not unconstitutionally vague and does not violate the First Amendment, given Congress's and the executive's judgment that any support frees resources for terrorism.
+::: {.case-brief}
+**Question before the Court.** Whether the federal ban on providing material support to designated foreign terrorist organizations could be applied to training, expert advice, and other support intended only to promote the groups' lawful, nonviolent activities.
 
-**Question.** Whether the federal ban on providing material support to designated foreign terrorist organizations could be applied to training, expert advice, and other support intended only to promote the groups' lawful, nonviolent activities.
+**Holding.** Yes, as applied to the plaintiffs' proposed activities. The ban in 18 U.S.C. 2339B is not unconstitutionally vague and does not violate the First Amendment, given Congress's and the executive's judgment that any support frees resources for terrorism.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

@@ -83,7 +83,9 @@ Gives Congress a defined period to review any nuclear agreement with Iran before
 ::: {.reading-card .case-card .domain-aid-sanctions}
 [Dames & Moore](../../cases/dames-moore-1981.qmd) [453 U.S. 654 (1981)]{.reading-year} [Court case]{.layer-badge}
 
-Yes. IEEPA authorized nullifying the attachments and transferring the assets. No statute expressly authorized suspending the claims, but Congress's long acquiescence in executive settlement of international claims, and related statutes, supported the President's action.
+*Question:* Whether the President, to carry out the Algiers Accords that ended the Iran hostage crisis, could nullify court attachments on Iranian assets, transfer the assets, and suspend Americans' claims against Iran in U.S. courts in favor of an international claims tribunal.
+
+*Held:* Yes. IEEPA authorized nullifying the attachments and transferring the assets. No statute expressly authorized suspending the claims, but Congress's long acquiescence in executive settlement of international claims, and related statutes, supported the President's action.
 
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-453/pdf/USREPORTS-453-654.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dames-moore-1981"> I have read this</label>
 :::
@@ -91,7 +93,9 @@ Yes. IEEPA authorized nullifying the attachments and transferring the assets. No
 ::: {.reading-card .case-card .domain-aid-sanctions}
 [Learning Resources v. Trump](../../cases/learning-resources-2026.qmd) [607 U.S. ___ (2026)]{.reading-year} [Court case]{.layer-badge}
 
-No. IEEPA does not authorize the President to impose tariffs. The Court affirmed the Federal Circuit's judgment against the tariffs in the companion case and ordered the challenge brought in district court dismissed for lack of jurisdiction.
+*Question:* Whether the International Emergency Economic Powers Act authorizes the President to impose tariffs, as he did in 2025 after declaring national emergencies over drug trafficking and trade deficits.
+
+*Held:* No. IEEPA does not authorize the President to impose tariffs. The Court affirmed the Federal Circuit's judgment against the tariffs in the companion case and ordered the challenge brought in district court dismissed for lack of jurisdiction.
 
 [Read it: [opinion](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="learning-resources-2026"> I have read this</label>
 :::
@@ -99,7 +103,9 @@ No. IEEPA does not authorize the President to impose tariffs. The Court affirmed
 ::: {.reading-card .case-card .domain-foreign-policy}
 [Humanitarian Law Project](../../cases/hlp-2010.qmd) [561 U.S. 1 (2010)]{.reading-year} [Court case]{.layer-badge}
 
-Yes, as applied to the plaintiffs' proposed activities. The ban in 18 U.S.C. 2339B is not unconstitutionally vague and does not violate the First Amendment, given Congress's and the executive's judgment that any support frees resources for terrorism.
+*Question:* Whether the federal ban on providing material support to designated foreign terrorist organizations could be applied to training, expert advice, and other support intended only to promote the groups' lawful, nonviolent activities.
+
+*Held:* Yes, as applied to the plaintiffs' proposed activities. The ban in 18 U.S.C. 2339B is not unconstitutionally vague and does not violate the First Amendment, given Congress's and the executive's judgment that any support frees resources for terrorism.
 
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-561/pdf/USREPORTS-561-1.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="hlp-2010"> I have read this</label>
 :::

@@ -54,7 +54,17 @@ cp-coe-2022,"Enacted text (GovInfo, official)",Pub. L. 117-263,https://www.govin
 cp-coe-2022,Official government source,"Rep. Jason Crow's office, Protection of Civilians in Military Operations Act and DoD Civilian Harm Transparency Act (Apr. 28, 2022)",https://crow.house.gov/media/press-releases/congressman-jason-crow-leads-colleagues-in-introducing-two-bicameral-bills-overhauling-us-approach-to-civilian-harm-in-military-operations,TRUE
 cp-coe-2022,Official government source,"Congress.gov, H.R. 7625 (117th Congress), Protection of Civilians in Military Operations Act",https://www.congress.gov/bill/117th-congress/house-bill/7625,TRUE
 cp-coe-2022,Secondary or status source,"Just Security, 'Congress Can Act Now on U.S. DoD Inspector's Report Revealing Violations of Civilian Harm Policy and Law' (June 3, 2026)",https://www.justsecurity.org/140235/defense-department-report-civilian-harm/,FALSE
+declarations-of-war,"Enacted text (GovInfo, official)","2 Stat. 755; 9 Stat. 9; 30 Stat. 364; 40 Stat. 1, 429; 55 Stat. 795-797; 56 Stat. 307",https://www.govinfo.gov/link/statute/2/755,TRUE
 declarations-of-war,Official government source,"CRS RL31133, Declarations of War and Authorizations for the Use of Military Force",https://www.congress.gov/crs-product/RL31133,TRUE
+declarations-of-war,Official government source,"GovInfo, 2 Stat. 755 (War of 1812)",https://www.govinfo.gov/link/statute/2/755,TRUE
+declarations-of-war,Official government source,"GovInfo, 9 Stat. 9 (Mexican-American War)",https://www.govinfo.gov/link/statute/9/9,TRUE
+declarations-of-war,Official government source,"GovInfo, 30 Stat. 364 (Spanish-American War)",https://www.govinfo.gov/link/statute/30/364,TRUE
+declarations-of-war,Official government source,"GovInfo, 40 Stat. 1 (Germany, 1917)",https://www.govinfo.gov/link/statute/40/1,TRUE
+declarations-of-war,Official government source,"GovInfo, 40 Stat. 429 (Austria-Hungary, 1917)",https://www.govinfo.gov/link/statute/40/429,TRUE
+declarations-of-war,Official government source,"GovInfo, 55 Stat. 795 (Japan, 1941)",https://www.govinfo.gov/link/statute/55/795,TRUE
+declarations-of-war,Official government source,"GovInfo, 55 Stat. 796 (Germany, 1941)",https://www.govinfo.gov/link/statute/55/796,TRUE
+declarations-of-war,Official government source,"GovInfo, 55 Stat. 797 (Italy, 1941)",https://www.govinfo.gov/link/statute/55/797,TRUE
+declarations-of-war,Official government source,"GovInfo, 56 Stat. 307 (Bulgaria, Hungary, and Romania, 1942)",https://www.govinfo.gov/link/statute/56/307,TRUE
 defense-approps-annual,"Enacted text (GovInfo, official)",Pub. L. 119-75,https://www.govinfo.gov/link/plaw/119/public/75,TRUE
 defense-approps-annual,Official government source,"GovInfo, Pub. L. 119-75 (Consolidated Appropriations Act, 2026; Division A is the Defense act)",https://www.govinfo.gov/link/plaw/119/public/75,TRUE
 defense-approps-annual,Official government source,"GovInfo, Pub. L. 119-103 (continuing appropriations for fiscal year 2027)",https://www.govinfo.gov/link/plaw/119/public/103,TRUE
@@ -159,6 +169,7 @@ national-defense-act-1916,"Enacted text (GovInfo, official)",39 Stat. 166,https:
 ndaa-annual,Official government source,"GovInfo, Pub. L. 119-60 (FY2026 NDAA text)",https://www.govinfo.gov/link/plaw/119/public/60,TRUE
 ndaa-annual,Official government source,"Congress.gov, H.R. 8800 National Defense Authorization Act for Fiscal Year 2027",https://www.congress.gov/bill/119th-congress/house-bill/8800,TRUE
 ndaa-annual,Official government source,"CRS IN12704, FY2027 NDAA: Status of Legislative Activity",https://www.congress.gov/crs_external_products/IN/HTML/IN12704.html,TRUE
+ndaa-annual,Secondary or status source,"SpacePolicyOnline, HASC Releases Final FY2027 NDAA (December 2026)",https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/,FALSE
 ndaa-annual,Secondary or status source,"Wikipedia, National Defense Authorization Act for Fiscal Year 2026",https://en.wikipedia.org/wiki/National_Defense_Authorization_Act_for_Fiscal_Year_2026,FALSE
 nea-1976,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1601-1651,https://www.govinfo.gov/link/uscode/50/1601?link-type=html,TRUE
 nea-1976,"Enacted text (GovInfo, official)",90 Stat. 1255,https://www.govinfo.gov/link/statute/90/1255,TRUE

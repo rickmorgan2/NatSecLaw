@@ -35,7 +35,7 @@ The Constitution divides national security powers between Congress and the Presi
 
 Congress has declared war eleven times, in five conflicts: the War of 1812, the Mexican-American War, the Spanish-American War, and the two world wars.
 
-[Read it: ]{.reading-links} <label class="read-check"><input type="checkbox" data-read="declarations-of-war"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/2/755)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="declarations-of-war"> I have read this</label>
 :::
 
 ::: {.reading-card .domain-foundations data-statute="militia-acts-1792"}
@@ -75,7 +75,9 @@ Bars private citizens from corresponding with a foreign government, without auth
 ::: {.reading-card .case-card .domain-foundations}
 [Curtiss-Wright](../../cases/curtiss-wright-1936.qmd) [299 U.S. 304 (1936)]{.reading-year} [Court case]{.layer-badge}
 
-Upheld the delegation. Because foreign affairs powers rest on national sovereignty rather than on the Constitution's specific grants alone, Congress may give the President broader discretion abroad than at home.
+*Question:* Whether a 1934 joint resolution letting the President ban arms sales to the countries fighting the Chaco War, Bolivia and Paraguay, was an unconstitutional delegation of legislative power.
+
+*Held:* Upheld the delegation. Because foreign affairs powers rest on national sovereignty rather than on the Constitution's specific grants alone, Congress may give the President broader discretion abroad than at home.
 
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-299/pdf/USREPORTS-299-304.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="curtiss-wright-1936"> I have read this</label>
 :::
@@ -83,7 +85,9 @@ Upheld the delegation. Because foreign affairs powers rest on national sovereign
 ::: {.reading-card .case-card .domain-foundations}
 [Youngstown](../../cases/youngstown-1952.qmd) [343 U.S. 579 (1952)]{.reading-year} [Court case]{.layer-badge}
 
-Held the seizure unlawful. No statute authorized it, and the President's powers as Commander in Chief and chief executive did not extend to taking private property at home to settle a labor dispute; that was lawmaking reserved to Congress.
+*Question:* Whether President Truman, to avert a strike during the Korean War, could seize the nation's steel mills without statutory authority.
+
+*Held:* Held the seizure unlawful. No statute authorized it, and the President's powers as Commander in Chief and chief executive did not extend to taking private property at home to settle a labor dispute; that was lawmaking reserved to Congress.
 
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="youngstown-1952"> I have read this</label>
 :::
@@ -91,7 +95,9 @@ Held the seizure unlawful. No statute authorized it, and the President's powers 
 ::: {.reading-card .case-card .domain-foundations}
 [INS v. Chadha](../../cases/chadha-1983.qmd) [462 U.S. 919 (1983)]{.reading-year} [Court case]{.layer-badge}
 
-No. Action with the effect of law must pass both houses and be presented to the President.
+*Question:* Whether one house of Congress could, by resolution, override an executive decision to suspend an individual's deportation, as the immigration statute then allowed.
+
+*Held:* No. Action with the effect of law must pass both houses and be presented to the President.
 
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-462/pdf/USREPORTS-462-919.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="chadha-1983"> I have read this</label>
 :::
@@ -99,7 +105,9 @@ No. Action with the effect of law must pass both houses and be presented to the 
 ::: {.reading-card .case-card .domain-foundations}
 [Zivotofsky v. Kerry](../../cases/zivotofsky-2015.qmd) [576 U.S. 1 (2015)]{.reading-year} [Court case]{.layer-badge}
 
-No. The power to recognize foreign states and governments belongs to the President alone, and Sec. 214(d) of the Foreign Relations Authorization Act, Fiscal Year 2003, which required the listing, unconstitutionally infringed it.
+*Question:* Whether Congress could require the State Department, on request, to list "Israel" as the place of birth in the passports of U.S. citizens born in Jerusalem, contrary to the executive's policy of not recognizing any state's sovereignty over the city.
+
+*Held:* No. The power to recognize foreign states and governments belongs to the President alone, and Sec. 214(d) of the Foreign Relations Authorization Act, Fiscal Year 2003, which required the listing, unconstitutionally infringed it.
 
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-1.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="zivotofsky-2015"> I have read this</label>
 :::

@@ -71,8 +71,9 @@
   status_note: >-
     The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed
     December 18, 2025). For fiscal year 2027 the House passed H.R. 8800 on July 22,
-    2026; the Senate bill (S. 4784) had not passed, and final action was expected
-    in the post-election session. Check current status.
+    2026; the Senate bill (S. 4784) had not passed. The Armed Services committees
+    released a compromise text on December 8, 2026, which neither chamber had voted
+    on as of December 9. Check current status.
   summary: >-
     The annual law that authorizes funding levels and sets policy for the Defense
     Department and the nuclear weapons programs of the Energy Department. It has
@@ -97,6 +98,8 @@
       url: "https://www.congress.gov/bill/119th-congress/house-bill/8800"
     - label: "CRS IN12704, FY2027 NDAA: Status of Legislative Activity"
       url: "https://www.congress.gov/crs_external_products/IN/HTML/IN12704.html"
+    - label: "SpacePolicyOnline, HASC Releases Final FY2027 NDAA (December 2026)"
+      url: "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/"
     - label: "Wikipedia, National Defense Authorization Act for Fiscal Year 2026"
       url: "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act_for_Fiscal_Year_2026"
 

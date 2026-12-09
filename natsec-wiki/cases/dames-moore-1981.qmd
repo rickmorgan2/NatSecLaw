@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [453 U.S. 654](https://www.govinfo.gov/content/pkg/USREPORTS-453/pdf/USREPORTS-453-654.pdf){.cite} [Decided July 2, 1981]{.cite} [Opinion by Justice Rehnquist]{.cite}
 :::
 
-**Holding.** Yes. IEEPA authorized nullifying the attachments and transferring the assets. No statute expressly authorized suspending the claims, but Congress's long acquiescence in executive settlement of international claims, and related statutes, supported the President's action.
+::: {.case-brief}
+**Question before the Court.** Whether the President, to carry out the Algiers Accords that ended the Iran hostage crisis, could nullify court attachments on Iranian assets, transfer the assets, and suspend Americans' claims against Iran in U.S. courts in favor of an international claims tribunal.
 
-**Question.** Whether the President, to carry out the Algiers Accords that ended the Iran hostage crisis, could nullify court attachments on Iranian assets, transfer the assets, and suspend Americans' claims against Iran in U.S. courts in favor of an international claims tribunal.
+**Holding.** Yes. IEEPA authorized nullifying the attachments and transferring the assets. No statute expressly authorized suspending the claims, but Congress's long acquiescence in executive settlement of international claims, and related statutes, supported the President's action.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

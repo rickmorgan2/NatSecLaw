@@ -32,6 +32,8 @@ website:
         href: index.qmd
       - text: "Court cases"
         href: cases/index.qmd
+      - text: "NDAA"
+        href: ndaa.qmd
       - text: "Study guide"
         menu:
           - text: "Overview and the authority stack"

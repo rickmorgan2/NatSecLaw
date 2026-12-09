@@ -4,6 +4,7 @@
   year: 1788
   domain: foundations
   layer: constitution
+  usc: "U.S. Const. art. I, sec. 8; art. II, secs. 2-3"
   status: in-force
   status_note: In force. Its allocation of war and foreign affairs powers is settled more by practice than by court rulings.
   summary: >-
@@ -42,6 +43,8 @@
   year: 1812
   domain: foundations
   layer: authorizing
+  stat: "2 Stat. 755; 9 Stat. 9; 30 Stat. 364; 40 Stat. 1, 429; 55 Stat. 795-797; 56 Stat. 307"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     No declaration has been enacted since June 1942. Statutes triggered by a
@@ -54,6 +57,7 @@
     - "A declaration creates a state of war under international and domestic law and authorizes the President to use the whole of the armed forces."
     - "It automatically activates standby statutes written for 'time of war', covering enemy aliens, trade with the enemy, surveillance, and mobilization."
     - "The last declarations, against Bulgaria, Hungary, and Romania, were approved on June 5, 1942."
+    - "The eleven, by Statutes at Large citation: Great Britain, 1812 (2 Stat. 755); Mexico, 1846 (9 Stat. 9, an act for prosecuting the existing war); Spain, 1898 (30 Stat. 364); Germany, 1917 (40 Stat. 1); Austria-Hungary, 1917 (40 Stat. 429); Japan, Germany, and Italy, 1941 (55 Stat. 795, 796, 797); Bulgaria, Hungary, and Romania, 1942 (56 Stat. 307)."
   significance: >-
     Since 1942 Congress has authorized force by narrower resolutions such as the
     [[aumf-2001]], which do not trigger most wartime statutes. That is why the
@@ -64,6 +68,24 @@
   sources:
     - label: "CRS RL31133, Declarations of War and Authorizations for the Use of Military Force"
       url: "https://www.congress.gov/crs-product/RL31133"
+    - label: "GovInfo, 2 Stat. 755 (War of 1812)"
+      url: "https://www.govinfo.gov/link/statute/2/755"
+    - label: "GovInfo, 9 Stat. 9 (Mexican-American War)"
+      url: "https://www.govinfo.gov/link/statute/9/9"
+    - label: "GovInfo, 30 Stat. 364 (Spanish-American War)"
+      url: "https://www.govinfo.gov/link/statute/30/364"
+    - label: "GovInfo, 40 Stat. 1 (Germany, 1917)"
+      url: "https://www.govinfo.gov/link/statute/40/1"
+    - label: "GovInfo, 40 Stat. 429 (Austria-Hungary, 1917)"
+      url: "https://www.govinfo.gov/link/statute/40/429"
+    - label: "GovInfo, 55 Stat. 795 (Japan, 1941)"
+      url: "https://www.govinfo.gov/link/statute/55/795"
+    - label: "GovInfo, 55 Stat. 796 (Germany, 1941)"
+      url: "https://www.govinfo.gov/link/statute/55/796"
+    - label: "GovInfo, 55 Stat. 797 (Italy, 1941)"
+      url: "https://www.govinfo.gov/link/statute/55/797"
+    - label: "GovInfo, 56 Stat. 307 (Bulgaria, Hungary, and Romania, 1942)"
+      url: "https://www.govinfo.gov/link/statute/56/307"
 
 - id: militia-acts-1792
   title: Militia Acts of 1792

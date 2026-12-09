@@ -29,8 +29,8 @@ statute_cards <- statutes |>
 
 case_cards <- cases |>
   dplyr::transmute(
-    kind = "case", id, front = short, hint = paste(year, "· Supreme Court"),
-    back = plain_wiki(holding, statutes),
+    kind = "case", id, front = short, hint = paste0(year, " · Supreme Court. ", question),
+    back = paste("<strong>Held:</strong>", plain_wiki(holding, statutes)),
     meta = paste0(name, ", ", citation, " (", year, ")"),
     domain, historic = FALSE, url = paste0("../cases/", id, ".html"),
     official = opinion_url,

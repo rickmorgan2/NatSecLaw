@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [462 U.S. 919](https://www.govinfo.gov/content/pkg/USREPORTS-462/pdf/USREPORTS-462-919.pdf){.cite} [Decided June 23, 1983]{.cite} [7 to 2]{.cite}
 :::
 
-**Holding.** No. Action with the effect of law must pass both houses and be presented to the President. One-house and two-house legislative vetoes are unconstitutional.
+::: {.case-brief}
+**Question before the Court.** Whether one house of Congress could, by resolution, override an executive decision to suspend an individual's deportation, as the immigration statute then allowed.
 
-**Question.** Whether one house of Congress could, by resolution, override an executive decision to suspend an individual's deportation, as the immigration statute then allowed.
+**Holding.** No. Action with the effect of law must pass both houses and be presented to the President. One-house and two-house legislative vetoes are unconstitutional.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

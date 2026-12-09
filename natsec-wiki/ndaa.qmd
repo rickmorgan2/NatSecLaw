@@ -1,0 +1,213 @@
+---
+title: "The NDAA"
+subtitle: "How the annual National Defense Authorization Act is drafted, how provisions get into it, and how it becomes law."
+toc: true
+toc-depth: 2
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+```
+
+The National Defense Authorization Act (NDAA) is the annual law that authorizes the Defense Department's programs and the Energy Department's nuclear weapons programs, and sets defense policy. It does not provide money; the [defense appropriations act](statutes/defense-approps-annual.qmd) does that. Congress has enacted an NDAA every year since the early 1960s. Because it is the one national security bill both parties expect to pass, it also carries bills from other committees. This page walks through one cycle, from the budget request to the President's signature. Statute details are on the [NDAA entry](statutes/ndaa-annual.qmd).
+
+## At a glance
+
+| | |
+|---|---|
+| Committees of jurisdiction | [House Armed Services](whos-who.qmd#hasc) and [Senate Armed Services](whos-who.qmd#sasc). With the two appropriations committees they make up the "congressional defense committees" (10 U.S.C. 101(a)(16)). |
+| What it authorizes | Appropriations for procurement, research and development, operation and maintenance, and military construction, which by law cannot be appropriated without an authorization (10 U.S.C. 114). It also sets military end strength, which must be authorized each year (10 U.S.C. 115). |
+| What it sets | Personnel policy, pay and benefits, acquisition rules, Defense Department organization, security cooperation authorities, reporting requirements, and limits on the use of funds. |
+| Usual calendar | The budget request arrives in early spring, committee markups come in May and June, the House floor vote in summer, the final agreement in December. The fiscal year begins October 1, so the act is usually enacted after it starts. |
+| Final documents | The enacted act, with funding tables in Division D, and a joint explanatory statement that the act gives the effect of a conference report. |
+| Recent record | Signed in December in most recent years. Three acts were vetoed in the last two decades; each time a revised or overridden bill became law. |
+
+## Authorization and appropriation
+
+Congress funds defense in two steps. The NDAA *authorizes*: it says what the Department may do and how much may be spent on each program. The annual [defense appropriations act](statutes/defense-approps-annual.qmd) *appropriates*: it makes money available to obligate. Military construction money comes in a separate appropriations act.
+
+Each step has its own enforcement. Under 10 U.S.C. 114, no money may be appropriated for most procurement, research, operation and maintenance, or military construction unless it has been "specifically authorized by law." The rule dates to 1959 (Pub. L. 86-149, sec. 412), and it is the reason an NDAA has been needed every year since. In the House, clause 2 of Rule XXI lets a member raise a point of order against an appropriation in a general appropriations bill that has not been authorized by law.
+
+In practice the two bills are written in parallel, and they often disagree on amounts. The NDAA's funding tables list an authorized amount for each budget line. Section 4001 of the act authorizes those amounts "subject to the availability of appropriations" and requires that any award to a specific entity be made on merit. The appropriations act controls what is actually spent.
+
+## The cycle, stage by stage
+
+::: {.stage}
+### 1. The President's budget and the Department's proposals
+[Early in the calendar year]{.stage-when}
+
+- The President's budget is due by the first Monday in February (31 U.S.C. 1105(a)), and it is often late. The Defense Department sends detailed justification books with it.
+- The Department also sends legislative proposals: draft bill text for authorities it wants created, changed, or extended. They are cleared through the [Office of Management and Budget](whos-who.qmd#omb) before going to the committees.
+- Within 10 days of the budget, each service chief and combatant commander must send the defense committees a list of unfunded priorities (10 U.S.C. 222a). These lists often become the starting point for additions to the request.
+:::
+
+::: {.stage}
+### 2. Hearings and requests
+[February to April]{.stage-when}
+
+- The Armed Services committees hold posture hearings with the service secretaries, chiefs, and combatant commanders, and subcommittee hearings by portfolio.
+- Members of both chambers send requests to the committees, including members who do not sit on them. A request can be bill text, a change to a funding line, or report language asking for a briefing or a report. Each committee sets its own process and deadline.
+- Outside groups, the services, and other agencies lobby committee staff with proposals of their own.
+:::
+
+::: {.stage}
+### 3. Subcommittee marks and the chairman's mark
+[April to May]{.stage-when}
+
+- Each committee works through subcommittees organized by portfolio, such as personnel, readiness, strategic forces, and seapower. Each subcommittee drafts its part of the bill, called a *mark*.
+- Committee staff combine the subcommittee marks and the full-committee items into the *chairman's mark*, the text the full committee will amend. Much of it is negotiated between the majority and the minority before markup.
+:::
+
+::: {.stage}
+### 4. Full committee markup
+[May to June]{.stage-when}
+
+- **House Armed Services** marks up in open session. The markup often runs past midnight and takes up hundreds of amendments. Uncontested amendments are grouped into *en bloc* packages that the chair and ranking member agree on. Contested ones get debate and recorded votes.
+- **Senate Armed Services** usually marks up in closed session and releases a summary when it is done.
+- Each committee reports its bill with a committee report (an H. Rept. or S. Rept.). The report explains the bill and contains *directive report language*: requests for briefings and reports, and statements of committee views. Report language is not law, but the Department generally treats it as an instruction from its oversight committees.
+:::
+
+::: {.stage}
+### 5. The House floor
+[Summer or early fall]{.stage-when}
+
+- The Rules Committee announces a deadline for floor amendments. Members often file more than a thousand.
+- The Rules Committee then reports a *structured rule* that makes a subset of them in order. Most of those are adopted in large en bloc packages. A smaller number of contested amendments get separate debate and votes.
+- The House has passed its bill between June and September in recent years.
+:::
+
+::: {.stage}
+### 6. The Senate floor
+[Summer to fall, if at all]{.stage-when}
+
+- Floor time is scarce. Taking up the bill usually needs cloture, and amendments need either unanimous consent or a negotiated list, which is hard to reach when any senator can object.
+- Many amendments are adopted as a *managers' package*, a bundle the bill's managers clear on both sides.
+- In several recent years the Senate did not pass its own bill. The committee-reported Senate bill then served as the Senate's position in final negotiations.
+:::
+
+::: {.stage}
+### 7. Reconciling the two versions
+[Fall]{.stage-when}
+
+- The chairs and ranking members of the two Armed Services committees, often called the "Big Four," and their staff negotiate a single text. They work through thousands of differences, title by title. The negotiation is still often called "conference," even when no conference committee is appointed.
+- For many years this ended in a formal conference report. In recent years the committees have more often negotiated informally. They release a compromise text and a *joint explanatory statement*, and move the bill as an amendment to a measure that has already passed one chamber. The act itself then gives the statement the effect of a conference report, as section 5 of the fiscal 2026 act did.
+- Provisions within other committees' jurisdiction, such as sanctions, State Department matters, or intelligence, need those committees' agreement. That is how whole bills from other committees come to be added at this stage (see [Bills that ride along](#bills-that-ride-along)).
+:::
+
+::: {.stage}
+### 8. Final passage
+[November to December]{.stage-when}
+
+- Each chamber must pass identical text. The House usually acts first on the compromise, and the Senate generally needs cloture to finish.
+- The final text cannot be amended at this stage without starting another exchange between the chambers, so late changes are rare and contested.
+:::
+
+::: {.stage}
+### 9. The President acts
+[Usually December]{.stage-when}
+
+- The President signs or vetoes the bill. Vetoes of the annual act are rare but not unknown:
+  - **Fiscal 2008.** President Bush vetoed H.R. 1585. Congress passed a revised bill, H.R. 4986, which became Pub. L. 110-181 on January 28, 2008.
+  - **Fiscal 2016.** President Obama vetoed H.R. 1735. Congress passed a revised bill, S. 1356, which became Pub. L. 114-92 on November 25, 2015.
+  - **Fiscal 2021.** President Trump vetoed H.R. 6395. Both chambers voted to override, and it became Pub. L. 116-283 on January 1, 2021.
+- Presidents sometimes issue signing statements objecting to specific provisions on constitutional grounds.
+:::
+
+::: {.stage}
+### 10. After enactment
+[The following year and beyond]{.stage-when}
+
+- Some sections amend the U.S. Code directly, mostly Title 10, and become permanent law. Others are freestanding: they appear in the Code only as notes, and many expire on a set date.
+- The act and the joint explanatory statement require dozens of reports and briefings, often with deadlines in the following spring. Committee staff track them, and late reports often prompt a provision in the next year's bill.
+- The next cycle begins with the next budget request, so in practice the process never stops.
+:::
+
+## How provisions get in
+
+| Channel | Who uses it | When | What it produces |
+|---|---|---|---|
+| Legislative proposal | The Defense Department and other agencies, cleared by OMB | With or after the budget | Draft bill text for committees to adopt, change, or ignore |
+| Request to the committee | Any member, through the committee's request process | Before the committee's deadline, in the spring | Bill text, a funding-line change, or report language in the chairman's mark |
+| Subcommittee or chairman's mark | Committee members and staff | Before markup | The base text of each chamber's bill |
+| Markup amendment | Committee members | Full committee markup | Changes adopted en bloc or by recorded vote |
+| House floor amendment | Any representative, by filing with the Rules Committee | The Rules Committee's deadline, before floor action | Amendments made in order by the rule, most adopted en bloc |
+| Senate floor amendment | Any senator, by filing at the desk | Floor consideration, if any | Amendments in a managers' package or adopted by vote |
+| Final negotiation | The Big Four and their staff, with the other committees of jurisdiction | Fall | Provisions from either bill, changed, dropped, or added in the compromise text |
+| Report language | Any member, through the committee | With the committee report or the joint explanatory statement | Directions to brief or report; not law |
+
+Some practical points for offices:
+
+- **Deadlines drive everything.** Each committee and the Rules Committee publish their own. A request that misses the House committee and Rules deadlines can still reach the final bill, but only through a Senate provision or the final negotiation.
+- **Bill text comes from Legislative Counsel.** The House and Senate Offices of the Legislative Counsel draft amendments for members. Committees and the Rules Committee expect drafted text.
+- **Cost matters.** The act is subject to the Statutory Pay-As-You-Go Act of 2010 (section 4 of the fiscal 2026 act). An amendment that increases direct spending, such as a change to military retirement or benefits, usually needs an offset.
+- **Germaneness and jurisdiction.** In the House the Rules Committee decides which amendments are in order and can waive germaneness, but amendments far from defense face long odds. Amendments in other committees' jurisdiction need those committees' agreement to survive final negotiations.
+- **Report language is the lighter tool.** A request for a briefing or a report is easier to get adopted than bill text. It is often how an office first puts an issue in front of the Department.
+- **Track the provision to the end.** A provision in one chamber's bill is only a negotiating position until the compromise text is released.
+
+## Anatomy of the act
+
+The title structure is stable from year to year, and section numbers follow the title: title X starts at section 1001, title XII at 1201, and so on. That is why an NDAA provision is usually cited as a year and a four-digit section, such as section 1250 of the fiscal 2016 act, which created the [Ukraine Security Assistance Initiative](statutes/usai-2016.qmd). The table shows the fiscal 2026 act (Pub. L. 119-60), checked against the GovInfo text.
+
+| Division | Contents | First section |
+|---|---|---|
+| A, Department of Defense authorizations | I Procurement; II Research, development, test, and evaluation; III Operation and maintenance; IV Military personnel authorizations (end strength); V Military personnel policy; VI Compensation and benefits; VII Health care; VIII Acquisition policy; IX Department organization and management; X General provisions; XI Civilian personnel; XII Matters relating to foreign nations; XIV Other authorizations; XV Cyberspace; XVI Space, strategic programs, and intelligence; XVII Other defense matters; XVIII Acquisition reform | 101 |
+| B, Military construction authorizations | XXI to XXVIII, by service, defense agencies, international programs, Guard and Reserve, base closure, and general provisions | 2001 |
+| C, Department of Energy national security authorizations and other authorizations | XXXI Energy Department national security programs (the NNSA); XXXII Defense Nuclear Facilities Safety Board; XXXIV Naval Petroleum Reserves; XXXV Maritime Administration | 3101 |
+| D, Funding tables | XLI to XLVII: the authorized amount for each budget line | 4001 |
+| E to H, other measures | E State Department Authorization Act; F Intelligence Authorization Act; G Coast Guard Authorization Act of 2025; H Other matters | 5001, 6001, 7001, 8101 |
+
+Titles from XIII onward change most from year to year. Where to look for common subjects:
+
+- **Security cooperation and foreign partners:** title XII.
+- **Reports and general policy:** title X.
+- **Organization:** title IX.
+- **Programs to train and equip partners:** title XII, or Chapter 16 of Title 10 when made permanent; see [Security Cooperation Reform](statutes/seccoop-2016.qmd).
+
+### Entries in this wiki that began in an NDAA
+
+```{r}
+#| output: asis
+born <- statutes |>
+  dplyr::filter(stringr::str_detect(title, "NDAA")) |>
+  dplyr::arrange(year)
+cat(paste0("- [", born$title, "](statutes/", born$id, ".qmd){.subj}"), sep = "\n")
+```
+
+Many other entries were enacted as NDAA provisions or carried in an NDAA, among them the [Global Magnitsky Act](statutes/glomag-2016.qmd), the [Caesar Act](statutes/caesar-2019.qmd), the [Export Control Reform Act](statutes/ecra-2018.qmd), and [FIRRMA](statutes/firrma-2018.qmd).
+
+## Bills that ride along
+
+Because the NDAA is expected to pass, committees attach their own bills to it, usually as separate divisions added in the final negotiation. The fiscal 2026 act carried:
+
+- the Department of State Authorization Act for Fiscal Year 2026 (Division E);
+- the Intelligence Authorization Act for Fiscal Year 2026 (Division F);
+- the Coast Guard Authorization Act of 2025 (Division G);
+- a division of other matters (Division H), with titles on financial services, judiciary, foreign affairs, and the National Oceanic and Atmospheric Administration, and the Comprehensive Outbound Investment National Security Act. Section 8101 extended the [Defense Production Act](statutes/dpa-1950.qmd) for a year, to September 30, 2026.
+
+Supporters argue that this gets bipartisan work enacted that could not get floor time on its own. Critics argue that it narrows debate, adds provisions few members have read, and makes the final bill harder to oppose.
+
+## Recent acts
+
+All checked against GovInfo.
+
+| Fiscal year | Enacted bill | Public law | Became law |
+|---|---|---|---|
+| 2026 | S. 1071 | [119-60](https://www.govinfo.gov/link/plaw/119/public/60) | December 18, 2025 |
+| 2025 | H.R. 5009 | [118-159](https://www.govinfo.gov/link/plaw/118/public/159) | December 23, 2024 |
+| 2024 | H.R. 2670 | [118-31](https://www.govinfo.gov/link/plaw/118/public/31) | December 22, 2023 |
+| 2023 | H.R. 7776 | [117-263](https://www.govinfo.gov/link/plaw/117/public/263) | December 23, 2022 |
+| 2022 | S. 1605 | [117-81](https://www.govinfo.gov/link/plaw/117/public/81) | December 27, 2021 |
+| 2021 | H.R. 6395 | [116-283](https://www.govinfo.gov/link/plaw/116/public/283) | January 1, 2021 (veto overridden) |
+| 2020 | S. 1790 | [116-92](https://www.govinfo.gov/link/plaw/116/public/92) | December 20, 2019 |
+
+**Fiscal 2027.** The House passed H.R. 8800 on July 22, 2026. The Senate had not passed its bill (S. 4784). Press reports say the Armed Services committees released a compromise text on December 8, 2026; it had not been voted on in either chamber as of December 9. Check current status.
+
+## Sources
+
+- GovInfo, [Pub. L. 119-60](https://www.govinfo.gov/link/plaw/119/public/60) (FY2026 NDAA): sections 2 to 5, 4001, and 8101, and the division and title structure.
+- GovInfo, U.S. Code: [10 U.S.C. 101](https://www.govinfo.gov/link/uscode/10/101?link-type=html), [10 U.S.C. 114](https://www.govinfo.gov/link/uscode/10/114?link-type=html) (including the note on Pub. L. 86-149), [10 U.S.C. 115](https://www.govinfo.gov/link/uscode/10/115?link-type=html), [10 U.S.C. 222a](https://www.govinfo.gov/link/uscode/10/222a?link-type=html), and [31 U.S.C. 1105](https://www.govinfo.gov/link/uscode/31/1105?link-type=html).
+- GovInfo, [Pub. L. 110-181](https://www.govinfo.gov/link/plaw/110/public/181) and [Pub. L. 114-92](https://www.govinfo.gov/link/plaw/114/public/92), the acts that followed the 2007 and 2015 vetoes.
+- Congress.gov, [H.R. 8800](https://www.congress.gov/bill/119th-congress/house-bill/8800), the House FY2027 bill.
+- SpacePolicyOnline, ["HASC Releases Final FY2027 NDAA"](https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/), on the December 2026 compromise text (secondary source).
+- The House Rules Committee and the Armed Services committees publish the current year's deadlines, amendment lists, and bill text on their own websites.

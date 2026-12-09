@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [542 U.S. 507](https://www.govinfo.gov/content/pkg/USREPORTS-542/pdf/USREPORTS-542-507.pdf){.cite} [Decided June 28, 2004]{.cite} [Plurality opinion; judgment 6 to 3]{.cite}
 :::
 
-**Holding.** The 2001 AUMF authorizes detaining individuals who fought against the United States in Afghanistan as part of or supporting Taliban forces, including citizens, for the duration of the relevant hostilities. A citizen detainee must nonetheless receive notice of the factual basis for his classification and a fair opportunity to rebut it before a neutral decisionmaker.
+::: {.case-brief}
+**Question before the Court.** Whether the government could hold a U.S. citizen captured in Afghanistan as an enemy combatant, and what process he was due to contest that designation.
 
-**Question.** Whether the government could hold a U.S. citizen captured in Afghanistan as an enemy combatant, and what process he was due to contest that designation.
+**Holding.** The 2001 AUMF authorizes detaining individuals who fought against the United States in Afghanistan as part of or supporting Taliban forces, including citizens, for the duration of the relevant hostilities. A citizen detainee must nonetheless receive notice of the factual basis for his classification and a fair opportunity to rebut it before a neutral decisionmaker.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

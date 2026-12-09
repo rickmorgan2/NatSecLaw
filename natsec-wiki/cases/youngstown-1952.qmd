@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [343 U.S. 579](https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf){.cite} [Decided June 2, 1952]{.cite} [6 to 3]{.cite}
 :::
 
-**Holding.** Held the seizure unlawful. No statute authorized it, and the President's powers as Commander in Chief and chief executive did not extend to taking private property at home to settle a labor dispute; that was lawmaking reserved to Congress.
+::: {.case-brief}
+**Question before the Court.** Whether President Truman, to avert a strike during the Korean War, could seize the nation's steel mills without statutory authority.
 
-**Question.** Whether President Truman, to avert a strike during the Korean War, could seize the nation's steel mills without statutory authority.
+**Holding.** Held the seizure unlawful. No statute authorized it, and the President's powers as Commander in Chief and chief executive did not extend to taking private property at home to settle a labor dispute; that was lawmaking reserved to Congress.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

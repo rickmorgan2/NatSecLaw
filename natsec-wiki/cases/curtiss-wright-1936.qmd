@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [299 U.S. 304](https://www.govinfo.gov/content/pkg/USREPORTS-299/pdf/USREPORTS-299-304.pdf){.cite} [Decided December 21, 1936]{.cite} [7 to 1]{.cite}
 :::
 
-**Holding.** Upheld the delegation. Because foreign affairs powers rest on national sovereignty rather than on the Constitution's specific grants alone, Congress may give the President broader discretion abroad than at home.
+::: {.case-brief}
+**Question before the Court.** Whether a 1934 joint resolution letting the President ban arms sales to the countries fighting the Chaco War, Bolivia and Paraguay, was an unconstitutional delegation of legislative power.
 
-**Question.** Whether a 1934 joint resolution letting the President ban arms sales to the countries fighting the Chaco War, Bolivia and Paraguay, was an unconstitutional delegation of legislative power.
+**Holding.** Upheld the delegation. Because foreign affairs powers rest on national sovereignty rather than on the Constitution's specific grants alone, Congress may give the President broader discretion abroad than at home.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

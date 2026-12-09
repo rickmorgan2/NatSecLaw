@@ -26,7 +26,7 @@ items <- dplyr::bind_rows(
     id, year, era, kind = "case", domain, name = paste0(name, ", ", citation),
     badges = "<span class=\"status status-case\">Supreme Court</span>",
     href = paste0("../cases/", id, ".html"),
-    text = plain_wiki(first_sentence(holding), statutes)
+    text = paste("<em>Question:</em>", question, "<em>Held:</em>", plain_wiki(first_sentence(holding), statutes))
   )
 )
 

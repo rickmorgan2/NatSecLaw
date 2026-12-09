@@ -106,7 +106,7 @@ case_nodes <- cases |>
     shape = "diamond", level = 5L, domain, layer = "case", historic = FALSE, titles = "",
     fulltitle = paste0(name, ", ", citation, " (", year, ")"), year,
     status_label = "Court case", layer_label = "Supreme Court", domain_label,
-    blurb = plain_wiki(first_sentence(holding), statutes),
+    blurb = paste("<b>Question:</b>", question, "<br><b>Held:</b>", plain_wiki(first_sentence(holding), statutes)),
     official = opinion_url,
     title = paste0("<b>", name, "</b><br>", citation, " (", year, ")"),
     url = paste0("cases/", id, ".html")

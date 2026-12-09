@@ -14,9 +14,11 @@ categories:
 [Supreme Court]{.status .status-case} [607 U.S. ___](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf){.cite} [Decided February 20, 2026]{.cite} [6 to 3]{.cite}
 :::
 
-**Holding.** No. IEEPA does not authorize the President to impose tariffs. The Court affirmed the Federal Circuit's judgment against the tariffs in the companion case and ordered the challenge brought in district court dismissed for lack of jurisdiction.
+::: {.case-brief}
+**Question before the Court.** Whether the International Emergency Economic Powers Act authorizes the President to impose tariffs, as he did in 2025 after declaring national emergencies over drug trafficking and trade deficits.
 
-**Question.** Whether the International Emergency Economic Powers Act authorizes the President to impose tariffs, as he did in 2025 after declaring national emergencies over drug trafficking and trade deficits.
+**Holding.** No. IEEPA does not authorize the President to impose tariffs. The Court affirmed the Federal Circuit's judgment against the tariffs in the companion case and ordered the challenge brought in district court dismissed for lack of jurisdiction.
+:::
 
 ::: {.official-links}
 **Read the opinion** (official text)

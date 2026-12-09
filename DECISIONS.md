@@ -136,3 +136,19 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 - **Context:** After retargeting the wiki to congressional staff and interns (D-010), the owner asked to drop the member lenses for now.
 - **Decision:** Take the Crow and Jacobs lenses, their comparison page, and every link to them off the site. Keep their data and page templates in `natsec-wiki/parked/members/` with restore instructions, rather than deleting them. Statute entries that cite a member's office as a source for a fact keep that citation.
 - **Consequences:** No Members menu, member pages, or "Member lenses" lines on statute pages. The build skips member pages while `data/members/` is empty. The lens watch list items are parked with the files.
+
+## D-018: Court cases lead with the question before the Court
+
+- **Date:** 2026-12-09
+- **Status:** Accepted. Implemented in `R/build_pages.R`, `study/flashcards.qmd`, `study/timeline.qmd`, `graph.qmd`, and `styles.scss`; not yet committed.
+- **Context:** The owner asked that every case show the question before the Court, not just the holding. Each case already had a `question` field, but the case page put it after the holding, and the cases index, unit cards, flashcards, graph, and timeline showed the holding alone.
+- **Decision:** Show the question first and the holding second wherever a case appears, the order of a case brief. This is an exception to the "bottom line first" rule in D-010 for cases only.
+- **Consequences:** Every case entry needs a `question` written as a neutral "Whether ..." clause. The cases index gains a "Question before the Court" column. Case flashcards show the question on the front and the holding on the back.
+
+## D-019: A page on the NDAA process
+
+- **Date:** 2026-12-09
+- **Status:** Accepted. `natsec-wiki/ndaa.qmd`, a top-level "The NDAA" navbar tab; not yet committed.
+- **Context:** The owner asked for a tab on the NDAA: how the drafts are made, how and what gets added and through what mechanisms, and how the bill becomes law.
+- **Decision:** One hand-written page, not a new data type. It covers authorization and appropriation, ten stages from the budget request to after enactment, a table of channels for getting provisions in, the anatomy of the act, bills that ride along, and recent acts. Structural facts are checked against the FY2026 act (Pub. L. 119-60) and Title 10 on GovInfo. Practices that vary from year to year (deadlines, request portals, subcommittee names) are described generally rather than named.
+- **Consequences:** The Recent acts table and the fiscal 2027 paragraph must be updated each cycle, with `ndaa-annual`. The page lists the statute entries whose titles name an NDAA automatically.
