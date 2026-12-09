@@ -44,6 +44,7 @@ In force, limited since 1977 to time of war, with pre-1977 programs grandfathere
 
 ## Where it sits
 
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 18 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Declarations of War](declarations-of-war.qmd).
 - **Built upon by.** [IEEPA](ieepa-1977.qmd), [Helms-Burton Act](helms-burton-1996.qmd).

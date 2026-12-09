@@ -45,6 +45,7 @@ The most recent full-year act is for fiscal year 2026, enacted as Division A of 
 
 ## Where it sits
 
+- **Domain.** [Appropriations and the power of the purse](../index.qmd#domain-purse); see [all 8 statutes in it](index.html?domain=purse).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [Sec. 8005 transfers](sec8005-transfer.qmd), [Presidential drawdown (Sec. 506)](pda-506.qmd).

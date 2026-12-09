@@ -48,6 +48,7 @@ Carried forward by the National Defense Act of 1916 and now reflected in Titles 
 
 ## Where it sits
 
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 12 statutes in it](index.html?domain=foundations).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Militia Acts of 1792](militia-acts-1792.qmd).
 - **Built upon by.** [National Defense Act (1916)](national-defense-act-1916.qmd).

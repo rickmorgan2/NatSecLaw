@@ -50,6 +50,7 @@ In force. Dozens of declared emergencies remain active, most of them sanctions p
 
 ## Where it sits
 
+- **Domain.** [War powers and use of force](../index.qmd#domain-war-powers); see [all 17 statutes in it](index.html?domain=war-powers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [IEEPA](ieepa-1977.qmd), [Reserve & Guard Mobilization](reserve-mobilization.qmd), [Section 2808 (construction)](sec2808-milcon-1982.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

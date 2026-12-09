@@ -51,6 +51,7 @@ In force as amended. Its limits on habeas review were narrowed by the Supreme Co
 
 ## Where it sits
 
+- **Domain.** [War powers and use of force](../index.qmd#domain-war-powers); see [all 17 statutes in it](index.html?domain=war-powers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Built upon by.** [Military Commissions Act](mil-commissions-2006.qmd).

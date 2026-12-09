@@ -77,6 +77,7 @@ In force as positive law, amended every year through the defense authorization.
 
 ## Where it sits
 
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 12 statutes in it](index.html?domain=foundations).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [Goldwater-Nichols Act](goldwater-nichols-1986.qmd).

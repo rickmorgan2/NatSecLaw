@@ -11,6 +11,7 @@ members  <- load_members()
 units    <- load_units()
 cases    <- load_cases()
 insts    <- load_institutions()
+domains  <- load_domains()
 
 # validation -------------------------------------------------------------------
 
@@ -47,7 +48,11 @@ stopifnot(
   "funding act without funded_by edge" = all(fund_ok),
   "member file points to unknown id" = all(unlist(member_ids) %in% statutes$id),
   "study unit points to unknown id"  = all(unit_ids %in% statutes$id),
-  "duplicate unit ids"            = !anyDuplicated(purrr::map_chr(units, "id"))
+  "duplicate unit ids"            = !anyDuplicated(purrr::map_chr(units, "id")),
+  "domains.yml must list every domain once" = setequal(purrr::map_chr(domains, "id"), names(domain_labels)) &&
+                                              length(domains) == length(domain_labels),
+  "domains.yml points to unknown unit" = all(unlist(purrr::map(domains, "units")) %in% purrr::map_chr(units, "id")),
+  "[[wiki link]] in domains.yml to unknown id" = all(wiki_ids(purrr::map_chr(domains, "summary")) %in% c(statutes$id, cases$id))
 )
 
 # statutes no unit covers are allowed, but worth knowing about
@@ -127,6 +132,9 @@ position_md <- function(s) {
   c(
     "## Where it sits",
     "",
+    # index.html, not index.qmd: Quarto leaves .qmd links that carry a query string unconverted
+    paste0("- **Domain.** [", s$domain_label, "](../index.qmd#domain-", s$domain, "); see [all ",
+           sum(statutes$domain == s$domain), " statutes in it](index.html?domain=", s$domain, ")."),
     paste0("- **Layer.** ", s$layer_label, ". ", layer_desc[[s$layer]], " ([How the layers work](../study/index.qmd#the-authority-stack))"),
     if (length(builds_on)) paste0("- **Builds on.** ", sib_links(builds_on), "."),
     if (length(built_upon)) paste0("- **Built upon by.** ", sib_links(built_upon), "."),
@@ -289,10 +297,88 @@ prune <- function(dir, keep) {
 # statute pages ----------------------------------------------------------------
 
 dir.create("statutes", showWarnings = FALSE)
-prune("statutes", paste0(statutes$id, ".qmd"))
+prune("statutes", c(paste0(statutes$id, ".qmd"), "index.qmd"))
 for (i in seq_len(nrow(statutes))) {
   write_if_changed(page_md(statutes[i, ], links[i, ]), file.path("statutes", paste0(statutes$id[i], ".qmd")))
 }
+
+# statute list: one table with filters, sorting, and a shareable URL -------------
+# Written as raw HTML so each row can carry the data attributes that
+# assets/statute-table.js filters and sorts on; ?domain=, ?layer=, ?status=,
+# ?title=, and ?q= in the URL preset the filters.
+
+esc <- \(x) htmltools::htmlEscape(dplyr::coalesce(as.character(x), ""))
+code_nums <- purrr::map(statutes$usc_titles, \(x) sort(as.integer(x)))
+cite_txt <- purrr::pmap_chr(list(statutes$public_law, statutes$stat, statutes$usc), \(p, st, u)
+  paste(stats::na.omit(c(if (!is.na(p)) paste("Pub. L.", p), st, u)), collapse = "; "))
+
+select_md <- function(id, label, all, values, labels, counts) {
+  c(paste0("<label for=\"sf-", id, "\">", label),
+    paste0("<select id=\"sf-", id, "\"><option value=\"\">", all, "</option>"),
+    paste0("<option value=\"", values, "\">", esc(labels), " (", counts, ")</option>"),
+    "</select></label>")
+}
+count_in <- \(x, levels) as.integer(table(factor(x, levels = levels)))
+all_titles <- sort(unique(unlist(code_nums)))
+
+rows <- paste0(
+  "<tr data-statute=\"", statutes$id, "\" data-domain=\"", statutes$domain, "\" data-layer=\"", statutes$layer,
+  "\" data-status=\"", statutes$status, "\" data-titles=\" ", purrr::map_chr(code_nums, paste, collapse = " "), " \"",
+  " data-year=\"", statutes$year, "\" data-name=\"", esc(tolower(statutes$title)), "\"",
+  " data-domain-rank=\"", match(statutes$domain, names(domain_labels)), "\"",
+  " data-layer-rank=\"", match(statutes$layer, names(layer_labels)), "\"",
+  " data-status-rank=\"", match(statutes$status, names(status_labels)), "\"",
+  " data-tags=\"", esc(purrr::map_chr(statutes$tags, paste, collapse = " ")), "\">",
+  "<td class=\"sf-name\"><a href=\"", statutes$id, ".html\">", esc(statutes$title), "</a>",
+  "<span class=\"sf-sum\">", esc(plain_wiki(first_sentence(statutes$summary), statutes)), "</span></td>",
+  "<td class=\"sf-year\">", statutes$year, "</td>",
+  "<td class=\"sf-domain\"><span class=\"sf-dot domain-", statutes$domain, "\"></span>", esc(statutes$domain_name), "</td>",
+  "<td class=\"sf-layer\">", esc(statutes$layer_label), "</td>",
+  "<td class=\"sf-status\"><span class=\"status status-", statutes$status, "\">", esc(statutes$status_label), "</span></td>",
+  "<td class=\"sf-cite\">", esc(cite_txt), "</td></tr>"
+)
+
+sort_th <- \(key, label, cls) paste0("<th class=\"", cls, "\" data-sort=\"", key, "\" aria-sort=\"none\"><button type=\"button\">", label, "</button></th>")
+
+write_if_changed(c(
+  "---",
+  "title: \"Statutes\"",
+  paste0("subtitle: \"All ", nrow(statutes), " laws in the wiki, each with its bottom line. Filter by domain, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
+  "toc: false",
+  "page-layout: full",
+  "---",
+  "",
+  "<!-- Generated by R/build_pages.R from data/statutes. Behavior is in assets/statute-table.js. -->",
+  "",
+  "```{=html}",
+  "<div class=\"statute-filters\" role=\"search\">",
+  "<label for=\"sf-q\" class=\"sf-search\">Search",
+  "<input type=\"search\" id=\"sf-q\" placeholder=\"Name, citation, or subject\" autocomplete=\"off\"></label>",
+  select_md("domain", "Domain", "All domains", names(domain_labels), domain_labels, count_in(statutes$domain, names(domain_labels))),
+  select_md("layer", "Layer", "All layers", names(layer_labels), layer_labels, count_in(statutes$layer, names(layer_labels))),
+  select_md("status", "Status", "All statuses", names(status_labels), status_labels, count_in(statutes$status, names(status_labels))),
+  select_md("title", "U.S. Code title", "All titles", all_titles, paste("Title", all_titles),
+            purrr::map_int(all_titles, \(n) sum(purrr::map_lgl(code_nums, \(x) n %in% x)))),
+  "<label class=\"sf-toggle\"><input type=\"checkbox\" data-wiki-toggle> Current law only</label>",
+  "<button type=\"button\" id=\"sf-reset\" class=\"link-button\">Clear filters</button>",
+  "</div>",
+  "<p id=\"sf-count\" class=\"sf-count\" aria-live=\"polite\"></p>",
+  "<table class=\"table statute-table\">",
+  paste0("<thead><tr>", sort_th("name", "Statute", "sf-name"), sort_th("year", "Year", "sf-year"),
+         sort_th("domain", "Domain", "sf-domain"), sort_th("layer", "Layer", "sf-layer"),
+         sort_th("status", "Status", "sf-status"), "<th class=\"sf-cite\">Citation</th></tr></thead>"),
+  "<tbody>",
+  rows,
+  "</tbody></table>",
+  "<p id=\"sf-empty\" class=\"sf-count\" hidden>No statutes match these filters.</p>",
+  "<script>",
+  readLines("assets/statute-table.js", warn = FALSE),
+  "</script>",
+  "```",
+  "",
+  "**About this list.** *Year* is the year a law was enacted, which can differ from the year in its title: the Millennium Challenge Act of 2003 and the Elie Wiesel Genocide and Atrocities Prevention Act of 2018 were signed into law in January 2004 and January 2019. Laws marked with a dagger (†) have been repealed or superseded. The [layers](../study/index.qmd#the-authority-stack) place each law between the Constitution and a single code section; the [home page](../index.qmd#what-this-guide-covers) says what each domain covers.",
+  ""
+), "statutes/index.qmd")
 
 # member pages: a stub per member that includes the shared lens body -----------
 

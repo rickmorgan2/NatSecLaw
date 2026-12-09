@@ -89,7 +89,7 @@ title_table(10)
 title_table(50)
 ```
 
-The [statute list](index.qmd) and the [knowledge graph](graph.qmd) can both be filtered by any U.S. Code title.
+The [statute list](statutes/index.qmd) and the [knowledge graph](graph.qmd) can both be filtered by any U.S. Code title.
 
 ## Before you rely on this
 

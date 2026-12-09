@@ -53,6 +53,7 @@ In force. Funded each year in Title IV of the State-foreign operations appropria
 
 ## Where it sits
 
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 18 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

@@ -45,6 +45,7 @@ In force and amended many times. Its Title 50 sections were renumbered in 2013 (
 
 ## Where it sits
 
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 14 statutes in it](index.html?domain=intelligence).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [CIA Act](cia-act-1949.qmd), [Intel Oversight Act](intel-oversight-1980.qmd), [IRTPA](irtpa-2004.qmd), [Goldwater-Nichols Act](goldwater-nichols-1986.qmd), [DoD Reorganization Act (1958)](dod-reorg-1958.qmd), [NSA Amendments (1949)](nsa-amendments-1949.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

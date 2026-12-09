@@ -47,6 +47,7 @@ Expired after the Second World War. A Ukraine-specific lend-lease law enacted in
 
 ## Where it sits
 
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Mutual Security Act](mutual-security-1951.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

@@ -48,6 +48,7 @@ Most of the act is permanent. Section 215 (business records) and section 206 (ro
 
 ## Where it sits
 
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 14 statutes in it](index.html?domain=intelligence).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [IEEPA](ieepa-1977.qmd), [AEDPA (terrorism)](aedpa-1996.qmd).
 - **Built upon by.** [USA FREEDOM Act](usa-freedom-2015.qmd).

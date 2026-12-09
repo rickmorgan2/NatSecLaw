@@ -112,7 +112,10 @@ h2 {
 @each $name, $color in $domains {
   .cite-bar.domain-#{$name},
   .reading-card.domain-#{$name},
+  .domain-block.domain-#{$name},
+  .flux-item.domain-#{$name},
   .tl-item.domain-#{$name} { border-left-color: $color; }
+  .sf-dot.domain-#{$name} { background: $color; }
 }
 
 // status badge
@@ -259,33 +262,118 @@ body.hide-historic .historic-row { display: none !important; }
   &:hover { background: #eef1f5; }
 }
 
-.start-here {
+// home page: one card per way into the site
+.doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.5rem 0 2rem;
+}
+
+a.door {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
   padding: 0.8rem 1rem;
   background: #ffffff;
   border: 1px solid $rule;
-  border-left: 6px solid $official;
-  margin: 1rem 0;
+  border-top: 4px solid $ink;
+  color: $ink;
+  text-decoration: none;
+
+  &:hover, &:focus-visible { border-color: $official; border-top-color: $official; background: #f2f6fa; }
 }
 
-// domain dropdown above the statute list on the home page
-.domain-filter {
+.door-title { font-family: $font-family-sans-serif; font-weight: 700; font-size: 1.1rem; color: $link; }
+.door-count { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; }
+.door-text { font-size: 0.95rem; line-height: 1.45; }
+
+// home page: what each domain covers
+.domain-block {
+  margin: 0 0 1.2rem;
+  padding: 0.7rem 1rem 0.8rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 6px solid $ink;
+
+  h3 { margin-top: 0.2rem; font-size: 1.15rem; }
+  p { margin-bottom: 0.5rem; }
+}
+
+.domain-links {
+  font-family: $font-family-sans-serif;
+  font-size: 0.9rem;
+
+  ul { list-style: none; padding-left: 0; margin: 0; }
+  li { margin: 0.15rem 0; }
+}
+
+// statute list: filters and table (statutes/index.html, assets/statute-table.js)
+.statute-filters {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  margin: 0.8rem 0 1rem;
+  align-items: flex-end;
+  gap: 0.6rem 0.9rem;
+  margin: 1rem 0 0.4rem;
+  padding: 0.8rem 1rem;
+  background: #ffffff;
+  border: 1px solid $rule;
   font-family: $font-family-sans-serif;
 
-  label { font-weight: 600; margin: 0; }
-  select { max-width: 100%; padding: 0.3rem 0.5rem; border: 1px solid $rule; background: #ffffff; color: $ink; }
+  // min-width 0 lets a menu with a long option shrink instead of widening the page
+  label { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; max-width: 100%; margin: 0; font-size: 0.8rem; font-weight: 600; color: $ink-soft; }
+  input[type="search"], select {
+    max-width: 100%;
+    padding: 0.3rem 0.5rem;
+    border: 1px solid $rule;
+    background: #ffffff;
+    color: $ink;
+    font-size: 0.95rem;
+    font-weight: 400;
+  }
+  .sf-search { flex: 1 1 14rem; }
+  .sf-toggle { flex-direction: row; align-items: center; gap: 0.4rem; padding-bottom: 0.35rem; font-size: 0.9rem; font-weight: 400; color: $ink; }
 }
 
-// what the guide covers, on the home page
-.covers {
-  margin: 0.5rem 0 1.5rem;
+.sf-count { font-family: $font-family-sans-serif; font-size: 0.9rem; color: $ink-soft; margin: 0.4rem 0; }
 
-  ul { margin-bottom: 0.5rem; }
-  li { margin-bottom: 0.2rem; }
+.statute-table {
+  font-size: 0.95rem;
+
+  th { white-space: nowrap; font-family: $font-family-sans-serif; vertical-align: bottom; }
+  th button { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: $ink; cursor: pointer; }
+  th[aria-sort="ascending"] button::after { content: " \25B2"; font-size: 0.7em; }
+  th[aria-sort="descending"] button::after { content: " \25BC"; font-size: 0.7em; }
+  td { vertical-align: top; }
+  .sf-name { width: 44%; min-width: 16rem; }
+  .sf-name a { font-weight: 600; }
+  .sf-sum { display: block; margin-top: 0.15rem; color: $ink-soft; font-size: 0.88rem; line-height: 1.4; }
+  .sf-year { font-variant-numeric: tabular-nums; }
+  .sf-domain, .sf-layer { font-family: $font-family-sans-serif; font-size: 0.88rem; }
+  .sf-cite { min-width: 9rem; color: $ink-soft; font-size: 0.85rem; }
+}
+
+.sf-dot { display: inline-block; width: 0.6rem; height: 0.6rem; margin-right: 0.35rem; border-radius: 50%; background: $ink; }
+
+@media (max-width: 767.98px) {
+  .statute-filters label:not(.sf-toggle) { flex: 1 1 100%; }
+  .statute-filters select { width: 100%; }
+  .statute-table .sf-layer, .statute-table .sf-cite { display: none; }
+  .statute-table .sf-name { min-width: 12rem; }
+}
+
+// laws in flux
+.flux-item {
+  margin: 0 0 1rem;
+  padding: 0.6rem 1rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 6px solid $ink;
+
+  p { margin: 0 0 0.4rem; }
+  p:last-child { margin-bottom: 0; }
+  .flux-name { font-weight: 700; margin-right: 0.4rem; }
+  .flux-date { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; margin-left: 0.4rem; }
 }
 
 // knowledge graph
@@ -936,7 +1024,7 @@ table.dataTable a {
 @media print {
   #quarto-header, .quarto-search, #quarto-margin-sidebar, #quarto-sidebar, nav.page-navigation,
   .page-footer, .historic-switch, .inline-toggle, .read-check, .graph-controls, .graph-full-btn,
-  .html-widget, .graph-legend, .graph-pick, .unit-nav, .domain-filter, .btn-official, .fc-buttons { display: none !important; }
+  .html-widget, .graph-legend, .graph-pick, .unit-nav, .statute-filters, .doors, .btn-official, .fc-buttons { display: none !important; }
 
   body { background: #ffffff; font-size: 11pt; }
   main.content { margin: 0 !important; }

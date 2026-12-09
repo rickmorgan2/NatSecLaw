@@ -49,6 +49,7 @@ Most authorities carry a sunset. They were extended from September 30, 2025 to J
 
 ## Where it sits
 
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [FIRRMA (CFIUS)](firrma-2018.qmd), [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

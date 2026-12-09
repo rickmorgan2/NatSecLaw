@@ -45,6 +45,7 @@ In force. It began as Section 1004 of the FY1991 defense authorization and was m
 
 ## Where it sits
 
+- **Domain.** [War powers and use of force](../index.qmd#domain-war-powers); see [all 17 statutes in it](index.html?domain=war-powers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

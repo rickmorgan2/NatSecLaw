@@ -28,17 +28,13 @@ website:
     type: overlay
   navbar:
     left:
+      # the site title links home; the home page says what the guide covers
       - text: "Statutes"
-        href: index.qmd
+        href: statutes/index.qmd
       - text: "Court cases"
         href: cases/index.qmd
-      # explainers on how a process or distinction works
-      - text: "How it works"
-        menu:
-          - text: "The NDAA"
-            href: ndaa.qmd
-          - text: "Title 10 and Title 50"
-            href: title10-title50.qmd
+      - text: "NDAA"
+        href: ndaa.qmd
       - text: "Study guide"
         menu:
           - text: "Overview and the authority stack"
@@ -51,6 +47,10 @@ website:
         menu:
           - text: "Who's who"
             href: whos-who.qmd
+          - text: "Title 10 and Title 50"
+            href: title10-title50.qmd
+          - text: "Laws in flux"
+            href: in-flux.qmd
           - text: "Glossary"
             href: study/glossary.qmd
           - text: "Knowledge graph"

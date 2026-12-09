@@ -51,6 +51,7 @@ In force. Every administration since Nixon has questioned the constitutionality 
 
 ## Where it sits
 
+- **Domain.** [War powers and use of force](../index.qmd#domain-war-powers); see [all 17 statutes in it](index.html?domain=war-powers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [2001 AUMF](aumf-2001.qmd), [2002 Iraq AUMF](aumf-iraq-2002.qmd), [1991 Gulf War AUMF](aumf-gulf-1991.qmd).

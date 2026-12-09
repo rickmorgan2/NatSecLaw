@@ -79,6 +79,7 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 
 ## Where it sits
 
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 12 statutes in it](index.html?domain=foundations).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

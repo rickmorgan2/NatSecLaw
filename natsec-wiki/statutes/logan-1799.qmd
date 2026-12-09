@@ -44,6 +44,7 @@ In force. There have been two indictments, in 1803 and 1852, and no convictions.
 
 ## Where it sits
 
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 12 statutes in it](index.html?domain=foundations).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Founding and the early republic ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 1: Where the power comes from](../study/units/foundations.qmd) (core reading).

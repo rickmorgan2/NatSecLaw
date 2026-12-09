@@ -43,6 +43,7 @@ data/study/units.yml        study units (source of truth)
 data/cases.yml              Supreme Court cases (source of truth)
 data/institutions.yml       Who's who entries (source of truth)
 data/glossary.yml           glossary terms not tied to a unit, such as the NDAA terms (source of truth)
+data/domains.yml            what each domain covers and the units that teach it, for the home page (source of truth)
 data/reference_sources.csv  general sources
 data/research_sources.csv   sources consulted for the current edition
 R/helpers.R                 loaders, vocabularies, layers, eras, colors, official link builders, mini_graph()
@@ -52,12 +53,13 @@ R/post_render.R             copies ../archive/natsec-wiki-v1/docs into docs/v1 a
 R/deploy.R                  local runner: Rscript R/deploy.R [preview|render|serve|zip|check]
 R/check_site.R              `check` mode: internal links, and phone width and JS errors with chromote
 assets/graph.js             controller for the main graph (inlined by graph.qmd)
+assets/statute-table.js     filters, sorting, and URL state for the statute list (inlined into statutes/index.qmd)
 _includes/site.html         site-wide JS: current-law switch, historic link marks, reading progress
-statutes/*.qmd              GENERATED, never edit
+statutes/*.qmd              GENERATED, never edit; statutes/index.qmd is the filterable statute list
 study/units/*.qmd           GENERATED from units.yml
 cases/*.qmd                 GENERATED from cases.yml, including cases/index.qmd
 data/manifest_*.csv, data/all_sources.csv   GENERATED (manifest_cases.csv lists the cases)
-index.qmd graph.qmd ndaa.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
+index.qmd (home: section cards and what each domain covers) graph.qmd ndaa.qmd in-flux.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
 study/index.qmd flashcards.qmd timeline.qmd glossary.qmd                     study pages
 docs/                       GENERATED site; committed, because GitHub Pages serves it
 styles.scss                 theme; domain colors must match R/helpers.R
@@ -212,7 +214,7 @@ In generated tables and lists, a statute link marked `{.subj}` names the row's s
 
 1. Never invent a citation, section number, date, or URL. If unsure, leave the optional field out and say so.
 2. For anything that may have changed (sunsets, reauthorizations, repeals, court rulings, pending bills, program cuts), search for current status before writing, and record the source under `sources`.
-3. State uncertainty in `status_note` in plain terms and end with "Check current status." when the law is in flux.
+3. State uncertainty in `status_note` in plain terms and end with "Check current status." when the law is in flux. That sentence is also what puts a statute on the Laws in flux page (`in-flux.qmd`).
 4. Stay descriptive and neutral. Report what critics and supporters argue without taking a side.
 5. Summaries are original prose. Do not paste statutory or article text.
 6. Title 50 was renumbered in 2013. Use current section numbers.

@@ -47,6 +47,7 @@ Repealed in January 1971 by section 12 of Pub. L. 91-672, an amendment to the Fo
 
 ## Where it sits
 
+- **Domain.** [War powers and use of force](../index.qmd#domain-war-powers); see [all 17 statutes in it](index.html?domain=war-powers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 3: Deciding to use force](../study/units/war-powers.qmd) (core reading).

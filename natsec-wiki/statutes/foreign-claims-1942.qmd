@@ -45,6 +45,7 @@ In force. Restated in 1943 and codified in Title 10 in 1956. It does not cover h
 
 ## Where it sits
 
+- **Domain.** [Civilian harm and protection](../index.qmd#domain-civilian-protection); see [all 5 statutes in it](index.html?domain=civilian-protection).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

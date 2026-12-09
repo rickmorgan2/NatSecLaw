@@ -48,6 +48,7 @@ Replaced in stages by the Militia Act of 1795, the Insurrection Act of 1807, and
 
 ## Where it sits
 
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 12 statutes in it](index.html?domain=foundations).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [Insurrection Act](insurrection-1807.qmd), [Militia Act of 1903](dick-act-1903.qmd).

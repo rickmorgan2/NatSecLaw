@@ -44,6 +44,7 @@ In force as amended.
 
 ## Where it sits
 
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 14 statutes in it](index.html?domain=intelligence).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Security Act](nsa-1947.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

@@ -45,6 +45,7 @@ Re-enacted each year in the State-foreign operations appropriations act; cited h
 
 ## Where it sits
 
+- **Domain.** [Appropriations and the power of the purse](../index.qmd#domain-purse); see [all 8 statutes in it](index.html?domain=purse).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

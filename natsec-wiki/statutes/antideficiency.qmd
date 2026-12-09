@@ -46,6 +46,7 @@ In force. The current text is in Title 31, restated without substantive change i
 
 ## Where it sits
 
+- **Domain.** [Appropriations and the power of the purse](../index.qmd#domain-purse); see [all 8 statutes in it](index.html?domain=purse).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Era.** Civil War to the First World War ([timeline](../study/timeline.qmd)).

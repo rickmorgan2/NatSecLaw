@@ -1,0 +1,43 @@
+---
+title: "Laws in flux"
+subtitle: "Statutes whose status was changing when last checked: sunsets, lapses, pending reauthorizations and appropriations, and unresolved litigation."
+toc: true
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+
+# an entry is in flux when its status note ends with "Check current status." (see CLAUDE_README.md)
+flux <- statutes |>
+  dplyr::filter(grepl("Check current status", status_note)) |>
+  dplyr::arrange(match(domain, names(domain_labels)), short)
+```
+
+```{r}
+#| results: asis
+cat(
+  "These ", nrow(flux), " entries were unsettled when they were last checked. Each note below is the current-status note from the statute's own page. ",
+  "Treat them as a list of what to confirm, not as current fact: before relying on one, check the official sources linked from its page. ",
+  "The date shows when each entry was last checked.\n\n",
+  sep = ""
+)
+
+for (d in intersect(names(domain_labels), flux$domain)) {
+  cat("## ", domain_labels[[d]], "\n\n", sep = "")
+  rows <- flux[flux$domain == d, ]
+  for (i in seq_len(nrow(rows))) {
+    s <- rows[i, ]
+    cat(
+      paste0("::: {.flux-item .domain-", s$domain, " data-statute=\"", s$id, "\"}"),
+      paste0("[", s$short, "](statutes/", s$id, ".qmd){.flux-name} [", s$status_label, "]{.status .status-", s$status,
+             "} [Checked ", long_date(s$checked), "]{.flux-date}"),
+      "",
+      s$status_note,
+      ":::",
+      "",
+      sep = "\n"
+    )
+  }
+}
+```

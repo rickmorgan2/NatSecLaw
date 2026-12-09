@@ -160,3 +160,16 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 - **Context:** The public repo had no license, so by default nothing in it could be reused. The owner asked which license to use. The options compared were CC BY, BY-SA, BY-NC, BY-ND and CC0 for the text, and MIT, Apache 2.0 and GPL for the code.
 - **Decision:** CC BY 4.0 for the written content and its arrangement, including the data files; MIT for the R, JavaScript, SCSS, configuration and workflow. The copyright holder is Rick Morgan. U.S. government works are noted as public domain and outside both licenses.
 - **Consequences:** Anyone may reuse or adapt the text, commercially or not, with credit. The About page gives a suggested citation. Bundled libraries in `docs/site_libs/` keep their own licenses.
+
+## D-021: Home page as a guide to the site; statutes get their own filterable list
+
+- **Date:** 2026-12-09
+- **Status:** Accepted. Not yet committed. Replaces the "How it works" menu and domain dropdown committed in 4e62907.
+- **Context:** The home page was the statute table, with domain chips, then a domain dropdown, above it. The owner found the chips clunky, wanted "what the guide covers" to be the home page with its content linked, wanted the NDAA tab back on the top bar, and asked for a more functional site.
+- **Decision:**
+  - The home page (`index.qmd`) opens with what the guide covers, then six cards: Statutes, Court cases, The NDAA, Study guide, Who's who, and Laws in flux. Below them, one block per domain from `data/domains.yml` gives a summary with links to its key laws, its filtered statute list, the units that teach it, and its cases.
+  - The statute list moves to a generated `statutes/index.qmd`. It is a plain HTML table with search, Domain, Layer, Status, and U.S. Code title menus, sortable columns, each law's bottom line, and the filters kept in the URL (`?domain=`, `?layer=`, `?status=`, `?title=`, `?q=`). It replaces the Quarto listing and its 30-entry Categories sidebar.
+  - A new page, `in-flux.qmd`, lists every statute whose status note ends "Check current status.", grouped by domain.
+  - Navbar: Statutes, Court cases, NDAA, Study guide, Reference, About. Reference holds Who's who, Title 10 and Title 50, Laws in flux, Glossary, Knowledge graph, and Sources.
+  - Each statute page's "Where it sits" gains a Domain line linking to its domain on the home page and to the filtered list.
+- **Consequences:** The statute list is generated and validated with the rest of the build; a bad id in `domains.yml` stops it. Category badges on statute pages no longer link to a listing. Old links to `index.html#category=...` land on the home page unfiltered.

@@ -45,6 +45,7 @@ In force as carried forward and strengthened by the 1986 reorganization. The cor
 
 ## Where it sits
 
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Security Act](nsa-1947.qmd), [NSA Amendments (1949)](nsa-amendments-1949.qmd).
 - **Built upon by.** [Goldwater-Nichols Act](goldwater-nichols-1986.qmd).

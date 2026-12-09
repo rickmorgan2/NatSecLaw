@@ -243,6 +243,12 @@ load_units <- function(path = "data/study/units.yml") {
   units[order(purrr::map_int(units, "number"))]
 }
 
+# what each domain covers (home page), in the order of domain_labels
+load_domains <- function(path = "data/domains.yml") {
+  recs <- yaml::read_yaml(path)
+  recs[order(match(purrr::map_chr(recs, "id"), names(domain_labels)))]
+}
+
 # every glossary term: unit key terms, then the extra terms in data/glossary.yml.
 # href is relative to the site root; anchor is the term's id on the glossary page
 load_glossary <- function(units = load_units(), path = "data/glossary.yml") {

@@ -44,6 +44,7 @@ In force. In 2025 the administration moved USAID's remaining functions into the 
 
 ## Where it sits
 
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 18 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

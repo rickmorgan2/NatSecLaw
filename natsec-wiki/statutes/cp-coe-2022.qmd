@@ -46,6 +46,7 @@ In force. The center was established under the statute. A June 2026 analysis of 
 
 ## Where it sits
 
+- **Domain.** [Civilian harm and protection](../index.qmd#domain-civilian-protection); see [all 5 statutes in it](index.html?domain=civilian-protection).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

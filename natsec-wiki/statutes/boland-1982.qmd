@@ -44,6 +44,7 @@ The amendments were annual appropriations limits for fiscal years 1983 through 1
 
 ## Where it sits
 
+- **Domain.** [Appropriations and the power of the purse](../index.qmd#domain-purse); see [all 8 statutes in it](index.html?domain=purse).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
