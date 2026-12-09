@@ -38,9 +38,9 @@ It is the statute at the center of the argument over whether a President can dis
 
 ## Current status
 
-In force. In 2025 the administration moved USAID's remaining functions into the State Department and wound down most of the agency without new legislation; the statutory provisions on the agency have not been repealed and the action has been litigated. Check current status.
+In force. In 2025 the administration moved USAID's remaining functions into the State Department and wound down most of the agency without new legislation. The statutory provisions on the agency have not been repealed. Lawsuits against the wind-down had not produced a final ruling on the merits, and courts have let it proceed while they continue. Check current status.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -66,6 +66,7 @@ In force. In 2025 the administration moved USAID's remaining functions into the 
 
 - Current U.S. Code (GovInfo, official): [22 U.S.C. 6501 et seq.](https://www.govinfo.gov/link/uscode/22/6501?link-type=html)
 - Enacted text (GovInfo, official): [Pub. L. 105-277](https://www.govinfo.gov/link/plaw/105/public/277)
+- Secondary or status source: [Foreign Policy, Little Clarity on Legality of Trump's Foreign Aid Shutdown One Year After (February 2026)](https://foreignpolicy.com/2026/02/23/trump-foreign-aid-usaid-lawsuits-legal/)
 
 Tags: USAID, State Department, reorganization, public diplomacy, arms control
 

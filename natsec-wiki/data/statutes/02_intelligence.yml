@@ -311,13 +311,16 @@
   stat: "122 Stat. 2436"
   usc: "50 U.S.C. 1881-1881g"
   usc_path: "50/1881a"
+  checked: "2026-12-09"
   status: lapsed
   status_note: >-
     Title VII, including Section 702, lapsed in mid-June 2026 for the first time
-    since 2008, after two short extensions in April 2026 and a failed Senate vote.
-    Collection can continue under existing court certifications, reported to run to
-    March 2027. No reauthorization had been enacted as of this wiki's last review
-    (November 10, 2026). Check current status before relying on this page.
+    since 2008, after two short extensions in April 2026, a failed Senate vote to
+    advance a reauthorization, and a failed House vote on a further extension.
+    Collection can continue under court certifications approved in March 2026,
+    reported to run to March 2027. As of December 9, 2026 no reauthorization had
+    been enacted; senators were weighing attaching one to year-end legislation.
+    Check current status before relying on this page.
   summary: >-
     Added Title VII to FISA. Section 702 lets the government target non-U.S.
     persons reasonably believed to be abroad, with compelled help from U.S.
@@ -342,6 +345,8 @@
       url: "https://epic.org/fisa-section-702-almost-certain-to-expire-after-house-votes-against-extension-epic-continues-to-urge-reforms/"
     - label: "CRS R48592, FISA Section 702 and the 2024 Reforming Intelligence and Securing America Act"
       url: "https://www.congress.gov/crs-product/R48592"
+    - label: "The Hill, FISA 702 looms large over shutdown talks (December 2026)"
+      url: "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
 
 - id: usa-freedom-2015
   title: USA FREEDOM Act of 2015
@@ -382,11 +387,13 @@
   public_law: "118-49"
   stat: "138 Stat. 862"
   usc_titles: [50]
+  checked: "2026-12-09"
   status: lapsed
   status_note: >-
     Its two-year reauthorization of Section 702 ran to April 20, 2026. Congress
     passed a 10-day and then a 45-day extension, and the authority lapsed in
-    mid-June 2026. Check current status before relying on this page.
+    mid-June 2026. As of December 9, 2026 no reauthorization had been enacted. Check
+    current status before relying on this page.
   summary: >-
     Reauthorized Section 702 for two years, the shortest extension to date, and
     made the most extensive changes to FISA since 2008, concentrated on how the FBI
@@ -406,6 +413,8 @@
       url: "https://www.congress.gov/crs-product/R48592"
     - label: "Washington Times, 'Congress passes 45-day extension of federal surveillance law' (Apr. 30, 2026)"
       url: "https://www.washingtontimes.com/news/2026/apr/30/congress-passes-45-day-extension-federal-surveillance-law-extending/"
+    - label: "The Hill, FISA 702 looms large over shutdown talks (December 2026)"
+      url: "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
 
 - id: cisa-2015
   title: Cybersecurity Information Sharing Act of 2015
@@ -418,12 +427,15 @@
   stat: "129 Stat. 2935"
   usc: "6 U.S.C. 1501-1510"
   usc_path: "6/1501"
+  checked: "2026-12-09"
   status: partly-expired
   status_note: >-
-    Running on short extensions. The original ten-year term ended September 30,
-    2025 and the law lapsed twice before being extended through September 30, 2026.
-    A continuing resolution then carried it into December 2026. A long-term renewal
-    is tied to the FY2027 defense bill. Check current status.
+    Running on short extensions. The original ten-year term ended September 30, 2025
+    and the law lapsed twice before being extended through September 30, 2026, then
+    to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103,
+    Division B, Sec. 2011). As of December 9, 2026 no further extension had been
+    enacted; the House's next stopgap bill would carry it to March 19, 2027. Check
+    current status.
   summary: >-
     Enacted as Division N of the Consolidated Appropriations Act, 2016. It set up
     a voluntary system for companies and the federal government to share cyber
@@ -445,3 +457,7 @@
       url: "https://www.dwt.com/blogs/privacy--security-law-blog/2026/02/congress-extends-cisa-2015-thru-september"
     - label: "Federal News Network, 'Dems point to CISA staffing, AI security and other cyber priorities' (Nov. 2026)"
       url: "https://federalnewsnetwork.com/cybersecurity/2026/11/dems-point-to-cisa-staffing-ai-security-and-other-cyber-priorities"
+    - label: "GovInfo, Pub. L. 119-103, Division B, Sec. 2011 (extension to December 11, 2026)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/103"
+    - label: "CyberScoop, Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers (December 2026)"
+      url: "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/"

@@ -39,9 +39,9 @@ The restriction is triggered by the facts, but in practice by a formal determina
 
 ## Current status
 
-Re-enacted each year in the State-foreign operations appropriations act; cited here as enacted for fiscal year 2026, which includes a program-by-program waiver. Check current status.
+Re-enacted each year in the State-foreign operations appropriations act; cited here as enacted for fiscal year 2026, which includes a program-by-program waiver. The continuing resolution for fiscal year 2027 (Pub. L. 119-103, through December 11, 2026) carries it forward on the prior year's terms. Check current status.
 
-[Last checked November 24, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -67,6 +67,7 @@ Re-enacted each year in the State-foreign operations appropriations act; cited h
 - Enacted text (GovInfo, official): [Pub. L. 119-75](https://www.govinfo.gov/link/plaw/119/public/75)
 - Official government source: [GovInfo, Pub. L. 119-75, Division F, Sec. 7008 (140 Stat. 539)](https://www.govinfo.gov/link/statute/140/539)
 - Official government source: [Voice of America editorial, 'U.S. Officially Recognizes a Coup in Niger' (October 2023)](https://editorials.voa.gov/a/u-s-officially-recognizes-a-coup-in-niger/7307902.html)
+- Official government source: [GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)](https://www.govinfo.gov/link/plaw/119/public/103)
 
 Tags: appropriations, foreign assistance, democracy, coup, security assistance, power of the purse
 

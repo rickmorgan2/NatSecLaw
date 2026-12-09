@@ -39,9 +39,9 @@ Its use has widened from munitions to pandemic supplies, critical minerals, and 
 
 ## Current status
 
-Most authorities carry a sunset. They were extended from September 30, 2025 to January 30, 2026, then to September 30, 2026 by the FY2026 defense authorization. Whether they were extended again in fall 2026 was not confirmed at this wiki's last review. Section 721 (foreign investment review) is permanent. Check current status.
+Most authorities carry a sunset. They were extended from September 30, 2025 to January 30, 2026, then to September 30, 2026 by the FY2026 defense authorization, then to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103, Division B, Sec. 2004). As of December 9, 2026 no further extension had been enacted. Section 721 (foreign investment review) is permanent. Check current status.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## In the courts
 
@@ -72,6 +72,7 @@ Most authorities carry a sunset. They were extended from September 30, 2025 to J
 
 - Current U.S. Code (GovInfo, official): [50 U.S.C. 4501 et seq.](https://www.govinfo.gov/link/uscode/50/4501?link-type=html)
 - Enacted text (GovInfo, official): [64 Stat. 798](https://www.govinfo.gov/link/statute/64/798)
+- Official government source: [GovInfo, Pub. L. 119-103, Division B, Sec. 2004 (extension to December 11, 2026)](https://www.govinfo.gov/link/plaw/119/public/103)
 - Secondary or status source: [CRS IN12484, Reauthorizing the Defense Production Act (updated Feb. 12, 2026)](https://www.everycrsreport.com/reports/IN12484.html)
 
 Tags: industrial base, emergency powers, supply chains, sunset, foreign investment

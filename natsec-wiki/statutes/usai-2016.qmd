@@ -39,9 +39,9 @@ The initiative is the Title 10, appropriations-funded path for aiding Ukraine, i
 
 ## Current status
 
-In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 119-60) extended it and authorized amounts for fiscal years 2026 and 2027. Check current status.
+In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 119-60) extended it and authorized 400 million dollars for each of fiscal years 2026 and 2027. For fiscal 2027, the Senate Armed Services Committee's bill would authorize 750 million dollars, and the House's defense appropriations bill provided none, according to the Appropriations Committee's Democrats. The final fiscal 2027 acts were pending as of December 9, 2026. Check current status.
 
-[Last checked November 24, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Funding and administration
 
@@ -75,6 +75,8 @@ In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 
 - Enacted text (GovInfo, official): [Pub. L. 114-92](https://www.govinfo.gov/link/plaw/114/public/92)
 - Official government source: [GovInfo, Pub. L. 114-92 (FY2016 NDAA), Sec. 1250](https://www.govinfo.gov/link/statute/129/1068)
 - Official government source: [GovInfo, Pub. L. 119-60 (FY2026 NDAA), Sec. 1243](https://www.govinfo.gov/link/statute/139/1102)
+- Official government source: [House Appropriations Committee Democrats, FY27 Defense bill summary](https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/fy27-defense-bill-summary.pdf)
+- Secondary or status source: [Kyiv Independent, US Senate committee backs 750 million dollars in Ukraine aid in 2027 defense budget](https://kyivindependent.com/us-senate-committee-backs-750-million-in-ukraine-aid-in-2027-defense-budget/)
 
 Tags: security cooperation, Ukraine, Russia, Title 10, Europe
 

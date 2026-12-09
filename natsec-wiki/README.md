@@ -55,12 +55,16 @@ A GitHub Pages site is public even when it is built from a private repository, u
 | `styles.scss` | Theme. Domain colors here must match `R/helpers.R`. |
 | `CLAUDE_README.md` | Context file for working on the project in a Claude session. |
 
-## Add or change a statute
+## Add or change content
 
-1. Copy an existing entry in `data/statutes/` and edit it, including `layer`.
-2. Add rows to `data/edges.csv`.
-3. Add the statute to a unit in `data/study/units.yml`.
-4. Run `Rscript R/deploy.R`. The build stops with a named error if an ID, domain, layer, status, relationship, or `[[wiki link]]` is not recognized.
+All content lives in `data/`. The pages in `statutes/`, `cases/`, and `study/units/` are generated and should not be edited by hand.
+
+1. Add or edit a statute in one of the files in `data/statutes/` (copy an existing entry to get the fields right, including `layer`), a case in `data/cases.yml`, or a Who's who entry in `data/institutions.yml`.
+2. Add rows to `data/edges.csv` for a statute's connections. A program with a `funding` field needs a matching `funded_by` row.
+3. Add the entry to a unit in `data/study/units.yml`.
+4. Run `Rscript R/deploy.R check`. The build stops with a named error if an ID, domain, layer, status, relationship, or `[[wiki link]]` is not recognized, and the check then tests every internal link.
+
+A statute whose `status_note` ends with "Check current status." appears on the Laws in flux page.
 
 ## Accuracy
 

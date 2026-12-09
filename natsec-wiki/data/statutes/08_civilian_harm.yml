@@ -82,6 +82,7 @@
   stat: "132 Stat. 1939"
   usc: "10 U.S.C. 134 note"
   usc_path: "10/134"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     In force. A June 2026 analysis of a Defense Department Inspector General
@@ -112,6 +113,8 @@
   sources:
     - label: "Just Security, 'Congress Can Act Now on U.S. DoD Inspector's Report Revealing Violations of Civilian Harm Policy and Law' (June 3, 2026)"
       url: "https://www.justsecurity.org/140235/defense-department-report-civilian-harm/"
+    - label: "Department of Defense Inspector General, Report No. DOWIG-2026-084 (May 2026)"
+      url: "https://media.defense.gov/2026/May/14/2003930527/-1/-1/1/DOWIG-2026-084_REDACTED%20SECURE.PDF"
 
 - id: ex-gratia-2019
   title: Ex Gratia Payments for Civilian Harm (FY2020 NDAA Sec. 1213)
@@ -160,13 +163,14 @@
   stat: "136 Stat. 2799"
   usc: "10 U.S.C. 184"
   usc_path: "10/184"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
-    In force. The center was established under the statute. A June 2026 analysis
-    of a Defense Department Inspector General evaluation reported that its staff
-    had fallen from nearly 40 to seven and that senior Defense officials had asked
-    to eliminate it, which would require Congress to change the statute. Check
-    current status.
+    In force. The center was established under the statute and published its annual
+    report for 2025 in June 2026. A June 2026 analysis of a Defense Department
+    Inspector General evaluation reported that its staff had fallen from nearly 40
+    to seven and that senior Defense officials had asked to eliminate it, which
+    would require Congress to change the statute. Check current status.
   summary: >-
     Requires the Secretary of Defense to operate a Civilian Protection Center of
     Excellence as the Department's focal point for civilian casualties and other
@@ -194,3 +198,7 @@
       url: "https://crow.house.gov/media/press-releases/congressman-jason-crow-leads-colleagues-in-introducing-two-bicameral-bills-overhauling-us-approach-to-civilian-harm-in-military-operations"
     - label: "Congress.gov, H.R. 7625 (117th Congress), Protection of Civilians in Military Operations Act"
       url: "https://www.congress.gov/bill/117th-congress/house-bill/7625"
+    - label: "Department of Defense Inspector General, Report No. DOWIG-2026-084 (May 2026)"
+      url: "https://media.defense.gov/2026/May/14/2003930527/-1/-1/1/DOWIG-2026-084_REDACTED%20SECURE.PDF"
+    - label: "Civilian Protection Center of Excellence, 2025 Annual Report (June 2026)"
+      url: "https://policy.war.gov/Portals/11/Documents/CHMR/TAB%20B%20-%20DoW%202025%20CP%20CoE%20Annual%20Report%206.15.26-508.pdf?ver=tEr0PWd4eLNHXneLp3UNUA%3D%3D"

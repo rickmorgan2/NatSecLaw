@@ -53,9 +53,14 @@
   public_law: "90-629"
   stat: "82 Stat. 1324"
   usc: "22 U.S.C. 2763"
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
-  status_note: In force. Funded each year in Title IV of the State-foreign operations appropriations act. Check current status.
+  status_note: >-
+    In force. Funded each year in Title IV of the State-foreign operations
+    appropriations act. For fiscal year 2027 it is funded at fiscal 2026 rates under
+    the continuing resolution (Pub. L. 119-103) through December 11, 2026. As of
+    December 9, 2026 no further funding law had been enacted, and Congress was
+    considering another stopgap. Check current status.
   summary: >-
     The main U.S. program that pays for foreign governments' purchases of American
     weapons, services, and training. Section 23 of the Arms Export Control Act
@@ -88,6 +93,8 @@
       url: "https://www.govinfo.gov/link/uscode/22/2763?link-type=html"
     - label: "GovInfo, Pub. L. 119-75, Division F, Title IV (FY2026 appropriation)"
       url: "https://www.govinfo.gov/link/statute/140/531"
+    - label: "GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
 - id: imet
   title: International Military Education and Training (Foreign Assistance Act, Sec. 541)
@@ -100,9 +107,14 @@
   stat: "90 Stat. 732"
   usc: "22 U.S.C. 2347 and following"
   usc_path: "22/2347"
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
-  status_note: In force. Funded each year in Title IV of the State-foreign operations appropriations act. Check current status.
+  status_note: >-
+    In force. Funded each year in Title IV of the State-foreign operations
+    appropriations act. For fiscal year 2027 it is funded at fiscal 2026 rates under
+    the continuing resolution (Pub. L. 119-103) through December 11, 2026. As of
+    December 9, 2026 no further funding law had been enacted, and Congress was
+    considering another stopgap. Check current status.
   summary: >-
     Grant-funded professional military education and training, in the United States
     and abroad, for foreign military personnel and related civilians. Added to the
@@ -134,6 +146,8 @@
       url: "https://www.govinfo.gov/link/uscode/22/2347?link-type=html"
     - label: "GovInfo, Pub. L. 119-75, Division F, Title IV (FY2026 appropriation)"
       url: "https://www.govinfo.gov/link/statute/140/531"
+    - label: "GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
 - id: pko-551
   title: Peacekeeping Operations (Foreign Assistance Act, Sec. 551)
@@ -145,9 +159,14 @@
   public_law: "95-384"
   stat: "92 Stat. 736"
   usc: "22 U.S.C. 2348"
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
-  status_note: In force. Funded each year in Title IV of the State-foreign operations appropriations act. Check current status.
+  status_note: >-
+    In force. Funded each year in Title IV of the State-foreign operations
+    appropriations act. For fiscal year 2027 it is funded at fiscal 2026 rates under
+    the continuing resolution (Pub. L. 119-103) through December 11, 2026. As of
+    December 9, 2026 no further funding law had been enacted, and Congress was
+    considering another stopgap. Check current status.
   summary: >-
     Authority to assist friendly countries and international organizations with
     peacekeeping operations and other programs that serve U.S. national security
@@ -176,6 +195,8 @@
       url: "https://www.govinfo.gov/link/uscode/22/2348?link-type=html"
     - label: "GovInfo, Pub. L. 119-75, Division F, Title IV (FY2026 appropriation)"
       url: "https://www.govinfo.gov/link/statute/140/530"
+    - label: "GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
 - id: pda-506
   title: Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506)
@@ -187,9 +208,14 @@
   public_law: "87-195"
   stat: "75 Stat. 437"
   usc: "22 U.S.C. 2318"
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
-  status_note: In force. The annual caps can be raised by statute, as supplemental appropriations acts for Ukraine did in 2022 through 2024. Check current status.
+  status_note: >-
+    In force. The annual caps can be raised by statute, as supplemental
+    appropriations acts for Ukraine did in 2022 through 2024; for fiscal years 2025
+    and 2026 the cap was back at its standard level. Previously authorized drawdown
+    authority for Ukraine of about 5 billion dollars remained available as of March
+    31, 2026, according to the Congressional Research Service. Check current status.
   summary: >-
     Lets the President send weapons, equipment, services, and training from existing
     Defense Department stocks to a foreign country in an emergency or for listed
@@ -216,6 +242,8 @@
   sources:
     - label: "GovInfo, 22 U.S.C. 2318"
       url: "https://www.govinfo.gov/link/uscode/22/2318?link-type=html"
+    - label: "CRS IF12040, U.S. Security Assistance to Ukraine Since 2022 (updated August 2026)"
+      url: "https://www.congress.gov/crs-product/IF12040"
 
 - id: eda-516
   title: Excess Defense Articles (Foreign Assistance Act, Sec. 516)
@@ -264,12 +292,15 @@
   public_law: "114-92"
   stat: "129 Stat. 1068"
   usc_titles: [10]
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
-    In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA
-    (Pub. L. 119-60) extended it and authorized amounts for fiscal years 2026 and
-    2027. Check current status.
+    In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L.
+    119-60) extended it and authorized 400 million dollars for each of fiscal years
+    2026 and 2027. For fiscal 2027, the Senate Armed Services Committee's bill would
+    authorize 750 million dollars, and the House's defense appropriations bill
+    provided none, according to the Appropriations Committee's Democrats. The final
+    fiscal 2027 acts were pending as of December 9, 2026. Check current status.
   summary: >-
     The Defense Department's authority to provide security assistance and
     intelligence support, including training, equipment, and logistics, to Ukraine's
@@ -297,3 +328,7 @@
       url: "https://www.govinfo.gov/link/statute/129/1068"
     - label: "GovInfo, Pub. L. 119-60 (FY2026 NDAA), Sec. 1243"
       url: "https://www.govinfo.gov/link/statute/139/1102"
+    - label: "Kyiv Independent, US Senate committee backs 750 million dollars in Ukraine aid in 2027 defense budget"
+      url: "https://kyivindependent.com/us-senate-committee-backs-750-million-in-ukraine-aid-in-2027-defense-budget/"
+    - label: "House Appropriations Committee Democrats, FY27 Defense bill summary"
+      url: "https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/fy27-defense-bill-summary.pdf"

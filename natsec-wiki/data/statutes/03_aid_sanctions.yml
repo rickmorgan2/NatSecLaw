@@ -74,12 +74,14 @@
   stat: "112 Stat. 2681-761"
   usc: "22 U.S.C. 6501 et seq."
   usc_path: "22/6501"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
-    In force. In 2025 the administration moved USAID's remaining functions into
-    the State Department and wound down most of the agency without new
-    legislation; the statutory provisions on the agency have not been repealed and
-    the action has been litigated. Check current status.
+    In force. In 2025 the administration moved USAID's remaining functions into the
+    State Department and wound down most of the agency without new legislation. The
+    statutory provisions on the agency have not been repealed. Lawsuits against the
+    wind-down had not produced a final ruling on the merits, and courts have let it
+    proceed while they continue. Check current status.
   summary: >-
     Division G of the FY1999 omnibus appropriations act. It folded the Arms
     Control and Disarmament Agency and the U.S. Information Agency into the State
@@ -95,6 +97,10 @@
     diplomacy under the [[smith-mundt-1948]] sits inside State, and it amended
     the [[state-basic-1956]].
   tags: [USAID, State Department, reorganization, public diplomacy, arms control]
+  sources:
+    - label: "Foreign Policy, Little Clarity on Legality of Trump's Foreign Aid Shutdown One Year After (February 2026)"
+      url: "https://foreignpolicy.com/2026/02/23/trump-foreign-aid-usaid-lawsuits-legal/"
+
 
 - id: millennium-challenge-2003
   title: Millennium Challenge Act of 2003
@@ -107,10 +113,15 @@
   stat: "118 Stat. 211"
   usc: "22 U.S.C. 7701 et seq."
   usc_path: "22/7701"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
-    In force. The Millennium Challenge Corporation was targeted for deep cuts in
-    2025. Check current status of the agency and its compacts.
+    In force. The Millennium Challenge Corporation continues to operate. A 2025
+    review of foreign assistance slated more than half of its programs for
+    cancellation. It has signed 50 compacts in 33 countries since it was created.
+    Its fiscal 2027 budget request was 609 million dollars, and it is funded under
+    the continuing resolution through December 11, 2026. Check current status of the
+    agency and its compacts.
   summary: >-
     Created the Millennium Challenge Corporation, a small government corporation
     that gives large, multi-year grants to poor countries that pass a scorecard of
@@ -125,6 +136,14 @@
     country-led, and insulated from short-term foreign policy uses of aid. It is
     the standard example in debates about aid selectivity.
   tags: [foreign aid, development, governance indicators, selectivity]
+  sources:
+    - label: "CRS IF12850, Millennium Challenge Corporation (updated September 2026)"
+      url: "https://www.congress.gov/crs-product/IF12850"
+    - label: "Devex, Millennium Challenge Corporation will survive, but half its programs won't (July 2025)"
+      url: "https://www.devex.com/news/millennium-challenge-corporation-will-survive-but-half-its-programs-won-t-110602"
+    - label: "Millennium Challenge Corporation, Congressional Budget Justification, fiscal year 2027"
+      url: "https://assets.mcc.gov/content/uploads/pub-2026001314701-cbj-fy27.pdf"
+
 
 - id: gfa-2019
   title: Global Fragility Act of 2019
@@ -303,11 +322,13 @@
   public_law: "104-172"
   stat: "110 Stat. 1541"
   usc: "50 U.S.C. 1701 note"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
-    In force through December 31, 2026 under the Iran Sanctions Extension Act
-    (Pub. L. 114-277). The sunset is imminent as of this wiki's last review. Check
-    whether it has been extended.
+    In force through December 31, 2031. Sec. 201 of the Lindsey O. Graham
+    Sanctioning Russia and Iran Act of 2026 (Pub. L. 119-111, 140 Stat. 1048, signed
+    September 18, 2026) extended the sunset from December 31, 2026, which the Iran
+    Sanctions Extension Act (Pub. L. 114-277) had set.
   summary: >-
     Originally the Iran and Libya Sanctions Act. It pioneered secondary sanctions
     by penalizing foreign companies, not just U.S. ones, that invest in Iran's
@@ -322,6 +343,10 @@
     and others in [[caatsa-2017]]. Whether its sanctions could be waived was the
     statutory question behind the 2015 nuclear deal and the [[inara-2015]].
   tags: [sanctions, Iran, secondary sanctions, energy, sunset]
+  sources:
+    - label: "GovInfo, Pub. L. 119-111, Sec. 201 (Lindsey O. Graham Sanctioning Russia and Iran Act of 2026)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/111"
+
 
 - id: inara-2015
   title: Iran Nuclear Agreement Review Act of 2015

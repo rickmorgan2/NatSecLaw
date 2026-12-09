@@ -78,14 +78,16 @@
   stat: "66 Stat. 481"
   usc: "10 U.S.C. 12301-12304b, 12406"
   usc_path: "10/12301"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     In force. On December 23, 2025 the Supreme Court, in Trump v. Illinois, left in
-    place an order blocking a National Guard federalization under Section
-    12406(3), reasoning that 'regular forces' in that section likely means the
-    regular military. The administration then ended its deployments under that
-    section. The ruling came on an emergency application and litigation may
-    continue. Check current status.
+    place an order blocking a National Guard federalization under Section 12406(3),
+    reasoning that 'regular forces' in that section likely means the regular
+    military. The administration then ended its deployments under that section, and
+    in February 2026 the government asked the district court to dismiss Illinois's
+    suit as moot. The ruling came on an emergency application and did not settle the
+    question on the merits. Check current status.
   summary: >-
     The set of Title 10 provisions, descended from the Armed Forces Reserve Act of
     1952 and earlier militia acts, that let the federal government order reserve
@@ -110,6 +112,10 @@
       url: "https://www.justsecurity.org/128371/trump-v-illinois-supreme-court/"
     - label: "Civil Rights Litigation Clearinghouse, State of Illinois v. Trump"
       url: "https://clearinghouse.net/case/47035/"
+    - label: "Civil Rights Litigation Clearinghouse, State of Illinois v. Trump (case record)"
+      url: "https://clearinghouse.net/case/47035/"
+    - label: "SCOTUSblog, Trump v. Illinois (case file)"
+      url: "https://www.scotusblog.com/case-files/cases/trump-v-illinois/"
 
 - id: sec127e-2004
   title: Support of Special Operations to Combat Terrorism (10 U.S.C. 127e)

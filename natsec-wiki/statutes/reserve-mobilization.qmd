@@ -41,9 +41,9 @@ Which authority is used decides who commands the troops and what they may do: Gu
 
 ## Current status
 
-In force. On December 23, 2025 the Supreme Court, in Trump v. Illinois, left in place an order blocking a National Guard federalization under Section 12406(3), reasoning that 'regular forces' in that section likely means the regular military. The administration then ended its deployments under that section. The ruling came on an emergency application and litigation may continue. Check current status.
+In force. On December 23, 2025 the Supreme Court, in Trump v. Illinois, left in place an order blocking a National Guard federalization under Section 12406(3), reasoning that 'regular forces' in that section likely means the regular military. The administration then ended its deployments under that section, and in February 2026 the government asked the district court to dismiss Illinois's suit as moot. The ruling came on an emergency application and did not settle the question on the merits. Check current status.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -74,6 +74,8 @@ In force. On December 23, 2025 the Supreme Court, in Trump v. Illinois, left in 
 - Enacted text (GovInfo, official): [66 Stat. 481](https://www.govinfo.gov/link/statute/66/481)
 - Secondary or status source: [Just Security, 'Trump v. Illinois: A Narrow Supreme Court Decision with Broad Implications'](https://www.justsecurity.org/128371/trump-v-illinois-supreme-court/)
 - Secondary or status source: [Civil Rights Litigation Clearinghouse, State of Illinois v. Trump](https://clearinghouse.net/case/47035/)
+- Secondary or status source: [Civil Rights Litigation Clearinghouse, State of Illinois v. Trump (case record)](https://clearinghouse.net/case/47035/)
+- Secondary or status source: [SCOTUSblog, Trump v. Illinois (case file)](https://www.scotusblog.com/case-files/cases/trump-v-illinois/)
 
 Tags: National Guard, reserves, mobilization, domestic deployment, Title 10, Title 32
 

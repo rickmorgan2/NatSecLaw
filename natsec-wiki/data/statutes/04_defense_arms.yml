@@ -67,13 +67,15 @@
   layer: authorizing
   usc: "Title 10 U.S.C. (various)"
   usc_titles: [10, 50]
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed
     December 18, 2025). For fiscal year 2027 the House passed H.R. 8800 on July 22,
-    2026; the Senate bill (S. 4784) had not passed. The Armed Services committees
-    released a compromise text on December 8, 2026, which neither chamber had voted
-    on as of December 9. Check current status.
+    2026; the Senate did not pass its bill (S. 4784) after a motion to begin debate
+    failed in July. The Armed Services committees released a compromise text on
+    December 8, 2026, which neither chamber had voted on as of December 9. Check
+    current status.
   summary: >-
     The annual law that authorizes funding levels and sets policy for the Defense
     Department and the nuclear weapons programs of the Energy Department. It has
@@ -102,6 +104,8 @@
       url: "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/"
     - label: "Wikipedia, National Defense Authorization Act for Fiscal Year 2026"
       url: "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act_for_Fiscal_Year_2026"
+    - label: "Breaking Defense, House passes 2027 NDAA while measure remains stalled in the Senate (July 2026)"
+      url: "https://breakingdefense.com/2026/07/house-passes-2027-ndaa-while-measure-remains-stalled-in-the-senate/"
 
 - id: seccoop-2016
   title: Security Cooperation Reform (FY2017 NDAA, Title 10 Chapter 16)
@@ -145,12 +149,14 @@
   stat: "64 Stat. 798"
   usc: "50 U.S.C. 4501 et seq."
   usc_path: "50/4501"
+  checked: "2026-12-09"
   status: partly-expired
   status_note: >-
     Most authorities carry a sunset. They were extended from September 30, 2025 to
     January 30, 2026, then to September 30, 2026 by the FY2026 defense
-    authorization. Whether they were extended again in fall 2026 was not confirmed
-    at this wiki's last review. Section 721 (foreign investment review) is
+    authorization, then to December 11, 2026 by the fall 2026 continuing resolution
+    (Pub. L. 119-103, Division B, Sec. 2004). As of December 9, 2026 no further
+    extension had been enacted. Section 721 (foreign investment review) is
     permanent. Check current status.
   summary: >-
     A Korean War statute that lets the President direct private industry in the
@@ -169,6 +175,8 @@
   sources:
     - label: "CRS IN12484, Reauthorizing the Defense Production Act (updated Feb. 12, 2026)"
       url: "https://www.everycrsreport.com/reports/IN12484.html"
+    - label: "GovInfo, Pub. L. 119-103, Division B, Sec. 2004 (extension to December 11, 2026)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
 - id: aeca-1976
   title: Arms Export Control Act

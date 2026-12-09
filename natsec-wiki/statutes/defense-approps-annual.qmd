@@ -39,9 +39,9 @@ Authorization without appropriation spends nothing, so this act is where Congres
 
 ## Current status
 
-The most recent full-year act is for fiscal year 2026, enacted as Division A of the Consolidated Appropriations Act, 2026 (Pub. L. 119-75, signed February 3, 2026). Fiscal year 2027 began under a continuing resolution (Pub. L. 119-103) that runs through December 11, 2026. Check current status.
+The most recent full-year act is for fiscal year 2026, enacted as Division A of the Consolidated Appropriations Act, 2026 (Pub. L. 119-75, signed February 3, 2026). Fiscal year 2027 began under a continuing resolution (Pub. L. 119-103) that runs through December 11, 2026. As of December 9, 2026 no further funding law had been enacted, and Congress was considering another stopgap. Check current status.
 
-[Last checked November 24, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -72,6 +72,7 @@ The most recent full-year act is for fiscal year 2026, enacted as Division A of 
 - Official government source: [GovInfo, Pub. L. 119-103 (continuing appropriations for fiscal year 2027)](https://www.govinfo.gov/link/plaw/119/public/103)
 - Official government source: [GovInfo, Pub. L. 81-434 (National Military Establishment Appropriation Act, 1950), 63 Stat. 987](https://www.govinfo.gov/link/statute/63/987)
 - Official government source: [CRS R48891, FY2026 Department of Defense Appropriations: In Brief](https://www.congress.gov/crs-product/R48891)
+- Secondary or status source: [The Hill, FISA 702 looms large over shutdown talks (December 2026)](https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/)
 
 Tags: appropriations, Department of Defense, legislative vehicle, annual, power of the purse
 

@@ -40,9 +40,9 @@ Much foreign policy is made here rather than in authorizing law. Congress has no
 
 ## Current status
 
-The most recent full-year act is for fiscal year 2026, enacted as Division F of Pub. L. 119-75 under the House's name for the bill, the National Security, Department of State, and Related Programs Appropriations Act, 2026. Fiscal year 2027 began under the continuing resolution in Pub. L. 119-103. Check current status.
+The most recent full-year act is for fiscal year 2026, enacted as Division F of Pub. L. 119-75 under the House's name for the bill, the National Security, Department of State, and Related Programs Appropriations Act, 2026. Fiscal year 2027 began under the continuing resolution in Pub. L. 119-103, which runs through December 11, 2026. As of December 9, 2026 no further funding law had been enacted, and Congress was considering another stopgap. Check current status.
 
-[Last checked November 24, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -76,6 +76,7 @@ The most recent full-year act is for fiscal year 2026, enacted as Division F of 
 - Official government source: [GovInfo, Pub. L. 119-75 (Division F is the FY2026 act)](https://www.govinfo.gov/link/plaw/119/public/75)
 - Official government source: [GovInfo, Pub. L. 87-329 (Foreign Assistance and Related Agencies Appropriation Act, 1962), 75 Stat. 717](https://www.govinfo.gov/link/statute/75/717)
 - Official government source: [CRS R48624, Department of State, Foreign Operations, and Related Programs: FY2026 Budget and Appropriations](https://www.congress.gov/crs-product/R48624)
+- Secondary or status source: [The Hill, FISA 702 looms large over shutdown talks (December 2026)](https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/)
 
 Tags: appropriations, foreign assistance, security assistance, legislative vehicle, annual, power of the purse
 

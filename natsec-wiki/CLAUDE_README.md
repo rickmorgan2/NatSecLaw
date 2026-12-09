@@ -238,33 +238,31 @@ The owner's R skill is high. Use the native pipe, namespace-qualified calls (`dp
 - "Add a case": add an entry to `data/cases.yml`, verified against the opinion; add it to a unit's `cases`; check that its `short` label fits the layered view.
 - "Add a new page type or view": edit or add a `.qmd`; load data with `source("R/helpers.R")`, `load_statutes()`, `load_edges()`, `load_members()`, `load_units()`.
 
-## Watch list as of November 10, 2026
+## Watch list as of December 9, 2026
 
-These entries were in flux at last review and should be rechecked first:
+The entries whose status notes end with "Check current status." are on the public Laws in flux page (`in-flux.qmd`); all 23 were rechecked on December 9, 2026. Recheck these first:
 
-- `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in June 2026; no reauthorization found.
-- `ndaa-annual`: FY2027 act pending; House passed H.R. 8800, Senate had not acted. Compromise text released December 8, 2026 (rechecked December 9); update `ndaa-annual` and the Recent acts table on `ndaa.qmd` when it is enacted.
-- `cisa-2015`: running on short extensions into December 2026.
-- `dpa-1950`: sunset September 30, 2026; later extension not confirmed.
-- `iran-sanctions-1996`: sunset December 31, 2026.
-- `gfa-2019`: reauthorization bills H.R. 3005 and S. 2678 not enacted.
-- `farra-1998`, `millennium-challenge-2003`: agency status after 2025 changes.
-- `alien-enemies-1798`: the 2025 invocation remains legally unresolved after the Fifth Circuit dismissed the lead case as moot in August 2026.
-- `selective-service-1948`: registration changes proposed in recent defense bills; not verified.
-- `wpr-1973`: outcomes of the 2026 Venezuela and Iran war powers resolutions were not verified.
-- `civcas-policy-2018`, `cp-coe-2022`: civilian harm staffing cuts and the compliance dispute with the Inspector General; a Defense review of DoDI 3000.17 was due by December 2026.
+- `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`: fiscal year 2027 runs under the continuing resolution in Pub. L. 119-103 through December 11, 2026. No further funding law had been enacted as of December 9; a House stopgap into March 2027 was under discussion. Update the cites when a new continuing resolution or full-year acts pass.
+- `dpa-1950`, `cisa-2015`: extended to December 11, 2026 by Pub. L. 119-103, Division B, Secs. 2004 and 2011 (checked against GovInfo). Both need another extension with the next funding law.
+- `ndaa-annual`: FY2027 compromise text released December 8, 2026, not yet voted on. When it is enacted, update `ndaa-annual`, the Recent acts table and fiscal 2027 paragraph on `ndaa.qmd`, and `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
+- `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 9. Senators were weighing year-end legislation as a vehicle.
+- `selective-service-1948`: automatic registration under Sec. 535 of Pub. L. 119-60 takes effect December 18, 2026 (checked against GovInfo). Confirm the final implementing rule.
+- `wpr-1973`: H. Con. Res. 86 (Iran) adopted by both chambers June 23, 2026 (enrolled text on GovInfo); later joint resolutions failed in the Senate. Watch for how the executive branch responds and any further votes.
+- `impoundment-1974`: second pocket rescission (about 810 million dollars) sent September 2026; GAO called it unlawful. Watch litigation.
+- `alien-enemies-1798`: Fifth Circuit en banc dismissed as moot August 13, 2026; no later ruling found. Watch for a certiorari petition or a new invocation.
+- `reserve-mobilization`: the government moved in February 2026 to dismiss Illinois's suit as moot. A report that the district court dismissed it in April 2026 was not confirmed.
+- `farra-1998`: no final merits ruling on the USAID wind-down found.
+- `civcas-policy-2018`, `cp-coe-2022`: the Inspector General report DOWIG-2026-084 (May 2026) could not be fetched (defense.gov refuses scripts); read it by hand and confirm the staffing figures. A Defense review of DoDI 3000.17 was due by December 2026; none found.
+- `gfa-2019`: reauthorization bills H.R. 3005 and S. 2678 not enacted (not rechecked December 9).
+- `learning-resources-2026`: tariff refund proceedings and the use of other tariff statutes, including Section 122 of the Trade Act of 1974 (not rechecked December 9).
 - `parked/members/crow.yml` (parked): committee assignments for the 120th Congress; outcome of the July 22, 2026 House vote on the Iran resolution; sponsor role on the Space National Guard bill; bill numbers for the 2026 war powers resolutions.
 - `parked/members/jacobs.yml` (parked): committee assignments for the 120th Congress; bill number for the Security Sector Governance Compacts Act; whether the Upholding Human Rights Abroad Act's Leahy vetting provision was enacted.
-- `reserve-mobilization`: Trump v. Illinois (December 2025) was an emergency-docket ruling on Sec. 12406; litigation may continue.
 
-## Watch list additions, November 24, 2026
-
-- `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`: fiscal year 2027 is under a continuing resolution (Pub. L. 119-103) through December 11, 2026; update the cites when full-year acts pass.
-- `impoundment-1974`: litigation and GAO decisions on the 2025 pocket rescission and later withholdings.
-- `usai-2016`: authorized through December 31, 2029; amounts authorized for fiscal 2026 and 2027.
-- `learning-resources-2026`: tariff refund proceedings and the use of other tariff statutes, including Section 122 of the Trade Act of 1974.
+Resolved December 9, 2026: `iran-sanctions-1996`, extended to December 31, 2031 by Sec. 201 of Pub. L. 119-111 (checked against GovInfo).
 
 ## Candidates not yet included
+
+Statutes: the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 (Pub. L. 119-111, September 18, 2026; Russia sanctions and tariffs, and the Iran Sanctions Act extension), found during the December 9 recheck and not yet reviewed.
 
 Court cases: Trump v. Hawaii (2018; needs an Immigration and Nationality Act entry), Trump v. Illinois (2025, emergency docket), Department of the Navy v. Egan (1988), New York Times Co. v. United States (1971), Haig v. Agee (1981), Ex parte Quirin (1942), Korematsu v. United States (1944). Executive instruments as a possible later layer: Executive Order 12333, DoDI 3000.17.
 

@@ -40,9 +40,9 @@ Passed after the Nixon administration withheld billions in appropriated funds, t
 
 ## Current status
 
-In force and contested. In July 2025 Congress enacted a rescission bill the President proposed under the act (Rescissions Act of 2025, Pub. L. 119-28), which cancelled foreign assistance and other funds. In August 2025 the President proposed rescinding further foreign assistance funds so late in the fiscal year that they would expire before the 45-day period ran out, a so-called pocket rescission. GAO has said the act does not permit this; in September 2025 the Supreme Court, on an emergency application (No. 25A269), allowed the funds to be withheld while litigation continued. Check current status.
+In force and contested. In July 2025 Congress enacted a rescission bill the President proposed under the act (Rescissions Act of 2025, Pub. L. 119-28), which cancelled foreign assistance and other funds. In August 2025 the President proposed rescinding further foreign assistance funds so late in the fiscal year that they would expire before the 45-day period ran out, a so-called pocket rescission. GAO has said the act does not permit this; in September 2025 the Supreme Court, on an emergency application (No. 25A269), allowed the funds to be withheld while litigation continued, without deciding whether pocket rescissions are lawful. In September 2026 the President sent a second pocket rescission, of about 810 million dollars, and GAO again said it was unlawful. Check current status.
 
-[Last checked November 24, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## In the courts
 
@@ -72,6 +72,8 @@ In force and contested. In July 2025 Congress enacted a rescission bill the Pres
 - Official government source: [GovInfo, Pub. L. 119-28 (Rescissions Act of 2025)](https://www.govinfo.gov/link/plaw/119/public/28)
 - Official government source: [Supreme Court docket No. 25A269, Department of State v. AIDS Vaccine Advocacy Coalition](https://www.supremecourt.gov/docket/docketfiles/html/public/25A269.html)
 - Official government source: [GAO WatchBlog, 'What Is a Pocket Rescission and Is It Legal?'](https://www.gao.gov/blog/what-pocket-rescission-and-it-legal)
+- Secondary or status source: [The Hill, GAO reasserts pocket rescissions' illegality (September 2026)](https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful/)
+- Secondary or status source: [Time, What Is a Pocket Rescission? (September 26, 2026)](https://time.com/article/2026/09/26/what-is-a-pocket-rescission-inside-trump-s-move-to-cancel-810-million-in-federal-funding/)
 
 Tags: appropriations, impoundment, rescission, GAO, separation of powers, power of the purse
 

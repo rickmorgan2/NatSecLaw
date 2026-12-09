@@ -39,9 +39,9 @@ Not to be confused with the 2018 law that created the agency with the same initi
 
 ## Current status
 
-Running on short extensions. The original ten-year term ended September 30, 2025 and the law lapsed twice before being extended through September 30, 2026. A continuing resolution then carried it into December 2026. A long-term renewal is tied to the FY2027 defense bill. Check current status.
+Running on short extensions. The original ten-year term ended September 30, 2025 and the law lapsed twice before being extended through September 30, 2026, then to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103, Division B, Sec. 2011). As of December 9, 2026 no further extension had been enacted; the House's next stopgap bill would carry it to March 19, 2027. Check current status.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -65,8 +65,10 @@ Running on short extensions. The original ten-year term ended September 30, 2025
 
 - Current U.S. Code (GovInfo, official): [6 U.S.C. 1501-1510](https://www.govinfo.gov/link/uscode/6/1501?link-type=html)
 - Enacted text (GovInfo, official): [Pub. L. 114-113](https://www.govinfo.gov/link/plaw/114/public/113)
+- Official government source: [GovInfo, Pub. L. 119-103, Division B, Sec. 2011 (extension to December 11, 2026)](https://www.govinfo.gov/link/plaw/119/public/103)
 - Secondary or status source: [Davis Wright Tremaine, 'Congress Extends CISA 2015 Through September 2026' (Feb. 2026)](https://www.dwt.com/blogs/privacy--security-law-blog/2026/02/congress-extends-cisa-2015-thru-september)
 - Secondary or status source: [Federal News Network, 'Dems point to CISA staffing, AI security and other cyber priorities' (Nov. 2026)](https://federalnewsnetwork.com/cybersecurity/2026/11/dems-point-to-cisa-staffing-ai-security-and-other-cyber-priorities)
+- Secondary or status source: [CyberScoop, Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers (December 2026)](https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/)
 
 Tags: cybersecurity, information sharing, liability protection, sunset
 

@@ -9,13 +9,15 @@
   public_law: "119-75"
   stat: "140 Stat. 174"
   usc_titles: [10]
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     The most recent full-year act is for fiscal year 2026, enacted as Division A of
     the Consolidated Appropriations Act, 2026 (Pub. L. 119-75, signed February 3,
     2026). Fiscal year 2027 began under a continuing resolution (Pub. L. 119-103)
-    that runs through December 11, 2026. Check current status.
+    that runs through December 11, 2026. As of December 9, 2026 no further funding
+    law had been enacted, and Congress was considering another stopgap. Check
+    current status.
   summary: >-
     The annual law that provides the Defense Department's money. The
     [[ndaa-annual|NDAA]] sets policy and authorizes amounts; this act makes funds
@@ -47,6 +49,8 @@
       url: "https://www.govinfo.gov/link/statute/63/987"
     - label: "CRS R48891, FY2026 Department of Defense Appropriations: In Brief"
       url: "https://www.congress.gov/crs-product/R48891"
+    - label: "The Hill, FISA 702 looms large over shutdown talks (December 2026)"
+      url: "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
 
 - id: sfops-approps-annual
   title: State, Foreign Operations, and Related Programs Appropriations Act (annual series)
@@ -57,13 +61,15 @@
   public_law: "119-75"
   stat: "140 Stat. 513"
   usc_titles: [22]
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     The most recent full-year act is for fiscal year 2026, enacted as Division F of
     Pub. L. 119-75 under the House's name for the bill, the National Security,
     Department of State, and Related Programs Appropriations Act, 2026. Fiscal year
-    2027 began under the continuing resolution in Pub. L. 119-103. Check current
+    2027 began under the continuing resolution in Pub. L. 119-103, which runs
+    through December 11, 2026. As of December 9, 2026 no further funding law had
+    been enacted, and Congress was considering another stopgap. Check current
     status.
   summary: >-
     The annual law that funds the State Department and foreign assistance,
@@ -93,6 +99,8 @@
       url: "https://www.govinfo.gov/link/statute/75/717"
     - label: "CRS R48624, Department of State, Foreign Operations, and Related Programs: FY2026 Budget and Appropriations"
       url: "https://www.congress.gov/crs-product/R48624"
+    - label: "The Hill, FISA 702 looms large over shutdown talks (December 2026)"
+      url: "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
 
 - id: sec8005-transfer
   title: General Transfer Authority (Defense Appropriations Act, Sec. 8005)
@@ -104,11 +112,12 @@
   public_law: "119-75"
   stat: "140 Stat. 196"
   usc_titles: [10]
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
-    Re-enacted each year in the Defense appropriations act; cited here as enacted for
-    fiscal year 2026. A continuing resolution carries it forward on the prior year's
+    Re-enacted each year in the Defense appropriations act; cited here as enacted
+    for fiscal year 2026. The continuing resolution for fiscal year 2027 (Pub. L.
+    119-103, through December 11, 2026) carries it forward on the prior year's
     terms. Check current status.
   summary: >-
     The recurring section of the annual Defense appropriations act that lets the
@@ -135,6 +144,8 @@
   sources:
     - label: "GovInfo, Pub. L. 119-75, Division A, Sec. 8005 (140 Stat. 196)"
       url: "https://www.govinfo.gov/link/statute/140/196"
+    - label: "GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
 - id: sec7008-coup
   title: Coup Restriction (State-Foreign Operations Appropriations, Sec. 7008)
@@ -146,12 +157,14 @@
   public_law: "119-75"
   stat: "140 Stat. 539"
   usc_titles: [22]
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     Re-enacted each year in the State-foreign operations appropriations act; cited
-    here as enacted for fiscal year 2026, which includes a program-by-program waiver.
-    Check current status.
+    here as enacted for fiscal year 2026, which includes a program-by-program
+    waiver. The continuing resolution for fiscal year 2027 (Pub. L. 119-103, through
+    December 11, 2026) carries it forward on the prior year's terms. Check current
+    status.
   summary: >-
     Bars the use of foreign assistance funds to finance assistance directly to the
     government of a country whose duly elected head of government is deposed by a
@@ -178,6 +191,8 @@
       url: "https://www.govinfo.gov/link/statute/140/539"
     - label: "Voice of America editorial, 'U.S. Officially Recognizes a Coup in Niger' (October 2023)"
       url: "https://editorials.voa.gov/a/u-s-officially-recognizes-a-coup-in-niger/7307902.html"
+    - label: "GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
 - id: case-church-1973
   title: Case-Church Amendment
@@ -265,17 +280,20 @@
   stat: "88 Stat. 332"
   usc: "2 U.S.C. 681-688"
   usc_path: "2/683"
-  checked: "2026-11-24"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     In force and contested. In July 2025 Congress enacted a rescission bill the
-    President proposed under the act (Rescissions Act of 2025, Pub. L. 119-28), which
-    cancelled foreign assistance and other funds. In August 2025 the President
+    President proposed under the act (Rescissions Act of 2025, Pub. L. 119-28),
+    which cancelled foreign assistance and other funds. In August 2025 the President
     proposed rescinding further foreign assistance funds so late in the fiscal year
     that they would expire before the 45-day period ran out, a so-called pocket
     rescission. GAO has said the act does not permit this; in September 2025 the
     Supreme Court, on an emergency application (No. 25A269), allowed the funds to be
-    withheld while litigation continued. Check current status.
+    withheld while litigation continued, without deciding whether pocket rescissions
+    are lawful. In September 2026 the President sent a second pocket rescission, of
+    about 810 million dollars, and GAO again said it was unlawful. Check current
+    status.
   summary: >-
     Title X of the Congressional Budget and Impoundment Control Act of 1974. It
     requires the President to spend appropriated funds unless Congress agrees
@@ -306,6 +324,10 @@
       url: "https://www.supremecourt.gov/docket/docketfiles/html/public/25A269.html"
     - label: "GAO WatchBlog, 'What Is a Pocket Rescission and Is It Legal?'"
       url: "https://www.gao.gov/blog/what-pocket-rescission-and-it-legal"
+    - label: "The Hill, GAO reasserts pocket rescissions' illegality (September 2026)"
+      url: "https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful/"
+    - label: "Time, What Is a Pocket Rescission? (September 26, 2026)"
+      url: "https://time.com/article/2026/09/26/what-is-a-pocket-rescission-inside-trump-s-move-to-cancel-810-million-in-federal-funding/"
 
 - id: antideficiency
   title: Antideficiency Act

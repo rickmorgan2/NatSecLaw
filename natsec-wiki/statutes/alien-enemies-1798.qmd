@@ -38,9 +38,9 @@ Used in the War of 1812 and both world wars, it is the oldest wartime authority 
 
 ## Current status
 
-In force. A March 2025 proclamation invoked it against alleged members of a Venezuelan gang, its first use outside a declared war. The Supreme Court required notice and a chance to seek habeas review and later blocked removals of the plaintiffs. A Fifth Circuit panel found the invocation unlawful in September 2025; that opinion was vacated, and in August 2026 the full court dismissed the case as moot without ruling on the question. Check current status.
+In force. A March 2025 proclamation invoked it against alleged members of a Venezuelan gang, its first use outside a declared war. The Supreme Court required notice and a chance to seek habeas review and later blocked removals of the plaintiffs. A Fifth Circuit panel found the invocation unlawful in September 2025; that opinion was vacated, and on August 13, 2026 the full court dismissed the appeal as moot without ruling on the question. No later ruling on the lawfulness of the invocation was found as of December 9, 2026. Check current status.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -66,6 +66,7 @@ In force. A March 2025 proclamation invoked it against alleged members of a Vene
 - Enacted text (GovInfo, official): [1 Stat. 577](https://www.govinfo.gov/link/statute/1/577)
 - Secondary or status source: [Volokh Conspiracy, 'En Banc Fifth Circuit Dismisses Alien Enemies Act Case as Moot' (Aug. 13, 2026)](https://reason.com/volokh/2026/08/13/en-banc-fifth-circuit-dismisses-alien-enemies-act-case-as-moot/)
 - Secondary or status source: [Wikipedia, W.M.M. v. Trump (case history and citations)](https://en.wikipedia.org/wiki/W.M.M._v._Trump)
+- Secondary or status source: [Steve Vladeck, One First, The End of the Alien Enemies Act Litigation? (August 2026)](https://www.stevevladeck.com/p/244-the-end-of-the-alien-enemies)
 
 Tags: wartime powers, detention, removal, habeas corpus, Title 50
 

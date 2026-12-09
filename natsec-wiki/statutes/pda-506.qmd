@@ -38,9 +38,9 @@ Drawdown is the fastest way to arm a partner because the equipment already exist
 
 ## Current status
 
-In force. The annual caps can be raised by statute, as supplemental appropriations acts for Ukraine did in 2022 through 2024. Check current status.
+In force. The annual caps can be raised by statute, as supplemental appropriations acts for Ukraine did in 2022 through 2024; for fiscal years 2025 and 2026 the cap was back at its standard level. Previously authorized drawdown authority for Ukraine of about 5 billion dollars remained available as of March 31, 2026, according to the Congressional Research Service. Check current status.
 
-[Last checked November 24, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Funding and administration
 
@@ -72,6 +72,7 @@ In force. The annual caps can be raised by statute, as supplemental appropriatio
 - Current U.S. Code (GovInfo, official): [22 U.S.C. 2318](https://www.govinfo.gov/link/uscode/22/2318?link-type=html)
 - Enacted text (GovInfo, official): [75 Stat. 437](https://www.govinfo.gov/link/statute/75/437)
 - Official government source: [GovInfo, 22 U.S.C. 2318](https://www.govinfo.gov/link/uscode/22/2318?link-type=html)
+- Official government source: [CRS IF12040, U.S. Security Assistance to Ukraine Since 2022 (updated August 2026)](https://www.congress.gov/crs-product/IF12040)
 
 Tags: security assistance, drawdown, emergency, Ukraine, Title 22
 

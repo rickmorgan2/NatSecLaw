@@ -183,7 +183,7 @@ Because the NDAA is expected to pass, committees attach their own bills to it, u
 - the Department of State Authorization Act for Fiscal Year 2026 (Division E);
 - the Intelligence Authorization Act for Fiscal Year 2026 (Division F);
 - the Coast Guard Authorization Act of 2025 (Division G);
-- a division of other matters (Division H), with titles on financial services, judiciary, foreign affairs, and the National Oceanic and Atmospheric Administration, and the Comprehensive Outbound Investment National Security Act. Section 8101 extended the [Defense Production Act](statutes/dpa-1950.qmd) for a year, to September 30, 2026.
+- a division of other matters (Division H), with titles on financial services, judiciary, foreign affairs, and the National Oceanic and Atmospheric Administration, and the Comprehensive Outbound Investment National Security Act. Section 8101 extended the [Defense Production Act](statutes/dpa-1950.qmd) for a year, to September 30, 2026; the fall 2026 continuing resolution then moved the date to December 11, 2026.
 
 Supporters argue that this gets bipartisan work enacted that could not get floor time on its own. Critics argue that it narrows debate, adds provisions few members have read, and makes the final bill harder to oppose.
 

@@ -157,14 +157,16 @@
   stat: "1 Stat. 577"
   usc: "50 U.S.C. 21-24"
   usc_path: "50/21"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     In force. A March 2025 proclamation invoked it against alleged members of a
     Venezuelan gang, its first use outside a declared war. The Supreme Court
-    required notice and a chance to seek habeas review and later blocked removals
-    of the plaintiffs. A Fifth Circuit panel found the invocation unlawful in
-    September 2025; that opinion was vacated, and in August 2026 the full court
-    dismissed the case as moot without ruling on the question. Check current
+    required notice and a chance to seek habeas review and later blocked removals of
+    the plaintiffs. A Fifth Circuit panel found the invocation unlawful in September
+    2025; that opinion was vacated, and on August 13, 2026 the full court dismissed
+    the appeal as moot without ruling on the question. No later ruling on the
+    lawfulness of the invocation was found as of December 9, 2026. Check current
     status.
   summary: >-
     The only one of the Alien and Sedition Acts still in force. During a declared
@@ -187,6 +189,8 @@
       url: "https://reason.com/volokh/2026/08/13/en-banc-fifth-circuit-dismisses-alien-enemies-act-case-as-moot/"
     - label: "Wikipedia, W.M.M. v. Trump (case history and citations)"
       url: "https://en.wikipedia.org/wiki/W.M.M._v._Trump"
+    - label: "Steve Vladeck, One First, The End of the Alien Enemies Act Litigation? (August 2026)"
+      url: "https://www.stevevladeck.com/p/244-the-end-of-the-alien-enemies"
 
 - id: logan-1799
   title: Logan Act
@@ -370,26 +374,38 @@
   stat: "62 Stat. 604"
   usc: "50 U.S.C. 3801 et seq."
   usc_path: "50/3801"
+  checked: "2026-12-09"
   status: partly-expired
   status_note: >-
-    The registration requirement is in force. Authority to induct expired on July
-    1, 1973, so a draft would require new legislation. Changes to registration
-    have been proposed in recent defense bills. Check current status.
+    The registration requirement is in force. Authority to induct expired on July 1,
+    1973, so a draft would require new legislation. Sec. 535 of the FY2026 defense
+    authorization (Pub. L. 119-60) replaced self-registration with automatic
+    registration by the Selective Service System, effective December 18, 2026, one
+    year after enactment. A proposed implementing rule went to the White House for
+    review in March 2026. Check current status.
   summary: >-
-    The standing law of conscription. It requires men to register at 18 and
+    The standing law of conscription. It provides for registering men at 18 and
     maintains the Selective Service System so that a draft could be run if
     Congress and the President restored the power to induct.
   provisions:
     - "Registration of male citizens and most male residents aged 18 through 25."
+    - "Sec. 3, as rewritten by Sec. 535 of the FY2026 NDAA: the Director registers men automatically, using information from federal agencies, from December 18, 2026."
     - "Classification, deferment, and conscientious objector provisions."
     - "Local boards and a lottery system for any future induction."
     - "Induction authority lapsed in 1973; registration was suspended in 1975 and resumed in 1980."
   significance: >-
     It is the legal basis of the all-volunteer force's backstop. Any large war
     would test it before it tested the [[reserve-mobilization|mobilization
-    authorities]]. Proposals to automate registration or extend it to women
-    usually move through [[ndaa-annual|the annual NDAA]].
+    authorities]]. Changes to registration move through [[ndaa-annual|the annual
+    NDAA]]: the FY2026 act made it automatic, and proposals to extend it to women
+    have come the same way.
   tags: [conscription, draft, manpower, mobilization, Title 50]
+  sources:
+    - label: "GovInfo, Pub. L. 119-60, Sec. 535 (automatic registration; effective one year after enactment)"
+      url: "https://www.govinfo.gov/link/plaw/119/public/60"
+    - label: "Military Times, Automatic registration for US military draft-eligible men to begin in December (April 2026)"
+      url: "https://www.militarytimes.com/news/your-military/2026/04/08/automatic-registration-for-us-military-draft-eligible-men-to-begin-in-december/"
+
 
 - id: title10-usc
   title: "Title 10, U.S. Code: Armed Forces"

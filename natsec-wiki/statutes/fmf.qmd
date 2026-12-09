@@ -40,9 +40,9 @@ FMF is the largest U.S. security assistance grant program, and a few partners, a
 
 ## Current status
 
-In force. Funded each year in Title IV of the State-foreign operations appropriations act. Check current status.
+In force. Funded each year in Title IV of the State-foreign operations appropriations act. For fiscal year 2027 it is funded at fiscal 2026 rates under the continuing resolution (Pub. L. 119-103) through December 11, 2026. As of December 9, 2026 no further funding law had been enacted, and Congress was considering another stopgap. Check current status.
 
-[Last checked November 24, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Funding and administration
 
@@ -76,6 +76,7 @@ In force. Funded each year in Title IV of the State-foreign operations appropria
 - Enacted text (GovInfo, official): [82 Stat. 1324](https://www.govinfo.gov/link/statute/82/1324)
 - Official government source: [GovInfo, 22 U.S.C. 2763](https://www.govinfo.gov/link/uscode/22/2763?link-type=html)
 - Official government source: [GovInfo, Pub. L. 119-75, Division F, Title IV (FY2026 appropriation)](https://www.govinfo.gov/link/statute/140/531)
+- Official government source: [GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)](https://www.govinfo.gov/link/plaw/119/public/103)
 
 Tags: security assistance, arms sales, grants, Title 22, Defense Security Cooperation Agency
 

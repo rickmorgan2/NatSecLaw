@@ -9,13 +9,20 @@
   stat: "87 Stat. 555"
   usc: "50 U.S.C. 1541-1550"
   usc_path: "50/1541"
+  checked: "2026-12-09"
   status: in-force
   status_note: >-
     In force. Every administration since Nixon has questioned the constitutionality
-    of parts of it, and the 60-day clock has rarely been treated as binding. In
-    2026 House members introduced resolutions under it concerning U.S. military
-    action in Venezuela and against Iran; their outcomes are not recorded here.
-    Check current status.
+    of parts of it, and the 60-day clock has rarely been treated as binding. In 2026
+    Congress voted repeatedly on resolutions under it. On Venezuela, the Senate
+    advanced a resolution in January and then set it aside by 51 to 50, with the
+    Vice President breaking the tie, and the House rejected similar measures. On
+    Iran, both chambers adopted H. Con. Res. 86 (the House on June 3, the Senate on
+    June 23), directing the President under Sec. 5(c) to remove U.S. forces from
+    hostilities with Iran. Whether such a concurrent resolution binds the President
+    is disputed after INS v. Chadha (1983). Joint resolutions, which would need the
+    President's signature, failed in the Senate in March and September 2026. Check
+    current status.
   summary: >-
     Passed over President Nixon's veto, the War Powers Resolution is Congress's
     framework statute for sharing the decision to commit U.S. forces to hostilities.
@@ -41,6 +48,16 @@
       url: "https://crow.house.gov/media/press-releases/crow-introduces-war-powers-resolution-to-rein-in-trump-military-action-in-venezuela"
     - label: "Rep. Jason Crow's office, press releases (Iran resolutions, May to July 2026)"
       url: "https://crow.house.gov/news/press-releases"
+    - label: "Congress.gov, H.Con.Res. 86, directing the removal of U.S. forces from hostilities with Iran (agreed to June 23, 2026)"
+      url: "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/86"
+    - label: "GovInfo, H. Con. Res. 86, enrolled text"
+      url: "https://www.govinfo.gov/app/details/BILLS-119hconres86enr"
+    - label: "NPR, Iran war powers resolution fails in the Senate (September 24, 2026)"
+      url: "https://www.npr.org/2026/09/24/nx-s1-5980318/senate-iran-war-powers-vote"
+    - label: "Roll Call, Senate advances Venezuela war powers measure (January 8, 2026)"
+      url: "https://rollcall.com/2026/01/08/senate-advances-venezuela-war-powers-measure/"
+    - label: "PBS NewsHour, Senate Republicans defeat Venezuela war powers resolution (January 2026)"
+      url: "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-hold-vote-on-war-powers-resolution"
 
 - id: aumf-2001
   title: Authorization for Use of Military Force (2001)

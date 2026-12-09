@@ -39,9 +39,9 @@ It established the model of extraterritorial sanctions later applied to Russia a
 
 ## Current status
 
-In force through December 31, 2026 under the Iran Sanctions Extension Act (Pub. L. 114-277). The sunset is imminent as of this wiki's last review. Check whether it has been extended.
+In force through December 31, 2031. Sec. 201 of the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 (Pub. L. 119-111, 140 Stat. 1048, signed September 18, 2026) extended the sunset from December 31, 2026, which the Iran Sanctions Extension Act (Pub. L. 114-277) had set.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 9, 2026.]{.checked}
 
 ## Where it sits
 
@@ -65,6 +65,7 @@ In force through December 31, 2026 under the Iran Sanctions Extension Act (Pub. 
 
 - Current U.S. Code (GovInfo, official): [50 U.S.C. 1701 note](https://www.govinfo.gov/link/uscode/50/1701?link-type=html)
 - Enacted text (GovInfo, official): [Pub. L. 104-172](https://www.govinfo.gov/link/plaw/104/public/172)
+- Official government source: [GovInfo, Pub. L. 119-111, Sec. 201 (Lindsey O. Graham Sanctioning Russia and Iran Act of 2026)](https://www.govinfo.gov/link/plaw/119/public/111)
 
 Tags: sanctions, Iran, secondary sanctions, energy, sunset
 
