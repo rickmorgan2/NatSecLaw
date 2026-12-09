@@ -42,6 +42,7 @@ parked/members/             member lenses, off the site for now (D-017); its REA
 data/study/units.yml        study units (source of truth)
 data/cases.yml              Supreme Court cases (source of truth)
 data/institutions.yml       Who's who entries (source of truth)
+data/glossary.yml           glossary terms not tied to a unit, such as the NDAA terms (source of truth)
 data/reference_sources.csv  general sources
 data/research_sources.csv   sources consulted for the current edition
 R/helpers.R                 loaders, vocabularies, layers, eras, colors, official link builders, mini_graph()
@@ -155,9 +156,13 @@ Each entry in `data/cases.yml` has `id` (shortname-year), `name`, `short` (graph
 
 Each entry in `data/institutions.yml` has `id` (the page anchor), `name`, `short`, `kind` (`committee`, `support`, `executive`, or `court`), `role` (one or two neutral sentences), `statutes` (laws in the wiki that create, empower, or oversee it; may be empty), and `source` (`label`, `url`), preferably the creating U.S. Code section on GovInfo or the body's official site. Statute pages list the entries that cite them under "Who's involved."
 
+## Glossary and term popups
+
+The glossary page and the term popups both read `load_glossary()`: unit key terms first, then `data/glossary.yml`. On statute, case, unit, study overview, NDAA, Title 10/50 and Who's who pages, `_includes/site.html` underlines the first use of each term (whole words, optional plural s, plus `aliases`) and shows its definition on hover, focus, or tap, linking to its anchor on the glossary page (`g-<slug>`). When a term appears twice, the first definition is used. Set `hover: false` on a term whose everyday sense would mislead (Authorization, Transfer, Finding, Obligation, Drawdown, Mark); it stays in the glossary. Links, headings, citation bars and definition lists are never marked.
+
 ## Study units
 
-Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `overview`, `objectives`, `core` (the reading path, in order), `further`, optional `cases` (case ids), optional `pages` (extra links, `href` relative to `study/units/`), `terms` (`term`, `definition`), `questions` (`q`, `a`), and `issues` (Issues for Congress: `q`, `context`, and `sides`, two or more neutral statements of the main arguments, with no answer key). Answers, contexts, and sides may use `[[id]]` links to statutes or cases. Answers must be supported by the linked entries. The build lists any statute not in a unit; every statute should be in at least one.
+Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `overview`, `objectives`, `core` (the reading path, in order), `further`, optional `cases` (case ids), optional `pages` (extra links, `href` relative to `study/units/`), `terms` (`term`, `definition`, optional `aliases` and `hover: false`), `questions` (`q`, `a`), and `issues` (Issues for Congress: `q`, `context`, and `sides`, two or more neutral statements of the main arguments, with no answer key). Answers, contexts, and sides may use `[[id]]` links to statutes or cases. Answers must be supported by the linked entries. The build lists any statute not in a unit; every statute should be in at least one.
 
 ## Hosting
 

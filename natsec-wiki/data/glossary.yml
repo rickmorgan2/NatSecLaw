@@ -1,0 +1,96 @@
+# Glossary terms that do not belong to a study unit. Unit key terms stay in
+# data/study/units.yml. Both feed the glossary page and the term popups.
+#   term, definition: required
+#   source, href:      where the term is explained (href relative to the site root)
+#   aliases:           other forms to match in page text (plurals ending in s are matched already)
+#   hover: false       list in the glossary, but never show a popup (for everyday words)
+
+- term: Mark
+  hover: false
+  source: The NDAA
+  href: ndaa.qmd
+  definition: A committee's or subcommittee's draft of its part of a bill, the text it will amend at markup.
+
+- term: Chairman's mark
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The base text a full committee amends at markup, assembled by the chair and committee staff, for the NDAA from the subcommittee marks.
+
+- term: Markup
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The committee meeting at which members amend a bill and vote on whether to report it to the full chamber.
+
+- term: En bloc
+  source: The NDAA
+  href: ndaa.qmd
+  definition: Considered together. An en bloc amendment is a package of amendments adopted or rejected by a single vote.
+
+- term: Structured rule
+  source: The NDAA
+  href: ndaa.qmd
+  definition: A House special rule that allows only the amendments it lists, in the order and with the debate time it sets.
+
+- term: Managers' package
+  aliases: [manager's package, manager's amendment, managers' amendment]
+  source: The NDAA
+  href: ndaa.qmd
+  definition: A group of amendments the floor managers of a bill have cleared with both sides, offered and adopted together.
+
+- term: Big Four
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The chairs and ranking members of the House and Senate Armed Services Committees, who negotiate the final text of the NDAA.
+
+- term: Conference report
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The compromise text agreed by a House-Senate conference committee. Each chamber must adopt it or reject it as a whole.
+
+- term: Joint explanatory statement
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The section-by-section explanation of the final House-Senate text of a bill. It accompanies a conference report, or stands in for one when the chambers negotiate informally.
+
+- term: Directive report language
+  source: The NDAA
+  href: ndaa.qmd
+  definition: Instructions in a committee report, such as a request for a briefing or a report. It is not law, but agencies generally comply.
+
+- term: Unfunded priorities list
+  aliases: [unfunded priorities]
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The annual list each service chief and combatant commander sends the defense committees of items left out of the budget request (10 U.S.C. 222a).
+
+- term: End strength
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The number of personnel a military service may have at the end of the fiscal year. Congress must authorize it each year (10 U.S.C. 115).
+
+- term: Funding tables
+  aliases: [funding table]
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The tables in Division D of the NDAA that set the authorized amount for each budget line.
+
+- term: Legislative proposal
+  source: The NDAA
+  href: ndaa.qmd
+  definition: Draft bill text an agency sends Congress, after clearance by the Office of Management and Budget, asking for an authority to be created, changed, or extended.
+
+- term: Germaneness
+  aliases: [germane, non-germane]
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The requirement that an amendment relate to the subject of the measure it would amend. House rules require it; in the Senate it applies mainly after cloture and to amendments to appropriations bills.
+
+- term: Cloture
+  source: The NDAA
+  href: ndaa.qmd
+  definition: The Senate procedure for ending debate. On most measures it takes three-fifths of the senators duly chosen and sworn, 60 when there are no vacancies.
+
+- term: Point of order
+  source: The NDAA
+  href: ndaa.qmd
+  definition: An objection that a pending measure or amendment violates the chamber's rules. If the chair sustains it, the measure or amendment falls unless the rule has been waived.

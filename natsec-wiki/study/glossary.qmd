@@ -1,6 +1,6 @@
 ---
 title: "Glossary"
-subtitle: "Every key term from the study units, in alphabetical order."
+subtitle: "Every key term from the study units and the NDAA page, in alphabetical order. Underlined terms elsewhere on the site show these definitions when you hover over or tap them."
 toc: false
 ---
 
@@ -11,15 +11,14 @@ units <- load_units()
 
 ```{r}
 #| results: asis
-terms <- purrr::map(units, \(u) purrr::map(u$terms, \(t) tibble::tibble(
-  term = t$term, definition = t$definition, unit = u$number, unit_id = u$id, unit_title = u$title
-)) |> purrr::list_rbind()) |>
-  purrr::list_rbind() |>
-  dplyr::arrange(tolower(term))
+# the first entry for a term carries its anchor, the target of the term popups
+terms <- load_glossary(units) |>
+  dplyr::arrange(tolower(term)) |>
+  dplyr::mutate(first = !duplicated(anchor))
 
 for (k in seq_len(nrow(terms))) {
   t <- terms[k, ]
-  cat("**", t$term, "**\n", sep = "")
-  cat(":   ", t$definition, " *From [Unit ", t$unit, ": ", t$unit_title, "](units/", t$unit_id, ".qmd).*\n\n", sep = "")
+  cat(if (t$first) paste0("[**", t$term, "**]{#", t$anchor, "}") else paste0("**", t$term, "**"), "\n", sep = "")
+  cat(":   ", t$definition, " *From [", t$source, "](../", t$href, ").*\n\n", sep = "")
 }
 ```

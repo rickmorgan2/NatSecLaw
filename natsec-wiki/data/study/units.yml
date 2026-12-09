@@ -167,14 +167,17 @@
   cases: [train-v-ny-1975]
   terms:
     - term: Authorization
+      hover: false        # also an everyday word here; no popup
       definition: "A law that establishes or continues an agency or program and may recommend funding levels, but does not itself provide money."
     - term: Appropriation
       definition: "Budget authority provided by law to incur obligations and make payments for specified purposes. No money may be drawn from the Treasury without one."
     - term: Obligation
+      hover: false        # also an everyday word here; no popup
       definition: "A binding commitment, such as a contract or grant, that will require a payment. The Antideficiency Act bars obligations beyond, or in advance of, an appropriation."
     - term: Apportionment
       definition: "The Office of Management and Budget's division of an appropriation by time period or project, which agencies need before they may obligate funds."
     - term: Transfer
+      hover: false        # also an everyday word here; no popup
       definition: "Moving budget authority from one appropriation account to another. Allowed only when a statute authorizes it, as Sec. 8005 does for the Defense Department."
     - term: Reprogramming
       definition: "Shifting funds within an account from one purpose to another, governed mainly by notification to the Appropriations Committees rather than by statute."
@@ -278,8 +281,10 @@
     - term: Covert action
       definition: Activity to influence conditions abroad where the U.S. role is intended not to be apparent or acknowledged. It requires a written presidential finding and notice to the intelligence committees. Defined at 50 U.S.C. 3093(e).
     - term: Finding
+      hover: false        # also an everyday word here; no popup
       definition: A written presidential determination that a covert action is necessary to support identifiable foreign policy objectives.
     - term: Traditional military activities
+      aliases: [traditional military activity]
       definition: The exception that keeps military operations out of the covert action definition, and with it outside the finding process.
   questions:
     - q: What did the Hughes-Ryan Amendment require?
@@ -371,6 +376,7 @@
     - term: Surrogate force
       definition: A foreign force supporting U.S. special operations toward U.S. objectives, funded under 10 U.S.C. 127e, as distinct from a partner force built up for its own missions.
     - term: Traditional military activity
+      hover: false        # same term as Traditional military activities, which has it as an alias
       definition: A military operation outside the covert action definition. Section 394 classifies clandestine military cyber activity this way.
   questions:
     - q: Under Goldwater-Nichols, who is the principal military adviser to the President?
@@ -516,6 +522,7 @@
     - term: Foreign Military Sales
       definition: "Government-to-government sales administered by the Defense Department, in contrast to direct commercial sales, which companies make under State Department export licenses."
     - term: Drawdown
+      hover: false        # also an everyday word here; no popup
       definition: "Transfer of defense articles and services from existing U.S. stocks under Sec. 506 of the Foreign Assistance Act, replaced later with new appropriations."
   questions:
     - q: What role does the AECA give Congress in major arms sales?

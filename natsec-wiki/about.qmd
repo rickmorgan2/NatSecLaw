@@ -90,11 +90,23 @@ Layer assignments are editorial judgments, not legal categories.
 
 ## Accuracy and limits
 
-The summaries were drafted with Claude, an AI model. Each statute page shows when it was last checked. The entries added on November 24, 2026 were checked against the GovInfo text of the U.S. Code, the Statutes at Large, the enacted fiscal year 2026 appropriations act (Pub. L. 119-75), and the official opinions in the *United States Reports* on GovInfo or on the Supreme Court's site. The civilian harm entries were checked against GovInfo in the November 10 review. Other citations and section numbers were written from reference knowledge and have not each been checked against the primary text.
+**A note on how this was made.** I researched and wrote this wiki with the help of Claude, an AI model made by Anthropic, which drafted much of the text and code under my direction. I chose what to cover and how, and I am responsible for the result. All errors remain mine.
+
+*Rick Morgan*
+
+Each statute page shows when it was last checked. The entries added on November 24, 2026 were checked against the GovInfo text of the U.S. Code, the Statutes at Large, the enacted fiscal year 2026 appropriations act (Pub. L. 119-75), and the official opinions in the *United States Reports* on GovInfo or on the Supreme Court's site. The civilian harm entries were checked against GovInfo in the November 10 review. Other citations and section numbers were written from reference knowledge and have not each been checked against the primary text.
 
 Treat the wiki as a map for finding and relating the law. Before citing a provision in a memo, letter, or bill, confirm it in the official text linked on each page. Statutes with sunset clauses or disputed implementation change fastest; their status notes end with "Check current status."
 
 This is a reference tool and not legal advice.
+
+## License and how to cite
+
+The text of this wiki is © 2026 Rick Morgan and licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, excerpt, and adapt it for any purpose, including in office memos and briefing materials, as long as you credit the source and note any changes. The code that builds the site is under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE).
+
+The statutes, court opinions, and other U.S. government works the wiki summarizes and links to are in the public domain; the license covers only the wiki's own writing and arrangement.
+
+Suggested citation: Rick Morgan, *U.S. National Security Legislation* (2026), https://rickmorgan2.github.io/NatSecLaw/, licensed CC BY 4.0.
 
 ## Adding or changing content
 

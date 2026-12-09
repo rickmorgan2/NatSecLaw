@@ -147,11 +147,75 @@
     });
   }
 
+  // glossary popups: underline the first use of each key term on reading pages
+  var GLOSS_PAGES = /\/(statutes|cases)\/[^\/]+\.html$|\/study\/units\/|\/study\/(index\.html)?$|\/(ndaa|title10-title50|whos-who)\.html$/;
+  var GLOSS_SKIP = "a, h1, h2, h3, h4, h5, h6, code, pre, button, label, dl, script, style, .cite-bar, .official-links, .gloss, #title-block-header, .reading-links, .tippy-box";
+
+  function glossary() {
+    var terms = window.WIKI_TERMS || [];
+    var main = document.getElementById("quarto-document-content");
+    if (!terms.length || !main || !window.tippy || !GLOSS_PAGES.test(window.location.pathname)) return;
+    var meta = document.querySelector('meta[name="quarto:offset"]');
+    var root = meta ? meta.getAttribute("content") : "./";
+
+    // every name and alias, longest first, matched as whole words with an optional plural s
+    var byName = {}, names = [];
+    terms.forEach(function (t, i) {
+      [t.t].concat(t.a || []).forEach(function (n) { byName[n.toLowerCase()] = i; names.push(n); });
+    });
+    names.sort(function (a, b) { return b.length - a.length; });
+    var esc = names.map(function (n) { return n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['\u2019]"); });
+    var re = new RegExp("\\b(" + esc.join("|") + ")(s|es)?\\b", "gi");
+
+    var nodes = [], walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        return n.nodeValue.trim() && !n.parentElement.closest(GLOSS_SKIP) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+
+    var used = {};
+    nodes.forEach(function (node) {
+      var text = node.nodeValue, last = 0, frag = null, m;
+      re.lastIndex = 0;
+      while ((m = re.exec(text))) {
+        var i = byName[m[1].toLowerCase().replace(/\u2019/g, "'")];
+        if (i === undefined || used[i]) continue;
+        used[i] = true;
+        frag = frag || document.createDocumentFragment();
+        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        var span = document.createElement("span");
+        span.className = "gloss";
+        span.tabIndex = 0;
+        span.setAttribute("data-term", i);
+        span.textContent = m[0];
+        frag.appendChild(span);
+        last = m.index + m[0].length;
+      }
+      if (!frag) return;
+      frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+
+    window.tippy(main.querySelectorAll(".gloss"), {
+      content: function (el) {
+        var t = terms[+el.getAttribute("data-term")];
+        return "<strong>" + t.t + ".</strong> " + t.d +
+          ' <a href="' + root + "study/glossary.html#" + t.g + '">Glossary</a>';
+      },
+      allowHTML: true, interactive: true, theme: "quarto",
+      maxWidth: Math.min(360, window.innerWidth - 24),
+      popperOptions: { modifiers: [{ name: "preventOverflow", options: { padding: 12 } }] },
+      placement: "bottom-start", appendTo: function () { return document.body; }
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     addSwitch();
     wrapTables();
     mark();
     progress();
+    glossary();
     document.addEventListener("change", function (e) {
       if (e.target.matches && e.target.matches("input[data-wiki-toggle]")) setHide(e.target.checked);
     });

@@ -159,6 +159,20 @@ h2 {
 // cases index: keep case names and years on one line
 .cases-table td:nth-child(-n+2) { white-space: nowrap; }
 
+// glossary terms with a definition popup (_includes/site.html)
+.gloss {
+  text-decoration: underline dotted $ink-soft;
+  text-underline-offset: 0.2em;
+  cursor: help;
+
+  &:focus-visible { outline: 2px solid $official; outline-offset: 1px; }
+}
+.tippy-box a { color: $link; }
+
+@media print {
+  .gloss { text-decoration: none; }
+}
+
 // numbered stages on the NDAA page
 .stage {
   margin: 0 0 1rem;

@@ -4,9 +4,84 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-09
+
+### Court cases lead with the question; NDAA page; citation and Year fixes (committed in 6138fa6; D-018, D-019)
+
+**Task:** Show the question before the Court on every case, add a tab on how the NDAA is made, and act on outside reviewer comments.
+
+**What changed**
+- Cases (D-018). Every entry already had a `question`; it was shown after the holding on case pages and nowhere else. Now the question comes first everywhere:
+  - `R/build_pages.R`: a `.case-brief` box on case pages (question, then holding), a "Question before the Court" column on the cases index inside a `.cases-table` wrapper, and question-then-holding on unit reading cards;
+  - `study/flashcards.qmd`: the question on the card front, the holding on the back;
+  - `graph.qmd` pop-ups and `study/timeline.qmd`: question, then holding;
+  - `styles.scss`: `.case-brief`, `.stage`, and no wrapping in the first two columns of the cases table.
+- NDAA (D-019): new `ndaa.qmd`, with an "NDAA" navbar tab after Court cases. Sections:
+  - at a glance;
+  - authorization and appropriation;
+  - ten stages of the cycle;
+  - how provisions get in;
+  - anatomy of the act;
+  - bills that ride along;
+  - recent acts;
+  - sources.
+- What the NDAA page was checked against on GovInfo:
+
+| Fact | Checked against |
+|---|---|
+| FY2020 to FY2026 bill numbers, public laws, dates | GovInfo MODS for each Pub. L. |
+| FY2008 and FY2016 acts after vetoes (Pub. L. 110-181, 114-92) | GovInfo MODS |
+| FY2021 veto override | Override text in Pub. L. 116-283 |
+| Division and title structure, first section numbers, secs. 2 to 5, 4001, 8101 | Pub. L. 119-60 text |
+| 10 U.S.C. 101(a)(16), 114 (including the Pub. L. 86-149 origin note), 115, 222a | GovInfo U.S. Code |
+| 31 U.S.C. 1105(a) budget date, House Rule XXI cl. 2 | Not fetched; standard references |
+
+- Not verified, but kept general (no dates or names):
+  - descriptions of practice, such as open HASC and closed SASC markups, Rules Committee amendment volume, en bloc packages, and the move from formal conference to informal negotiation;
+  - the FY2008 veto of H.R. 1585 and the FY2016 veto of H.R. 1735 (only the laws that followed were checked).
+- `ndaa-annual`: the status note says the compromise text was released December 8, 2026 and not yet voted on, with a SpacePolicyOnline source (secondary).
+- Reviewer comments:
+  - `declarations-of-war` now has `stat` set to all eleven declarations, plus a provision listing them and nine GovInfo source links, each checked in GovInfo Statutes at Large metadata. These were 2 Stat. 755, 9 Stat. 9, 30 Stat. 364, 40 Stat. 1 and 429, 55 Stat. 795, 796 and 797, and 56 Stat. 307 (the three 1942 resolutions share one page).
+  - `constitution-war-powers`: `usc` set to "U.S. Const. art. I, sec. 8; art. II, secs. 2-3".
+  - These were the only two entries with no citation.
+  - `index.qmd`: a note that Year is the enactment year. Its examples are the Millennium Challenge Act (signed January 23, 2004) and the Wiesel Act (signed January 14, 2019); both signing dates checked on GovInfo.
+- `R/check_site.R`: the phone check now includes `ndaa.html` and `cases/index.html`.
+- Build: "Built 102 statute pages, 12 case pages, 28 who's who entries, 12 study units, 202 edges, 331 source links (294 official)."
+- Check: 139 pages, 0 broken internal links; 12 pages at 390px, 0 problems.
+
+**Why / decisions**
+- D-018: question before holding, the order of a case brief. This is an exception to the "bottom line first" rule (D-010) for cases only.
+- D-019: a single hand-written page rather than a new data type.
+- The tab is labeled "NDAA" because "The NDAA" made the navbar wrap at 1280px.
+
+**What failed**
+- Taking screenshots through `servr::httd` with chromote timed out on `Page.navigate`. Loading `file:///` URLs of `docs/` worked.
+- The GovInfo API's `DEMO_KEY` ran out after a few calls (10 per hour). The keyless MODS files at `govinfo.gov/metadata/pkg/<package>/mods.xml` worked for public laws and for Statutes at Large volumes back to volume 2.
+
+**Open threads**
+- Author section on the About page: waiting on the owner's name, a two-line bio, and a LinkedIn link. The reviewer suggested it; it isn't decided.
+- FY2027 NDAA: when it is enacted, update `ndaa-annual`, the Recent acts table, and the fiscal 2027 paragraph in `ndaa.qmd`.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Suggested, not decided: the "Better know a district" tagline (README and the GitHub description).
+- Review the 31 Issues for Congress for balance (owner).
+- Unverified in the wiki:
+  - Boland I's section number;
+  - first enactment of Sec. 7008 and Sec. 8005;
+  - the account that funds the Ukraine initiative;
+  - Who's who role text.
+- Review the layer assignments (D-005).
+- Watch list in `natsec-wiki/CLAUDE_README.md`. The FY2027 continuing resolution expires December 11, 2026.
+- Congress.gov and CRS links were never fetched; spot-check them by hand.
+- Pages workflow: Node 20 deprecation warnings.
+- Parked lenses: the items in `parked/members/README.md`.
+- The local server isn't running.
+
+**Notes for picking this up**
+- GovInfo MODS metadata covers Statutes at Large volumes before 65, and `govinfo.gov/link/statute/<vol>/<page>` resolves for them. Use it to check old citations.
+
 ## 2026-11-24
 
-### Repository renamed from house-knowledge to NatSecLaw (uncommitted; D-001)
+### Repository renamed from house-knowledge to NatSecLaw (committed in ee8cf7b and cc9790b; D-001)
 
 **Task:** Rename the GitHub repository and the local folder to NatSecLaw, because the old name no longer fit, and update every reference to it.
 

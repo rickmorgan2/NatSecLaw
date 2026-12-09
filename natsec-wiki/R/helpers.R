@@ -243,6 +243,20 @@ load_units <- function(path = "data/study/units.yml") {
   units[order(purrr::map_int(units, "number"))]
 }
 
+# every glossary term: unit key terms, then the extra terms in data/glossary.yml.
+# href is relative to the site root; anchor is the term's id on the glossary page
+load_glossary <- function(units = load_units(), path = "data/glossary.yml") {
+  row <- \(t, source, href) tibble::tibble(
+    term = t$term, definition = t$definition, aliases = list(as.character(unlist(t$aliases))),
+    hover = !isFALSE(t$hover), source = source, href = href
+  )
+  from_units <- purrr::map(units, \(u) purrr::map(u$terms, \(t)
+    row(t, paste0("Unit ", u$number, ": ", u$title), paste0("study/units/", u$id, ".qmd"))))
+  extra <- if (file.exists(path)) purrr::map(yaml::read_yaml(path), \(t) row(t, t$source, t$href)) else list()
+  dplyr::bind_rows(purrr::list_flatten(from_units), extra) |>
+    dplyr::mutate(anchor = paste0("g-", stringr::str_remove_all(stringr::str_replace_all(tolower(term), "[^a-z0-9]+", "-"), "^-|-$")))
+}
+
 # court cases, one row each; `statutes` holds the statutes each case decided
 load_cases <- function(path = "data/cases.yml") {
   recs <- if (file.exists(path)) yaml::read_yaml(path) else list()
