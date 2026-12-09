@@ -22,7 +22,7 @@ project:
 
 website:
   title: "U.S. National Security Legislation"
-  description: "A nonpartisan reference and study guide to the statutes, court decisions, and appropriations that shape U.S. national security policy."
+  description: "A reference and study guide to the statutes, court decisions, and appropriations that shape U.S. national security policy."
   search:
     location: navbar
     type: overlay

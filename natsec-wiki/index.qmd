@@ -1,6 +1,6 @@
 ---
 title: "U.S. National Security Legislation"
-subtitle: "A nonpartisan reference and study guide to the statutes, appropriations, and court decisions that organize, authorize, and limit U.S. national security policy."
+subtitle: "A reference and study guide to the statutes, appropriations, and court decisions that organize, authorize, and limit U.S. national security policy."
 toc: false
 page-layout: full
 listing:
