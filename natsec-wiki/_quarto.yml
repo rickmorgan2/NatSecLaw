@@ -32,8 +32,13 @@ website:
         href: index.qmd
       - text: "Court cases"
         href: cases/index.qmd
-      - text: "NDAA"
-        href: ndaa.qmd
+      # explainers on how a process or distinction works
+      - text: "How it works"
+        menu:
+          - text: "The NDAA"
+            href: ndaa.qmd
+          - text: "Title 10 and Title 50"
+            href: title10-title50.qmd
       - text: "Study guide"
         menu:
           - text: "Overview and the authority stack"
@@ -42,16 +47,14 @@ website:
             href: study/flashcards.qmd
           - text: "Timeline"
             href: study/timeline.qmd
-          - text: "Glossary"
-            href: study/glossary.qmd
-      - text: "Knowledge graph"
-        href: graph.qmd
       - text: "Reference"
         menu:
           - text: "Who's who"
             href: whos-who.qmd
-          - text: "Title 10 and Title 50"
-            href: title10-title50.qmd
+          - text: "Glossary"
+            href: study/glossary.qmd
+          - text: "Knowledge graph"
+            href: graph.qmd
           - text: "Sources"
             href: sources.qmd
       - text: "About"

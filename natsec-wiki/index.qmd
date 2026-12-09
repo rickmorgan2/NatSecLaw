@@ -31,26 +31,28 @@ cases    <- load_cases()
 insts    <- load_institutions()
 ```
 
+## What this guide covers
+
+The federal laws and Supreme Court decisions that decide how the United States goes to war, gathers intelligence, arms and aids other countries, imposes sanctions, and pays for all of it, along with the constitutional powers they rest on. It is written for congressional staff and interns. Each law is placed in one of eight areas:
+
+::: {.covers}
+- **War powers and use of force.** When the President may use force and how Congress authorizes or limits it: the War Powers Resolution, the AUMFs, the National Emergencies Act, the Insurrection Act, detention and military commissions, and the Title 10 authorities for operations short of war.
+- **Intelligence and surveillance.** How the intelligence agencies are organized, overseen, and allowed to collect: the National Security Act, covert action and its oversight, FISA and Section 702, and the post-2001 reorganizations.
+- **Foreign aid, fragility and sanctions.** Foreign assistance and its conditions, conflict prevention, and economic sanctions: the Foreign Assistance Act, the Leahy laws, the Global Fragility Act, IEEPA, and the country and human rights sanctions laws.
+- **Defense organization and arms transfers.** How the Defense Department is organized and how weapons, training, and technology go abroad: Goldwater-Nichols, the annual NDAA, the Arms Export Control Act, security cooperation programs, export controls, and CFIUS.
+- **Related foreign policy.** Laws on diplomacy and foreign influence that touch national security, such as the Foreign Agents Registration Act, the State Department's basic authorities, and terrorist organization designations.
+- **Civilian harm and protection.** Reporting, policy, and payments for civilian casualties of U.S. operations.
+- **Appropriations and the power of the purse.** The annual defense and State-foreign operations appropriations, the rules on transfers and withholding funds, and the funding limits Congress has used to end or restrict operations.
+- **Constitutional and code foundations.** The war and foreign affairs clauses, the declarations of war, the early statutes that still apply, and the U.S. Code titles that hold the rest.
+:::
+
 ```{r}
 #| results: asis
-# one chip per domain, linking to the filtered list below
-counts <- statutes |>
-  dplyr::count(domain, domain_name, domain_label) |>
-  dplyr::arrange(match(domain, names(domain_labels)))
-
-chips <- paste0(
-  "<button type=\"button\" class=\"domain-chip domain-", counts$domain,
-  "\" data-category=\"", counts$domain_name, "\" title=\"", counts$domain_label, "\">",
-  "<span class=\"chip-count\">", counts$n, "</span> ", counts$domain_label, "</button>"
-)
-
-cat("<div class=\"domain-chips\">", chips,
-    "<button type=\"button\" class=\"domain-chip chip-clear\" data-category=\"\">Show all</button>",
-    "</div>", sep = "\n")
 cat(
-  "\n", nrow(statutes), " statutes, ", nrow(cases), " [Supreme Court cases](cases/index.qmd), ", nrow(edges), " recorded connections, ",
+  nrow(statutes), " statutes, ", nrow(cases), " [Supreme Court cases](cases/index.qmd), ", nrow(edges), " recorded connections, ",
   length(units), " [study units](study/index.qmd), and ", length(insts), " entries in [Who's who](whos-who.qmd). ",
-  "Every statute and case links to its official text; the [Sources](sources.qmd) page lists everything the wiki draws on.\n",
+  "Every statute and case links to its official text; the [Sources](sources.qmd) page lists everything the wiki draws on. ",
+  "Executive orders, regulations, and lower-court rulings appear only where a statute or case depends on them.\n",
   sep = ""
 )
 ```
@@ -63,7 +65,20 @@ cat(
 
 ## All statutes
 
-Type in the filter box to search titles and citations, click a column to sort, or pick a category to narrow by domain, status, layer, or U.S. Code title. The search icon in the top bar searches the full text of every page. Links to repealed and superseded laws are marked with a dagger (†).
+Type in the filter box to search titles and citations, click a column to sort, or pick a domain from the menu. The Categories list also narrows by status, layer, or U.S. Code title. The search icon in the top bar searches the full text of every page. Links to repealed and superseded laws are marked with a dagger (†).
+
+```{r}
+#| results: asis
+# domain dropdown; it picks the matching entry in the listing's Categories list
+counts <- statutes |>
+  dplyr::count(domain, domain_name, domain_label) |>
+  dplyr::arrange(match(domain, names(domain_labels)))
+cat("<div class=\"domain-filter\"><label for=\"domain-select\">Domain</label>",
+    "<select id=\"domain-select\">",
+    paste0("<option value=\"\">All domains (", nrow(statutes), ")</option>"),
+    paste0("<option value=\"", counts$domain_name, "\">", counts$domain_label, " (", counts$n, ")</option>"),
+    "</select></div>", sep = "\n")
+```
 
 <label class="inline-toggle"><input type="checkbox" data-wiki-toggle> Show current law only (hide repealed and superseded). The same switch is in the top bar and applies across the site.</label>
 
@@ -72,19 +87,13 @@ Type in the filter box to search titles and citations, click a column to sort, o
 
 ```{=html}
 <script>
-// a domain chip clicks the matching entry in the Categories list; "Show all" clicks All
-document.querySelectorAll(".domain-chip").forEach(function (chip) {
-  chip.addEventListener("click", function () {
-    var wanted = chip.dataset.category;
-    document.querySelectorAll(".quarto-listing-category .category").forEach(function (el) {
-      // category text reads like "War powers (19)"
-      var name = el.textContent.trim().replace(/\s*\(\d+\)$/, "");
-      if (wanted === "" ? name === "All" : name === wanted) {
-        el.click();
-      }
-    });
-    document.querySelectorAll(".domain-chip").forEach(function (c) { c.classList.toggle("active", c === chip && wanted !== ""); });
-    document.getElementById("all-statutes").scrollIntoView({ behavior: "smooth" });
+// the domain dropdown clicks the matching entry in the Categories list, or All
+document.getElementById("domain-select").addEventListener("change", function () {
+  var wanted = this.value;
+  document.querySelectorAll(".quarto-listing-category .category").forEach(function (el) {
+    // category text reads like "War powers (17)"
+    var name = el.textContent.trim().replace(/\s*\(\d+\)$/, "");
+    if (wanted === "" ? name === "All" : name === wanted) el.click();
   });
 });
 </script>

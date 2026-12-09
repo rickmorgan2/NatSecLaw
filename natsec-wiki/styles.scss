@@ -111,7 +111,6 @@ h2 {
 
 @each $name, $color in $domains {
   .cite-bar.domain-#{$name},
-  .domain-chip.domain-#{$name},
   .reading-card.domain-#{$name},
   .tl-item.domain-#{$name} { border-left-color: $color; }
 }
@@ -268,44 +267,25 @@ body.hide-historic .historic-row { display: none !important; }
   margin: 1rem 0;
 }
 
-// domain chips on the home page
-.domain-chips {
+// domain dropdown above the statute list on the home page
+.domain-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
-  margin: 1.2rem 0;
-}
-
-.domain-chip {
-  display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.45rem 0.9rem 0.45rem 0.5rem;
-  background: #ffffff;
-  border: 1px solid $rule;
-  border-left: 6px solid $ink;
-  color: $ink;
-  cursor: pointer;
+  margin: 0.8rem 0 1rem;
   font-family: $font-family-sans-serif;
-  font-size: 0.95rem;
 
-  &:hover,
-  &:focus-visible,
-  &.active {
-    background: #eef1f5;
-    color: $ink;
-  }
-
-  &.active { outline: 2px solid $ink; }
+  label { font-weight: 600; margin: 0; }
+  select { max-width: 100%; padding: 0.3rem 0.5rem; border: 1px solid $rule; background: #ffffff; color: $ink; }
 }
 
-.chip-clear { border-left-color: $rule; color: $ink-soft; }
+// what the guide covers, on the home page
+.covers {
+  margin: 0.5rem 0 1.5rem;
 
-.chip-count {
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  min-width: 1.6rem;
-  text-align: center;
+  ul { margin-bottom: 0.5rem; }
+  li { margin-bottom: 0.2rem; }
 }
 
 // knowledge graph
@@ -956,7 +936,7 @@ table.dataTable a {
 @media print {
   #quarto-header, .quarto-search, #quarto-margin-sidebar, #quarto-sidebar, nav.page-navigation,
   .page-footer, .historic-switch, .inline-toggle, .read-check, .graph-controls, .graph-full-btn,
-  .html-widget, .graph-legend, .graph-pick, .unit-nav, .domain-chips, .btn-official, .fc-buttons { display: none !important; }
+  .html-widget, .graph-legend, .graph-pick, .unit-nav, .domain-filter, .btn-official, .fc-buttons { display: none !important; }
 
   body { background: #ffffff; font-size: 11pt; }
   main.content { margin: 0 !important; }
