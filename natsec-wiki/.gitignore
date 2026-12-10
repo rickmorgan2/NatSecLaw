@@ -11,3 +11,12 @@
 
 # shareable zip built by Rscript R/deploy.R zip
 natsec-wiki-site.zip
+
+# pages Quarto writes beside each .qmd while a render runs; it moves them into docs/
+# when the render finishes, so they only show up mid-build
+/*.html
+/cases/*.html
+/statutes/*.html
+/study/*.html
+/study/units/*.html
+*_files/
