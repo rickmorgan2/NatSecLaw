@@ -6,6 +6,190 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-09
 
+### Ten laws that changed existing entries (committed in 806867a; D-024)
+
+**Task:** Add, as entries, the laws that had changed entries in the wiki but were not in it themselves (D-024's inclusion rule).
+
+**What changed**
+- Ten new entries, each with change records, edges, and a study unit (further reading):
+
+| Entry | Law | Placed in |
+|---|---|---|
+| `isa-extension-2016` | Iran Sanctions Extension Act, Pub. L. 114-277 | emergencies-sanctions |
+| `ieepa-enhancement-2007` | International Emergency Economic Powers Enhancement Act, Pub. L. 110-96 | emergencies-sanctions |
+| `russia-belarus-ntr-2022` | Suspending Normal Trade Relations with Russia and Belarus Act, Pub. L. 117-110 | emergencies-sanctions |
+| `graham-sanctions-2026` | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026, Division A of Pub. L. 119-111 | emergencies-sanctions |
+| `paa-2007` | Protect America Act of 2007, Pub. L. 110-55 | surveillance |
+| `fisa-reauth-2012` | FISA Amendments Act Reauthorization Act of 2012, Pub. L. 112-238 | surveillance |
+| `fisa-reauth-2017` | FISA Amendments Reauthorization Act of 2017, Pub. L. 115-118 | surveillance |
+| `nnpa-1978` | Nuclear Non-Proliferation Act of 1978, Pub. L. 95-242 | arms-transfers |
+| `nda-amendments-1920` | National Defense Act Amendments of 1920, 41 Stat. 759 | military-at-home |
+| `nda-amendments-1933` | National Defense Act Amendments of 1933 (the National Guard Act), 48 Stat. 153 | military-at-home |
+
+- 17 change records in `data/changes.yml`. One is a new NDAA record: FY2024 NDAA sec. 7902 (137 Stat. 1108) extended Section 702 to April 19, 2024, route "final agreement". The Section 702 chain now runs 2008, 2012, 2017, the FY2024 NDAA, RISAA in 2024, and the June 2026 lapse.
+- 19 edges. Mentions are now linked in `fisa-amendments-2008` and `ieepa-1977`, and the status notes of `glomag-2016` and `national-defense-act-1916` name the laws.
+- `R/build_pages.R`: the notice on a superseded page no longer repeats the year after a code-title link ("the 1956 enactment of Title 10").
+- `CLAUDE_README.md`: the inventory is rebuilt (117 statutes) with a new totals line, the to-do list of laws not yet entries is down to three items, and the watch list adds the three entries below that end "Check current status."
+- What each new entry was checked against on GovInfo:
+
+| Law | Checked against |
+|---|---|
+| Pub. L. 114-277, 112-238, 110-96, 110-55, 115-118, 117-110, 119-111 | PLAW text and MODS (bill, date, first Stat page); the sections cited were read in full |
+| FISA Amendments Act sec. 403(a), repeal of the Protect America Act | PLAW-110publ261 text |
+| FY2024 NDAA sec. 7902 and its route | PLAW-118publ31 text; H. Rept. 118-301 entry for Division G |
+| Nuclear Non-Proliferation Act, 1920 and 1933 amendments | Statutes at Large scans (92 Stat. 120, 41 Stat. 759, 48 Stat. 153) |
+| UCMJ repeal of the 1920 Articles of War | 64 Stat. 107, sec. 14(a) |
+
+- Build: "Built 117 statute pages, 12 case pages, 28 who's who entries, 12 study units, 235 edges, 386 source links (332 official)."
+- Check: 156 pages, 0 broken internal links; 14 pages at 390px, 0 problems. Pages with a repeated external link: only the 4 study units noted in D-023.
+
+**Why / decisions**
+- `isa-extension-2016`, `fisa-reauth-2012`, and `paa-2007` are "superseded": a later law replaced the date each one set, or repealed it. `fisa-reauth-2017` is "partly expired": its Section 702 changes lapsed with Title VII, and its other sections, such as the higher penalty for removing classified material, remain.
+- `graham-sanctions-2026`, `russia-belarus-ntr-2022`, and `fisa-reauth-2017` end "Check current status." because how the Russia measures were carried out, whether normal trade relations were restored, and Section 702 were not rechecked. They now appear on Laws in flux.
+- The 1933 act's title follows its margin note ("National Defense Act amendments"), with "National Guard Act of 1933" as the short name, the name it is usually known by.
+
+**Open threads**
+- Foreign affairs and assistance wiki (D-022): not started. The boundary and whether it gets its own repo are undecided.
+- Laws still cited but not entries, listed in `CLAUDE_README.md` under Candidates: the 1994 law that moved Symington-Glenn into the AECA, the 1982 Title 31 recodification, and continuing resolutions. Whether short-term extensions stay citations is proposed in D-024, not confirmed.
+- FY2027 NDAA: when it is enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, with routes from its explanatory statement; update `ndaa-annual` and the fiscal 2027 paragraph on `ndaa.qmd`.
+- Watch list in `natsec-wiki/CLAUDE_README.md`. The continuing resolution expires December 11, 2026; recheck the appropriations entries, `dpa-1950`, and `cisa-2015` after it. Three entries joined the list today.
+- Unverified: the 1955 Formosa Resolution's repeal in 1974, the reason the "first repeal since Tonkin" claim was dropped from `aumf-iraq-2002`. Nothing about it was added to the wiki.
+- `docs/v1/` (version 1) is still published but no longer linked from the About page; decide whether to keep it.
+- Author section on the About page: waiting on the owner's two-line bio and link, if wanted.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Suggested, not decided: the "Better know a district" tagline (README and GitHub description).
+- Review the 31 Issues for Congress for balance (owner).
+- Unverified in the wiki: Boland I's section number; first enactment of Sec. 7008 and Sec. 8005; the account that funds the Ukraine initiative; Who's who role text.
+- Review the layer assignments (D-005).
+- Congress.gov and CRS links were never fetched; spot-check them by hand.
+- Pages workflow: Node 20 deprecation warnings.
+- Parked lenses: the items in `parked/members/README.md`.
+- The local server isn't running.
+
+**Notes for picking this up**
+- The build prints "Public laws cited in entries but not in the wiki: ..." on every render. That line is the to-do list for D-024's inclusion rule.
+- The research scripts lived in the session scratchpad and are gone. To check an NDAA record: download the PLAW HTML and the act's statement (see the `CLAUDE.md` gotcha), find the section, and read its statement entry for the route.
+
+### One link per document; changes by later laws with NDAA routes; five superseding laws (committed in e5385fa; D-022, D-023, D-024)
+
+**Task:** Show what each NDAA changed in the laws covered here and how the provision got in, link each document once per page, and make every superseded or repealed page name the law that did it.
+
+**What changed**
+- Header and links (D-023):
+  - `R/build_pages.R`: `header_md()` and `law_md()` build one bar with domain, status, and layer badges, then "Enacted" and "Codified", each with one link. Statute pages lose Quarto `categories`, and the "Read the law" box is gone. Sources now say that the official text is linked at the top.
+  - Case pages show the opinion once in the bar, drop the subtitle, and list Wikipedia once, under Sources.
+  - `link_once()` cites a document as text after its first link on a page; `ndaa.qmd` does the same.
+  - `styles.scss`: `.cite-badges`, `.cite-law`, `.cite-label`, and `.domain-badge`, plus a fix so the bar uses the sans font (the serif rule for `main.content p` was outranking it).
+  - A duplicate source on `reserve-mobilization` was removed.
+  - Pages with a repeated external link went from 112 to 4 study units, where separate readings share one document.
+- Change records (D-024):
+  - New data: `data/changes.yml`, with 95 records (60 from NDAAs, 35 from other laws) covering 51 entries, and `data/ndaa_acts.yml`, with 21 acts (FY1987 to FY2026), each act's bill, public law, first Stat page, date, and explanatory statement.
+  - `R/helpers.R`: `load_changes()`, `load_ndaa_acts()`, `change_actions`, and `route_labels`.
+  - `R/build_pages.R`: `change_md()` cards under "Changes by later laws" and "Changes it made to other laws", and `replaced_by_md()` for the notice on superseded and repealed pages.
+  - New build checks: vocabularies; a superseded or repealed entry must have a record naming what did it; every record needs an edge between the two laws. The build also prints the public laws cited in entries that are not entries.
+- `ndaa.qmd`:
+  - new sections: "Routes in this wiki" (`#routes`), "Tracing a provision", and "What NDAAs changed in this wiki", an index by act (`#fy2026` and so on) that replaces the Recent acts table;
+  - entries that began in an NDAA now come from the data;
+  - Sources no longer repeat the acts.
+  - `index.qmd`: the NDAA card counts acts traced.
+- Five new entries, laws that superseded or repealed entries: `militia-act-1795`, `mdaa-1949`, `msa-1954`, `fms-amendments-1971` (Pub. L. 91-672, which ended the Tonkin Gulf Resolution and contains the foreign aid authorization rule, 22 U.S.C. 2412), and `iaa-1991` (the covert action framework).
+  - Status notes now name the superseding law for `militia-acts-1792`, `dick-act-1903`, `national-defense-act-1916`, `lend-lease-1941`, `mutual-security-1951`, `hughes-ryan-1974`, and `tonkin-1964`.
+- Corrections found while checking:
+  - `sec394-cyber-2018`: began as 10 U.S.C. 130g in FY2016 NDAA sec. 1642, and was moved and broadened by FY2019 secs. 1631 and 1632. The entry had said FY2019 sec. 1632 enacted it.
+  - `aumf-iraq-2002`: the "first repeal of a war authorization since Tonkin" claim was removed.
+  - `intel-oversight-1980`: notes that written findings date from 1991.
+  - Edges: `faa-1961` succeeds `msa-1954`, not the 1951 act; two others were relabeled "related"; new `ndaa-annual` edges to `leahy-laws` and `reserve-mobilization`.
+  - `title10-title50.qmd` now links the 1991 act.
+- Glossary: "Recede" and "Freestanding provision".
+- What was checked against what:
+
+| Fact | Checked against |
+|---|---|
+| Each act's bill, date, and first Stat page | GovInfo MODS and PLAW text |
+| Each NDAA record's section and Stat page | A script against each act's PLAW text: 0 mismatches |
+| Each route | The act's explanatory statement entry: conference reports (CRPT) or Congressional Record statements (CREC) |
+| FY1987 sec. 1311 and FY1991 sec. 1004 | U.S. Code credits for 10 U.S.C. 167 and 284; Statutes at Large scan, 104 Stat. 1629 |
+| DoD Leahy law codification | 10 U.S.C. 362 credit |
+| The five new laws | Statutes at Large scans; 22 U.S.C. 2412 and 252 credits |
+
+- Build: "Built 107 statute pages, 12 case pages, 28 who's who entries, 12 study units, 216 edges, 373 source links (319 official)." Check: 146 pages, 0 broken internal links; 14 pages at 390px, 0 problems.
+
+**Why / decisions**
+- D-022: the owner decided foreign affairs and assistance get their own wiki, later. The boundary and the hosting are only suggested.
+- D-023 and D-024: the owner asked for both.
+- A route says which chamber's bill carried a provision. Whether it began at markup or on the floor is not in the explanatory statement, so the route does not claim it.
+- Records are separate from edges. Edges still drive the graph, and the build ties the two together.
+- The Tonkin claim was dropped, not replaced. The 1955 Formosa Resolution was, as far as Claude recalls, repealed in 1974, which would make the claim wrong, but that repeal was not verified.
+
+**What failed**
+- Stripping HTML tags with `<[^>]+>` deleted text from Congressional Record HTML that contained a bare `<`. Strip only tags that start with a letter and stay on one line.
+- Explanatory statements head their entries three ways: "(sec. 1203)" in the conference reports and the FY2015, FY2016, and FY2022 statements; "Sec. 1082--Title" in FY2023, FY2024, and FY2026; and no section numbers in FY2025. When the number fails, search by subject.
+- Dates in statements can be off. The FY2023 act says its statement was printed "on or about December 7, 2022"; it is in the December 8 Record. The FY2024 statement says "April 10, 2024" for the Section 702 extension, but the act says April 19. Cite the act.
+- A full render stopped partway left `docs/` incomplete; a fresh full check rebuilt it.
+- A one-off script to regenerate the inventory in `CLAUDE_README.md` emptied the file (`x[-0]` selects nothing). It was restored from a backup taken first.
+
+**Open threads**
+- Carried into the newest entry above.
+
+### About page polished for public use; laws in flux rechecked (committed in 89c0a38)
+
+**Task:** Make the About page fit for public readers and recheck every law in flux.
+
+**What changed**
+- `about.qmd`:
+  - dropped "What changed" and "Adding or changing content"; the maintainer steps moved to `natsec-wiki/README.md`;
+  - kept "nonpartisan" in "Who it is for";
+  - "How this was made" carries the owner's note on using Claude;
+  - "Accuracy and limits" gives the review dates;
+  - "Corrections" points to GitHub issues.
+- Recheck on December 9, 2026: 24 entries got new status notes, `checked` dates, and sources:
+  - the 23 in flux, plus `iran-sanctions-1996`, now extended to December 31, 2031 by Sec. 201 of Pub. L. 119-111;
+  - the continuing resolution, Pub. L. 119-103, runs through December 11, 2026 and extends the DPA and CISA 2015 to that date;
+  - Selective Service automatic registration takes effect December 18, 2026;
+  - Section 702 is still lapsed;
+  - FY2027 NDAA: compromise text released December 8;
+  - also updated: H. Con. Res. 86 on Iran, the second pocket rescission, the Alien Enemies Act en banc dismissal, the reserve mobilization case, and USAI.
+  - Laws were checked against GovInfo where it has them; news items are cited as secondary sources.
+- `ndaa.qmd`: the DPA date line was updated. `CLAUDE_README.md`: the watch list is as of December 9.
+- The deploy was confirmed live.
+
+**Open threads**
+- Carried into the newest entry above.
+
+### Home page as a guide, filterable statute list, Laws in flux page (committed in 4e62907 and 04084d0; D-021)
+
+**Task:** Replace the statute-table home page and its domain chips with a guide to the site, and put the NDAA tab back on the top bar.
+
+**What changed**
+- As recorded in D-021:
+  - `index.qmd`: six cards and one block per domain, from the new `data/domains.yml`;
+  - a generated `statutes/index.qmd`: a filterable, sortable table that keeps its filters in the URL (`assets/statute-table.js`);
+  - `in-flux.qmd`;
+  - a new navbar;
+  - a Domain line in each statute's "Where it sits".
+- 4e62907 was an intermediate version, a "How it works" menu and a domain dropdown, which 04084d0 replaced.
+- `R/check_site.R`: the phone check covers `statutes/index.html` and `in-flux.html`.
+
+**Open threads**
+- Carried into the newest entry above.
+
+### Glossary popups, licenses, and a note on using Claude (committed in 0c3db44 and fe2fc42; D-020)
+
+**Task:** Add hover definitions for key terms, license the work, and add a short note on how the wiki was made.
+
+**What changed**
+- Glossary popups:
+  - `data/glossary.yml` holds the NDAA and process terms not tied to a unit;
+  - `load_glossary()` in `R/helpers.R`;
+  - `_includes/site.html` marks the first use of each term on statute, case, unit, study, NDAA, Title 10 and 50, and Who's who pages, with a Tippy popup;
+  - `hover: false` keeps misleading everyday words, such as Authorization and Mark, from popping up.
+- Licenses (D-020): `LICENSE` (MIT, code) and `LICENSE-content.md` (CC BY 4.0, content), the footer, the README, and an About section with a suggested citation.
+- About page: the owner's note that Claude drafted much of the text and code under the owner's direction and that all errors remain the owner's.
+- fe2fc42: "nonpartisan" dropped from the home subtitle and the site description, at the owner's request; kept on the About page.
+
+**Open threads**
+- Carried into the newest entry above.
+
 ### Court cases lead with the question; NDAA page; citation and Year fixes (committed in 6138fa6; D-018, D-019)
 
 **Task:** Show the question before the Court on every case, add a tab on how the NDAA is made, and act on outside reviewer comments.
