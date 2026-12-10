@@ -628,9 +628,13 @@ mini_graph <- function(ids, statutes, edges, prefix = "../statutes/", height = "
                            stabilization = list(iterations = 300)) |>
     visNetwork::visLayout(randomSeed = 7) |>
     visNetwork::visInteraction(tooltipDelay = 120) |>
-    visNetwork::visEvents(doubleClick = "function(p) {
-      if (p.nodes.length) { window.location.href = this.body.data.nodes.get(p.nodes[0]).url; }
-    }") |>
+    visNetwork::visEvents(
+      doubleClick = "function(p) {
+        if (p.nodes.length) { window.location.href = this.body.data.nodes.get(p.nodes[0]).url; }
+      }",
+      # lay out once, then hold still: only the reader moves nodes or the view
+      stabilizationIterationsDone = "function() { this.setOptions({ physics: { enabled: false } }); }"
+    ) |>
     # hide repealed and superseded nodes when the site-wide toggle is on
     htmlwidgets::onRender("function(el) { if (window.wikiWatchGraph) window.wikiWatchGraph(el); }")
 }

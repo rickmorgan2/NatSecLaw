@@ -933,6 +933,33 @@ table.dataTable a {
   font-size: 0.82rem;
 }
 
+// a statute's own knowledge graph (assets/statute-graph.js), below "Connections"
+.statute-graph {
+  height: 440px;
+  margin: 0.4rem 0 0.2rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+
+  // the full vis-network stylesheet is not loaded on statute pages
+  div.vis-tooltip {
+    position: absolute;
+    visibility: hidden;
+    max-width: 22rem;
+    padding: 0.35rem 0.55rem;
+    white-space: normal;
+    font-family: $font-family-sans-serif;
+    font-size: 0.85rem;
+    color: $ink;
+    background: #ffffff;
+    border: 1px solid $rule;
+    border-radius: 3px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    pointer-events: none;
+    z-index: 5;
+  }
+}
+@media (max-width: 767.98px) { .statute-graph { height: 340px; } }
+
 // the footer is one block across the page; Quarto's center and right slots stay empty
 .nav-footer .nav-footer-left { flex: 1 1 100%; text-align: left; }
 .nav-footer .nav-footer-center, .nav-footer .nav-footer-right { display: none; }
@@ -1078,7 +1105,7 @@ table.dataTable a {
 // print: a clean study packet or briefing copy -----------------------------------------
 @media print {
   #quarto-header, .quarto-search, #quarto-margin-sidebar, #quarto-sidebar, nav.page-navigation,
-  .page-footer, .historic-switch, .inline-toggle, .read-check, .graph-controls, .graph-full-btn,
+  .page-footer, .historic-switch, .inline-toggle, .read-check, .graph-controls, .graph-full-btn, .statute-graph,
   .html-widget, .graph-legend, .graph-pick, .unit-nav, .statute-filters, .doors, .fc-buttons { display: none !important; }
 
   body { background: #ffffff; font-size: 11pt; }

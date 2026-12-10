@@ -66,7 +66,22 @@ Established the Civilian Protection Center of Excellence (10 U.S.C. 184) to adva
 | enacted in | [NDAA (annual)](ndaa-annual.qmd){.subj} | Enacted as Sec. 1082 of the FY2023 NDAA (Pub. L. 117-263). |
 | related to | [Civilian Casualty Policy](civcas-policy-2018.qmd){.subj} | The center carries out and refines the civilian harm policy that Sec. 936 requires the Department to maintain. |
 
-[See this statute in the knowledge graph](../graph.html?focus=cp-coe-2022)
+## Knowledge graph
+
+This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, or a line to see why two laws connect; drag to rearrange. [Open it in the full knowledge graph](../graph.html?focus=cp-coe-2022).
+
+```{=html}
+<div class="statute-graph"></div>
+<p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
+<div class="graph-legend mini-legend">
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#c54864"></span>Civilian harm</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
+<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#5c6670;border-top-style:solid"></span>enacted in &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+</div>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cp-coe-2022","label":"Civilian Protection Center","color":"#c54864","shape":"dot","size":24,"focal":true,"historic":false,"url":"cp-coe-2022.html","title":"<b>Civilian Protection Center of Excellence (10 U.S.C. 184)<\/b><br>2022 | In force | Targeted provision"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"civcas-policy-2018","label":"Civilian Casualty Policy","color":"#c54864","shape":"dot","size":14,"focal":false,"historic":false,"url":"civcas-policy-2018.html","title":"<b>Civilian Casualty Policy (FY2019 NDAA Sec. 936)<\/b><br>2018 | In force | Targeted provision"}],"edges":[{"from":"civcas-policy-2018","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#5c6670","title":"Civilian Casualty Policy <b>enacted in<\/b> NDAA (annual)<br>Enacted as Sec. 936 of the FY2019 NDAA (Pub. L. 115-232)."},{"from":"cp-coe-2022","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#5c6670","title":"Civilian Protection Center <b>enacted in<\/b> NDAA (annual)<br>Enacted as Sec. 1082 of the FY2023 NDAA (Pub. L. 117-263)."},{"from":"cp-coe-2022","to":"civcas-policy-2018","arrows":"","dashes":true,"color":"#b4bac1","title":"Civilian Protection Center <b>related to<\/b> Civilian Casualty Policy<br>The center carries out and refines the civilian harm policy that Sec. 936 requires the Department to maintain."}]}</script>
+<script src="../assets/vis/vis-network.min.js"></script>
+<script src="../assets/statute-graph.js"></script>
+```
 
 ## Sources
 

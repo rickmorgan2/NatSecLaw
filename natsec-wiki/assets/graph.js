@@ -301,12 +301,12 @@ function (el, x) {
       layerLayout();
     } else {
       net.setOptions({ edges: { smooth: { type: "continuous" } } });
+      // back to the saved layout; physics stays off so nothing drifts
       if (savedPositions) {
         nodesDS.update(Object.keys(savedPositions).map(function (id) {
           return { id: id, x: savedPositions[id].x, y: savedPositions[id].y };
         }));
       }
-      net.setOptions({ physics: { enabled: true } });
     }
     resize();
     apply();
@@ -386,6 +386,8 @@ function (el, x) {
   // phones get a shorter canvas than the 760px desktop default
   resize();
   net.once("stabilizationIterationsDone", function () {
+    // the layout is computed once, then held still: only the reader moves nodes or the view
+    net.setOptions({ physics: { enabled: false } });
     var focus = params.get("focus");
     if (params.get("view") === "layers") setView("layers");
     else fitView(false);

@@ -38,7 +38,7 @@ The amendments were annual appropriations limits for fiscal years 1983 through 1
 
 ## Where it sits
 
-- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 13 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (24 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 13 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
@@ -52,7 +52,22 @@ The amendments were annual appropriations limits for fiscal years 1983 through 1
 | constrains | [CIA Act](cia-act-1949.qmd){.subj} | Barred CIA funds, among others, from supporting military or paramilitary operations in Nicaragua. |
 | related to | [Intel Oversight Act](intel-oversight-1980.qmd){.subj} | Iran-Contra grew out of efforts to support the Contras despite Boland and led to the 1991 covert action reforms. |
 
-[See this statute in the knowledge graph](../graph.html?focus=boland-1982)
+## Knowledge graph
+
+This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, or a line to see why two laws connect; drag to rearrange. [Open it in the full knowledge graph](../graph.html?focus=boland-1982).
+
+```{=html}
+<div class="statute-graph"></div>
+<p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
+<div class="graph-legend mini-legend">
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
+<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#6b4c8a;border-top-style:solid"></span>constrains &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+</div>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"boland-1982","label":"Boland Amendments","color":"#617209","shape":"square","size":24,"focal":true,"historic":false,"url":"boland-1982.html","title":"<b>Boland Amendments<\/b><br>1982 | Lapsed | Targeted provision"},{"id":"cia-act-1949","label":"CIA Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cia-act-1949.html","title":"<b>Central Intelligence Agency Act of 1949<\/b><br>1949 | In force | Framework statute"},{"id":"intel-oversight-1980","label":"Intel Oversight Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"intel-oversight-1980.html","title":"<b>Intelligence Oversight Act of 1980<\/b><br>1980 | In force | Framework statute"}],"edges":[{"from":"boland-1982","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#6b4c8a","title":"Boland Amendments <b>constrains<\/b> CIA Act<br>Barred CIA funds, among others, from supporting military or paramilitary operations in Nicaragua."},{"from":"boland-1982","to":"intel-oversight-1980","arrows":"","dashes":true,"color":"#b4bac1","title":"Boland Amendments <b>related to<\/b> Intel Oversight Act<br>Iran-Contra grew out of efforts to support the Contras despite Boland and led to the 1991 covert action reforms."}]}</script>
+<script src="../assets/vis/vis-network.min.js"></script>
+<script src="../assets/statute-graph.js"></script>
+```
 
 ## Sources
 

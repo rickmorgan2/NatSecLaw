@@ -623,3 +623,38 @@
     acronym). It amended the [[hsa-2002]], and later defense authorizations have used it
     as the base for new cyber duties.
   tags: [cybersecurity, critical infrastructure, Department of Homeland Security]
+
+- id: iaa-2026
+  title: Intelligence Authorization Act for Fiscal Year 2026
+  short: Intelligence Authorization (FY2026)
+  year: 2025
+  enacted: "2025-12-18"
+  topics: [intelligence]
+  layer: authorizing
+  public_law: "119-60"
+  stat: "139 Stat. 1606"
+  usc: "50 U.S.C. 3024, 3057"
+  usc_path: "50/3024"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force. Enacted as Division F of the FY2026 defense authorization; its funding
+    levels are in a classified schedule of authorizations.
+  summary: >-
+    Division F of the FY2026 defense authorization. It authorizes appropriations for the
+    intelligence community through a classified schedule and sets intelligence policy for
+    the year. Its Title LXIV, the Intelligence Community Efficiency and Effectiveness Act of
+    2025, trims the Office of the Director of National Intelligence, ending the National
+    Counterproliferation and Biosecurity Center and the Office of Engagement.
+  provisions:
+    - "Secs. 6101-6103: authorization of appropriations, a classified schedule of authorizations, and the Intelligence Community Management Account."
+    - "Sec. 6301: the authorization of appropriations does not authorize any intelligence activity not otherwise authorized by the Constitution or the laws of the United States."
+    - "Title LXIV: repeals the Director's authority to create new national intelligence centers (sec. 6402), requires a plan for staffing the Director's office (sec. 6403), and ends the National Counterproliferation and Biosecurity Center (sec. 6404) and the Office of Engagement (sec. 6405)."
+    - "Sec. 6521: notice of FBI counterintelligence assessments and investigations of candidates for or holders of federal office; secs. 6522-6523: notice of changes to terrorist watchlist policies and a report on U.S. persons on the watchlist."
+    - "Title LXVI: security guidance and policies for artificial intelligence, a ban on DeepSeek on intelligence community systems, and biotechnology measures."
+  significance: >-
+    Intelligence authorization acts are the regular vehicle for amending the intelligence
+    provisions of the [[nsa-1947]], as the [[iaa-1991]] did for covert action. This one
+    reversed two creations of the [[irtpa-2004]]: the counterproliferation center and the
+    Director's power to set up new national intelligence centers.
+  tags: [intelligence authorization, Director of National Intelligence, oversight]

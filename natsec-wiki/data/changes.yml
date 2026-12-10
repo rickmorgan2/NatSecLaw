@@ -1718,3 +1718,71 @@
   route_note: >-
     The House bill had it (sec. 542) and the Senate amendment a similar provision (sec.
     531). The Senate receded with a clarifying amendment.
+
+# Bills that rode on the FY2026 NDAA, added December 10, 2026 --------------------
+
+- statute: state-auth-2026
+  by: ndaa-annual
+  fy: 2026
+  section: "5001-5608"
+  stat: "139 Stat. 1560"
+  action: enacted
+  what: >-
+    Enacted the Department of State Authorization Act for Fiscal Year 2026 as Division E.
+  route: senate
+  route_note: >-
+    The Senate bill carried it as Division J; the House bill had no similar division,
+    though the statement says the agreement also draws on three House Foreign Affairs
+    Committee bills (H.R. 5245, 5246, and 5251). The agreement includes the Senate text
+    with technical and clarifying amendments.
+
+- statute: iaa-2026
+  by: ndaa-annual
+  fy: 2026
+  section: "6001-6806"
+  stat: "139 Stat. 1606"
+  action: enacted
+  what: >-
+    Enacted the Intelligence Authorization Act for Fiscal Year 2026 as Division F.
+  route: senate
+  route_note: >-
+    The Senate bill carried it as Division F; the House bill had no similar division.
+    The agreement includes it with various modifications.
+
+- statute: cg-auth-2025
+  by: ndaa-annual
+  fy: 2026
+  section: "7001-7701"
+  stat: "139 Stat. 1658"
+  action: enacted
+  what: >-
+    Enacted the Coast Guard Authorization Act of 2025 as Division G.
+  route: both
+  route_note: >-
+    The House bill authorized Coast Guard appropriations (secs. 6101 and 6102 of Division
+    F), and the Senate bill carried similar provisions (secs. 5001 to 5190 of Division H).
+    The agreement includes the Senate provisions with amendments.
+
+- statute: state-basic-1956
+  by: state-auth-2026
+  section: "5111-5162"
+  stat: "139 Stat. 1562"
+  action: amended
+  what: >-
+    Wrote the Department's senior structure into Sec. 1 (22 U.S.C. 2651a): the Under
+    Secretaries for Management and for Political Affairs, and assistant secretaries and
+    bureaus for administration, consular affairs, human resources, diplomatic technology,
+    and each regional bureau.
+
+- statute: nsa-1947
+  by: iaa-2026
+  section: "6402, 6404, and 6405"
+  stat: "139 Stat. 1615"
+  action: amended
+  what: >-
+    Trimmed the Office of the Director of National Intelligence: repealed the Director's
+    authority to create new national intelligence centers (sec. 6402), ended the National
+    Counterproliferation and Biosecurity Center and its director, leaving an official the
+    Director appoints to oversee counterproliferation work under sec. 119A (sec. 6404),
+    and repealed sec. 122, ending the Office of Engagement (sec. 6405). The center and the
+    authority to create centers both dated from the [[irtpa-2004]].

@@ -38,7 +38,7 @@ In force. There have been two indictments, in 1803 and 1852, and no convictions.
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 37 statutes) and [Constitution and the Code](index.html?topic=foundations) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Constitution and the Code](index.html?topic=foundations) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Founding and the early republic ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 1: Where the power comes from](../study/units/foundations.qmd) (core reading).
@@ -50,7 +50,22 @@ In force. There have been two indictments, in 1803 and 1852, and no convictions.
 | related to | [Neutrality Act](neutrality-1794.qmd){.subj} | Companion statutes barring private diplomacy and private warfare. |
 | related to | [FARA](fara-1938.qmd){.subj} | Disclosure, not prosecution, became the working tool against private dealings with foreign governments. |
 
-[See this statute in the knowledge graph](../graph.html?focus=logan-1799)
+## Knowledge graph
+
+This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, or a line to see why two laws connect; drag to rearrange. [Open it in the full knowledge graph](../graph.html?focus=logan-1799).
+
+```{=html}
+<div class="statute-graph"></div>
+<p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
+<div class="graph-legend mini-legend">
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
+<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+</div>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"},{"id":"neutrality-1794","label":"Neutrality Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"neutrality-1794.html","title":"<b>Neutrality Act of 1794<\/b><br>1794 | In force | Framework statute"},{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"}],"edges":[{"from":"logan-1799","to":"neutrality-1794","arrows":"","dashes":true,"color":"#b4bac1","title":"Logan Act <b>related to<\/b> Neutrality Act<br>Companion statutes barring private diplomacy and private warfare."},{"from":"fara-1938","to":"logan-1799","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Logan Act<br>Disclosure, not prosecution, became the working tool against private dealings with foreign governments."}]}</script>
+<script src="../assets/vis/vis-network.min.js"></script>
+<script src="../assets/statute-graph.js"></script>
+```
 
 ## Sources
 

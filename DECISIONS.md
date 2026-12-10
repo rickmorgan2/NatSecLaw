@@ -156,7 +156,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-020: License the content CC BY 4.0 and the code MIT
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. `LICENSE`, `LICENSE-content.md`, the site footer, an About page section, and the README; committed in 0c3db44.
+- **Status:** Accepted. `LICENSE`, `LICENSE-content.md`, the site footer, an About page section, and the README; committed in 0c3db44. On December 10, 2026 the owner removed the reuse sentence and the suggested citation from the About page; the licenses are unchanged.
 - **Context:** The public repo had no license, so by default nothing in it could be reused. The owner asked which license to use. The options compared were CC BY, BY-SA, BY-NC, BY-ND and CC0 for the text, and MIT, Apache 2.0 and GPL for the code.
 - **Decision:** CC BY 4.0 for the written content and its arrangement, including the data files; MIT for the R, JavaScript, SCSS, configuration and workflow. The copyright holder is Rick Morgan. U.S. government works are noted as public domain and outside both licenses.
 - **Consequences:** Anyone may reuse or adapt the text, commercially or not, with credit. The About page gives a suggested citation. Bundled libraries in `docs/site_libs/` keep their own licenses.
@@ -226,3 +226,14 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
   - Layer stays one per law.
   - New colors were chosen with the data-viz palette validator. Across all ten, the worst red-green colorblind separation rose from 0.9 (war powers red and purse green, nearly identical) to 5.9, and every color stays at 3:1 contrast or better on white. Ten hues cannot clear the validator's all-pairs floors, so every colored element also names its topic in text.
 - **Consequences:** Filter links use `?topic=`; old `?domain=` links still open the nearest topic in the statute list and the graph. Adding a topic means editing the vectors in `R/helpers.R`, the `$topics` map in `styles.scss`, `TOPIC_ORDER` and the legacy map in `assets/graph.js`, the legacy map in `assets/statute-table.js`, and `data/topics.yml`. The statute YAML files keep their old domain-named file names; they group entries loosely and carry no meaning.
+
+## D-027: Graphs hold still, and each statute page has its own graph
+
+- **Date:** 2026-12-10
+- **Status:** Accepted. Implemented in `natsec-wiki/assets/graph.js`, `R/helpers.R` (`mini_graph()`), `R/build_pages.R` (`statute_graph_md()`), `assets/statute-graph.js`, `assets/vis/vis-network.min.js`, `styles.scss`, and `_quarto.yml` (resources); not yet committed.
+- **Context:** The owner did not like the knowledge graph moving without input, and asked for each statute's own graph on its page, below "Connections", with a link to the main graph in place of the "See this statute in the knowledge graph" line.
+- **Decision:**
+  - Every graph computes its layout once and then turns physics off, so nodes move only when the reader drags them. The main graph also keeps physics off when switching back from the layered view.
+  - Each statute page has a "Knowledge graph" section: the law, every law and court case linked to it, and the links among them, with a legend and a link to `graph.html?focus=<id>`. Shapes and colors match the main graph. The site-wide current-law switch hides repealed and superseded laws in it, except the page's own law.
+  - The statute graphs are written into each page as JSON and drawn by `assets/statute-graph.js` with a vendored copy of vis-network, rather than by an R chunk per page, which would add several minutes to every render.
+- **Consequences:** `assets/vis/vis-network.min.js` is a copy of the library the visNetwork R package ships (dual Apache 2.0 and MIT licensed); refresh it if the package's copy changes. The main and unit-page graphs still use the R package's own copy.

@@ -39,7 +39,7 @@ In force. Enforcement priorities have shifted with each recent administration.
 
 ## Where it sits
 
-- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 24 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (37 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 25 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).
@@ -53,7 +53,22 @@ In force. Enforcement priorities have shifted with each recent administration.
 | related to | [Smith-Mundt Act](smith-mundt-1948.qmd){.subj} | One governs foreign influence inside the United States, the other U.S. influence abroad. |
 | related to | [Logan Act](logan-1799.qmd){.subj} | Disclosure, not prosecution, became the working tool against private dealings with foreign governments. |
 
-[See this statute in the knowledge graph](../graph.html?focus=fara-1938)
+## Knowledge graph
+
+This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, or a line to see why two laws connect; drag to rearrange. [Open it in the full knowledge graph](../graph.html?focus=fara-1938).
+
+```{=html}
+<div class="statute-graph"></div>
+<p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
+<div class="graph-legend mini-legend">
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
+<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+</div>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"}],"edges":[{"from":"fara-1938","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Espionage Act<br>Disclosure and prohibition approaches to foreign influence; often charged in the same counterintelligence cases."},{"from":"fara-1938","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Smith-Mundt Act<br>One governs foreign influence inside the United States, the other U.S. influence abroad."},{"from":"fara-1938","to":"logan-1799","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Logan Act<br>Disclosure, not prosecution, became the working tool against private dealings with foreign governments."}]}</script>
+<script src="../assets/vis/vis-network.min.js"></script>
+<script src="../assets/statute-graph.js"></script>
+```
 
 ## Sources
 

@@ -1,6 +1,6 @@
 ---
 title: "Statutes"
-subtitle: "All 128 laws in the wiki, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject."
+subtitle: "All 131 laws in the wiki, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject."
 toc: false
 page-layout: full
 ---
@@ -14,13 +14,13 @@ page-layout: full
 <label for="sf-topic">Topic
 <select id="sf-topic"><option value="">All topics</option>
 <option value="foundations">Constitution and the Code (10)</option>
-<option value="organization">Defense organization (17)</option>
+<option value="organization">Defense organization (18)</option>
 <option value="use-of-force">Use of force (21)</option>
 <option value="purse">The power of the purse (13)</option>
 <option value="emergencies">Emergency and economic powers (27)</option>
-<option value="intelligence">Intelligence and surveillance (24)</option>
+<option value="intelligence">Intelligence and surveillance (25)</option>
 <option value="military-at-home">The military at home (14)</option>
-<option value="diplomacy-aid">Diplomacy and foreign assistance (37)</option>
+<option value="diplomacy-aid">Diplomacy and foreign assistance (38)</option>
 <option value="arms-technology">Arms transfers and technology (25)</option>
 <option value="civilian-harm">Civilian harm and protection (11)</option>
 </select></label>
@@ -28,13 +28,13 @@ page-layout: full
 <select id="sf-layer"><option value="">All layers</option>
 <option value="constitution">Constitution (1)</option>
 <option value="framework">Framework statute (48)</option>
-<option value="authorizing">Specific authorization (40)</option>
+<option value="authorizing">Specific authorization (43)</option>
 <option value="provision">Targeted provision (35)</option>
 <option value="code">Code title overview (4)</option>
 </select></label>
 <label for="sf-status">Status
 <select id="sf-status"><option value="">All statuses</option>
-<option value="in-force">In force (98)</option>
+<option value="in-force">In force (101)</option>
 <option value="partly-expired">Partly expired (8)</option>
 <option value="lapsed">Lapsed (4)</option>
 <option value="repealed">Repealed (4)</option>
@@ -47,14 +47,15 @@ page-layout: full
 <option value="6">Title 6 (3)</option>
 <option value="8">Title 8 (1)</option>
 <option value="10">Title 10 (28)</option>
+<option value="14">Title 14 (1)</option>
 <option value="18">Title 18 (9)</option>
 <option value="19">Title 19 (2)</option>
-<option value="22">Title 22 (36)</option>
+<option value="22">Title 22 (37)</option>
 <option value="28">Title 28 (2)</option>
 <option value="31">Title 31 (2)</option>
 <option value="32">Title 32 (4)</option>
 <option value="42">Title 42 (4)</option>
-<option value="50">Title 50 (32)</option>
+<option value="50">Title 50 (33)</option>
 </select></label>
 <label class="sf-toggle"><input type="checkbox" data-wiki-toggle> Current law only</label>
 <button type="button" id="sf-reset" class="link-button">Clear filters</button>
@@ -188,6 +189,9 @@ page-layout: full
 <tr data-statute="russia-belarus-ntr-2022" data-topics=" emergencies " data-layer="authorizing" data-status="in-force" data-titles="  " data-year="2022" data-name="suspending normal trade relations with russia and belarus act" data-topic-rank="5" data-layer-rank="3" data-status-rank="1" data-tags="Russia Belarus trade tariffs sanctions Global Magnitsky"><td class="sf-name"><a href="russia-belarus-ntr-2022.html">Suspending Normal Trade Relations with Russia and Belarus Act</a><span class="sf-sum">Ended normal trade relations with Russia and Belarus in April 2022, applying the higher column 2 tariff rates to their goods, and made the Global Magnitsky Act permanent by repealing its sunset.</span></td><td class="sf-year">2022</td><td class="sf-topic"><span class="sf-dot topic-emergencies"></span>Emergency powers</td><td class="sf-layer">Specific authorization</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 117-110; 136 Stat. 1159</td></tr>
 <tr data-statute="tera-2022" data-topics=" arms-technology diplomacy-aid " data-layer="authorizing" data-status="in-force" data-titles=" 22 " data-year="2022" data-name="taiwan enhanced resilience act" data-topic-rank="9" data-layer-rank="3" data-status-rank="1" data-tags="Taiwan security assistance Foreign Military Financing drawdown arms sales"><td class="sf-name"><a href="tera-2022.html">Taiwan Enhanced Resilience Act</a><span class="sf-sum">Subtitle A of Title LV of the FY2023 defense authorization. It built a U.S.-financed security assistance program for Taiwan: Foreign Military Financing grants authorized at up to 2 billion dollars a year for fiscal 2023 through 2027, a regional contingency stockpile, presidential drawdown of up to 1 billion dollars a year, military education and training, and steps to speed arms sales.</span></td><td class="sf-year">2022</td><td class="sf-topic"><span class="sf-dot topic-arms-technology"></span>Arms and technology<span class="sf-also">also Diplomacy and aid</span></td><td class="sf-layer">Specific authorization</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 117-263; 136 Stat. 3292; 22 U.S.C. 3351 et seq.</td></tr>
 <tr data-statute="risaa-2024" data-topics=" intelligence " data-layer="authorizing" data-status="lapsed" data-titles=" 50 " data-year="2024" data-name="reforming intelligence and securing america act" data-topic-rank="6" data-layer-rank="3" data-status-rank="3" data-tags="surveillance Section 702 FBI queries sunset"><td class="sf-name"><a href="risaa-2024.html">Reforming Intelligence and Securing America Act</a><span class="sf-sum">Reauthorized Section 702 for two years, the shortest extension to date, and made the most extensive changes to FISA since 2008, concentrated on how the FBI may search collected data for information about Americans.</span></td><td class="sf-year">2024</td><td class="sf-topic"><span class="sf-dot topic-intelligence"></span>Intelligence</td><td class="sf-layer">Specific authorization</td><td class="sf-status"><span class="status status-lapsed">Lapsed</span></td><td class="sf-cite">Pub. L. 118-49; 138 Stat. 862</td></tr>
+<tr data-statute="cg-auth-2025" data-topics=" organization " data-layer="authorizing" data-status="in-force" data-titles=" 14 " data-year="2025" data-name="coast guard authorization act of 2025" data-topic-rank="2" data-layer-rank="3" data-status-rank="1" data-tags="Coast Guard authorization Department of Homeland Security maritime"><td class="sf-name"><a href="cg-auth-2025.html">Coast Guard Authorization Act of 2025</a><span class="sf-sum">Division G of the FY2026 defense authorization. It authorizes appropriations and military strength for the Coast Guard for fiscal 2026 and 2027, and sets policy on its acquisitions, personnel, and academy, on shipping and navigation, on oil pollution response, and on the response to sexual assault and sexual harassment.</span></td><td class="sf-year">2025</td><td class="sf-topic"><span class="sf-dot topic-organization"></span>Defense organization</td><td class="sf-layer">Specific authorization</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 119-60; 139 Stat. 1658; 14 U.S.C. 4902</td></tr>
+<tr data-statute="state-auth-2026" data-topics=" diplomacy-aid " data-layer="authorizing" data-status="in-force" data-titles=" 22 " data-year="2025" data-name="department of state authorization act for fiscal year 2026" data-topic-rank="8" data-layer-rank="3" data-status-rank="1" data-tags="State Department authorization reorganization congressional notification"><td class="sf-name"><a href="state-auth-2026.html">Department of State Authorization Act for Fiscal Year 2026</a><span class="sf-sum">Division E of the FY2026 defense authorization. It writes the State Department's senior structure into law, establishing in the State Department Basic Authorities Act the Under Secretaries for Management and for Political Affairs and the assistant secretaries and bureaus for each region and major function.</span></td><td class="sf-year">2025</td><td class="sf-topic"><span class="sf-dot topic-diplomacy-aid"></span>Diplomacy and aid</td><td class="sf-layer">Specific authorization</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 119-60; 139 Stat. 1560; 22 U.S.C. 2651a</td></tr>
+<tr data-statute="iaa-2026" data-topics=" intelligence " data-layer="authorizing" data-status="in-force" data-titles=" 50 " data-year="2025" data-name="intelligence authorization act for fiscal year 2026" data-topic-rank="6" data-layer-rank="3" data-status-rank="1" data-tags="intelligence authorization Director of National Intelligence oversight"><td class="sf-name"><a href="iaa-2026.html">Intelligence Authorization Act for Fiscal Year 2026</a><span class="sf-sum">Division F of the FY2026 defense authorization. It authorizes appropriations for the intelligence community through a classified schedule and sets intelligence policy for the year.</span></td><td class="sf-year">2025</td><td class="sf-topic"><span class="sf-dot topic-intelligence"></span>Intelligence</td><td class="sf-layer">Specific authorization</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 119-60; 139 Stat. 1606; 50 U.S.C. 3024, 3057</td></tr>
 <tr data-statute="sec7008-coup" data-topics=" purse diplomacy-aid " data-layer="provision" data-status="in-force" data-titles=" 22 " data-year="2026" data-name="coup restriction (state-foreign operations appropriations, sec. 7008)" data-topic-rank="4" data-layer-rank="4" data-status-rank="1" data-tags="appropriations foreign assistance democracy coup security assistance power of the purse"><td class="sf-name"><a href="sec7008-coup.html">Coup Restriction (State-Foreign Operations Appropriations, Sec. 7008)</a><span class="sf-sum">Bars the use of foreign assistance funds to finance assistance directly to the government of a country whose duly elected head of government is deposed by a military coup or decree, or by a coup or decree in which the military plays a decisive role.</span></td><td class="sf-year">2026</td><td class="sf-topic"><span class="sf-dot topic-purse"></span>Power of the purse<span class="sf-also">also Diplomacy and aid</span></td><td class="sf-layer">Targeted provision</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 119-75; 140 Stat. 539</td></tr>
 <tr data-statute="sec8005-transfer" data-topics=" purse " data-layer="provision" data-status="in-force" data-titles=" 10 " data-year="2026" data-name="general transfer authority (defense appropriations act, sec. 8005)" data-topic-rank="4" data-layer-rank="4" data-status-rank="1" data-tags="appropriations transfer authority reprogramming Department of Defense power of the purse"><td class="sf-name"><a href="sec8005-transfer.html">General Transfer Authority (Defense Appropriations Act, Sec. 8005)</a><span class="sf-sum">The recurring section of the annual Defense appropriations act that lets the Secretary of Defense, with the approval of the Director of the Office of Management and Budget, move funds between accounts up to a cap set each year ($6 billion for fiscal 2026).</span></td><td class="sf-year">2026</td><td class="sf-topic"><span class="sf-dot topic-purse"></span>Power of the purse</td><td class="sf-layer">Targeted provision</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 119-75; 140 Stat. 196</td></tr>
 <tr data-statute="graham-sanctions-2026" data-topics=" emergencies " data-layer="authorizing" data-status="in-force" data-titles="  " data-year="2026" data-name="lindsey o. graham sanctioning russia and iran act of 2026" data-topic-rank="5" data-layer-rank="3" data-status-rank="1" data-tags="Russia Iran sanctions tariffs secondary sanctions Ukraine"><td class="sf-name"><a href="graham-sanctions-2026.html">Lindsey O. Graham Sanctioning Russia and Iran Act of 2026</a><span class="sf-sum">Requires sanctions on the Russian government and those who support it, duties on Russian goods and on countries that buy Russian oil or gas, and extends the Iran Sanctions Act to 2031.</span></td><td class="sf-year">2026</td><td class="sf-topic"><span class="sf-dot topic-emergencies"></span>Emergency powers</td><td class="sf-layer">Specific authorization</td><td class="sf-status"><span class="status status-in-force">In force</span></td><td class="sf-cite">Pub. L. 119-111; 140 Stat. 1026</td></tr>

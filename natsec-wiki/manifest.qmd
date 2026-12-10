@@ -1,7 +1,8 @@
 ---
 title: "Manifest"
-subtitle: "Every document in the wiki and every file in the project."
-toc: true
+subtitle: "Every document in the wiki."
+# no table of contents, so the documents table can use the full width
+toc: false
 page-layout: full
 ---
 
@@ -35,26 +36,8 @@ statutes |>
     ID = id
   ) |>
   DT::datatable(
-    escape = FALSE, rownames = FALSE, filter = "top", extensions = "Buttons",
-    options = list(dom = "Bfrtip", buttons = c("copy", "csv"), pageLength = 20)
+    escape = FALSE, rownames = FALSE, filter = "top", extensions = "Buttons", width = "100%",
+    # scrolls sideways on narrow screens rather than squeezing the columns
+    options = list(dom = "Bfrtip", buttons = c("copy", "csv"), pageLength = 20, scrollX = TRUE)
   )
 ```
-
-## Project files
-
-| File | Contents |
-|---|---|
-| `data/statutes/*.yml` | The wiki content, one entry per statute, in files grouped by subject. `08_civilian_harm.yml` holds the civilian harm statutes. |
-| `data/edges.csv` | The knowledge graph: one row per relationship between two statutes. |
-| `data/study/units.yml` | The study guide's units: objectives, reading paths, key terms, and review questions. |
-| `data/reference_sources.csv` | General reference sources. |
-| `data/research_sources.csv` | Sources consulted for this edition. |
-| `data/manifest_documents.csv`, `data/manifest_sources.csv`, `data/all_sources.csv` | Generated. The documents table above and the source lists. |
-| `R/helpers.R` | Data loading, vocabularies, layers, eras, and official link builders. |
-| `R/build_pages.R` | Validates the data and writes the statute, member, and unit pages, the site data, and the manifests. |
-| `R/post_render.R` | Copies the archived version 1 into `docs/v1`. |
-| `R/deploy.R` | Local runner: preview, render, serve, or zip the site. |
-| `assets/graph.js` | The knowledge graph's controls. |
-| `_includes/site.html` | Site-wide script: the current-law switch, historic link marks, and study progress. |
-| `statutes/*.qmd`, `cases/*.qmd`, `study/units/*.qmd` | Generated pages. |
-| `CLAUDE_README.md` | Context file for working on this project in another Claude session. |

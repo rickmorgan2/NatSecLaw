@@ -51,7 +51,7 @@ Lend-Lease authority had ended with the war. The 1949 act created the postwar pr
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 25 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (37 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 25 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Mutual Defense Assistance Act](mdaa-1949.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).
@@ -65,7 +65,22 @@ Lend-Lease authority had ended with the war. The 1949 act created the postwar pr
 | related to | [Arms Export Control Act](aeca-1976.qmd){.subj} | Modern arms transfer law descends from the lend-lease model. |
 | succeeded by | [Mutual Defense Assistance Act](mdaa-1949.qmd){.subj} | The postwar program of military aid to allies that took Lend-Lease's place. |
 
-[See this statute in the knowledge graph](../graph.html?focus=lend-lease-1941)
+## Knowledge graph
+
+This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, or a line to see why two laws connect; drag to rearrange. [Open it in the full knowledge graph](../graph.html?focus=lend-lease-1941).
+
+```{=html}
+<div class="statute-graph"></div>
+<p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
+<div class="graph-legend mini-legend">
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-triangle"></span>Repealed or superseded</span></div>
+<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b07a1e;border-top-style:solid"></span>succeeds &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+</div>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"lend-lease-1941","label":"Lend-Lease Act","color":"#6690bb","shape":"triangleDown","size":24,"focal":true,"historic":true,"url":"lend-lease-1941.html","title":"<b>Lend-Lease Act<\/b><br>1941 | Superseded | Specific authorization"},{"id":"mutual-security-1951","label":"Mutual Security Act","color":"#6c4289","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"mutual-security-1951.html","title":"<b>Mutual Security Act of 1951<\/b><br>1951 | Superseded | Specific authorization"},{"id":"aeca-1976","label":"Arms Export Control Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"aeca-1976.html","title":"<b>Arms Export Control Act<\/b><br>1976 | In force | Framework statute"},{"id":"mdaa-1949","label":"Mutual Defense Assistance Act","color":"#6690bb","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"mdaa-1949.html","title":"<b>Mutual Defense Assistance Act of 1949<\/b><br>1949 | Superseded | Specific authorization"}],"edges":[{"from":"mutual-security-1951","to":"lend-lease-1941","arrows":"","dashes":true,"color":"#b4bac1","title":"Mutual Security Act <b>related to<\/b> Lend-Lease Act<br>A later framework for military aid to allies, after the Mutual Defense Assistance Act of 1949."},{"from":"aeca-1976","to":"lend-lease-1941","arrows":"","dashes":true,"color":"#b4bac1","title":"Arms Export Control Act <b>related to<\/b> Lend-Lease Act<br>Modern arms transfer law descends from the lend-lease model."},{"from":"mdaa-1949","to":"lend-lease-1941","arrows":"to","dashes":false,"color":"#b07a1e","title":"Mutual Defense Assistance Act <b>succeeds<\/b> Lend-Lease Act<br>The postwar program of military aid to allies that took Lend-Lease's place."}]}</script>
+<script src="../assets/vis/vis-network.min.js"></script>
+<script src="../assets/statute-graph.js"></script>
+```
 
 ## Sources
 

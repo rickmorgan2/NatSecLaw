@@ -487,3 +487,38 @@
     [[tra-1979]]. Like the [[usai-2016]] for Ukraine, its dollar figures are ceilings that
     take effect only as appropriations provide.
   tags: [Taiwan, security assistance, Foreign Military Financing, drawdown, arms sales]
+
+- id: cg-auth-2025
+  title: Coast Guard Authorization Act of 2025
+  short: Coast Guard Authorization (2025)
+  year: 2025
+  enacted: "2025-12-18"
+  topics: [organization]
+  layer: authorizing
+  public_law: "119-60"
+  stat: "139 Stat. 1658"
+  usc: "14 U.S.C. 4902"
+  usc_path: "14/4902"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force. Enacted as Division G of the FY2026 defense authorization; it authorizes
+    Coast Guard appropriations for fiscal 2026 and 2027.
+  summary: >-
+    Division G of the FY2026 defense authorization. It authorizes appropriations and
+    military strength for the Coast Guard for fiscal 2026 and 2027, and sets policy on its
+    acquisitions, personnel, and academy, on shipping and navigation, on oil pollution
+    response, and on the response to sexual assault and sexual harassment.
+  provisions:
+    - "Secs. 7101-7102: authorization of appropriations for fiscal 2026 and 2027 (14 U.S.C. 4902) and authorized levels of military strength and training."
+    - "Secs. 7118-7119: annual plans for Coast Guard operations in the Pacific and the Caribbean."
+    - "Title LXXII: authorities, acquisition, personnel, and Coast Guard Academy matters, including a restriction on building vessels in foreign shipyards (sec. 7213)."
+    - "Title LXXIII: shipping and navigation, including merchant mariner credentials, vessel safety, ports, and uncrewed systems."
+    - "Titles LXXIV and LXXV: oil pollution response, and accountability and prevention for sexual assault and sexual harassment."
+  significance: >-
+    The Coast Guard is the only armed force outside the Defense Department; it moved to
+    the Department of Homeland Security under the [[hsa-2002]]. Its authorization comes
+    from the House Transportation and Infrastructure Committee and the Senate Commerce,
+    Science, and Transportation Committee, and this one reached law on the
+    [[ndaa-annual|NDAA]].
+  tags: [Coast Guard, authorization, Department of Homeland Security, maritime]

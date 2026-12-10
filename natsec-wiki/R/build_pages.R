@@ -123,6 +123,90 @@ connections_md <- function(id) {
   )
 }
 
+# A statute's own knowledge graph: the law, every law and court case linked to it, and
+# the links among them. Written into the page as data for assets/statute-graph.js, which
+# draws it with assets/vis/vis-network.min.js, so statute pages run no R at render time.
+statute_graph_md <- function(id) {
+  # inside tibble(), `id` would mean the new column, so name the page's own law apart
+  focal_id <- id
+  html <- \(x) htmltools::htmlEscape(dplyr::coalesce(as.character(x), ""))
+  st_ids <- c(id, setdiff(unique(c(edges$to[edges$from == id], edges$from[edges$to == id])), id))
+  cs <- cases[purrr::map_lgl(cases$statutes, \(x) id %in% purrr::map_chr(x, "id")), ]
+  if (length(st_ids) + nrow(cs) < 2) return(character(0))
+
+  s <- statutes[match(st_ids, statutes$id), ]
+  nodes <- dplyr::bind_rows(
+    tibble::tibble(
+      id = s$id, label = s$short, color = unname(topic_colors[s$topic]),
+      # shape encodes legal status, as in the main graph
+      shape = dplyr::case_when(s$status == "in-force" ~ "dot",
+                               s$status %in% c("partly-expired", "lapsed") ~ "square", .default = "triangleDown"),
+      size = dplyr::if_else(s$id == focal_id, 24, 14), focal = s$id == focal_id, historic = s$historic,
+      url = paste0(s$id, ".html"),
+      title = paste0("<b>", html(s$title), "</b><br>", s$year, " | ", s$status_label, " | ", s$layer_label)
+    ),
+    tibble::tibble(
+      id = cs$id, label = cs$short, color = unname(topic_colors[cs$topic]), shape = rep("diamond", nrow(cs)),
+      size = 14, focal = FALSE, historic = FALSE, url = paste0("../cases/", cs$id, ".html"),
+      title = paste0("<b>", html(cs$name), "</b><br>", cs$citation, " (", cs$year, ")")
+    )
+  )
+
+  # the recorded links among these laws, and each case's rulings on them
+  rulings <- purrr::map2(cs$id, cs$statutes, \(cid, x) tibble::tibble(
+    from = cid, to = purrr::map_chr(x, "id"), relation = "ruled_on", note = purrr::map_chr(x, "effect")
+  )) |> purrr::list_rbind()
+  graph_edges <- dplyr::bind_rows(edges |> dplyr::filter(from %in% st_ids, to %in% st_ids), rulings) |>
+    dplyr::filter(to %in% st_ids)
+  name_of <- c(stats::setNames(statutes$short, statutes$id), stats::setNames(cases$short, cases$id))
+  vis_edges <- graph_edges |>
+    dplyr::transmute(
+      from, to, arrows = dplyr::if_else(relation == "related", "", "to"), dashes = relation == "related",
+      color = unname(relation_colors[relation]),
+      title = paste0(html(name_of[from]), " <b>", relation_labels[relation], "</b> ", html(name_of[to]), "<br>", html(note))
+    )
+  # "</" inside a script element is written "<\/", which JSON reads the same
+  json <- gsub("</", "<\\/", jsonlite::toJSON(list(nodes = nodes, edges = vis_edges), auto_unbox = TRUE), fixed = TRUE)
+
+  # legend: only the lead topics, shapes, and relationships that appear
+  item <- \(inner, label) paste0("<span class=\"legend-item\">", inner, label, "</span>")
+  tops <- names(topic_labels)[names(topic_labels) %in% c(s$topic, cs$topic)]
+  shapes <- c(dot = "In force", square = "Partly expired or lapsed", triangleDown = "Repealed or superseded", diamond = "Supreme Court case")
+  css <- c(dot = "shape-dot", square = "shape-square", triangleDown = "shape-triangle", diamond = "shape-diamond")
+  used <- names(shapes)[names(shapes) %in% nodes$shape]
+  rels <- names(relation_labels)[names(relation_labels) %in% graph_edges$relation]
+
+  c(
+    "## Knowledge graph",
+    "",
+    paste0("This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, ",
+           "or a line to see why two laws connect; drag to rearrange. ",
+           # graph.html, not graph.qmd: Quarto leaves .qmd links that carry a query string unconverted
+           "[Open it in the full knowledge graph](../graph.html?focus=", id, ")."),
+    "",
+    "```{=html}",
+    "<div class=\"statute-graph\"></div>",
+    "<p class=\"graph-pick\" aria-live=\"polite\">Select a law for a link to its page, or a line to see why two laws connect.</p>",
+    "<div class=\"graph-legend mini-legend\">",
+    paste0("<div><strong>Lead topic (color)</strong>",
+           paste0(item(paste0("<span class=\"swatch\" style=\"background:", topic_colors[tops], "\"></span>"), topic_short[tops]),
+                  collapse = " "), "</div>"),
+    paste0("<div><strong>Status (shape)</strong>",
+           paste0(item(paste0("<span class=\"shape ", css[used], "\"></span>"), shapes[used]), collapse = " "), "</div>"),
+    if (length(rels)) paste0("<div><strong>Relationship (line)</strong>",
+           paste0(item(paste0("<span class=\"line\" style=\"border-color:", relation_colors[rels],
+                              ";border-top-style:", ifelse(rels == "related", "dashed", "solid"), "\"></span>"),
+                       ifelse(rels == "related", relation_labels[rels], paste0(relation_labels[rels], " &rarr;"))),
+                  collapse = " "), "</div>"),
+    "</div>",
+    paste0("<script type=\"application/json\" id=\"statute-graph-data\">", json, "</script>"),
+    "<script src=\"../assets/vis/vis-network.min.js\"></script>",
+    "<script src=\"../assets/statute-graph.js\"></script>",
+    "```",
+    ""
+  )
+}
+
 # for a code-title page: every other statute in the wiki codified in that title
 members_md <- function(s) {
   if (is.na(s$code_title)) return(character(0))
@@ -417,9 +501,7 @@ page_md <- function(s, l) {
     "",
     connections_md(s$id),
     "",
-    # link to graph.html, not graph.qmd: Quarto leaves .qmd links that carry a query string unconverted
-    paste0("[See this statute in the knowledge graph](../graph.html?focus=", s$id, ")"),
-    "",
+    statute_graph_md(s$id),
     "## Sources",
     "",
     sources_part,

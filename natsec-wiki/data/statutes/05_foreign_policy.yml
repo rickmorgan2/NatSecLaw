@@ -313,3 +313,37 @@
     terrorism without a state sponsor designation. Its aiding-and-abetting liability
     builds on the terrorist organization designations of the [[aedpa-1996]].
   tags: [sovereign immunity, terrorism, civil liability, veto override]
+
+- id: state-auth-2026
+  title: Department of State Authorization Act for Fiscal Year 2026
+  short: State Dept. Authorization (2026)
+  year: 2025
+  enacted: "2025-12-18"
+  topics: [diplomacy-aid]
+  layer: authorizing
+  public_law: "119-60"
+  stat: "139 Stat. 1560"
+  usc: "22 U.S.C. 2651a"
+  usc_path: "22/2651a"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force. Enacted as Division E of the FY2026 defense authorization.
+  summary: >-
+    Division E of the FY2026 defense authorization. It writes the State Department's
+    senior structure into law, establishing in the State Department Basic Authorities Act
+    the Under Secretaries for Management and for Political Affairs and the assistant
+    secretaries and bureaus for each region and major function. It also requires notice
+    to Congress before the Department changes a bureau's jurisdiction or makes deep staff
+    cuts at certain posts.
+  provisions:
+    - "Secs. 5111-5162: the Under Secretaries for Management and Political Affairs, and assistant secretaries and bureaus for administration, consular affairs, human resources, diplomatic technology, and each regional bureau, written into Sec. 1 of the State Department Basic Authorities Act (22 U.S.C. 2651a)."
+    - "Sec. 5142: notice to the appropriate committees 60 days before any change to a bureau's geographic or functional jurisdiction, with a justification."
+    - "Sec. 5177: notice 30 days before a cut of at least 10 percent in U.S. Foreign Service personnel at a covered post, with a certification that it will not harm the ability to compete with China, Iran, or Russia."
+    - "Title V: diplomatic security, including counterintelligence training for some diplomatic security agents and a report on the security conditions required to reopen the embassy in Damascus."
+    - "Sec. 5304: a sense of Congress on commercial spyware; sec. 5404: a strategy to counter foreign information manipulation and interference."
+  significance: >-
+    By putting the Department's senior positions and bureaus in statute, it ties future
+    reorganizations to the law and to notice to Congress. Like the [[state-auth-1983]] and
+    the [[fraa-1985]] before it, it amended the [[state-basic-1956]], the Department's
+    organic statute, and it reached law as a division of the [[ndaa-annual|NDAA]].
+  tags: [State Department, authorization, reorganization, congressional notification]

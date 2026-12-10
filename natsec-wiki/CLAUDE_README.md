@@ -10,7 +10,7 @@ A Quarto website, rendered with R, hosted locally or on GitHub Pages, that works
 - Court cases: one page per Supreme Court decision, linked to the official opinion and to the statutes it decided.
 - A Who's who page of committees, agencies, and courts, each linked to the laws behind it.
 - A study guide: an authority stack (every statute placed in a layer), twelve ordered units with reading paths, case readings, key terms, Issues for Congress, and review questions, plus flashcards with spaced review, a timeline, and a glossary.
-- A knowledge graph: typed, directed relationships between statutes, drawn with visNetwork, with topic focus, a layered view, and a table that follows the selection.
+- A knowledge graph: typed, directed relationships between statutes, drawn with visNetwork, with topic focus, a layered view, and a table that follows the selection. Every graph computes its layout once and then holds still (D-027). Each statute page also draws its own graph of the law and its direct connections, with a link into the full graph.
 - Member lenses for Rep. Jason Crow (CO-06) and Rep. Sara Jacobs (CA-51) are parked in `parked/members/` and off the site for now (D-017).
 - A Sources page listing every source, with official government sources marked.
 - A site-wide "Current law only" switch that hides repealed and superseded laws.
@@ -57,6 +57,8 @@ R/publish.R                 the publish mode: check, commit, copy the build to t
 R/check_site.R              `check` mode: internal links, and phone width and JS errors with chromote
 assets/graph.js             controller for the main graph (inlined by graph.qmd)
 assets/statute-table.js     filters, sorting, and URL state for the statute list (inlined into statutes/index.qmd)
+assets/statute-graph.js     draws each statute page's own graph from the JSON R/build_pages.R writes into the page
+assets/vis/                 vis-network.min.js, vendored from the visNetwork R package, for the statute-page graphs
 _includes/site.html         site-wide JS: current-law switch, historic link marks, reading progress
 statutes/*.qmd              GENERATED, never edit; statutes/index.qmd is the filterable statute list
 study/units/*.qmd           GENERATED from units.yml
@@ -322,6 +324,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `ndaa-annual` | National Defense Authorization Act (annual series) | 1961 | authorizing | in-force | purse | 10, 50 |
 | `goldwater-nichols-1986` | Goldwater-Nichols Department of Defense Reorganization Act of 1986 | 1986 | framework | in-force |  | 10 |
 | `nunn-cohen-1986` | Nunn-Cohen Amendment | 1986 | framework | in-force |  | 10 |
+| `cg-auth-2025` | Coast Guard Authorization Act of 2025 | 2025 | authorizing | in-force |  | 14 |
 
 ### Use of force (`use-of-force`)
 
@@ -402,6 +405,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `cisa-act-2018` | Cybersecurity and Infrastructure Security Agency Act of 2018 | 2018 | authorizing | in-force |  | 6 |
 | `fisa-reauth-2017` | FISA Amendments Reauthorization Act of 2017 | 2018 | authorizing | partly-expired |  |  |
 | `risaa-2024` | Reforming Intelligence and Securing America Act | 2024 | authorizing | lapsed |  | 50 |
+| `iaa-2026` | Intelligence Authorization Act for Fiscal Year 2026 | 2025 | authorizing | in-force |  | 50 |
 
 ### The military at home (`military-at-home`)
 
@@ -445,6 +449,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `wps-2017` | Women, Peace, and Security Act of 2017 | 2017 | authorizing | in-force | civilian-harm | 22 |
 | `wiesel-2018` | Elie Wiesel Genocide and Atrocities Prevention Act of 2018 | 2019 | authorizing | in-force | civilian-harm | 22 |
 | `gfa-2019` | Global Fragility Act of 2019 | 2019 | authorizing | partly-expired |  | 22 |
+| `state-auth-2026` | Department of State Authorization Act for Fiscal Year 2026 | 2025 | authorizing | in-force |  | 22 |
 
 ### Arms transfers and technology (`arms-technology`)
 
@@ -495,4 +500,4 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations, diplomacy-aid | constitution-war-powers |
 | `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies | ieepa-1977 |
 
-Totals: 128 statutes, 257 edges, 12 court cases, 28 Who's who entries, 134 change records (71 from 21 NDAAs, 63 from other laws), 83 study notes.
+Totals: 131 statutes, 264 edges, 12 court cases, 28 Who's who entries, 139 change records (74 from 21 NDAAs, 65 from other laws), 83 study notes.

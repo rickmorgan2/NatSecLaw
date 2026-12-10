@@ -19,6 +19,9 @@ project:
   resources:
     - "data/*.csv"
     - ".nojekyll"
+    # the statute pages' graphs load these directly (no R at render time)
+    - "assets/statute-graph.js"
+    - "assets/vis/vis-network.min.js"
 
 website:
   title: "U.S. National Security Legislation"

@@ -112,7 +112,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("faa-1961", "imet", "pko-551", "seccoop-2016", "leahy-laws", "gfa-2019", "wps-2017", "wiesel-2018", "sec7008-coup", "pda-506", "millennium-challenge-2003", "farra-1998", "state-basic-1956", "fsa-1980", "state-auth-1983", "nunn-lugar-1991", "mutual-security-1951", "smith-mundt-1948")
+unit_ids <- c("faa-1961", "imet", "pko-551", "seccoop-2016", "leahy-laws", "gfa-2019", "wps-2017", "wiesel-2018", "sec7008-coup", "pda-506", "millennium-challenge-2003", "farra-1998", "state-basic-1956", "fsa-1980", "state-auth-1983", "state-auth-2026", "nunn-lugar-1991", "mutual-security-1951", "smith-mundt-1948")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -130,6 +130,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [State Basic Authorities Act](../../statutes/state-basic-1956.qmd){.subj}: The organic statute of the State Department. It sets out the Secretary's management authorities, the department's senior positions, and a long list of operating powers that have been added over the decades.
 - [Foreign Service Act](../../statutes/fsa-1980.qmd){.subj}: The personnel law for U.S. diplomats. It establishes a career Foreign Service based on merit, with rank held by the person and not the job, competitive promotion, and worldwide availability.
 - [State Dept. Authorization (1983)](../../statutes/state-auth-1983.qmd){.subj}: The authorization act for the State Department and related agencies for fiscal 1984 and 1985.
+- [State Dept. Authorization (2026)](../../statutes/state-auth-2026.qmd){.subj}: Division E of the FY2026 defense authorization. It writes the State Department's senior structure into law, establishing in the State Department Basic Authorities Act the Under Secretaries for Management and for Political Affairs and the assistant secretaries and bureaus for each region and major function.
 - [Nunn-Lugar Act](../../statutes/nunn-lugar-1991.qmd){.subj}: Authorized the Defense Department to spend its own funds helping the former Soviet republics secure, transport, and dismantle nuclear, chemical, and other weapons after the Soviet collapse.
 - [Mutual Security Act](../../statutes/mutual-security-1951.qmd){.subj}: Merged the Marshall Plan's economic aid, military assistance to allies, and technical assistance into one program under one agency, with the stated purpose of strengthening the free world against Soviet power.
 - [Smith-Mundt Act](../../statutes/smith-mundt-1948.qmd){.subj}: The legal foundation of U.S. public diplomacy. It authorized the State Department to explain the United States to foreign audiences through broadcasting, publications, and educational and cultural exchanges.

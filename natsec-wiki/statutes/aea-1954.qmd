@@ -71,7 +71,22 @@ Added Sec. 135, congressional review of any agreement with Iran on its nuclear p
 | amended by | [Iran Nuclear Review Act](inara-2015.qmd){.subj} | Added Sec. 135 to the Atomic Energy Act. |
 | amended by | [Nuclear Non-Proliferation Act](nnpa-1978.qmd){.subj} | Added export criteria and licensing procedures (Secs. 126 to 130) and rewrote Sec. 123. |
 
-[See this statute in the knowledge graph](../graph.html?focus=aea-1954)
+## Knowledge graph
+
+This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, or a line to see why two laws connect; drag to rearrange. [Open it in the full knowledge graph](../graph.html?focus=aea-1954).
+
+```{=html}
+<div class="statute-graph"></div>
+<p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
+<div class="graph-legend mini-legend">
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
+<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+</div>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"aea-1954","label":"Atomic Energy Act","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"aea-1954.html","title":"<b>Atomic Energy Act of 1954<\/b><br>1954 | In force | Framework statute"},{"id":"aeca-1976","label":"Arms Export Control Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"aeca-1976.html","title":"<b>Arms Export Control Act<\/b><br>1976 | In force | Framework statute"},{"id":"symington-glenn","label":"Symington-Glenn Amendments","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"symington-glenn.html","title":"<b>Symington and Glenn Amendments<\/b><br>1976 | In force | Targeted provision"},{"id":"inara-2015","label":"Iran Nuclear Review Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"inara-2015.html","title":"<b>Iran Nuclear Agreement Review Act of 2015<\/b><br>2015 | In force | Specific authorization"},{"id":"nnpa-1978","label":"Nuclear Non-Proliferation Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"nnpa-1978.html","title":"<b>Nuclear Non-Proliferation Act of 1978<\/b><br>1978 | In force | Framework statute"}],"edges":[{"from":"symington-glenn","to":"aeca-1976","arrows":"to","dashes":false,"color":"#3b5b92","title":"Symington-Glenn Amendments <b>amends<\/b> Arms Export Control Act<br>Moved into the AECA as Secs. 101 and 102 in 1994."},{"from":"symington-glenn","to":"aea-1954","arrows":"","dashes":true,"color":"#b4bac1","title":"Symington-Glenn Amendments <b>related to<\/b> Atomic Energy Act<br>Aid conditionality that reinforces Atomic Energy Act nonproliferation controls."},{"from":"inara-2015","to":"aea-1954","arrows":"to","dashes":false,"color":"#3b5b92","title":"Iran Nuclear Review Act <b>amends<\/b> Atomic Energy Act<br>Added Sec. 135 to the Atomic Energy Act."},{"from":"aea-1954","to":"aeca-1976","arrows":"","dashes":true,"color":"#b4bac1","title":"Atomic Energy Act <b>related to<\/b> Arms Export Control Act<br>Nuclear cooperation and conventional arms transfers are reviewed by Congress under parallel procedures."},{"from":"nnpa-1978","to":"aea-1954","arrows":"to","dashes":false,"color":"#3b5b92","title":"Nuclear Non-Proliferation Act <b>amends<\/b> Atomic Energy Act<br>Added export criteria and licensing procedures (Secs. 126 to 130) and rewrote Sec. 123."},{"from":"nnpa-1978","to":"symington-glenn","arrows":"","dashes":true,"color":"#b4bac1","title":"Nuclear Non-Proliferation Act <b>related to<\/b> Symington-Glenn Amendments<br>Companion nonproliferation export controls and sanctions."}]}</script>
+<script src="../assets/vis/vis-network.min.js"></script>
+<script src="../assets/statute-graph.js"></script>
+```
 
 ## Sources
 

@@ -55,7 +55,7 @@ Rewrote the business records authority that Section 215 had expanded, barring bu
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (24 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [USA PATRIOT Act](patriot-2001.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
@@ -70,7 +70,22 @@ Rewrote the business records authority that Section 215 had expanded, barring bu
 | amends | [FISA](fisa-1978.qmd){.subj} | Ended bulk collection and added amicus and transparency provisions. |
 | amends | [USA PATRIOT Act](patriot-2001.qmd){.subj} | Rewrote Section 215 and extended expiring provisions to 2019. |
 
-[See this statute in the knowledge graph](../graph.html?focus=usa-freedom-2015)
+## Knowledge graph
+
+This law, every law and court case linked to it, and the links among them. Select a law for a link to its page, or a line to see why two laws connect; drag to rearrange. [Open it in the full knowledge graph](../graph.html?focus=usa-freedom-2015).
+
+```{=html}
+<div class="statute-graph"></div>
+<p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
+<div class="graph-legend mini-legend">
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
+<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span></div>
+</div>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"usa-freedom-2015","label":"USA FREEDOM Act","color":"#2c5dae","shape":"square","size":24,"focal":true,"historic":false,"url":"usa-freedom-2015.html","title":"<b>USA FREEDOM Act of 2015<\/b><br>2015 | Partly expired | Specific authorization"},{"id":"fisa-1978","label":"FISA","color":"#2c5dae","shape":"square","size":14,"focal":false,"historic":false,"url":"fisa-1978.html","title":"<b>Foreign Intelligence Surveillance Act of 1978<\/b><br>1978 | Partly expired | Framework statute"},{"id":"patriot-2001","label":"USA PATRIOT Act","color":"#2c5dae","shape":"square","size":14,"focal":false,"historic":false,"url":"patriot-2001.html","title":"<b>USA PATRIOT Act<\/b><br>2001 | Partly expired | Specific authorization"}],"edges":[{"from":"patriot-2001","to":"fisa-1978","arrows":"to","dashes":false,"color":"#3b5b92","title":"USA PATRIOT Act <b>amends<\/b> FISA<br>Changed the purpose standard and added business records and roving wiretap authorities."},{"from":"usa-freedom-2015","to":"fisa-1978","arrows":"to","dashes":false,"color":"#3b5b92","title":"USA FREEDOM Act <b>amends<\/b> FISA<br>Ended bulk collection and added amicus and transparency provisions."},{"from":"usa-freedom-2015","to":"patriot-2001","arrows":"to","dashes":false,"color":"#3b5b92","title":"USA FREEDOM Act <b>amends<\/b> USA PATRIOT Act<br>Rewrote Section 215 and extended expiring provisions to 2019."}]}</script>
+<script src="../assets/vis/vis-network.min.js"></script>
+<script src="../assets/statute-graph.js"></script>
+```
 
 ## Sources
 

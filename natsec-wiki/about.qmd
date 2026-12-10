@@ -5,7 +5,7 @@ subtitle: "Who it is for, what it covers, how entries are organized and checked,
 
 ## Who it is for
 
-The wiki is written for congressional staff in personal and committee offices, members, and interns, and it is open to anyone who wants a guide to U.S. national security law. Statute and case pages are written for practitioners: the bottom line first, citations precise enough to draft from, and contested questions described without taking a side. The study guide assumes no background and defines terms of art as they come up. The wiki is nonpartisan and independent; it is not affiliated with any office or committee.
+The wiki is open to anyone who wants a guide to U.S. national security law. Statute and case pages are written for practitioners: the bottom line first, citations precise enough to draft from, and contested questions described without taking a side. The study guide assumes no background and defines terms of art as they come up. The wiki is nonpartisan and independent; it is not affiliated with any office or committee.
 
 ## What it covers
 
@@ -17,7 +17,7 @@ Some entries are single provisions rather than whole acts, where the provision m
 
 ## Reading a statute page
 
-Each page has the same parts. A bar under the title gives the law's lead topic, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for programs, funding and administration; changes by later laws, each with the changing law and section, the page where it begins, what it did, and, for a defense authorization, the route it took into the act; on a law that changed others, the changes it made; the court cases that interpreted it; where it sits (topics, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; and its other sources. Court case pages follow the same pattern, with the official opinion linked in the bar.
+Each page has the same parts. A bar under the title gives the law's lead topic, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for programs, funding and administration; changes by later laws, each with the changing law and section, the page where it begins, what it did, and, for a defense authorization, the route it took into the act; on a law that changed others, the changes it made; the court cases that interpreted it; where it sits (topics, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; its own knowledge graph of those connections, with a link into the full graph; and its other sources. Court case pages follow the same pattern, with the official opinion linked in the bar.
 
 A repealed or superseded law's page names the law that repealed or superseded it, in the notice at the top. Links to repealed and superseded statutes are marked with a dagger (†). Terms with a dotted underline show a definition when you hover over or tap them; all of them are in the [glossary](study/glossary.qmd).
 
@@ -80,10 +80,8 @@ Treat the wiki as a map for finding and relating the law. Before citing a provis
 
 To report an error or suggest an addition, open an issue on the project's [GitHub page](https://github.com/rickmorgan2/NatSecLaw/issues). Corrections that point to an official source are the easiest to act on.
 
-## License and how to cite
+## License
 
-The text of this wiki is © 2026 Rick Morgan and licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, excerpt, and adapt it for any purpose, including in office memos and briefing materials, as long as you credit the source and note any changes. The code that builds the site is under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE).
+The text of this wiki is © 2026 Rick Morgan and licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The code that builds the site is under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE).
 
 The statutes, court opinions, and other U.S. government works the wiki summarizes and links to are in the public domain; the license covers only the wiki's own writing and arrangement.
-
-Suggested citation: Rick Morgan, *U.S. National Security Legislation* (2026), https://rickmorgan2.github.io/NatSecLaw/, licensed CC BY 4.0.
