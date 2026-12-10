@@ -6,6 +6,109 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-10
 
+### Topics replace domains, eleven laws added, and footer edits (committed in b09b38e and b89e4d6, published in 8fe2055 and 25f5669; D-024, D-026)
+
+**Task:** Replace the one-per-law domains with topics that allow overlap, apply the owner's footer and home page notes, add more laws ("expand, include more relevant laws"), and publish.
+
+**What changed**
+- Topics (D-026), from the table the owner answered in `topics-draft.md`:
+  - `data/topics.yml` replaces `data/domains.yml`. Every statute and case swaps `domain:` for `topics: [lead, ...]`, migrated by script.
+  - Ten topics in study-unit order: `foundations`, `organization` (Defense organization), `use-of-force`, `purse`, `emergencies`, `intelligence`, `military-at-home`, `diplomacy-aid`, `arms-technology`, `civilian-harm`.
+  - `R/helpers.R`: `topic_labels`, `topic_short`, `topic_colors`, `load_topics()`, `has_topic()`; the loaders give `topic` (lead), `topics` (all), `topic_label`, and `topic_name`.
+  - `R/build_pages.R`: validation (every law and case has known, unrepeated topics; `topics.yml` lists each once), the badge in the bar under the title, a "Topics" line in "Where it sits" linking each topic to the filtered statute list, the statute list (`data-topics`, a Topic filter that matches any topic, "also ..." under the lead), and the manifests (`topic`, `other_topics`).
+  - `assets/statute-table.js` and `assets/graph.js`: `?topic=` matches any topic, and old `?domain=` links map to the nearest topic. The layered graph sorts by lead topic; the info panel lists all topics.
+  - Also converted: flashcards, timeline, Laws in flux (grouped by lead topic), the study guide's stack legend, the home page topic blocks, and the manifest and About text. `styles.scss` has a `$topics` map with `$t-` colors and `.topic-*` classes.
+  - Colors were picked with the data-viz skill's palette validator, searching near the old hues. The worst red-green colorblind separation across all pairs rose from 0.9 (old war powers red against purse green) to 5.9, and every color is at least 3:1 on white.
+- Footer and home page (owner's notes): one footer block across the page (`left:` only in `_quarto.yml`; `styles.scss` hides Quarto's empty center and right slots). Removed "Not affiliated with any congressional office", "Version 2", and "each page shows when it was last checked"; "Built with Claude." replaces "Text" before the copyright; last updated December 10, 2026. The home page intro no longer says "Written for congressional staff and interns".
+- Eleven laws added (b89e4d6), each checked against GovInfo (Statutes at Large PDFs, public law HTML, U.S. Code source credits, and, for NDAA records, the explanatory statement):
+
+| Entry | Law | What it adds |
+|---|---|---|
+| `non-detention-1971` | Pub. L. 92-128, 85 Stat. 347 | 18 U.S.C. 4001(a); repealed the Emergency Detention Act; Hamdi now links it |
+| `sec502f-guard` | 32 U.S.C. 502(f), 70A Stat. 610 | Guard duty at federal request; FY2007 NDAA sec. 525(c) record; a core reading in Unit 9 with a study note |
+| `state-auth-1983` | Pub. L. 98-164, 97 Stat. 1017 | War Powers expedited procedures (sec. 1013); National Endowment for Democracy (Title V) |
+| `fraa-1985` | Pub. L. 99-93, 99 Stat. 405 | Sec. 801: national emergencies end by joint resolution |
+| `aeca-amendments-1986` | Pub. L. 99-247, 100 Stat. 9 | Arms sale vetoes by joint resolution |
+| `trade-act-1974` | Pub. L. 93-618, 88 Stat. 1978 | Secs. 122, 201, and 301; Jackson-Vanik |
+| `fsia-1976` | Pub. L. 94-583, 90 Stat. 2891 | Terrorism exceptions from AEDPA (1996), the FY2008 NDAA (sec. 1083), and JASTA |
+| `jasta-2016` | Pub. L. 114-222, 130 Stat. 852 | 28 U.S.C. 1605B; override votes 97-1 and 348-77, checked in BILLSTATUS |
+| `cisada-2010` | Pub. L. 111-195, 124 Stat. 1312 | Sec. 102's expansion of the Iran Sanctions Act |
+| `cisa-act-2018` | Pub. L. 115-278, 132 Stat. 4168 | Created CISA in the Homeland Security Act |
+| `tera-2022` | FY2023 NDAA secs. 5501-5540, 136 Stat. 3292 | Taiwan financing, stockpile, and drawdown (sec. 5505 amended `pda-506`) |
+
+  - 11 change records (NDAA routes: FY2007 sec. 525(c) both bills, FY2008 sec. 1083 Senate, FY2023 secs. 5501-5540 both bills) and 20 edges. The `aedpa-1996` provision on sovereign immunity now links `fsia-1976`; `topics.yml` mentions three of the new laws.
+- Totals: 128 statutes, 257 edges, 12 cases, 134 change records (71 from 21 NDAAs, 63 from other laws), 83 study notes. The `CLAUDE_README.md` inventory is regrouped by lead topic, and its candidates list is updated.
+- Publishes: first 157 pages, 0 broken links, 15 phone pages with 0 problems (`gh-pages` 0f5a4be, main 8fe2055); second 168 pages, 0 broken links (`gh-pages` 40f2a1b, main 25f5669). Live checks returned 200 for the new pages and a topic-filtered list.
+
+**Why / decisions**
+- D-026 records the owner's answers: use of force split from the military at home; "Defense organization", with the intelligence community's structure under Intelligence; every other call as suggested. The answered draft is kept locally at `archive/topics-draft-2026-12-10.md`, out of git.
+- The new laws close the gaps the change-card audit found (the three post-Chadha changes, CISA, CISADA's change to the Iran Sanctions Act) and add laws staff meet now: Title 32 duty, detention, tariffs, terrorism suits, and Taiwan.
+- Claude committed the sources itself, then ran `publish` without a message, so the commit could carry the co-author line (publish's own commit takes one line).
+
+**What failed**
+- Claude ran a command that would have regenerated `topics-draft.md` over the owner's answers. The auto-mode classifier blocked it, and the file was untouched. The answers were then found by generating the draft to a scratch file and diffing.
+- The first test render failed on an undefined Sass variable: the NDAA page's `.stage` border used `$defense-arms`. It now uses `$t-organization`.
+- In `graph.qmd`, `topic_line(topics)` ran after `topics` had been flattened to a string in the same `transmute`. It is now computed in a `mutate` first.
+- A multi-line Python replacement never matched in `in-flux.qmd`; line-by-line `sed` worked.
+- Two claims were cut before writing: that JASTA was the only law in the wiki enacted over a veto since 1973 (the FY2021 NDAA also was), and that JASTA's findings name the September 11 families (they don't).
+
+**Open threads**
+- 10 U.S.C. 130f (notice of sensitive military operations): add the FY2014 NDAA to `data/ndaa_acts.yml`, with its explanatory statement, first.
+- Candidates still open (`CLAUDE_README.md`): the 1994 law that moved Symington-Glenn into the AECA, the 1982 Title 31 recodification, continuing resolutions (whether short-term extensions stay citations is proposed in D-024, not confirmed), the AECA's other amendments, the Trade Act's 1979 rewrite of Section 301, and statutes such as ECPA, the Intelligence Identities Protection Act, Section 1202, the BUILD Act, PEPFAR, and the 2012 Magnitsky Act.
+- Owner review: the eleven new entries, the topic assignments in practice, and the new colors on the live site.
+- The statute data files keep their old domain names (`01_war_powers.yml` and so on); they no longer mean anything. Renaming them is optional.
+- FY2027 NDAA: when it is enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, update `ndaa-annual`, and update the fiscal 2027 section of `ndaa-history.qmd`.
+- Watch list in `natsec-wiki/CLAUDE_README.md`, not rechecked this session. The continuing resolution expires December 11, 2026; recheck the appropriations entries, `dpa-1950`, and `cisa-2015` after it, along with the three entries added December 9.
+- Foreign affairs and assistance: the entries stay here (D-022); whether a separate wiki still happens is open.
+- Suggested earlier and not decided: tighter statute pages, a flag for amending acts, one data file per statute, splitting `CLAUDE_README.md`, a `tools/` folder for the GovInfo verification scripts, and a shared engine for a second wiki.
+- Unverified: the 1955 Formosa Resolution's repeal in 1974 (the reason a claim was dropped from `aumf-iraq-2002`); Boland I's section number; the first enactment of Sec. 7008 and Sec. 8005; the account that funds the Ukraine initiative; Who's who role text.
+- `docs/v1/` (version 1) is still published but not linked; decide whether to keep it.
+- About page author section: waiting on the owner's bio and link, if wanted.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Suggested, not decided: the "Better know a district" tagline.
+- Review the 31 Issues for Congress for balance (owner); review the layer assignments (D-005); spot-check Congress.gov and CRS links by hand.
+- Parked lenses: the items in `parked/members/README.md`.
+- No local server was started this session.
+
+**Notes for picking this up**
+- A topic key appears in four places besides the data: `R/helpers.R`, `styles.scss`, and the legacy `?domain=` maps in both `assets/graph.js` and `assets/statute-table.js`. Change all of them together.
+- Regenerate the inventory from `load_statutes()`, grouped by `topic` (the lead). The script used this session lived in the scratchpad, not the repo.
+- Appending to the statute YAML left mixed line endings in some files; git normalizes them on commit (`* text=auto`).
+
+### Change cards corrected and study notes added (committed in b09b38e; D-024)
+
+**Task:** Make each "Changes by later laws" card say what matters about the later law for that law (the owner's Goldwater-Nichols example), and give the study guide more description.
+
+**What changed**
+- Goldwater-Nichols on the National Security Act. The old card was accurate but misleading, because by 1986 the 1947 act's defense provisions sat in Title 10. It now leads with the Title 10 rebuild and names the act's two changes to the 1947 act: sec. 203 (the Chairman at Council meetings, 100 Stat. 1011) and sec. 603 (the strategy report, 100 Stat. 1074). Checked in the act's PDF (STATUTE-100-Pg992) and the source credits of 50 U.S.C. 3021 and 3043.
+- New records:
+  - the 1947 act's defense provisions restated in Title 10: the Joint Chiefs section in 1956, and the Secretary of Defense, the Department, and the combatant commands by Pub. L. 87-651 in 1962 (checked in 10 U.S.C. 113's revision notes and the 1962 act);
+  - Goldwater-Nichols' rewrite of Title 10 (Titles I to V) and of the 1958 act's combatant command provision (sec. 211);
+  - FY2017 NDAA secs. 921 and 924 on Goldwater-Nichols;
+  - ex gratia payments: FY2023 (extended to 2033) and FY2024;
+  - the civilian casualty report: FY2023 and FY2025;
+  - the Detainee Treatment Act: FY2016 sec. 1045 (the Army Field Manual limit for every agency);
+  - AEDPA: IRTPA sec. 6603 on material support, the version upheld in Humanitarian Law Project.
+- Corrected:
+  - four cards that said only "revised the requirements" (Section 127e FY2018 and FY2020, the casualty report FY2019, ex gratia FY2022);
+  - USA FREEDOM on FISA, which credited FISA with the national security letter changes;
+  - PATRIOT sec. 106 on IEEPA, which now includes confiscation and classified evidence;
+  - the Insurrection Act cards, which now give 10 U.S.C. 253, renumbered from 333 in 2016.
+- Sections and page links added to 18 older cards: the 1958 and 1980 acts, IRTPA, PATRIOT, the FISA Amendments Act, USA FREEDOM, RISAA, Hughes-Ryan, the 1977 TWEA change, INARA, and FIRRMA.
+- `nsa-1947` and `goldwater-nichols-1986` text rewritten to match. In `R/build_pages.R`, `sec_word()` gives no "sec." prefix to cites such as "Titles I to V". Rules 2 and 3 were added under "Changes by later laws" in `CLAUDE_README.md`, and the `what` comment in `data/changes.yml` was rewritten.
+- Study guide:
+  - `units.yml` gained a `notes` map per unit, one study note per core reading (82; 83 with Unit 9's new reading), and a second overview paragraph per unit, with wiki links.
+  - Reading cards show the full summary and the study note. The build stops if a note names a statute not on the path.
+  - Unit 10's duplicated "Security assistance" and "Security cooperation" terms were merged; the glossary had only ever shown the first versions.
+- Check: 157 pages, 0 broken links; 15 phone pages, 0 problems.
+
+**What failed**
+- Volume 63 of the Statutes at Large has no granule for the 1949 amendments' later pages, so that card still has no section or page.
+- The FY2024 conference report heads its entries "Sec. NNNN--Title"; the `jes` helper's "(sec. NNNN)" pattern missed them, so they were found by searching the text directly.
+
+**Open threads**
+- See the entry above.
+
 ### Publishing from a gh-pages branch, a local launcher, and the NDAA page split (committed in 9deaadd, 1e5b59a, 7736779, 7146913, and d8bc1a2; D-001, D-019, D-022, D-025)
 
 **Task:** Make publishing reliable and keep the built site off main, make the wiki easy to open locally, and split the NDAA page.

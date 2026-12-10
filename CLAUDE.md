@@ -23,7 +23,7 @@ What's true now about this repo. History is in `LOG.md`; decisions are in `DECIS
 From `natsec-wiki/`:
 
 - `Rscript R/deploy.R open` (or double-click `Open wiki.cmd` at the repo root) opens the wiki in a browser, rebuilding first if a source changed. `Rscript R/deploy.R` previews with live reload; `render` builds `docs/`; `check` renders and then tests every internal link and, with chromote, key pages at phone width; `serve` serves `docs/` at http://localhost:4321; `zip` writes a shareable zip.
-- To publish: `Rscript R/deploy.R publish "what changed"` from main. It runs `check`, commits any source changes with the message, copies the build to the `gh-pages` branch (through a worktree at `.site/`), pushes, records the publish in `natsec-wiki/.published`, and waits until the site is live. `--dry-run` builds and stops. No R runs in CI.
+- To publish: `Rscript R/deploy.R publish "what changed"` from main. It runs `check`, commits any source changes with the message, copies the build to the `gh-pages` branch (through a worktree at `.site/`), pushes, records the publish in `natsec-wiki/.published`, and waits until the site is live. `--dry-run` builds and stops. No R runs in CI. Publish's commit message is one line; to give the source commit a body or a co-author line, commit first, then run `publish` with no message.
 
 ## Working rules
 

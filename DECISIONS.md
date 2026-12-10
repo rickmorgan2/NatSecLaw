@@ -193,7 +193,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-024: Record what later laws did to each entry, with NDAA routes
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. Implemented in `data/changes.yml`, `data/ndaa_acts.yml`, `R/helpers.R` (`load_changes()`, `load_ndaa_acts()`), `R/build_pages.R`, and `ndaa.qmd`; the first 95 records committed in e5385fa, 17 more with the ten laws added afterward.
+- **Status:** Accepted. Implemented in `data/changes.yml`, `data/ndaa_acts.yml`, `R/helpers.R` (`load_changes()`, `load_ndaa_acts()`), `R/build_pages.R`, and `ndaa.qmd`; the first 95 records committed in e5385fa, 17 more with the ten laws added afterward. On December 10, 2026 the records were audited for pertinence (rules 2 and 3 under "Changes by later laws" in `CLAUDE_README.md`), and eleven more laws were added under the inclusion rule; 134 records in b09b38e and b89e4d6.
 - **Context:** The owner asked that when an NDAA changed a law, the wiki explain what changed and through what pipeline, with links. The owner then set two rules for all laws: a superseded act must say what superseded it, and if an act was changed by later legislation, the wiki must describe the change, name the law, and include that law if it is not already in the wiki.
 - **Decision:**
   - Each change is a record: the changed entry, the changing law, section, Statutes at Large page, action (enacted, amended, extended, codified, restated, repealed, superseded, clarified), and what changed. Statute pages show "Changes by later laws"; the changing law's page shows "Changes it made to other laws."
