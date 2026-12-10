@@ -52,7 +52,8 @@ R/helpers.R                 loaders, vocabularies, layers, eras, colors, officia
 R/build_pages.R             validates data; writes statutes/*.qmd, cases/*.qmd, study/units/*.qmd,
                             _includes/wiki-data.html, and the manifest and source CSVs
 R/post_render.R             copies ../archive/natsec-wiki-v1/docs into docs/v1 after a full render
-R/deploy.R                  local runner: Rscript R/deploy.R [preview|render|serve|zip|check]
+R/deploy.R                  local runner: Rscript R/deploy.R [open|preview|render|serve|zip|check|publish]
+R/publish.R                 the publish mode: check, commit, copy the build to the gh-pages branch, push, wait for the deploy
 R/check_site.R              `check` mode: internal links, and phone width and JS errors with chromote
 assets/graph.js             controller for the main graph (inlined by graph.qmd)
 assets/statute-table.js     filters, sorting, and URL state for the statute list (inlined into statutes/index.qmd)

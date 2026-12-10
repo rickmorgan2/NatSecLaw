@@ -10,6 +10,8 @@ What's true now about this repo. History is in `LOG.md`; decisions are in `DECIS
 | `natsec-wiki/CLAUDE_README.md` | Wiki schema, vocabularies, accuracy rules, watch list and statute inventory. **Read it before editing wiki data.** |
 | `natsec-wiki/docs/` | The generated site, built locally and ignored by git. `publish` copies it to the `gh-pages` branch, which GitHub Pages serves. Never edit by hand. |
 | `Open wiki.cmd` | Double-click to open the wiki locally: rebuilds if any source changed, then serves it and opens the browser. |
+| `.site/` | Local git worktree of the `gh-pages` branch, written by `publish`. Ignored; never edit by hand. |
+| `natsec-wiki/.published` | Publish record written by `publish`; a change to it on main starts the Pages workflow. |
 | `.github/workflows/pages.yml` | Deploys the `gh-pages` branch to https://rickmorgan2.github.io/NatSecLaw/ when `natsec-wiki/.published` changes on main (D-001). |
 | `LOG.md`, `DECISIONS.md` | Session log (newest first) and decision record. Written by the `close-up-shop` skill. |
 | `.claude/skills/close-up-shop/` | End-of-session skill: `/close-up-shop`. |
@@ -32,7 +34,7 @@ From `natsec-wiki/`:
 
 ## Gotchas
 
-- On Windows, stop `serve` before `render`: the server locks `docs/` and the render fails with os error 32.
+- On Windows, `serve` and `preview` hold `docs/` open, so stop them before `render` or `publish` (os error 32). `open` serves a temporary copy and does not block. A render that hits the lock has already deleted most of `docs/`, so the local site is blank until the next good render.
 - A full render clears `docs/` before rebuilding it, so a render that fails partway leaves `docs/` incomplete. `publish` runs `check` first and stops if it fails.
 - `R/post_render.R` copies `../archive/natsec-wiki-v1/docs` into `docs/v1` on a full render. On a machine without `archive/` it skips the copy; `publish` then stops rather than drop `v1/` from the site.
 - Congress.gov, uscode.house.gov, gao.gov, loc.gov, and several agency sites refuse scripted requests (403); check those links by hand. GovInfo answers scripts and hosts the U.S. Code, the Statutes at Large, public laws, and the bound U.S. Reports, so verify against it.

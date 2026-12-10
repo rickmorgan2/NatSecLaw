@@ -7,7 +7,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-001: Share the wiki as a public GitHub Pages site
 
 - **Date:** 2026-11-10
-- **Status:** Accepted. Live at https://rickmorgan2.github.io/NatSecLaw/ (the repository was named house-knowledge until November 24, 2026).
+- **Status:** Accepted. Live at https://rickmorgan2.github.io/NatSecLaw/ (the repository was named house-knowledge until November 24, 2026). The publishing mechanism changed on 2026-12-10 (D-025): the built site is no longer committed on main; it is published from the `gh-pages` branch.
 - **Context:** The owner's friends will not install R or run code. Options offered were a public Pages link, a private host, or a zip of the built site; the owner chose the public link.
 - **Decision:** Commit the built site in `natsec-wiki/docs/`. `.github/workflows/pages.yml` uploads that folder with `upload-pages-artifact` and deploys it. No R or Quarto runs in CI. Pages source is set to "GitHub Actions".
 - **Consequences:** The site and repo are public. Every content change needs a local render before the commit. The root `.gitignore` no longer ignores `docs/`.
@@ -148,7 +148,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-019: A page on the NDAA process
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. `natsec-wiki/ndaa.qmd`, a top-level "NDAA" navbar tab; committed in 6138fa6. Extended by D-024: the recent-acts table and the list of entries that began in an NDAA are now generated from `data/ndaa_acts.yml` and `data/changes.yml`, and the page gained route definitions, a tracing guide, and an index of what each act changed.
+- **Status:** Accepted. `natsec-wiki/ndaa.qmd`, a top-level "NDAA" navbar tab; committed in 6138fa6. Extended by D-024: the recent-acts table and the list of entries that began in an NDAA are now generated from `data/ndaa_acts.yml` and `data/changes.yml`, and the page gained route definitions, a tracing guide, and an index of what each act changed. Split on 2026-12-10 into "How the NDAA works" (`ndaa.qmd`) and "What each NDAA changed" (`ndaa-history.qmd`), under an NDAA menu; committed in 9deaadd.
 - **Context:** The owner asked for a tab on the NDAA: how the drafts are made, how and what gets added and through what mechanisms, and how the bill becomes law.
 - **Decision:** One hand-written page, not a new data type. It covers authorization and appropriation, ten stages from the budget request to after enactment, a table of channels for getting provisions in, the anatomy of the act, bills that ride along, and recent acts. Structural facts are checked against the FY2026 act (Pub. L. 119-60) and Title 10 on GovInfo. Practices that vary from year to year (deadlines, request portals, subcommittee names) are described generally rather than named.
 - **Consequences:** The Recent acts table and the fiscal 2027 paragraph must be updated each cycle, with `ndaa-annual`. The page lists the statute entries whose titles name an NDAA automatically.
@@ -177,7 +177,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-022: Foreign affairs and assistance get their own wiki
 
 - **Date:** 2026-12-09
-- **Status:** Accepted; not started. The owner said to come back to it later.
+- **Status:** Accepted; not started. On 2026-12-10 the owner asked to keep the foreign affairs and assistance entries already in this wiki, so nothing moves out and no domains are retired. Open: whether the separate wiki still happens, and what it would cover if these entries stay here.
 - **Context:** Asked whether to expand this wiki to foreign affairs and assistance, perhaps as chapters, the owner decided they should be their own wiki.
 - **Decision:** Foreign affairs and assistance will be a separate wiki. This one stays focused on national security law. Laws that changed an entry here are still added here (D-024), even when they are sanctions or aid laws.
 - **Consequences:** Proposed, not decided: the new wiki reuses this engine (data layout, header, change records, checks) and adds development and humanitarian aid, the State Department's own laws and annual authorization, USAID's 2025 wind-down, human rights reporting laws, and a process page for foreign aid money. Shared laws (sanctions, arms sales and security assistance, export controls, FARA, terrorism designations, the Foreign Assistance Act, State-foreign operations appropriations) stay here and are linked from there; about eight diplomacy and development entries would move. Whether it gets its own repository is the owner's call; Claude suggested its own repo.
@@ -202,3 +202,14 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
   - A law that changed an entry becomes an entry. NDAAs are covered by `ndaa-annual` and the acts listed in `ndaa_acts.yml`. The build prints the public laws cited in entry text that are not entries, as a to-do list.
   - Proposed, not confirmed: short-term extensions (continuing resolutions, stopgap extensions of Section 702) stay as citations in status notes rather than entries.
 - **Consequences:** 112 records cover 57 entries and 21 NDAAs (FY1987 to FY2026). Fifteen laws were added because they superseded, repealed, or changed entries. Every NDAA record's section and page was checked against the act's GovInfo text, and every route against its explanatory statement. A new NDAA means adding it to `ndaa_acts.yml` and its changes to `changes.yml`.
+
+## D-025: Publish the built site from a gh-pages branch
+
+- **Date:** 2026-12-10
+- **Status:** Accepted. Implemented in `natsec-wiki/R/publish.R`, `R/deploy.R` (`publish` and `open` modes), `Open wiki.cmd`, and `.github/workflows/pages.yml`; committed in 9deaadd, 1e5b59a, and 7736779. First publish: `gh-pages` 4fe2ff9, recorded on main in 7146913.
+- **Context:** Every publish committed hundreds of generated files to main, burying the real changes, and 4 of the last 14 publish runs had needed a manual re-run when the deploy step failed with "No artifacts named github-pages". The owner liked moving the built site to its own branch and asked that loading the wiki locally be easy.
+- **Decision:**
+  - `natsec-wiki/docs/` is ignored on main. `Rscript R/deploy.R publish ["what changed"]` runs the full check, commits any source changes with the message, copies the build to the `gh-pages` branch through a worktree at `.site/`, pushes, and rewrites `natsec-wiki/.published` on main. That change starts the workflow, which runs from main, checks out `gh-pages`, and deploys it. `--dry-run` builds and stops. Publishing refuses other branches and uncommitted changes given without a message.
+  - The workflow uses current action versions (checkout v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5), does not cancel a running deployment, and retries the deploy step once after a minute.
+  - `Rscript R/deploy.R open`, or double-clicking `Open wiki.cmd`, rebuilds when a site source is newer than the last build, then serves a temporary copy of `docs/` and opens the browser.
+- **Consequences:** Main's history holds only sources. GitHub's Pages settings did not change: deploys still run from main, which the github-pages environment allows. A machine without the build tools can still view the published site but cannot publish. The local site exists only after a render.

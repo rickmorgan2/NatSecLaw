@@ -4,6 +4,75 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-10
+
+### Publishing from a gh-pages branch, a local launcher, and the NDAA page split (committed in 9deaadd, 1e5b59a, 7736779, 7146913, and d8bc1a2; D-001, D-019, D-022, D-025)
+
+**Task:** Make publishing reliable and keep the built site off main, make the wiki easy to open locally, and split the NDAA page.
+
+**What changed**
+- Publishing (D-025):
+  - `natsec-wiki/docs/` is now ignored; the 387 built files left main's tracking in 9deaadd.
+  - New `R/publish.R` and a `publish` mode in `R/deploy.R`. It runs the full check, commits sources, copies `docs/` into the `gh-pages` worktree at `.site/`, and commits and pushes `gh-pages`. Then it rewrites `natsec-wiki/.published`, commits and pushes main, and polls the Actions API and the live URL. `--dry-run` builds and stops.
+  - `.github/workflows/pages.yml`: starts when `natsec-wiki/.published` changes on main. It checks out `gh-pages` and uses checkout v7, configure-pages v6, upload-pages-artifact v5, and deploy-pages v5. `cancel-in-progress` is false, and the deploy is retried once after 60 seconds.
+  - First publish: `gh-pages` 4fe2ff9 and main 7146913. Run 48578049646 succeeded on its first attempt, so the retry was not needed, and it raised no warnings (the Node 20 notices are gone). Live checks returned 200 for the home page, `ndaa.html`, `ndaa-history.html`, `statutes/graham-sanctions-2026.html`, `statutes/fisa-amendments-2008.html`, and `v1/`.
+- Local viewing: a new `open` mode in `R/deploy.R`, and `Open wiki.cmd` at the repo root (`.gitattributes` keeps it CRLF).
+  - It rebuilds when a site source is newer than `docs/index.html`; runner scripts don't count.
+  - It then copies `docs/` to R's temporary folder, serves the copy, and opens the browser (1e5b59a).
+- NDAA split (D-019):
+  - `ndaa.qmd` is now "How the NDAA works": the cycle, how provisions get in, routes, tracing a provision, anatomy, and bills that ride along.
+  - New `ndaa-history.qmd`, "What each NDAA changed": fiscal 2027, entries that began in an NDAA, and the acts.
+  - The navbar's NDAA item is now a menu. Links were updated in `R/build_pages.R` (`law_link()`, the `ndaa-annual` pointer), `R/check_site.R` (phone list), `_includes/site.html` (`GLOSS_PAGES`), `about.qmd`, and `CLAUDE_README.md`.
+  - Route labels now link once per page.
+- `natsec-wiki/.gitignore` ignores the pages Quarto writes beside each `.qmd` during a render (d8bc1a2).
+- Guides updated: `CLAUDE.md` (layout, run and publish, gotchas), `natsec-wiki/README.md`, and the Hosting section of `CLAUDE_README.md`.
+- Checks: the dry run and the final publish each passed with 157 pages, 0 broken internal links; 15 pages at 390px, 0 problems.
+
+**Why / decisions**
+- D-025: the owner chose to keep the built site on a branch and asked that the wiki be easy to load locally.
+  - Deploying from main and pointing it at the branch avoided any change to GitHub settings, since the github-pages environment allows main.
+  - Before this change, 4 of the last 14 publish runs had needed a manual re-run at the deploy step.
+- D-022: the owner asked to keep the foreign affairs and assistance entries in this wiki. Nothing moved, and no domains were retired.
+- Suggested earlier in the session and not decided:
+  - tighter statute pages: merge "Where it sits" and "Connections", show each amendment once, collapse long histories;
+  - a flag for amending acts so the statute list can hide them;
+  - one data file per statute;
+  - splitting `CLAUDE_README.md` into stable rules and a watch list, with the inventory generated;
+  - keeping the GovInfo verification tools in a `tools/` folder;
+  - a shared engine if a second wiki is built.
+
+**What failed**
+- The first real publish failed at render with os error 32. The owner's Open wiki window, which was then serving `docs/` directly, held the folder.
+  - Quarto had already deleted the contents of `docs/` before it failed, so the local site went blank. My test of the new `open` mode failed the same way, because editing `deploy.R` made it rebuild.
+  - Fixed by serving a temporary copy and not counting runner scripts as sources (1e5b59a).
+  - Claude stopped the owner's server, with the owner's permission, before publishing again.
+- The second attempt failed in `publish.R`. It checked for the existing worktree with `dir.exists(".site/.git")`, but in a worktree `.git` is a file (fixed in 7736779).
+- An earlier dry run failed because `build_pages.R` was edited while the render was reading it. R reads a script as it runs, so the two versions got mixed.
+- The owner re-ran the old ff5f27b publish job (attempt 4) during the first attempts. It was harmless: it redeployed the version already live.
+
+**Open threads**
+- Foreign affairs and assistance: the entries stay here (D-022). Whether a separate wiki still happens is open.
+- Laws still cited but not entries, listed under Candidates in `CLAUDE_README.md`: the 1994 law that moved Symington-Glenn into the AECA, the 1982 Title 31 recodification, and continuing resolutions. That short-term extensions stay citations is proposed in D-024, not confirmed.
+- FY2027 NDAA: when it is enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, update `ndaa-annual`, and update the fiscal 2027 section of `ndaa-history.qmd`.
+- Watch list in `natsec-wiki/CLAUDE_README.md`. The continuing resolution expires December 11, 2026; recheck the appropriations entries, `dpa-1950`, and `cisa-2015` after it, along with the three entries added December 9.
+- The suggested reorganization items above await the owner.
+- Unverified: the 1955 Formosa Resolution's repeal in 1974, the reason a claim was dropped from `aumf-iraq-2002`.
+- `docs/v1/` (version 1) is still published but not linked; decide whether to keep it.
+- Author section on the About page: waiting on the owner's bio and link, if wanted.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Suggested, not decided: the "Better know a district" tagline.
+- Review the 31 Issues for Congress for balance (owner).
+- Unverified in the wiki: Boland I's section number; first enactment of Sec. 7008 and Sec. 8005; the account that funds the Ukraine initiative; Who's who role text.
+- Review the layer assignments (D-005).
+- Congress.gov and CRS links were never fetched; spot-check them by hand.
+- Parked lenses: the items in `parked/members/README.md`.
+- No local server is running. The owner's Open wiki window was stopped and can be reopened with `Open wiki.cmd`.
+
+**Notes for picking this up**
+- Publish only from main: `Rscript R/deploy.R publish "what changed"` in `natsec-wiki/`. It always re-renders (about 5 minutes) and then waits up to 12 minutes for GitHub.
+- A machine without `archive/` cannot publish, because `publish` stops rather than drop `v1/`.
+- While a render runs, the pages Quarto writes beside each `.qmd` are now ignored. Earlier they showed up in git clients as dozens of untracked changes; never commit them.
+
 ## 2026-12-09
 
 ### Ten laws that changed existing entries (committed in 806867a; D-024)
