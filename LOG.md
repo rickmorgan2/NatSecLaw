@@ -6,6 +6,68 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-10
 
+### Ride-along NDAA divisions, statute-page graphs, and graphs that hold still (committed in 34d04bc, published in e34515c; D-020, D-024, D-027)
+
+**Task:** Add the three bills that rode on the FY2026 NDAA, stop the knowledge graph from moving on its own, give each statute page its own graph, and make the owner's About and Manifest page edits.
+
+**What changed**
+- Three entries from the FY2026 NDAA (Pub. L. 119-60), each checked against the act's GovInfo text and the explanatory statement (Congressional Record, December 10, 2025, H5571):
+
+| Entry | Division, sections, page | Route | Records on existing entries |
+|---|---|---|---|
+| `state-auth-2026` | E, secs. 5001-5608, 139 Stat. 1560 | Senate (Division J of S. 2296; the statement also cites three House Foreign Affairs bills) | `state-basic-1956`: bureaus, assistant secretaries, and the Under Secretaries for Management and Political Affairs written into Sec. 1 (secs. 5111-5162) |
+| `iaa-2026` | F, secs. 6001-6806, 139 Stat. 1606 | Senate | `nsa-1947`: Title LXIV ended the National Counterproliferation and Biosecurity Center and the Office of Engagement and repealed the Director's power to create new centers (secs. 6402, 6404, 6405), both from IRTPA secs. 1022 and 1023 |
+| `cg-auth-2025` | G, secs. 7001-7701, 139 Stat. 1658 | Both bills | none |
+
+  - 7 edges; further reading in Units 10, 6, and 8; the NDAA page's ride-along list links all three.
+- Graphs hold still (D-027): `assets/graph.js` turns physics off once the layout settles and no longer turns it back on when leaving the layered view; `mini_graph()` in `R/helpers.R` does the same for the unit graphs.
+- Statute-page graphs (D-027):
+  - `statute_graph_md()` in `R/build_pages.R` writes a "Knowledge graph" section below Connections: the law, every law and case linked to it, the links among them, a legend, and "Open it in the full knowledge graph" (`graph.html?focus=<id>`). It replaces the "See this statute in the knowledge graph" line.
+  - The data goes into each page as JSON, drawn by the new `assets/statute-graph.js` with `assets/vis/vis-network.min.js`, copied from the visNetwork package (vis 9.1.0). Both files are listed under `resources` in `_quarto.yml`.
+  - `styles.scss`: `.statute-graph`, a scoped tooltip style, a shorter canvas on phones, and hidden in print.
+- About page: removed the audience line, the sentence on copying and adapting, and the suggested citation; the heading is now "License". D-020's status notes the change.
+- Manifest page: dropped Project files and the table of contents; the documents table is set to full width and scrolls sideways on narrow screens. It now spans 1,135 of 1,400 pixels.
+- Totals: 131 statutes, 264 edges, 12 cases, 139 change records (74 from 21 NDAAs, 65 from other laws), 83 study notes. The `CLAUDE_README.md` inventory was regenerated, and its architecture list names the two new asset files.
+- Checks:
+  - The full check before the About and Manifest edits: 171 pages, 0 broken links; 15 phone pages, including two statute pages with graphs, 0 problems.
+  - A browser test with chromote: the `nsa-1947` graph draws, the new link is present and the old one gone, the main graph's node positions were identical 4 seconds apart, and there were no script errors.
+  - The publish reran the full check: 171 pages, 0 broken links; 15 phone pages, 0 problems (`gh-pages` b426ff0, main e34515c). Live checks returned 200 for the three new pages, `about.html`, `manifest.html`, and both graph assets; the live `nsa-1947` page has the graph data and the new link.
+
+**Why / decisions**
+- D-027: the owner disliked the graph moving without input and asked for each statute's graph under Connections with a link to the main graph.
+  - The statute graphs are prebuilt data rather than an R chunk per page because only 24 pages run R today; giving 128 more pages R chunks would add several minutes to every render.
+- The three divisions became entries at the owner's request. The records on the State Department Basic Authorities Act and the National Security Act follow D-024's rule that changes to entries are recorded.
+
+**What failed**
+- The first statute graphs drew every node as the page's own law. Inside `tibble()`, `id` meant the new column, not the function argument, so the check for the page's own law was true for every row. Fixed with `focal_id`.
+- A browser test that served `docs/` with servr in the same R process timed out in chromote's `Page.navigate`; serving it from a separate `python -m http.server` worked.
+- chromote's screenshot by selector captured the top of the page for an element below the fold; capturing by page coordinates (`Page$captureScreenshot` with `clip` and `captureBeyondViewport`) worked.
+- A Python edit to `_quarto.yml` failed on its CRLF line endings; the Edit tool worked.
+
+**Open threads**
+- Owner review on the live site: the statute-page graphs, the three new entries, the eleven entries added earlier today, the topic assignments in practice, and the new colors.
+- `assets/vis/vis-network.min.js` must be refreshed if the visNetwork package's copy changes (D-027). Only two statute pages with graphs are in the phone and script-error check.
+- Other FY2026 NDAA material not yet entries: Division H's other matters, including the Comprehensive Outbound Investment National Security Act, named on the NDAA page.
+- 10 U.S.C. 130f (notice of sensitive military operations): add the FY2014 NDAA to `data/ndaa_acts.yml`, with its explanatory statement, first.
+- Candidates still open (`CLAUDE_README.md`): the 1994 law that moved Symington-Glenn into the AECA, the 1982 Title 31 recodification, continuing resolutions (whether short-term extensions stay citations is proposed in D-024, not confirmed), the AECA's other amendments, the Trade Act's 1979 rewrite of Section 301, and statutes such as ECPA, the Intelligence Identities Protection Act, Section 1202, the BUILD Act, PEPFAR, and the 2012 Magnitsky Act.
+- The statute data files keep their old domain names (`01_war_powers.yml` and so on); renaming them is optional.
+- FY2027 NDAA: when it is enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, update `ndaa-annual`, and update the fiscal 2027 section of `ndaa-history.qmd`.
+- Watch list in `natsec-wiki/CLAUDE_README.md`, not rechecked this session. The continuing resolution expires December 11, 2026; recheck the appropriations entries, `dpa-1950`, and `cisa-2015` after it, along with the three entries added December 9.
+- Foreign affairs and assistance: the entries stay here (D-022); whether a separate wiki still happens is open.
+- Suggested earlier and not decided: tighter statute pages, a flag for amending acts, one data file per statute, splitting `CLAUDE_README.md`, a `tools/` folder for the GovInfo verification scripts, and a shared engine for a second wiki.
+- Unverified: the 1955 Formosa Resolution's repeal in 1974 (the reason a claim was dropped from `aumf-iraq-2002`); Boland I's section number; the first enactment of Sec. 7008 and Sec. 8005; the account that funds the Ukraine initiative; Who's who role text.
+- `docs/v1/` (version 1) is still published but not linked; decide whether to keep it.
+- About page author section: waiting on the owner's bio and link, if wanted.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Suggested, not decided: the "Better know a district" tagline.
+- Review the 31 Issues for Congress for balance (owner); review the layer assignments (D-005); spot-check Congress.gov and CRS links by hand.
+- Parked lenses: the items in `parked/members/README.md`.
+- No local server is running.
+
+**Notes for picking this up**
+- To test pages in a browser, serve `docs/` from a separate process (`python -m http.server 4377 --bind 127.0.0.1 --directory docs`) and drive it with chromote.
+- In the FY2026 explanatory statement, a division's heading reads "Secs. NNNN-NNNN--Title".
+
 ### Topics replace domains, eleven laws added, and footer edits (committed in b09b38e and b89e4d6, published in 8fe2055 and 25f5669; D-024, D-026)
 
 **Task:** Replace the one-per-law domains with topics that allow overlap, apply the owner's footer and home page notes, add more laws ("expand, include more relevant laws"), and publish.
