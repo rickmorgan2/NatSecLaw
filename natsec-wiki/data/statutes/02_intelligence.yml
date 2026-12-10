@@ -99,8 +99,9 @@
   usc: "formerly 22 U.S.C. 2422"
   status: superseded
   status_note: >-
-    Repealed in 1991 and replaced by the covert action provisions now at
-    50 U.S.C. 3093.
+    Superseded by the Intelligence Authorization Act, Fiscal Year 1991
+    (Pub. L. 102-88), which repealed it (Sec. 601) and replaced it with the covert
+    action provisions now at 50 U.S.C. 3093.
   summary: >-
     Section 32 of the Foreign Assistance Act of 1974, which added section 662 to
     the Foreign Assistance Act of 1961. It barred spending on CIA operations abroad
@@ -170,7 +171,7 @@
     activities, including significant anticipated ones.
   provisions:
     - "50 U.S.C. 3091: general duty to keep the intelligence committees fully and currently informed."
-    - "50 U.S.C. 3093: covert action requires a written presidential finding, may not be retroactive, and must be reported to the committees."
+    - "50 U.S.C. 3093, as rewritten in 1991 by the [[iaa-1991]]: covert action requires a written presidential finding, may not be retroactive, and must be reported to the committees."
     - "Limited notification in extraordinary circumstances to eight congressional leaders, the 'Gang of Eight'."
   significance: >-
     This is the standing legal basis for congressional intelligence oversight. It
@@ -461,3 +462,39 @@
       url: "https://www.govinfo.gov/link/plaw/119/public/103"
     - label: "CyberScoop, Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers (December 2026)"
       url: "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/"
+
+- id: iaa-1991
+  title: Intelligence Authorization Act, Fiscal Year 1991
+  short: Intelligence Authorization Act, FY1991
+  year: 1991
+  enacted: "1991-08-14"
+  domain: intelligence
+  layer: framework
+  public_law: "102-88"
+  stat: "105 Stat. 429"
+  usc: "50 U.S.C. 3091-3093"
+  usc_path: "50/3093"
+  status: in-force
+  status_note: >-
+    Its oversight and covert action provisions remain in force, as amended, at
+    50 U.S.C. 3091 to 3093.
+  summary: >-
+    Rewrote the law of intelligence oversight and covert action. Title VI requires a
+    written presidential finding for each covert action, defines covert action, sets
+    the rules for reporting findings to Congress, and repealed the Hughes-Ryan
+    Amendment.
+  provisions:
+    - "Sec. 601: repealed the Hughes-Ryan Amendment (Sec. 662 of the Foreign Assistance Act)."
+    - "New Sec. 501 of the National Security Act: keep the intelligence committees fully and currently informed, and report illegal intelligence activity."
+    - "New Sec. 503(a): a covert action needs a written finding that it supports identifiable foreign policy objectives and is important to national security; a finding may not be retroactive or authorize anything unconstitutional or unlawful."
+    - "New Sec. 503(c): findings go to the intelligence committees before the action begins, or in extraordinary circumstances to eight congressional leaders, with notice and reasons when prior notice is not given."
+    - "New Sec. 503(e): defines covert action, excluding intelligence collection, traditional counterintelligence, traditional diplomatic or military activities, and law enforcement."
+  significance: >-
+    The covert action framework in force today comes from this act, enacted after
+    the Iran-Contra investigations. It replaced the oversight section of the
+    [[intel-oversight-1980]], repealed the [[hughes-ryan-1974]], and lives in Title V
+    of the [[nsa-1947]]. Its exclusion for traditional military activities is the
+    line that the [[sec394-cyber-2018|cyber operations authority]] later drew for
+    clandestine military cyber operations.
+  tags: [covert action, findings, oversight, intelligence committees, Iran-Contra]
+  checked: "2026-12-09"

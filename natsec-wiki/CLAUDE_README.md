@@ -44,6 +44,8 @@ data/cases.yml              Supreme Court cases (source of truth)
 data/institutions.yml       Who's who entries (source of truth)
 data/glossary.yml           glossary terms not tied to a unit, such as the NDAA terms (source of truth)
 data/domains.yml            what each domain covers and the units that teach it, for the home page (source of truth)
+data/changes.yml            later laws that enacted, amended, extended, restated, repealed, or superseded an entry (source of truth)
+data/ndaa_acts.yml          the defense authorization acts that changes.yml cites: bill, public law, Stat, date, explanatory statement
 data/reference_sources.csv  general sources
 data/research_sources.csv   sources consulted for the current edition
 R/helpers.R                 loaders, vocabularies, layers, eras, colors, official link builders, mini_graph()
@@ -126,6 +128,8 @@ Every statute needs at least one of `public_law`, `stat`, `usc`, or `usc_path` s
 
 `R/helpers.R` builds them from citations; do not hand-write these URLs in statute entries.
 
+Link each document once per page. On statute pages the bar under the title holds the domain, status, and layer badges, then the citations: "Enacted" (public law and Statutes at Large cite, one link to the enacted text) and "Codified" (one link to the current U.S. Code). Case pages link the opinion there the same way. Pages carry no Quarto `categories`, so no second row of chips. The Sources section says the official text is linked at the top and lists only the other sources. The site-wide Sources page still lists every official link.
+
 - Public law text: `https://www.govinfo.gov/link/plaw/{congress}/public/{number}`, 104th Congress onward.
 - Statutes at Large: `https://www.govinfo.gov/link/statute/{volume}/{page}`. GovInfo covers every volume from 1789. Volumes with a letter (70A) or hyphenated pages fall back to the volume page.
 - U.S. Code: `https://www.govinfo.gov/link/uscode/{title}/{section}?link-type=html`, from `usc_path` or else the first plain cite in `usc`. A bare title goes to the title's contents.
@@ -149,6 +153,17 @@ Rules:
 4. Search for current committee assignments and recent legislation before editing; these change with each Congress. Assignments for the 120th Congress were not yet announced on November 10, 2026.
 5. Keep the notice that each lens is independent and not affiliated with the member's office.
 6. Members are named in version 2 (the owner reversed the version 1 rule on November 10, 2026).
+
+## Changes by later laws
+
+`data/changes.yml` records what later laws did to each entry; `R/build_pages.R` shows the records on the changed law's page ("Changes by later laws"), on the changing law's page ("Changes it made to other laws"), and, for NDAAs, by act on `ndaa.qmd`. Each record has `statute` (the changed entry), `by` (the changing law's wiki id; `ndaa-annual` for a defense authorization), `section`, `stat` (the Statutes at Large page where the section begins, which links to that page), `action` (`enacted`, `amended`, `extended`, `codified`, `restated`, `repealed`, `superseded`, `clarified`), and `what` (one or two sentences; `[[id]]` links work). An NDAA record also has `fy`, a key in `data/ndaa_acts.yml`, and `route` (`house`, `senate`, `both`, `final`) with a `route_note` saying what the explanatory statement records.
+
+Rules, enforced by the build where they can be:
+
+1. A superseded or repealed entry needs a `superseded` or `repealed` record naming the law that did it; the notice at the top of its page names that law.
+2. If an entry was changed by a later law, describe the change and name the law in a record, and add that law as an entry if it is not one already. NDAAs are covered by `ndaa-annual` and the acts in `ndaa_acts.yml`. The build lists public laws cited in entry text that are not entries; treat that list as a to-do list. Short-term extensions may stay cited in the status note.
+3. Every record needs an edge between `by` and `statute` in `edges.csv`, except a code title page that restated the law.
+4. Verify each NDAA record against the act's GovInfo text (section and Stat page) and the explanatory statement's entry for the section (route). The statement is a conference report (CRPT) in some years and a Congressional Record insertion (CREC) in others; `ndaa_acts.yml` links each one.
 
 ## Court cases
 
@@ -262,12 +277,22 @@ Resolved December 9, 2026: `iran-sanctions-1996`, extended to December 31, 2031 
 
 ## Candidates not yet included
 
-Statutes: the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 (Pub. L. 119-111, September 18, 2026; Russia sanctions and tariffs, and the Iran Sanctions Act extension), found during the December 9 recheck and not yet reviewed.
+Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation:
+
+- Pub. L. 117-110 (2022), which removed the Global Magnitsky sunset.
+- Iran Sanctions Act extensions: Pub. L. 114-277 (2016) and the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 (Pub. L. 119-111, September 18, 2026; Russia sanctions and tariffs too), found during the December 9 recheck and not yet reviewed.
+- Section 702 history: the Protect America Act of 2007, the FISA Amendments Act Reauthorization Act of 2012, and the FISA Amendments Reauthorization Act of 2017.
+- The Nuclear Non-Proliferation Act of 1978 (Pub. L. 95-242), which amended the Atomic Energy Act.
+- The 2007 law that raised IEEPA penalties, and the 1994 law that moved the Symington and Glenn amendments into the AECA.
+- The National Defense Act Amendments of 1920 and the National Guard Act of 1933, which changed the 1916 act.
+- The 1982 recodification of Title 31 (Pub. L. 97-258), which restated the Antideficiency Act.
+- Continuing resolutions that extended the DPA and CISA 2015 (Pub. L. 119-103 and earlier); a continuing resolutions series entry may be the right home.
+- Cited for context, not changes: Pub. L. 119-28 (Rescissions Act of 2025), and the appropriations acts Pub. L. 81-434, 87-329, and 97-377.
 
 Court cases: Trump v. Hawaii (2018; needs an Immigration and Nationality Act entry), Trump v. Illinois (2025, emergency docket), Department of the Navy v. Egan (1988), New York Times Co. v. United States (1971), Haig v. Agee (1981), Ex parte Quirin (1942), Korematsu v. United States (1944). Executive instruments as a possible later layer: Executive Order 12333, DoDI 3000.17.
 
 Statutes:
-Electronic Communications Privacy Act; Intelligence Identities Protection Act; Protect America Act; 10 U.S.C. 130f (sensitive military operations notice); the irregular warfare authority that began as Section 1202 of the FY2018 NDAA; Title 32 Section 502(f); Nuclear Non-Proliferation Act of 1978; BUILD Act (DFC); PEPFAR; Foreign Sovereign Immunities Act and JASTA; Neutrality Acts of the 1930s; Non-Detention Act; Militia Act of 1795; Mutual Security Act of 1954; Arms Control and Disarmament Act; Titles 6 and 18 overview pages; Trade Act of 1974; CISADA; Sergei Magnitsky Act of 2012; Hong Kong and Uyghur human rights acts; Taiwan Enhanced Resilience Act; CISA Act of 2018; North Korea and Venezuela sanctions statutes; Foreign Assistance Act Sec. 620I (humanitarian aid conditions on security assistance); African Growth and Opportunity Act.
+Electronic Communications Privacy Act; Intelligence Identities Protection Act; 10 U.S.C. 130f (sensitive military operations notice); the irregular warfare authority that began as Section 1202 of the FY2018 NDAA; Title 32 Section 502(f); BUILD Act (DFC); PEPFAR; Foreign Sovereign Immunities Act and JASTA; Neutrality Acts of the 1930s; Non-Detention Act; Arms Control and Disarmament Act; Titles 6 and 18 overview pages; Trade Act of 1974; CISADA; Sergei Magnitsky Act of 2012; Hong Kong and Uyghur human rights acts; Taiwan Enhanced Resilience Act; CISA Act of 2018; North Korea and Venezuela sanctions statutes; Foreign Assistance Act Sec. 620I (humanitarian aid conditions on security assistance); African Growth and Opportunity Act.
 
 ## Current inventory
 
@@ -282,6 +307,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `unpa-1945` | United Nations Participation Act of 1945 | 1945 | framework | in-force | 22 |
 | `reserve-mobilization` | Reserve and National Guard Mobilization Authorities | 1952 | framework | in-force | 10 |
 | `tonkin-1964` | Gulf of Tonkin Resolution | 1964 | authorizing | repealed |  |
+| `fms-amendments-1971` | An Act to Amend the Foreign Military Sales Act (1971) | 1971 | provision | in-force | 22 |
 | `case-zablocki-1972` | Case-Zablocki Act | 1972 | provision | in-force | 1 |
 | `wpr-1973` | War Powers Resolution | 1973 | framework | in-force | 50 |
 | `nea-1976` | National Emergencies Act | 1976 | framework | in-force | 50 |
@@ -306,6 +332,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `fisa-1978` | Foreign Intelligence Surveillance Act of 1978 | 1978 | framework | partly-expired | 50 |
 | `cipa-1980` | Classified Information Procedures Act | 1980 | framework | in-force | 18 |
 | `intel-oversight-1980` | Intelligence Oversight Act of 1980 | 1980 | framework | in-force | 50 |
+| `iaa-1991` | Intelligence Authorization Act, Fiscal Year 1991 | 1991 | framework | in-force | 50 |
 | `patriot-2001` | USA PATRIOT Act | 2001 | authorizing | partly-expired | 18, 31, 50 |
 | `hsa-2002` | Homeland Security Act of 2002 | 2002 | framework | in-force | 6 |
 | `irtpa-2004` | Intelligence Reform and Terrorism Prevention Act of 2004 | 2004 | framework | in-force | 50 |
@@ -319,7 +346,9 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | id | title | year | layer | status | code titles |
 |---|---|---|---|---|---|
 | `twea-1917` | Trading with the Enemy Act of 1917 | 1917 | framework | in-force | 50 |
+| `mdaa-1949` | Mutual Defense Assistance Act of 1949 | 1949 | authorizing | superseded |  |
 | `mutual-security-1951` | Mutual Security Act of 1951 | 1951 | authorizing | superseded |  |
+| `msa-1954` | Mutual Security Act of 1954 | 1954 | authorizing | superseded |  |
 | `faa-1961` | Foreign Assistance Act of 1961 | 1961 | framework | in-force | 22 |
 | `imet` | International Military Education and Training (Foreign Assistance Act, Sec. 541) | 1976 | provision | in-force | 22 |
 | `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force | 50 |
@@ -405,6 +434,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `constitution-war-powers` | U.S. Constitution: War and Foreign Affairs Powers | 1788 | constitution | in-force |  |
 | `militia-acts-1792` | Militia Acts of 1792 | 1792 | framework | superseded | 10 |
 | `neutrality-1794` | Neutrality Act of 1794 | 1794 | framework | in-force | 18 |
+| `militia-act-1795` | Militia Act of 1795 | 1795 | framework | superseded |  |
 | `alien-enemies-1798` | Alien Enemies Act of 1798 | 1798 | framework | in-force | 50 |
 | `logan-1799` | Logan Act | 1799 | provision | in-force | 18 |
 | `declarations-of-war` | Declarations of War (1812-1942) | 1812 | authorizing | in-force |  |

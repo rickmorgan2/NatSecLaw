@@ -12,6 +12,8 @@ units    <- load_units()
 cases    <- load_cases()
 insts    <- load_institutions()
 domains  <- load_domains()
+acts     <- load_ndaa_acts()
+changes  <- load_changes(statutes = statutes, acts = acts)
 
 # validation -------------------------------------------------------------------
 
@@ -26,6 +28,24 @@ inst_stat  <- unlist(purrr::map(insts, "statutes"))
 fund_acts  <- purrr::map2(statutes$id, statutes$funding, \(id, f) if (length(f$act)) c(id = id, act = f$act))
 fund_acts  <- purrr::compact(fund_acts)
 fund_ok    <- purrr::map_lgl(fund_acts, \(x) any(edges$from == x[["id"]] & edges$to == x[["act"]] & edges$relation == "funded_by"))
+
+# changes: NDAA records need an act; superseded and repealed laws need the law that did it;
+# every record needs an edge between the two laws, except a code title page restating it
+is_ndaa    <- changes$by == "ndaa-annual"
+gone       <- statutes$id[statutes$status %in% c("superseded", "repealed")]
+gone_named <- changes$statute[changes$action %in% c("superseded", "repealed")]
+pair_ok    <- purrr::pmap_lgl(list(changes$by, changes$statute, changes$by_layer), \(b, t, layer)
+  identical(layer, "code") || any((edges$from == b & edges$to == t) | (edges$from == t & edges$to == b)))
+if (!all(gone %in% gone_named)) message("No superseding or repealing record for: ", paste(setdiff(gone, gone_named), collapse = ", "))
+if (!all(pair_ok)) message("Changes without an edge: ", paste(changes$by[!pair_ok], "->", changes$statute[!pair_ok], collapse = "; "))
+
+# public laws cited in entry text that are not entries themselves (NDAAs are covered by the
+# NDAA page): a to-do list for the rule that a law which changed an entry is in the wiki
+cited <- stringr::str_extract_all(paste(statutes$status_note, statutes$summary, statutes$significance,
+                                        purrr::map_chr(statutes$provisions, paste, collapse = " ")),
+                                  "Pub[.] L[.] [0-9]+-[0-9]+") |> unlist() |> unique()
+not_in_wiki <- setdiff(sub("Pub[.] L[.] ", "", cited), c(statutes$public_law, acts$public_law))
+if (length(not_in_wiki)) message("Public laws cited in entries but not in the wiki: ", paste(sort(not_in_wiki), collapse = ", "))
 
 stopifnot(
   "duplicate statute ids"         = !anyDuplicated(statutes$id),
@@ -52,7 +72,17 @@ stopifnot(
   "domains.yml must list every domain once" = setequal(purrr::map_chr(domains, "id"), names(domain_labels)) &&
                                               length(domains) == length(domain_labels),
   "domains.yml points to unknown unit" = all(unlist(purrr::map(domains, "units")) %in% purrr::map_chr(units, "id")),
-  "[[wiki link]] in domains.yml to unknown id" = all(wiki_ids(purrr::map_chr(domains, "summary")) %in% c(statutes$id, cases$id))
+  "[[wiki link]] in domains.yml to unknown id" = all(wiki_ids(purrr::map_chr(domains, "summary")) %in% c(statutes$id, cases$id)),
+  "duplicate fiscal year in ndaa_acts.yml" = !anyDuplicated(acts$fy),
+  "change to an unknown statute"  = all(changes$statute %in% statutes$id),
+  "change by an unknown law"      = all(changes$by %in% statutes$id),
+  "unknown action in changes.yml" = all(changes$action %in% names(change_actions)),
+  "NDAA change without a fiscal year in ndaa_acts.yml" = all(changes$fy[is_ndaa] %in% acts$fy),
+  "fiscal year or route on a change that is not an NDAA" = all(is.na(changes$fy[!is_ndaa]) & is.na(changes$route[!is_ndaa])),
+  "unknown route in changes.yml"  = all(is.na(changes$route) | changes$route %in% names(route_labels)),
+  "[[wiki link]] in changes.yml to unknown id" = all(wiki_ids(c(changes$what, changes$route_note)) %in% c(statutes$id, cases$id)),
+  "superseded or repealed law without a record naming what did it" = all(gone %in% gone_named),
+  "change without an edge between the two laws" = all(pair_ok)
 )
 
 # statutes no unit covers are allowed, but worth knowing about
@@ -175,36 +205,131 @@ courts_md <- function(id) {
   c("## In the courts", "", lines, "")
 }
 
-# source list for one statute, official links first
-sources_md <- function(id) {
-  src <- sources |> dplyr::filter(statute_id == id)
-  paste0("- ", src$source_type, ": [", src$label, "](", src$url, ")")
+# changes by later laws -------------------------------------------------------------
+
+and_join <- function(x) if (length(x) <= 2) paste(x, collapse = " and ") else
+  paste0(paste(x[-length(x)], collapse = ", "), ", and ", x[length(x)])
+
+sec_word <- function(x) if (grepl("[,-]| and |following", x)) "secs. " else "sec. "
+
+# the changing law, linked from a statute page; an NDAA links to its act on the NDAA page
+law_link <- function(r, article = FALSE) {
+  the <- if (article) "the " else ""
+  if (r$by == "ndaa-annual") return(paste0(the, "[FY", r$fy, " NDAA](../ndaa.qmd#fy", r$fy, ")"))
+  if (identical(r$by_layer, "code")) return(paste0(the, r$by_year, " enactment of [", r$by_short, "](", r$by, ".qmd)"))
+  paste0(the, "[", r$by_short, "](", r$by, ".qmd)")
 }
 
-# citation chips, each linked to its official text where one exists
-cite_md <- function(s, l) {
-  chip <- function(text, url) {
-    if (is.na(text)) return(NULL)
-    if (is.na(url)) paste0("[", text, "]{.cite}") else paste0("[", text, "](", url, "){.cite}")
+# Each page links a document once. `seen` is an environment holding the URLs a page has
+# already linked; link_once() links a URL the first time and returns plain text after.
+new_seen <- function(urls = character(0)) { e <- new.env(); e$urls <- stats::na.omit(urls); e }
+link_once <- function(text, url, seen, tip = NULL) {
+  if (is.na(url) || sub("/$", "", url) %in% sub("/$", "", seen$urls)) return(text)
+  seen$urls <- c(seen$urls, url)
+  paste0("[", text, "](", url, if (length(tip)) paste0(" \"", tip, "\""), ")")
+}
+
+# "sec. 1203 (130 Stat. 2474)", the page linked to the enacted text where the section begins
+section_md <- function(r, seen) {
+  pg <- if (!is.na(r$stat)) paste0("(", link_once(r$stat, r$stat_link, seen,
+                                                  "Enacted text on GovInfo, at the page where the section begins"), ")")
+  paste(c(if (!is.na(r$section)) paste0(sec_word(r$section), r$section), pg), collapse = " ")
+}
+
+# one change as a card: year, action, the law and section, what changed, and for an
+# NDAA the route it took. side "target" is the changed law's page, "source" the changer's
+change_md <- function(r, seen, side = "target") {
+  badge <- paste0("[", r$year, "]{.change-year} [", change_actions[[r$action]], "]{.change-action .action-", r$action, "}")
+  head <- if (side == "target") {
+    paste(c(paste0(badge, if (r$action == "enacted") " in " else " by ", law_link(r, article = TRUE)), section_md(r, seen)) |>
+            purrr::discard(\(x) !nzchar(x)), collapse = ", ")
+  } else {
+    paste(c(paste0(badge, " [", short_of[[r$statute]], "](", r$statute, ".qmd)"), section_md(r, seen)) |>
+            purrr::discard(\(x) !nzchar(x)), collapse = ", by ")
   }
-  c(
-    if (!is.na(s$public_law)) chip(paste("Pub. L.", s$public_law), l$plaw_link %|% l$stat_link),
-    chip(s$stat, l$stat_link),
-    chip(s$usc, l$code_link)
-  ) |>
-    paste(collapse = " ")
+  statement <- if (!is.na(r$statement_url)) {
+    s_link <- link_once("explanatory statement", r$statement_url, seen)
+    paste0(" (", if (s_link == "explanatory statement") "explanatory statement, linked above" else s_link, ")")
+  }
+  route <- if (!is.na(r$route)) paste0(
+    "[How it got in:]{.change-label} [", route_labels[[r$route]], "](../ndaa.qmd#routes). ",
+    link_wiki(dplyr::coalesce(r$route_note, ""), statutes), statement)
+  open <- if (side == "source") paste0("::: {.change data-statute=\"", r$statute, "\"}") else "::: {.change}"
+  c(open, head, "", link_wiki(r$what, statutes), "", if (length(route)) c(route, ""), ":::", "")
 }
 
-`%|%` <- function(a, b) if (is.na(a)) b else a
+# later laws that changed this statute, oldest first
+changes_md <- function(s, seen) {
+  rows <- changes |> dplyr::filter(statute == s$id)
+  if (!nrow(rows)) return(character(0))
+  c("## Changes by later laws", "", unlist(purrr::map(seq_len(nrow(rows)), \(i) change_md(rows[i, ], seen))))
+}
 
-# buttons to the official text
-official_md <- function(l) {
-  btns <- c(
-    if (!is.na(l$enact_link)) paste0("[Enacted text: ", l$enact_label, "](", l$enact_link, "){.btn-official}"),
-    if (!is.na(l$code_link)) paste0("[Current U.S. Code: ", l$code_label, "](", l$code_link, "){.btn-official}")
+# what this law changed in other statutes; the NDAA's own page points to the NDAA page
+changes_made_md <- function(s, seen) {
+  if (s$id == "ndaa-annual") {
+    n <- sum(changes$by == "ndaa-annual")
+    return(c("## Changes it made to other laws", "",
+             paste0("This wiki records ", n, " changes that defense authorization acts made to its entries, ",
+                    "each with the section, what it did, and how it got into the act. They are listed by act on ",
+                    "[the NDAA page](../ndaa.qmd#what-ndaas-changed) and on each entry's page."), ""))
+  }
+  rows <- changes |> dplyr::filter(by == s$id)
+  if (!nrow(rows)) return(character(0))
+  c("## Changes it made to other laws", "", unlist(purrr::map(seq_len(nrow(rows)), \(i) change_md(rows[i, ], seen, "source"))))
+}
+
+# "sec. 10 of the Militia Act of 1795 (1795)", for the banner on a superseded or repealed law
+replaced_by_md <- function(id) {
+  rows <- changes |> dplyr::filter(statute == id, action %in% c("superseded", "repealed"))
+  purrr::map_chr(seq_len(nrow(rows)), \(i) {
+    r <- rows[i, ]
+    paste0(if (!is.na(r$section)) paste0(sec_word(r$section), r$section, " of ") else "", law_link(r, article = TRUE),
+           " (", r$year, ")")
+  })
+}
+
+# sources for one statute. The official text is linked once, in the bar under the
+# title, so the list holds only the other sources.
+sources_md <- function(s, l, seen) {
+  # listed sources the page has not already linked, in the bar or a change card
+  src <- sources |>
+    dplyr::filter(statute_id == s$id, source_type %in% c("Official government source", "Secondary or status source"),
+                  !sub("/$", "", url) %in% sub("/$", "", seen$urls)) |>
+    dplyr::distinct(url, .keep_all = TRUE)
+  have <- c(if (!is.na(l$enact_link)) "enacted text", if (!is.na(l$code_link)) "current U.S. Code")
+  c(
+    if (length(have)) c(paste0("The ", paste(have, collapse = " and "), " (GovInfo, official) ",
+                               if (length(have) == 2) "are" else "is", " linked at the top of the page."), ""),
+    if (nrow(src)) paste0("- ", src$source_type, ": [", src$label, "](", src$url, ")")
   )
-  if (!length(btns)) return(character(0))
-  c("::: {.official-links}", "**Read the law** (official GovInfo text)", "", paste(btns, collapse = " "), ":::", "")
+}
+
+# a labeled citation in the bar under the title, linked when there is official text
+law_md <- function(label, text, url, tip) {
+  if (is.na(text) || !nzchar(text)) return(NULL)
+  cite <- if (is.na(url)) paste0("[", text, "]{.cite}") else paste0("[", text, "](", url, " \"", tip, "\"){.cite .cite-link}")
+  paste0("[", label, "]{.cite-label} ", cite)
+}
+
+# the bar under the title: domain, status, and layer, then the enacted law and its
+# place in the U.S. Code, each linked once to its official text
+header_md <- function(s, l) {
+  enacted <- paste(stats::na.omit(c(if (!is.na(s$public_law)) paste("Pub. L.", s$public_law), s$stat)), collapse = ", ")
+  law <- c(
+    law_md("Enacted", enacted, l$enact_link, "Enacted text on GovInfo (official)"),
+    law_md("Codified", s$usc, l$code_link, "Current U.S. Code on GovInfo (official)")
+  )
+  c(
+    paste0(":::: {.cite-bar .domain-", s$domain, "}"),
+    "::: {.cite-badges}",
+    paste0("[", s$domain_name, "]{.domain-badge .domain-", s$domain, "} [", s$status_label, "]{.status .status-", s$status,
+           "} [", s$layer_label, "]{.layer-badge}"),
+    ":::",
+    if (length(law)) c("::: {.cite-law}", paste(law, collapse = " "), ":::"),
+    "::::",
+    ""
+  )
 }
 
 # full .qmd text for one statute (s and l are one-row tibbles)
@@ -214,23 +339,30 @@ page_md <- function(s, l) {
     stats::na.omit(c(s$stat, s$usc))
   )
 
+  # no categories: the bar under the title shows domain, status, and layer once
   front <- list(
     title      = s$title,
     year       = s$year,
     domain     = s$domain_name,
     layer      = s$layer_label,
     status     = s$status_label,
-    cite       = paste(cites, collapse = "; "),
-    categories = c(s$domain_name, s$status_label, s$layer_label, title_label(s$usc_titles[[1]]))
+    cite       = paste(cites, collapse = "; ")
   )
 
+  # name the law that superseded or repealed it; build validation guarantees there is one
   historic_note <- if (s$historic) c(
     "::: {.callout-warning .historic-banner}",
-    paste0("This law is **", tolower(s$status_label), "**. It is kept for its history and its links to current law. ",
+    paste0("This law was **", tolower(s$status_label), "** by ", and_join(replaced_by_md(s$id)), ". ",
+           "It is kept for its history and its links to current law. ",
            "The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs."),
     ":::",
     ""
   )
+
+  # link each document once: the bar's links first, then change cards, then sources
+  seen <- new_seen(c(l$enact_link, l$code_link))
+  changes_part <- c(changes_md(s, seen), changes_made_md(s, seen))
+  sources_part <- sources_md(s, l, seen)
 
   c(
     "---",
@@ -239,14 +371,10 @@ page_md <- function(s, l) {
     "",
     "<!-- Generated by R/build_pages.R from data/. Edit the YAML, not this file. -->",
     "",
-    paste0("::: {.cite-bar .domain-", s$domain, "}"),
-    paste0("[", s$status_label, "]{.status .status-", s$status, "} [", s$layer_label, "]{.layer-badge} ", cite_md(s, l)),
-    ":::",
-    "",
+    header_md(s, l),
     historic_note,
     link_wiki(s$summary, statutes),
     "",
-    official_md(l),
     "## Key provisions",
     "",
     paste0("- ", link_wiki(s$provisions[[1]], statutes)),
@@ -262,6 +390,7 @@ page_md <- function(s, l) {
     paste0("[Last checked ", long_date(s$checked), ".]{.checked}"),
     "",
     funding_md(s),
+    changes_part,
     courts_md(s$id),
     members_md(s),
     position_md(s),
@@ -274,7 +403,7 @@ page_md <- function(s, l) {
     "",
     "## Sources",
     "",
-    sources_md(s$id),
+    sources_part,
     "",
     paste0("Tags: ", paste(s$tags[[1]], collapse = ", ")),
     ""
@@ -556,12 +685,11 @@ case_md <- function(cs) {
   st_lines <- purrr::map_chr(st, \(x) paste0("- [", short_of[[x$id]], "](../statutes/", x$id, ".qmd){.subj}. ", x$effect))
   in_units <- purrr::keep(units, \(u) cs$id %in% unlist(u$cases))
   src <- purrr::map_chr(cs$sources[[1]], \(x) paste0("- [", x$label, "](", x$url, ")"))
+  # no subtitle or categories: the bar under the title carries the citation, domain, and date
   front <- list(
     title = cs$name,
-    subtitle = paste0(cs$citation, " (", cs$year, ")"),
     year = cs$year,
-    domain = cs$domain_name,
-    categories = c(cs$domain_name, "Court case")
+    domain = cs$domain_name
   )
   c(
     "---",
@@ -570,10 +698,15 @@ case_md <- function(cs) {
     "",
     "<!-- Generated by R/build_pages.R from data/cases.yml. Edit the YAML, not this file. -->",
     "",
-    paste0("::: {.cite-bar .domain-", cs$domain, "}"),
-    paste0("[Supreme Court]{.status .status-case} [", cs$citation, "](", cs$opinion_url, "){.cite} ",
+    paste0(":::: {.cite-bar .domain-", cs$domain, "}"),
+    "::: {.cite-badges}",
+    paste0("[", cs$domain_name, "]{.domain-badge .domain-", cs$domain, "} [Supreme Court]{.status .status-case} ",
            "[Decided ", long_date(cs$decided), "]{.cite} [", cs$vote, "]{.cite}"),
     ":::",
+    "::: {.cite-law}",
+    law_md("Opinion", cs$citation, cs$opinion_url, "Official opinion"),
+    ":::",
+    "::::",
     "",
     # question before the court first, then the answer (D-018)
     "::: {.case-brief}",
@@ -582,13 +715,6 @@ case_md <- function(cs) {
     paste0("**Holding.** ", link_wiki(cs$holding, statutes, prefix = "../statutes/")),
     ":::",
     "",
-    "::: {.official-links}",
-    "**Read the opinion** (official text)",
-    "",
-    paste0("[Opinion: ", cs$citation, "](", cs$opinion_url, "){.btn-official}"),
-    ":::",
-    "",
-    if (!is.na(cs$wikipedia)) c(paste0("Background reading: [Wikipedia article on ", cs$short, "](", cs$wikipedia, ") (secondary source)."), ""),
     "## Why it matters",
     "",
     link_wiki(cs$significance, statutes, prefix = "../statutes/"),
@@ -606,8 +732,9 @@ case_md <- function(cs) {
     "",
     "## Sources",
     "",
-    paste0("- Opinion (official): [", cs$citation, "](", cs$opinion_url, ")"),
-    if (!is.na(cs$wikipedia)) paste0("- Background (secondary): [Wikipedia, ", cs$name, "](", cs$wikipedia, ")"),
+    "The official opinion is linked at the top of the page.",
+    "",
+    if (!is.na(cs$wikipedia)) paste0("- Background reading (secondary): [Wikipedia, ", cs$name, "](", cs$wikipedia, ")"),
     src,
     ""
   )

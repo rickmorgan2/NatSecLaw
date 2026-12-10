@@ -94,3 +94,15 @@
   source: The NDAA
   href: ndaa.qmd
   definition: An objection that a pending measure or amendment violates the chamber's rules. If the chair sustains it, the measure or amendment falls unless the rule has been waived.
+
+- term: Recede
+  aliases: [recedes, receded]
+  source: The NDAA
+  href: ndaa.qmd#routes
+  definition: In final House-Senate negotiations, to drop one chamber's version of a provision in favor of the other's. "The House recedes" means the final text follows the Senate's version; "with an amendment" means it was changed on the way.
+
+- term: Freestanding provision
+  aliases: [freestanding]
+  source: The NDAA
+  href: ndaa.qmd
+  definition: A section of an act that does not amend the U.S. Code. It is law, but the Code shows it, if at all, only as a note under a related section, and it often expires on a set date.

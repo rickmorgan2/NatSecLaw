@@ -1,0 +1,218 @@
+# Annual defense authorization acts cited in data/changes.yml (source of truth).
+# Each act was checked against GovInfo: the enacted text (public law, or Statutes at
+# Large before 1995), its MODS legislative history, and, from the 104th Congress on, the
+# conference report or joint explanatory statement that the act treats as one.
+#
+#   fy         fiscal year; changes.yml records cite an act by this number
+#   title      short title as enacted
+#   bill       the bill that became law
+#   public_law, stat, enacted   citation and date; stat is the act's first page
+#   statement  the explanatory statement: label and GovInfo URL (none online before 1995)
+#   note       optional one sentence
+
+- fy: 1987
+  title: National Defense Authorization Act for Fiscal Year 1987
+  bill: S. 2638
+  public_law: "99-661"
+  stat: "100 Stat. 3816"
+  enacted: "1986-11-14"
+
+- fy: 1991
+  title: National Defense Authorization Act for Fiscal Year 1991
+  bill: H.R. 4739
+  public_law: "101-510"
+  stat: "104 Stat. 1485"
+  enacted: "1990-11-05"
+
+- fy: 2005
+  title: Ronald W. Reagan National Defense Authorization Act for Fiscal Year 2005
+  bill: H.R. 4200
+  public_law: "108-375"
+  stat: "118 Stat. 1811"
+  enacted: "2004-10-28"
+  statement:
+    label: "H. Rept. 108-767, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-108hrpt767"
+
+- fy: 2006
+  title: National Defense Authorization Act for Fiscal Year 2006
+  bill: H.R. 1815
+  public_law: "109-163"
+  stat: "119 Stat. 3136"
+  enacted: "2006-01-06"
+  statement:
+    label: "H. Rept. 109-360, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-109hrpt360"
+
+- fy: 2007
+  title: John Warner National Defense Authorization Act for Fiscal Year 2007
+  bill: H.R. 5122
+  public_law: "109-364"
+  stat: "120 Stat. 2083"
+  enacted: "2006-10-17"
+  statement:
+    label: "H. Rept. 109-702, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-109hrpt702"
+
+- fy: 2008
+  title: National Defense Authorization Act for Fiscal Year 2008
+  bill: H.R. 4986
+  public_law: "110-181"
+  stat: "122 Stat. 3"
+  enacted: "2008-01-28"
+  statement:
+    label: "H. Rept. 110-477, conference report on H.R. 1585, which the act adopts as its statement"
+    url: "https://www.govinfo.gov/app/details/CRPT-110hrpt477"
+  note: "The President vetoed the first version, H.R. 1585; this revised bill replaced it."
+
+- fy: 2010
+  title: National Defense Authorization Act for Fiscal Year 2010
+  bill: H.R. 2647
+  public_law: "111-84"
+  stat: "123 Stat. 2190"
+  enacted: "2009-10-28"
+  statement:
+    label: "H. Rept. 111-288, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-111hrpt288"
+
+- fy: 2012
+  title: National Defense Authorization Act for Fiscal Year 2012
+  bill: H.R. 1540
+  public_law: "112-81"
+  stat: "125 Stat. 1298"
+  enacted: "2011-12-31"
+  statement:
+    label: "H. Rept. 112-329, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-112hrpt329"
+
+- fy: 2013
+  title: National Defense Authorization Act for Fiscal Year 2013
+  bill: H.R. 4310
+  public_law: "112-239"
+  stat: "126 Stat. 1632"
+  enacted: "2013-01-02"
+  statement:
+    label: "H. Rept. 112-705, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-112hrpt705"
+
+- fy: 2015
+  title: "Carl Levin and Howard P. 'Buck' McKeon National Defense Authorization Act for Fiscal Year 2015"
+  bill: H.R. 3979
+  public_law: "113-291"
+  stat: "128 Stat. 3292"
+  enacted: "2014-12-19"
+  statement:
+    label: "Joint explanatory statement, Congressional Record, December 4, 2014, H8671 (Book II)"
+    url: "https://www.govinfo.gov/app/details/CREC-2014-12-04/CREC-2014-12-04-pt2-PgH8671"
+
+- fy: 2016
+  title: National Defense Authorization Act for Fiscal Year 2016
+  bill: S. 1356
+  public_law: "114-92"
+  stat: "129 Stat. 726"
+  enacted: "2015-11-25"
+  statement:
+    label: "Joint explanatory statement, Congressional Record, November 5, 2015, H7747 to H8129, with the bill text"
+    url: "https://www.govinfo.gov/app/details/CREC-2015-11-05/CREC-2015-11-05-pt1-PgH7747-5"
+  note: "The President vetoed the first version, H.R. 1735; this revised bill replaced it."
+
+- fy: 2017
+  title: National Defense Authorization Act for Fiscal Year 2017
+  bill: S. 2943
+  public_law: "114-328"
+  stat: "130 Stat. 2000"
+  enacted: "2016-12-23"
+  statement:
+    label: "H. Rept. 114-840, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-114hrpt840"
+
+- fy: 2018
+  title: National Defense Authorization Act for Fiscal Year 2018
+  bill: H.R. 2810
+  public_law: "115-91"
+  stat: "131 Stat. 1283"
+  enacted: "2017-12-12"
+  statement:
+    label: "H. Rept. 115-404, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-115hrpt404"
+
+- fy: 2019
+  title: John S. McCain National Defense Authorization Act for Fiscal Year 2019
+  bill: H.R. 5515
+  public_law: "115-232"
+  stat: "132 Stat. 1636"
+  enacted: "2018-08-13"
+  statement:
+    label: "H. Rept. 115-874, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-115hrpt874"
+
+- fy: 2020
+  title: National Defense Authorization Act for Fiscal Year 2020
+  bill: S. 1790
+  public_law: "116-92"
+  stat: "133 Stat. 1198"
+  enacted: "2019-12-20"
+  statement:
+    label: "H. Rept. 116-333, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-116hrpt333"
+
+- fy: 2021
+  title: William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021
+  bill: H.R. 6395
+  public_law: "116-283"
+  stat: "134 Stat. 3388"
+  enacted: "2021-01-01"
+  statement:
+    label: "H. Rept. 116-617, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-116hrpt617"
+  note: "Enacted over the President's veto."
+
+- fy: 2022
+  title: National Defense Authorization Act for Fiscal Year 2022
+  bill: S. 1605
+  public_law: "117-81"
+  stat: "135 Stat. 1541"
+  enacted: "2021-12-27"
+  statement:
+    label: "Joint explanatory statement, Congressional Record, December 7, 2021, H7265 (Book II)"
+    url: "https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265"
+
+- fy: 2023
+  title: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
+  bill: H.R. 7776
+  public_law: "117-263"
+  stat: "136 Stat. 2395"
+  enacted: "2022-12-23"
+  statement:
+    label: "Joint explanatory statement, Congressional Record, December 8, 2022, H9425"
+    url: "https://www.govinfo.gov/app/details/CREC-2022-12-08/CREC-2022-12-08-pt3-PgH9425-2"
+
+- fy: 2024
+  title: National Defense Authorization Act for Fiscal Year 2024
+  bill: H.R. 2670
+  public_law: "118-31"
+  stat: "137 Stat. 136"
+  enacted: "2023-12-22"
+  statement:
+    label: "H. Rept. 118-301, conference report"
+    url: "https://www.govinfo.gov/app/details/CRPT-118hrpt301"
+
+- fy: 2025
+  title: Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025
+  bill: H.R. 5009
+  public_law: "118-159"
+  stat: "138 Stat. 1773"
+  enacted: "2024-12-23"
+  statement:
+    label: "Joint explanatory statement, Congressional Record, December 10, 2024, H6596"
+    url: "https://www.govinfo.gov/app/details/CREC-2024-12-10/CREC-2024-12-10-pt1-PgH6596"
+
+- fy: 2026
+  title: National Defense Authorization Act for Fiscal Year 2026
+  bill: S. 1071
+  public_law: "119-60"
+  stat: "139 Stat. 718"
+  enacted: "2025-12-18"
+  statement:
+    label: "Joint explanatory statement, Congressional Record, December 10, 2025, H5571"
+    url: "https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2"

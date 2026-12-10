@@ -75,12 +75,9 @@ h2 {
   margin-top: 2.2rem;
 }
 
-// citation bar at the top of each statute page
+// bar under the title of each statute and case page: badges on the first row, then
+// the citations, each linked once to its official text
 .cite-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  align-items: center;
   padding: 0.75rem 1rem;
   margin: 0 0 1.5rem;
   background: #ffffff;
@@ -89,12 +86,26 @@ h2 {
   font-family: $font-family-sans-serif;
   font-size: 0.92rem;
 
+  .cite-badges, .cite-law {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    align-items: center;
+  }
+  .cite-law {
+    margin-top: 0.6rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid $rule;
+  }
+
   p {
     margin: 0;
     display: contents;
-    font-family: inherit;
   }
 }
+
+// outranks the serif rule for reading text (main.content p)
+main.content .cite-bar p { font-family: $font-family-sans-serif; }
 
 .cite-bar .cite,
 .cite-bar a.cite {
@@ -107,7 +118,31 @@ h2 {
   text-decoration: none;
 }
 
-.cite-bar a.cite:hover { border-color: $official; color: $official; }
+// long citations (several Statutes at Large pages) may wrap
+.cite-bar .cite-law .cite { white-space: normal; overflow-wrap: anywhere; }
+
+.cite-bar a.cite-link { border-color: $official; color: $official; }
+.cite-bar a.cite-link:hover,
+.cite-bar a.cite-link:focus-visible { background: $official; color: #ffffff; }
+
+// "Enacted", "Codified", "Opinion"
+.cite-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: $ink-soft;
+}
+.cite-law .cite + .cite-label { margin-left: 0.6rem; }
+
+.domain-badge {
+  padding: 0.05rem 0.55rem;
+  border: 1px solid $ink;
+  border-radius: 3px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
 
 @each $name, $color in $domains {
   .cite-bar.domain-#{$name},
@@ -116,6 +151,7 @@ h2 {
   .flux-item.domain-#{$name},
   .tl-item.domain-#{$name} { border-left-color: $color; }
   .sf-dot.domain-#{$name} { background: $color; }
+  .domain-badge.domain-#{$name} { color: $color; border-color: $color; }
 }
 
 // status badge
@@ -145,6 +181,39 @@ h2 {
   font-size: 0.82rem;
   white-space: nowrap;
 }
+
+// changes by later laws on statute pages: one card per change
+.change {
+  margin: 0 0 0.9rem;
+  padding: 0.55rem 0.9rem;
+  background: #ffffff;
+  border: 1px solid $rule;
+  border-left: 4px solid $ink-soft;
+  break-inside: avoid;
+
+  p { margin: 0 0 0.4rem; }
+  p:last-child { margin: 0; }
+  p:first-child { font-family: $font-family-sans-serif; font-size: 0.92rem; }
+}
+main.content .change p:first-child { font-family: $font-family-sans-serif; }
+
+.change-year { font-weight: 700; font-variant-numeric: tabular-nums; margin-right: 0.15rem; }
+.change-action {
+  padding: 0.02rem 0.45rem;
+  border-radius: 3px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  background: $ink-soft;
+  white-space: nowrap;
+}
+.action-enacted, .action-codified, .action-restated { background: #2f6f4f; }
+.action-amended, .action-clarified { background: #3b5b92; }
+.action-extended { background: #9a6a12; }
+.action-repealed, .action-superseded { background: #8c2f39; }
+.change .change-label { font-family: $font-family-sans-serif; font-size: 0.85rem; font-weight: 600; color: $ink-soft; }
+.change:has(.action-repealed), .change:has(.action-superseded) { border-left-color: #8c2f39; }
 
 // question and holding at the top of each case page
 .case-brief {
@@ -187,31 +256,6 @@ h2 {
   h3 { margin-top: 0; font-size: 1.1rem; }
   .stage-when { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; margin: 0 0 0.4rem; }
   p:last-child, ul:last-child { margin-bottom: 0; }
-}
-
-// official text buttons on statute pages
-.official-links {
-  margin: 0 0 1.5rem;
-  padding: 0.7rem 1rem;
-  background: #eef4f9;
-  border: 1px solid #c9dbe9;
-  font-family: $font-family-sans-serif;
-
-  p { font-family: $font-family-sans-serif; margin: 0 0 0.4rem; }
-  p:last-child { margin: 0; }
-}
-
-a.btn-official {
-  display: inline-block;
-  margin: 0.15rem 0.4rem 0.15rem 0;
-  padding: 0.3rem 0.8rem;
-  background: $official;
-  color: #ffffff;
-  border-radius: 3px;
-  text-decoration: none;
-  font-size: 0.9rem;
-
-  &:hover, &:focus-visible { background: darken($official, 8%); color: #ffffff; }
 }
 
 // repealed and superseded marking, and the site-wide switch
@@ -1024,7 +1068,7 @@ table.dataTable a {
 @media print {
   #quarto-header, .quarto-search, #quarto-margin-sidebar, #quarto-sidebar, nav.page-navigation,
   .page-footer, .historic-switch, .inline-toggle, .read-check, .graph-controls, .graph-full-btn,
-  .html-widget, .graph-legend, .graph-pick, .unit-nav, .statute-filters, .doors, .btn-official, .fc-buttons { display: none !important; }
+  .html-widget, .graph-legend, .graph-pick, .unit-nav, .statute-filters, .doors, .fc-buttons { display: none !important; }
 
   body { background: #ffffff; font-size: 11pt; }
   main.content { margin: 0 !important; }
@@ -1036,6 +1080,7 @@ table.dataTable a {
   .reading-card, .tl-item, .member-card { break-inside: avoid; }
 
   // show where official links go
-  .official-links a.btn-official, .reading-links a { text-decoration: underline; }
-  a[href^="http"]:not(.cite)::after { content: " <" attr(href) ">"; font-size: 0.8em; word-break: break-all; color: $ink-soft; }
+  .reading-links a { text-decoration: underline; }
+  a[href^="http"]:not(.cite)::after,
+  a.cite-link[href^="http"]::after { content: " <" attr(href) ">"; font-size: 0.8em; word-break: break-all; color: $ink-soft; }
 }

@@ -103,9 +103,9 @@
   usc: "50 U.S.C. 1541 note"
   status: repealed
   status_note: >-
-    Repealed by the National Defense Authorization Act for Fiscal Year 2026
-    (Pub. L. 119-60), signed December 18, 2025. It was the first repeal of a war
-    authorization since the Gulf of Tonkin Resolution was repealed in 1971.
+    Repealed, together with the 1991 Gulf War authorization, by Sec. 8370 of the
+    National Defense Authorization Act for Fiscal Year 2026 (Pub. L. 119-60), signed
+    December 18, 2025.
   summary: >-
     Authorized the President to use the armed forces to defend U.S. national
     security against the continuing threat posed by Iraq and to enforce relevant
@@ -170,7 +170,7 @@
   stat: "78 Stat. 384"
   status: repealed
   status_note: >-
-    Repealed in January 1971 by section 12 of Pub. L. 91-672, an amendment to the
+    Terminated in January 1971 by section 12 of Pub. L. 91-672, an act amending the
     Foreign Military Sales Act.
   summary: >-
     A joint resolution approving 'all necessary measures' by the President to repel
@@ -397,3 +397,37 @@
     depends on the armed conflict authorized by the [[aumf-2001]]. It also amended the
     habeas provisions of the [[dta-2005]].
   tags: [detention, military commissions, habeas corpus, Guantanamo, law of war]
+
+- id: fms-amendments-1971
+  title: An Act to Amend the Foreign Military Sales Act (1971)
+  short: 1971 FMS Act amendments
+  year: 1971
+  enacted: "1971-01-12"
+  domain: war-powers
+  layer: provision
+  public_law: "91-672"
+  stat: "84 Stat. 2053"
+  usc: "22 U.S.C. 2412"
+  status: in-force
+  status_note: >-
+    Sec. 10, the requirement that foreign assistance appropriations be authorized by
+    law, remains in force at 22 U.S.C. 2412. The termination of the Gulf of Tonkin
+    Resolution in Sec. 12 took effect in January 1971.
+  summary: >-
+    Ended the Gulf of Tonkin Resolution and required that money appropriated for
+    foreign assistance first be authorized by law. The rest of the act amended the
+    Foreign Military Sales Act: credit ceilings, excess defense articles, and limits
+    on third-country transfers.
+  provisions:
+    - "Sec. 12: terminated the Gulf of Tonkin Resolution, effective when the second session of the 91st Congress adjourned."
+    - "Sec. 10 (22 U.S.C. 2412): no foreign assistance appropriation, including for military sales, may be spent unless authorized by law, or beyond an amount set by law."
+    - "Sec. 8: the value of excess defense articles granted to a country counts against military assistance funds, above a yearly threshold, with reports to Congress."
+    - "Sec. 9: the President may approve a third-country transfer of a U.S. defense article only if the United States would itself transfer it to that country."
+  significance: >-
+    Its Sec. 12 ended the authorization that had underpinned the Vietnam War; see the
+    [[tonkin-1964]]. Its Sec. 10 is why foreign aid needs an authorization
+    as well as an appropriation; each year's [[sfops-approps-annual|State and foreign
+    operations appropriations act]] waives it for the funds it provides. It amended
+    the act that became the [[aeca-1976]].
+  tags: [war powers, repeal, foreign assistance, authorization, arms sales]
+  checked: "2026-12-09"

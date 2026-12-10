@@ -2,6 +2,7 @@ id,title,year,enacted,domain,layer,status,public_law,statutes_at_large,us_code,u
 constitution-war-powers,U.S. Constitution: War and Foreign Affairs Powers,1788,,Constitutional and code foundations,Constitution,In force,,,"U.S. Const. art. I, sec. 8; art. II, secs. 2-3",,statutes/constitution-war-powers.html
 militia-acts-1792,Militia Acts of 1792,1792,1792-05-02,Constitutional and code foundations,Framework statute,Superseded,,1 Stat. 264; 1 Stat. 271,10 U.S.C. 246,10,statutes/militia-acts-1792.html
 neutrality-1794,Neutrality Act of 1794,1794,1794-06-05,Constitutional and code foundations,Framework statute,In force,,1 Stat. 381,18 U.S.C. 958-962,18,statutes/neutrality-1794.html
+militia-act-1795,Militia Act of 1795,1795,1795-02-28,Constitutional and code foundations,Framework statute,Superseded,,1 Stat. 424,,,statutes/militia-act-1795.html
 alien-enemies-1798,Alien Enemies Act of 1798,1798,1798-07-06,Constitutional and code foundations,Framework statute,In force,,1 Stat. 577,50 U.S.C. 21-24,50,statutes/alien-enemies-1798.html
 logan-1799,Logan Act,1799,1799-01-30,Constitutional and code foundations,Targeted provision,In force,,1 Stat. 613,18 U.S.C. 953,18,statutes/logan-1799.html
 insurrection-1807,Insurrection Act,1807,,War powers and use of force,Framework statute,In force,,2 Stat. 443,10 U.S.C. 251-255,10,statutes/insurrection-1807.html
@@ -23,12 +24,14 @@ selective-service-1948,Military Selective Service Act,1948,1948-06-24,Defense or
 smith-mundt-1948,U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt),1948,1948-01-27,Related foreign policy,Framework statute,In force,80-402,62 Stat. 6,22 U.S.C. 1431 et seq.,22,statutes/smith-mundt-1948.html
 cia-act-1949,Central Intelligence Agency Act of 1949,1949,1949-06-20,Intelligence and surveillance,Framework statute,In force,81-110,63 Stat. 208,50 U.S.C. 3501-3523,50,statutes/cia-act-1949.html
 defense-approps-annual,Department of Defense Appropriations Act (annual series),1949,,Appropriations and the power of the purse,Specific authorization,In force,119-75,140 Stat. 174,,10,statutes/defense-approps-annual.html
+mdaa-1949,Mutual Defense Assistance Act of 1949,1949,1949-10-06,"Foreign aid, fragility and sanctions",Specific authorization,Superseded,81-329,63 Stat. 714,,,statutes/mdaa-1949.html
 nsa-amendments-1949,National Security Act Amendments of 1949,1949,1949-08-10,Defense organization and arms transfers,Framework statute,In force,81-216,63 Stat. 578,"10 U.S.C. 111, 151",10,statutes/nsa-amendments-1949.html
 dpa-1950,Defense Production Act of 1950,1950,1950-09-08,Defense organization and arms transfers,Framework statute,Partly expired,81-774,64 Stat. 798,50 U.S.C. 4501 et seq.,50,statutes/dpa-1950.html
 ucmj-1950,Uniform Code of Military Justice,1950,1950-05-05,Defense organization and arms transfers,Framework statute,In force,81-506,64 Stat. 107,10 U.S.C. 801-946a,10,statutes/ucmj-1950.html
 mutual-security-1951,Mutual Security Act of 1951,1951,1951-10-10,"Foreign aid, fragility and sanctions",Specific authorization,Superseded,82-165,65 Stat. 373,,,statutes/mutual-security-1951.html
 reserve-mobilization,Reserve and National Guard Mobilization Authorities,1952,,War powers and use of force,Framework statute,In force,82-476,66 Stat. 481,"10 U.S.C. 12301-12304b, 12406",10,statutes/reserve-mobilization.html
 aea-1954,Atomic Energy Act of 1954,1954,1954-08-30,Defense organization and arms transfers,Framework statute,In force,83-703,68 Stat. 919,42 U.S.C. 2011 et seq.,42,statutes/aea-1954.html
+msa-1954,Mutual Security Act of 1954,1954,1954-08-26,"Foreign aid, fragility and sanctions",Specific authorization,Superseded,83-665,68 Stat. 832,,,statutes/msa-1954.html
 state-basic-1956,State Department Basic Authorities Act of 1956,1956,1956-08-01,Related foreign policy,Framework statute,In force,84-885,70 Stat. 890,22 U.S.C. 2651a et seq.,22,statutes/state-basic-1956.html
 title10-usc,"Title 10, U.S. Code: Armed Forces",1956,1956-08-10,Constitutional and code foundations,Code title overview,In force,84-1028,70A Stat. 1,10 U.S.C. 101 et seq.,10,statutes/title10-usc.html
 title32-usc,"Title 32, U.S. Code: National Guard",1956,1956-08-10,Constitutional and code foundations,Code title overview,In force,84-1028,70A Stat. 596,32 U.S.C. 101 et seq.,32,statutes/title32-usc.html
@@ -41,6 +44,7 @@ sec232-1962,"Trade Expansion Act of 1962, Section 232",1962,1962-10-11,Related f
 tonkin-1964,Gulf of Tonkin Resolution,1964,1964-08-10,War powers and use of force,Specific authorization,Repealed,88-408,78 Stat. 384,,,statutes/tonkin-1964.html
 fmf,"Foreign Military Financing (Arms Export Control Act, Sec. 23)",1968,1968-10-22,Defense organization and arms transfers,Targeted provision,In force,90-629,82 Stat. 1324,22 U.S.C. 2763,22,statutes/fmf.html
 fms,"Foreign Military Sales (Arms Export Control Act, Secs. 21-22)",1968,1968-10-22,Defense organization and arms transfers,Targeted provision,In force,90-629,82 Stat. 1323,22 U.S.C. 2761-2762,22,statutes/fms.html
+fms-amendments-1971,An Act to Amend the Foreign Military Sales Act (1971),1971,1971-01-12,War powers and use of force,Targeted provision,In force,91-672,84 Stat. 2053,22 U.S.C. 2412,22,statutes/fms-amendments-1971.html
 case-zablocki-1972,Case-Zablocki Act,1972,1972-08-22,War powers and use of force,Targeted provision,In force,92-403,86 Stat. 619,1 U.S.C. 112b,1,statutes/case-zablocki-1972.html
 case-church-1973,Case-Church Amendment,1973,1973-07-01,Appropriations and the power of the purse,Targeted provision,Lapsed,93-50,87 Stat. 129,,,statutes/case-church-1973.html
 wpr-1973,War Powers Resolution,1973,1973-11-07,War powers and use of force,Framework statute,In force,93-148,87 Stat. 555,50 U.S.C. 1541-1550,50,statutes/wpr-1973.html
@@ -64,6 +68,7 @@ goldwater-nichols-1986,Goldwater-Nichols Department of Defense Reorganization Ac
 nunn-cohen-1986,Nunn-Cohen Amendment,1986,1986-11-14,Defense organization and arms transfers,Framework statute,In force,99-661,100 Stat. 3816,10 U.S.C. 167,10,statutes/nunn-cohen-1986.html
 sec284-counterdrug-1990,Defense Support for Counterdrug Activities (10 U.S.C. 284),1990,1990-11-05,War powers and use of force,Targeted provision,In force,101-510,104 Stat. 1485,10 U.S.C. 284; 10 U.S.C. 124,10,statutes/sec284-counterdrug-1990.html
 aumf-gulf-1991,Authorization for Use of Military Force Against Iraq Resolution (1991),1991,1991-01-14,War powers and use of force,Specific authorization,Repealed,102-1,105 Stat. 3,50 U.S.C. 1541 note,50,statutes/aumf-gulf-1991.html
+iaa-1991,"Intelligence Authorization Act, Fiscal Year 1991",1991,1991-08-14,Intelligence and surveillance,Framework statute,In force,102-88,105 Stat. 429,50 U.S.C. 3091-3093,50,statutes/iaa-1991.html
 nunn-lugar-1991,Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar),1991,1991-12-12,Defense organization and arms transfers,Specific authorization,In force,102-228,105 Stat. 1691,22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq.,22; 50,statutes/nunn-lugar-1991.html
 aedpa-1996,Antiterrorism and Effective Death Penalty Act of 1996,1996,1996-04-24,Related foreign policy,Specific authorization,In force,104-132,110 Stat. 1214,8 U.S.C. 1189; 18 U.S.C. 2339B,8; 18,statutes/aedpa-1996.html
 helms-burton-1996,Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996,1996,1996-03-12,"Foreign aid, fragility and sanctions",Specific authorization,In force,104-114,110 Stat. 785,22 U.S.C. 6021 et seq.,22,statutes/helms-burton-1996.html

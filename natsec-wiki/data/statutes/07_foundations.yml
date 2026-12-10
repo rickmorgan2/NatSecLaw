@@ -99,9 +99,10 @@
   usc_path: "10/246"
   status: superseded
   status_note: >-
-    Replaced in stages by the Militia Act of 1795, the Insurrection Act of 1807,
-    and the Militia Act of 1903. The statutory definition of the militia survives
-    at 10 U.S.C. 246.
+    Superseded in two steps. The Militia Act of 1795 repealed and replaced the
+    calling-forth act (Sec. 10), and the Militia Act of 1903 repealed the Revised
+    Statutes sections that carried forward the 1792 organization of the militia
+    (Sec. 25). The statutory definition of the militia survives at 10 U.S.C. 246.
   summary: >-
     Two acts passed a week apart. The first let the President call out state
     militias to repel invasion, suppress insurrection, and enforce federal law.
@@ -232,7 +233,9 @@
   usc: "32 U.S.C. 101 et seq."
   usc_path: "32/101"
   status: superseded
-  status_note: Carried forward by the National Defense Act of 1916 and now reflected in Titles 10 and 32.
+  status_note: >-
+    Superseded by the National Defense Act of 1916, which carried its system
+    forward; what remains is reflected in Titles 10 and 32.
   summary: >-
     Replaced the 1792 militia system. It divided the militia into an organized
     part, the National Guard, and an unorganized reserve, and gave the Guard
@@ -261,7 +264,10 @@
   usc_path: "10/10101"
   usc_titles: [32]
   status: superseded
-  status_note: Amended heavily in 1920 and 1933 and absorbed into Titles 10 and 32 by the 1956 codification.
+  status_note: >-
+    Superseded by the 1956 act that enacted Titles 10 and 32 as positive law
+    (Pub. L. 84-1028, 70A Stat. 1), which restated its remaining provisions. It had
+    been amended heavily in 1920 and 1933.
   summary: >-
     The first comprehensive statute organizing U.S. land forces. It defined the
     Army as the Regular Army, the National Guard, and a federal reserve, and it
@@ -318,7 +324,11 @@
   public_law: "77-11"
   stat: "55 Stat. 31"
   status: superseded
-  status_note: Expired after the Second World War. A Ukraine-specific lend-lease law enacted in 2022 lapsed in 2023 without being used.
+  status_note: >-
+    Expired after the Second World War. The Mutual Defense Assistance Act of 1949
+    created the postwar program of military aid to allies that took its place. A
+    Ukraine-specific lend-lease law enacted in 2022 lapsed in 2023 without being
+    used.
   summary: >-
     Authorized the President to sell, transfer, lend, or lease defense articles
     to any country whose defense he judged vital to the defense of the United
@@ -347,7 +357,10 @@
   public_law: "82-165"
   stat: "65 Stat. 373"
   status: superseded
-  status_note: Replaced by the Mutual Security Act of 1954 and then by the Foreign Assistance Act of 1961.
+  status_note: >-
+    Superseded by the Mutual Security Act of 1954, which repealed it
+    (Sec. 542(a)(9)). The Foreign Assistance Act of 1961 in turn replaced the 1954
+    act.
   summary: >-
     Merged the Marshall Plan's economic aid, military assistance to allies, and
     technical assistance into one program under one agency, with the stated
@@ -532,3 +545,100 @@
     the decisive legal question in domestic deployments. Its roots are in the
     [[dick-act-1903]].
   tags: [Title 32, National Guard, federalism, domestic deployment, U.S. Code]
+
+- id: militia-act-1795
+  title: Militia Act of 1795
+  short: Militia Act of 1795
+  year: 1795
+  enacted: "1795-02-28"
+  domain: foundations
+  layer: framework
+  stat: "1 Stat. 424"
+  status: superseded
+  status_note: >-
+    Its calling-forth provisions passed into the Revised Statutes and were restated in
+    Title 10 when that title was enacted in 1956. They survive, much amended, in the
+    Insurrection Act chapter, 10 U.S.C. 251-255.
+  summary: >-
+    Gave the President standing authority to call out the state militias to repel
+    invasion, to suppress an insurrection against a state at its request, and to
+    execute federal law obstructed by combinations too powerful for the courts. It
+    replaced the 1792 calling-forth act and dropped that act's requirement that a
+    federal judge first certify the need.
+  provisions:
+    - "Sec. 1: militia may be called out to repel invasion and, on a state's request, to suppress an insurrection against its government."
+    - "Sec. 2: militia may be called out when federal law is opposed or obstructed by combinations too powerful for the courts and marshals, for up to 30 days after the next session of Congress begins."
+    - "Sec. 3: the President must first order the insurgents by proclamation to disperse."
+    - "Secs. 4-7: militia in federal service are under the articles of war and serve no more than three months a year; those who refuse the call face courts-martial of militia officers."
+    - "Sec. 10: repealed the calling-forth act of May 2, 1792."
+  significance: >-
+    This is the core of the domestic calling-forth power. The [[insurrection-1807]]
+    let the President use the regular army and navy wherever this act allowed the
+    militia to be called, and the two survive together in the Insurrection Act
+    chapter of [[title10-usc|Title 10]]. In Martin v. Mott (1827) the Supreme Court
+    held that the President's judgment that the act's conditions were met was
+    conclusive. It replaced the calling-forth half of the [[militia-acts-1792]].
+  tags: [militia, calling forth, insurrection, domestic use of force]
+  checked: "2026-12-09"
+
+- id: mdaa-1949
+  title: Mutual Defense Assistance Act of 1949
+  short: Mutual Defense Assistance Act
+  year: 1949
+  enacted: "1949-10-06"
+  domain: aid-sanctions
+  layer: authorizing
+  public_law: "81-329"
+  stat: "63 Stat. 714"
+  status: superseded
+  status_note: >-
+    Repealed in 1954 by Sec. 542(a)(5) of the Mutual Security Act of 1954, which
+    consolidated it with the other postwar aid statutes.
+  summary: >-
+    Created the first postwar program of military aid to allies: equipment,
+    materials, and services for the North Atlantic Treaty countries, Greece and
+    Turkey, Iran, Korea, and the Philippines, each subject to an agreement on how the
+    aid would be used.
+  provisions:
+    - "Title I: military assistance to North Atlantic Treaty parties that requested it, to build the treaty's integrated defense."
+    - "Title II: continued military aid to Greece and Turkey."
+    - "Title III: military aid to Iran, the Republic of Korea, and the Philippines, and an emergency fund for the general area of China."
+    - "Title IV: aid only under agreements assuring its use for the act's purposes, and other general provisions."
+  significance: >-
+    It began the Cold War system of military assistance that the [[lend-lease-1941]]
+    had foreshadowed in wartime. The [[mutual-security-1951]] put it under one
+    mutual security program, the [[msa-1954]] repealed and absorbed it, and the
+    [[faa-1961]] carries its descendants today, such as the drawdown and excess
+    defense article authorities.
+  tags: [military assistance, NATO, foreign aid, Cold War]
+  checked: "2026-12-09"
+
+- id: msa-1954
+  title: Mutual Security Act of 1954
+  short: Mutual Security Act of 1954
+  year: 1954
+  enacted: "1954-08-26"
+  domain: aid-sanctions
+  layer: authorizing
+  public_law: "83-665"
+  stat: "68 Stat. 832"
+  status: superseded
+  status_note: >-
+    Repealed, except for a list of sections kept in force, by Sec. 642(a)(2) of the
+    Foreign Assistance Act of 1961.
+  summary: >-
+    Consolidated the postwar foreign aid statutes, including the Mutual Defense
+    Assistance Act of 1949 and the mutual security acts of 1951 to 1953, into one act
+    covering military assistance, development assistance, and technical cooperation.
+  provisions:
+    - "Title I: mutual defense assistance, the military aid program."
+    - "Title II: development assistance."
+    - "Title III: technical cooperation."
+    - "Title IV: other programs."
+    - "Sec. 542: repealed the earlier aid statutes, among them the Mutual Defense Assistance Act of 1949 and the Mutual Security Acts of 1951, 1952, and 1953."
+  significance: >-
+    It was the framework for foreign aid for seven years, amended every year, until
+    the [[faa-1961]] replaced it and separated economic from military aid. It
+    superseded the [[mutual-security-1951]] and the [[mdaa-1949]].
+  tags: [foreign aid, military assistance, mutual security]
+  checked: "2026-12-09"

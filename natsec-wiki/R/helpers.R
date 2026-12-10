@@ -296,6 +296,61 @@ load_cases <- function(path = "data/cases.yml") {
     dplyr::arrange(year, name)
 }
 
+# later laws that changed a statute (data/changes.yml) ------------------------------
+
+# an action read from the changed law's side, and from the changing law's side
+change_actions <- c(
+  enacted = "Enacted", amended = "Amended", extended = "Extended", codified = "Codified",
+  restated = "Restated", repealed = "Repealed", superseded = "Superseded", clarified = "Clarified"
+)
+
+# how a defense authorization provision got into the act; defined on ndaa.qmd#routes
+route_labels <- c(house = "House bill", senate = "Senate bill", both = "Both bills", final = "Final agreement")
+
+# the annual defense authorization acts that changes.yml cites, one row per fiscal year
+load_ndaa_acts <- function(path = "data/ndaa_acts.yml") {
+  recs <- yaml::read_yaml(path)
+  tibble::tibble(
+    fy              = purrr::map_int(recs, "fy"),
+    title           = chr_field(recs, "title"),
+    bill            = chr_field(recs, "bill"),
+    public_law      = chr_field(recs, "public_law"),
+    stat            = chr_field(recs, "stat"),
+    enacted         = chr_field(recs, "enacted"),
+    statement_label = purrr::map_chr(recs, \(x) x$statement$label %||% NA_character_),
+    statement_url   = purrr::map_chr(recs, \(x) x$statement$url %||% NA_character_),
+    note            = chr_field(recs, "note")
+  ) |>
+    dplyr::mutate(act_url = dplyr::coalesce(plaw_url(public_law), stat_url(stat))) |>
+    dplyr::arrange(fy)
+}
+
+# one row per change, dated by the NDAA's enactment or else the changing law's
+load_changes <- function(path = "data/changes.yml", statutes = load_statutes(), acts = load_ndaa_acts()) {
+  recs <- yaml::read_yaml(path)
+  tibble::tibble(
+    statute    = chr_field(recs, "statute"),
+    by         = chr_field(recs, "by"),
+    fy         = suppressWarnings(as.integer(chr_field(recs, "fy"))),
+    section    = chr_field(recs, "section"),
+    stat       = chr_field(recs, "stat"),
+    action     = chr_field(recs, "action"),
+    what       = chr_field(recs, "what"),
+    route      = chr_field(recs, "route"),
+    route_note = chr_field(recs, "route_note"),
+    date       = chr_field(recs, "date")
+  ) |>
+    dplyr::left_join(dplyr::select(acts, fy, act_enacted = enacted, statement_url), by = "fy", na_matches = "never") |>
+    dplyr::left_join(dplyr::select(statutes, by = id, by_enacted = enacted, by_year = year, by_short = short,
+                                   by_layer = layer), by = "by") |>
+    dplyr::mutate(
+      date      = dplyr::coalesce(date, act_enacted, by_enacted),
+      year      = dplyr::coalesce(as.integer(substr(date, 1, 4)), by_year),
+      stat_link = stat_url(stat)
+    ) |>
+    dplyr::arrange(year, date, fy)
+}
+
 # agencies, offices, committees, and courts for the Who's who page
 load_institutions <- function(path = "data/institutions.yml") {
   if (!file.exists(path)) return(list())

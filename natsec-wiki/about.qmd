@@ -17,9 +17,9 @@ Some entries are single provisions rather than whole acts, where the provision m
 
 ## Reading a statute page
 
-Each page has the same parts: a citation bar whose citations link to the official text; the law's status and layer; a summary that leads with what the law does; buttons to the enacted text and the current code; key provisions; why the law matters; its current status and the date it was last checked; for programs, funding and administration; the court cases that interpreted it; where it sits (domain, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; and sources.
+Each page has the same parts. A bar under the title gives the law's domain, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for programs, funding and administration; changes by later laws, each with the changing law and section, the page where it begins, what it did, and, for a defense authorization, the route it took into the act; on a law that changed others, the changes it made; the court cases that interpreted it; where it sits (domain, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; and its other sources. Court case pages follow the same pattern, with the official opinion linked in the bar.
 
-Links to repealed and superseded statutes are marked with a dagger (†). Terms with a dotted underline show a definition when you hover over or tap them; all of them are in the [glossary](study/glossary.qmd).
+A repealed or superseded law's page names the law that repealed or superseded it, in the notice at the top. Links to repealed and superseded statutes are marked with a dagger (†). Terms with a dotted underline show a definition when you hover over or tap them; all of them are in the [glossary](study/glossary.qmd).
 
 ## Layers
 

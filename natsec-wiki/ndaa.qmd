@@ -10,7 +10,7 @@ source("R/helpers.R")
 statutes <- load_statutes()
 ```
 
-The National Defense Authorization Act (NDAA) is the annual law that authorizes the Defense Department's programs and the Energy Department's nuclear weapons programs, and sets defense policy. It does not provide money; the [defense appropriations act](statutes/defense-approps-annual.qmd) does that. Congress has enacted an NDAA every year since the early 1960s. Because it is the one national security bill both parties expect to pass, it also carries bills from other committees. This page walks through one cycle, from the budget request to the President's signature. Statute details are on the [NDAA entry](statutes/ndaa-annual.qmd).
+The National Defense Authorization Act (NDAA) is the annual law that authorizes the Defense Department's programs and the Energy Department's nuclear weapons programs, and sets defense policy. It does not provide money; the [defense appropriations act](statutes/defense-approps-annual.qmd) does that. Congress has enacted an NDAA every year since the early 1960s. Because it is the one national security bill both parties expect to pass, it also carries bills from other committees. This page walks through one cycle, from the budget request to the President's signature, explains how to trace a provision back to the bill it came from, and lists [what each act changed](#what-ndaas-changed) in the laws this wiki covers. Statute details are on the [NDAA entry](statutes/ndaa-annual.qmd).
 
 ## At a glance
 
@@ -145,6 +145,27 @@ Some practical points for offices:
 - **Report language is the lighter tool.** A request for a briefing or a report is easier to get adopted than bill text. It is often how an office first puts an issue in front of the Department.
 - **Track the provision to the end.** A provision in one chamber's bill is only a negotiating position until the compromise text is released.
 
+### Routes in this wiki {#routes}
+
+Each NDAA change on a statute page notes the route its provision took into the act, as the act's explanatory statement records it:
+
+- **House bill.** Only the House's bill had the provision. The Senate side receded, often with an amendment.
+- **Senate bill.** Only the Senate's bill had it. In years when the Senate did not pass its own bill, the statement refers to the Senate committee's reported bill.
+- **Both bills.** Each chamber's bill had a version. The statement says whose text the final act used and how it was changed.
+- **Final agreement.** Neither bill had it, and the negotiators added it in the final text. Bills from other committees often enter this way.
+
+The route says which chamber's bill carried the provision. Whether it began in the chairman's mark, at markup, or as a floor amendment is in that chamber's committee report and amendment record, not in the statement.
+
+## Tracing a provision
+
+To find where a provision came from, or what later acts did to it:
+
+1. **Find the section in the enacted act.** Each act is on GovInfo as a public law and in the Statutes at Large. Note the division, title, and section, and the Statutes at Large page where the section begins; that page cite is how staff point to it.
+2. **Read the explanatory statement's entry for the section.** Entries follow the act's section order. Each says whether the House bill, the Senate bill, or both had the provision, gives their section numbers, and says how it was resolved: for example, "The House recedes with an amendment" or "The agreement includes the Senate provision." In some years the statement is part of a conference report (an H. Rept.); in others it is printed in the Congressional Record. Each act listed on this page links its statement.
+3. **Go back to the chamber's bill and report.** The House or Senate section number leads to that chamber's bill and its committee report, which explain the committee's reasoning. Floor amendments appear in the House Rules Committee's list of amendments made in order and in the Congressional Record.
+4. **Follow it forward.** Later acts often amend an NDAA provision; their text says "as most recently amended by section ..." of an earlier act. For a provision codified in the U.S. Code, the GovInfo page for the Code section lists every amendment in its notes. For a freestanding provision, search later acts for its citation.
+5. **Check this wiki's statute page.** Each entry lists the changes recorded here under "Changes by later laws," with the section, the page where it begins, and the route.
+
 ## Anatomy of the act
 
 The title structure is stable from year to year, and section numbers follow the title: title X starts at section 1001, title XII at 1201, and so on. That is why an NDAA provision is usually cited as a year and a four-digit section, such as section 1250 of the fiscal 2016 act, which created the [Ukraine Security Assistance Initiative](statutes/usai-2016.qmd). The table shows the fiscal 2026 act (Pub. L. 119-60), checked against the GovInfo text.
@@ -168,13 +189,14 @@ Titles from XIII onward change most from year to year. Where to look for common 
 
 ```{r}
 #| output: asis
-born <- statutes |>
-  dplyr::filter(stringr::str_detect(title, "NDAA")) |>
-  dplyr::arrange(year)
-cat(paste0("- [", born$title, "](statutes/", born$id, ".qmd){.subj}"), sep = "\n")
+acts <- load_ndaa_acts()
+ndaa_changes <- load_changes(statutes = statutes, acts = acts) |> dplyr::filter(by == "ndaa-annual")
+short_of <- stats::setNames(statutes$short, statutes$id)
+sec_txt <- \(x) paste0(ifelse(grepl("[,-]| and |following", x), "secs. ", "sec. "), x)
+born <- ndaa_changes |> dplyr::filter(action == "enacted")
+cat(paste0("- [", short_of[born$statute], "](statutes/", born$statute, ".qmd){.subj}: ",
+           sec_txt(born$section), " of the [fiscal ", born$fy, " act](#fy", born$fy, ")"), sep = "\n")
 ```
-
-Many other entries were enacted as NDAA provisions or carried in an NDAA, among them the [Global Magnitsky Act](statutes/glomag-2016.qmd), the [Caesar Act](statutes/caesar-2019.qmd), the [Export Control Reform Act](statutes/ecra-2018.qmd), and [FIRRMA](statutes/firrma-2018.qmd).
 
 ## Bills that ride along
 
@@ -187,27 +209,49 @@ Because the NDAA is expected to pass, committees attach their own bills to it, u
 
 Supporters argue that this gets bipartisan work enacted that could not get floor time on its own. Critics argue that it narrows debate, adds provisions few members have read, and makes the final bill harder to oppose.
 
-## Recent acts
+## What NDAAs changed in this wiki {#what-ndaas-changed}
 
-All checked against GovInfo.
-
-| Fiscal year | Enacted bill | Public law | Became law |
-|---|---|---|---|
-| 2026 | S. 1071 | [119-60](https://www.govinfo.gov/link/plaw/119/public/60) | December 18, 2025 |
-| 2025 | H.R. 5009 | [118-159](https://www.govinfo.gov/link/plaw/118/public/159) | December 23, 2024 |
-| 2024 | H.R. 2670 | [118-31](https://www.govinfo.gov/link/plaw/118/public/31) | December 22, 2023 |
-| 2023 | H.R. 7776 | [117-263](https://www.govinfo.gov/link/plaw/117/public/263) | December 23, 2022 |
-| 2022 | S. 1605 | [117-81](https://www.govinfo.gov/link/plaw/117/public/81) | December 27, 2021 |
-| 2021 | H.R. 6395 | [116-283](https://www.govinfo.gov/link/plaw/116/public/283) | January 1, 2021 (veto overridden) |
-| 2020 | S. 1790 | [116-92](https://www.govinfo.gov/link/plaw/116/public/92) | December 20, 2019 |
+Each act below lists the entries it created or changed: the section, the Statutes at Large page where the section begins, what it did, and the route it took into the act. The same records appear on each statute's page under "Changes by later laws." Every act, section, and route was checked against the GovInfo text of the act and its explanatory statement.
 
 **Fiscal 2027.** The House passed H.R. 8800 on July 22, 2026. The Senate had not passed its bill (S. 4784). Press reports say the Armed Services committees released a compromise text on December 8, 2026; it had not been voted on in either chamber as of December 9. Check current status.
 
+```{r}
+#| output: asis
+listed <- acts |> dplyr::filter(fy %in% ndaa_changes$fy) |> dplyr::arrange(dplyr::desc(fy))
+seen_urls <- character(0)
+n_by <- table(ndaa_changes$fy)
+cat("| Fiscal year | Act | Bill | Public law | Became law | Changes |", "|---|---|---|---|---|---|", sep = "\n")
+cat(paste0("| [", listed$fy, "](#fy", listed$fy, ") | ", listed$title, " | ", listed$bill, " | ", listed$public_law,
+           " | ", long_date(listed$enacted), " | ", as.integer(n_by[as.character(listed$fy)]), " |"), sep = "\n")
+for (i in seq_len(nrow(listed))) {
+  a <- listed[i, ]
+  rows <- ndaa_changes |> dplyr::filter(fy == a$fy)
+  cat("\n\n### Fiscal ", a$fy, " {#fy", a$fy, "}\n\n", sep = "")
+  cat("**", a$title, ".** ", a$bill, ", [Pub. L. ", a$public_law, "](", a$act_url, "), ", a$stat, ", signed ",
+      long_date(a$enacted), ".", if (!is.na(a$note)) paste0(" ", a$note),
+      if (!is.na(a$statement_url)) paste0(" Explanatory statement: [", a$statement_label, "](", a$statement_url, ").")
+      else " Its conference report predates GovInfo's collection, so no explanatory statement is linked.",
+      "\n\n", sep = "")
+  items <- purrr::map_chr(seq_len(nrow(rows)), \(j) {
+    r <- rows[j, ]
+    verb <- if (r$action == "enacted") "enacted as " else paste0(tolower(change_actions[[r$action]]), " by ")
+    # link a page once; a second change in the same section gets the cite as text
+    pg <- if (is.na(r$stat_link)) "" else if (r$stat_link %in% seen_urls) paste0(" (", r$stat, ")") else {
+      seen_urls <<- c(seen_urls, r$stat_link)
+      paste0(" ([", r$stat, "](", r$stat_link, "))")
+    }
+    paste0("- [", short_of[[r$statute]], "](statutes/", r$statute, ".qmd){.subj}: ", verb, sec_txt(r$section), pg, ". ",
+           link_wiki(r$what, statutes, prefix = "statutes/"),
+           if (!is.na(r$route)) paste0(" *Route: [", route_labels[[r$route]], "](#routes).*") else "")
+  })
+  cat(items, sep = "\n")
+}
+```
+
 ## Sources
 
-- GovInfo, [Pub. L. 119-60](https://www.govinfo.gov/link/plaw/119/public/60) (FY2026 NDAA): sections 2 to 5, 4001, and 8101, and the division and title structure.
+- GovInfo, each act listed above and its explanatory statement, linked under [What NDAAs changed in this wiki](#what-ndaas-changed). That includes the fiscal 2026 act (sections 2 to 5, 4001, and 8101, and the division and title structure) and the fiscal 2008 and 2016 acts that followed the 2007 and 2015 vetoes.
 - GovInfo, U.S. Code: [10 U.S.C. 101](https://www.govinfo.gov/link/uscode/10/101?link-type=html), [10 U.S.C. 114](https://www.govinfo.gov/link/uscode/10/114?link-type=html) (including the note on Pub. L. 86-149), [10 U.S.C. 115](https://www.govinfo.gov/link/uscode/10/115?link-type=html), [10 U.S.C. 222a](https://www.govinfo.gov/link/uscode/10/222a?link-type=html), and [31 U.S.C. 1105](https://www.govinfo.gov/link/uscode/31/1105?link-type=html).
-- GovInfo, [Pub. L. 110-181](https://www.govinfo.gov/link/plaw/110/public/181) and [Pub. L. 114-92](https://www.govinfo.gov/link/plaw/114/public/92), the acts that followed the 2007 and 2015 vetoes.
 - Congress.gov, [H.R. 8800](https://www.congress.gov/bill/119th-congress/house-bill/8800), the House FY2027 bill.
 - SpacePolicyOnline, ["HASC Releases Final FY2027 NDAA"](https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/), on the December 2026 compromise text (secondary source).
 - The House Rules Committee and the Armed Services committees publish the current year's deadlines, amendment lists, and bill text on their own websites.

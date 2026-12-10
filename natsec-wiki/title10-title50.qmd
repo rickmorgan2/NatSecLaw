@@ -43,7 +43,7 @@ The shorthand is imprecise in two ways. The Defense Department holds many Title 
 
 ## The legal hinge: the definition of covert action
 
-The line is drawn by one definition, added to the [National Security Act](statutes/nsa-1947.qmd) in 1991 and now at 50 U.S.C. 3093(e). Covert action is activity to influence political, economic, or military conditions abroad where the U.S. role is intended not to be apparent or acknowledged. Covert action needs a written presidential finding and notice to the intelligence committees under the rules described on the [Intelligence Oversight Act](statutes/intel-oversight-1980.qmd) page.
+The line is drawn by one definition, added to the [National Security Act](statutes/nsa-1947.qmd) in 1991 by the [Intelligence Authorization Act for Fiscal Year 1991](statutes/iaa-1991.qmd) and now at 50 U.S.C. 3093(e). Covert action is activity to influence political, economic, or military conditions abroad where the U.S. role is intended not to be apparent or acknowledged. Covert action needs a written presidential finding and notice to the intelligence committees under the rules that the 1991 act wrote, which replaced the [Intelligence Oversight Act of 1980](statutes/intel-oversight-1980.qmd)'s section on oversight.
 
 The definition then excludes four categories. The one that matters here is "traditional diplomatic or military activities." Anything that qualifies as a traditional military activity is not covert action, needs no finding, and is overseen by the armed services committees instead.
 

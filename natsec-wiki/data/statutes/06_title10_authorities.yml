@@ -110,8 +110,6 @@
   sources:
     - label: "Just Security, 'Trump v. Illinois: A Narrow Supreme Court Decision with Broad Implications'"
       url: "https://www.justsecurity.org/128371/trump-v-illinois-supreme-court/"
-    - label: "Civil Rights Litigation Clearinghouse, State of Illinois v. Trump"
-      url: "https://clearinghouse.net/case/47035/"
     - label: "Civil Rights Litigation Clearinghouse, State of Illinois v. Trump (case record)"
       url: "https://clearinghouse.net/case/47035/"
     - label: "SCOTUSblog, Trump v. Illinois (case file)"
@@ -162,7 +160,10 @@
   usc: "10 U.S.C. 394-395"
   usc_path: "10/394"
   status: in-force
-  status_note: In force as enacted by Section 1632 of the FY2019 defense authorization and amended since.
+  status_note: >-
+    In force. First enacted as 10 U.S.C. 130g by Sec. 1642 of the FY2016 defense
+    authorization; moved to Sec. 394 and broadened by Secs. 1631 and 1632 of the
+    FY2019 defense authorization.
   summary: >-
     Affirms the Defense Department's authority to conduct military operations in
     cyberspace, including clandestine ones and ones short of hostilities, and
@@ -178,8 +179,8 @@
     whether offensive cyber operations needed a presidential finding. That makes
     it the clearest statutory marker on the line drawn by the
     [[intel-oversight-1980]], and its 'short of hostilities' language speaks
-    directly to the [[wpr-1973]]. It was enacted in
-    [[ndaa-annual|the FY2019 NDAA]].
+    directly to the [[wpr-1973]]. Its first version came in
+    [[ndaa-annual|the FY2016 NDAA]] and its current form in the FY2019 act.
   tags: [cyber operations, traditional military activities, covert action, congressional oversight, Title 10]
 
 - id: sec284-counterdrug-1990

@@ -1,0 +1,1170 @@
+# Later laws that enacted, changed, extended, restated, repealed, or superseded a
+# statute in this wiki (source of truth). Each statute page lists its records under
+# "Changes by later laws"; the changing law's page lists them under "Changes it made";
+# the NDAA page groups the defense authorization records by act. Every record was
+# checked against the GovInfo text of the changing law and, for an NDAA, the explanatory
+# statement's entry for the section (see data/ndaa_acts.yml).
+#
+#   statute     wiki id of the law that was changed
+#   by          wiki id of the changing law; ndaa-annual for a defense authorization
+#   fy          ndaa-annual only: the act's fiscal year, a key in data/ndaa_acts.yml
+#   section     section(s) of the changing law, as cited
+#   stat        Statutes at Large page where the section begins; the link opens that page
+#   action      enacted | amended | extended | codified | restated | repealed | superseded | clarified
+#   what        one or two sentences on what changed; [[id]] links allowed
+#   route       ndaa-annual only: house | senate | both | final (how the provision got in)
+#   route_note  ndaa-annual only: what the explanatory statement says, in brief
+#
+# A statute whose status is superseded or repealed needs a superseded or repealed record.
+# Every record needs an edge between `by` and `statute` in data/edges.csv.
+
+# War powers and use of force ---------------------------------------------------------
+
+- statute: militia-acts-1792
+  by: militia-act-1795
+  section: "10"
+  stat: "1 Stat. 425"
+  action: superseded
+  what: >-
+    Repealed the calling-forth act of May 2, 1792 and replaced it. The new act let the
+    President call out the militia to repel invasion, to suppress an insurrection
+    against a state at its request, and to execute federal law obstructed by
+    combinations too powerful for the courts and marshals.
+
+- statute: militia-acts-1792
+  by: dick-act-1903
+  section: "25"
+  action: superseded
+  what: >-
+    Repealed the Revised Statutes sections (secs. 232 and 1625 to 1660) that carried
+    forward the 1792 organization of the militia, replacing it with an organized
+    militia, the National Guard, supported and regulated by the federal government.
+
+- statute: militia-act-1795
+  by: title10-usc
+  action: superseded
+  what: >-
+    Its calling-forth provisions passed into the Revised Statutes and were restated
+    when [[title10-usc|Title 10]] was enacted as positive law in 1956 (70A Stat. 1),
+    as 10 U.S.C. 331 and 332, now 251 and 252.
+
+- statute: insurrection-1807
+  by: ndaa-annual
+  fy: 2007
+  section: "1076"
+  stat: "120 Stat. 2404"
+  action: amended
+  what: >-
+    Rewrote 10 U.S.C. 333 to let the President use the armed forces, including the
+    National Guard in federal service, to restore order after a natural disaster,
+    epidemic, terrorist attack, or other condition that left state authorities unable
+    to maintain it.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 1042); the House bill did not. The House receded
+    with an amendment to a related change in Selected Reserve call-up authority.
+
+- statute: insurrection-1807
+  by: ndaa-annual
+  fy: 2008
+  section: "1068"
+  stat: "122 Stat. 325"
+  action: amended
+  what: >-
+    Repealed the 2006 changes and restored the earlier text of 10 U.S.C. 333 and of the
+    related Selected Reserve call-up provision.
+  route: both
+  route_note: >-
+    The House bill (sec. 1054) and the Senate amendment (sec. 1022) both repealed the
+    2006 changes. The Senate receded to the House text.
+
+- statute: tonkin-1964
+  by: fms-amendments-1971
+  section: "12"
+  stat: "84 Stat. 2055"
+  action: repealed
+  what: >-
+    Terminated the resolution, effective on the day the second session of the 91st
+    Congress adjourned.
+
+- statute: case-zablocki-1972
+  by: ndaa-annual
+  fy: 2023
+  section: "5947"
+  stat: "136 Stat. 3476"
+  action: amended
+  what: >-
+    Rewrote 1 U.S.C. 112b: the State Department must send Congress the text of
+    international agreements, and of certain non-binding instruments, with supporting
+    documents, and publish the agreements.
+  route: final
+  route_note: >-
+    The explanatory statement describes it only as part of the agreement, in Division E,
+    the division of non-defense matters.
+
+- statute: dta-2005
+  by: ndaa-annual
+  fy: 2006
+  section: "1401-1406"
+  stat: "119 Stat. 3474"
+  action: enacted
+  what: >-
+    Enacted the Detainee Treatment Act as Title XIV: uniform interrogation standards for
+    Defense Department detainees, a ban on cruel, inhuman, or degrading treatment by any
+    U.S. agency, a defense for personnel who relied on legal advice, and review
+    procedures for Guantanamo detainees. The same text was enacted in the fiscal 2006
+    defense appropriations act.
+  route: senate
+  route_note: >-
+    The Senate amendment had three detainee provisions (secs. 1074, 1075, and 1092); the
+    House bill had none. The conferees combined them into a new title and added the
+    defense for personnel (sec. 1404).
+
+- statute: dta-2005
+  by: mil-commissions-2006
+  section: "7"
+  action: amended
+  what: >-
+    Rewrote the habeas bar that the DTA had added to 28 U.S.C. 2241(e), extending it to
+    every alien detained as an enemy combatant and to pending cases. The Supreme Court
+    held the bar unconstitutional in [[boumediene-2008]].
+
+- statute: mil-commissions-2006
+  by: ndaa-annual
+  fy: 2010
+  section: "1801-1807"
+  stat: "123 Stat. 2574"
+  action: amended
+  what: >-
+    Rewrote chapter 47A of title 10 as the Military Commissions Act of 2009: it replaced
+    'unlawful enemy combatant' with 'unprivileged enemy belligerent' and changed the
+    rules on coerced statements, hearsay, defense counsel, and appeals.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 1031); the House bill did not. The conferees split
+    it into seven sections and gave it its short title.
+
+- statute: aumf-2001
+  by: ndaa-annual
+  fy: 2012
+  section: "1021"
+  stat: "125 Stat. 1562"
+  action: clarified
+  what: >-
+    Affirmed, without amending the AUMF, that it includes authority to detain covered
+    persons, defined to include members and substantial supporters of al-Qaeda, the
+    Taliban, and associated forces.
+  route: both
+  route_note: >-
+    The House bill (sec. 1034) affirmed the armed conflict; the Senate amendment
+    (sec. 1031) affirmed detention authority. The House receded to the Senate text.
+
+- statute: reserve-mobilization
+  by: ndaa-annual
+  fy: 2012
+  section: "515"
+  stat: "125 Stat. 1394"
+  action: amended
+  what: >-
+    Added 10 U.S.C. 12304a: the Secretary of Defense may order federal reserve units to
+    active duty for up to 120 days to respond to a major disaster or emergency when a
+    governor asks for federal help.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 515); the House bill did not. The House receded.
+
+- statute: reserve-mobilization
+  by: ndaa-annual
+  fy: 2012
+  section: "516"
+  stat: "125 Stat. 1395"
+  action: amended
+  what: >-
+    Added 10 U.S.C. 12304b: a service secretary may order Selected Reserve units to
+    active duty, without their consent, for up to 365 days for preplanned missions in
+    support of the combatant commands.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 511); the House bill did not. The House receded
+    with an amendment setting the 365-day limit.
+
+- statute: posse-comitatus-1878
+  by: ndaa-annual
+  fy: 2022
+  section: "1045"
+  stat: "135 Stat. 1904"
+  action: amended
+  what: >-
+    Amended 18 U.S.C. 1385 to name the Navy, Marine Corps, and Space Force alongside the
+    Army and Air Force.
+  route: house
+  route_note: >-
+    The House bill had it (sec. 1032); the Senate amendment did not. The agreement
+    includes the House provision.
+
+- statute: aumf-gulf-1991
+  by: ndaa-annual
+  fy: 2026
+  section: "8370"
+  stat: "139 Stat. 1906"
+  action: repealed
+  what: >-
+    Repealed the 1991 authorization, together with the 2002 Iraq authorization.
+  route: both
+  route_note: >-
+    The House bill (sec. 1733F) and the Senate bill (sec. 1219) both repealed the two
+    Iraq authorizations. The agreement includes the House provision.
+
+- statute: aumf-iraq-2002
+  by: ndaa-annual
+  fy: 2026
+  section: "8370"
+  stat: "139 Stat. 1906"
+  action: repealed
+  what: >-
+    Repealed the 2002 authorization, together with the 1991 Gulf War authorization.
+  route: both
+  route_note: >-
+    The House bill (sec. 1733F) and the Senate bill (sec. 1219) both repealed the two
+    Iraq authorizations. The agreement includes the House provision.
+
+- statute: sec127e-2004
+  by: ndaa-annual
+  fy: 2005
+  section: "1208"
+  stat: "118 Stat. 2086"
+  action: enacted
+  what: >-
+    Let the Secretary of Defense spend up to 25 million dollars a year to support
+    foreign forces, irregular forces, groups, or individuals who support U.S. special
+    operations to combat terrorism, with procedures and notice to the defense committees.
+  route: house
+  route_note: >-
+    The House bill had it (sec. 1202); the Senate amendment did not. The Senate receded
+    with an amendment requiring procedures and notice.
+
+- statute: sec127e-2004
+  by: ndaa-annual
+  fy: 2016
+  section: "1274"
+  stat: "129 Stat. 1076"
+  action: amended
+  what: >-
+    Raised the annual cap from 75 million to 85 million dollars and required notice to
+    the defense committees before the authority is used.
+  route: house
+  route_note: >-
+    The House bill amended the authority; the Senate amendment did not. The Senate
+    receded with an amendment raising the cap and adding a 15-day notice.
+
+- statute: sec127e-2004
+  by: ndaa-annual
+  fy: 2017
+  section: "1203"
+  stat: "130 Stat. 2474"
+  action: codified
+  what: >-
+    Made the authority permanent as 10 U.S.C. 127e, raised the annual cap to 100 million
+    dollars, and revised notice and reporting.
+  route: both
+  route_note: >-
+    The Senate bill had it (sec. 1203); the House amendment would instead have extended
+    the authority for three years. The House receded with an amendment that dropped a
+    per-operation limit.
+
+- statute: sec127e-2004
+  by: ndaa-annual
+  fy: 2018
+  section: "1031"
+  stat: "131 Stat. 1550"
+  action: amended
+  what: >-
+    Revised the oversight and reporting requirements of 10 U.S.C. 127e.
+  route: both
+  route_note: >-
+    The House bill (sec. 1025) and the Senate amendment (sec. 1202) both revised its
+    reporting. The House receded with a clarifying amendment.
+
+- statute: sec127e-2004
+  by: ndaa-annual
+  fy: 2020
+  section: "1041"
+  stat: "133 Stat. 1585"
+  action: amended
+  what: >-
+    Changed the notice required when the authority is used.
+  route: house
+  route_note: >-
+    The House amendment had it (sec. 1037); the Senate bill did not. The Senate receded
+    with a technical amendment.
+
+- statute: sec127e-2004
+  by: ndaa-annual
+  fy: 2021
+  section: "1051"
+  stat: "134 Stat. 3847"
+  action: amended
+  what: >-
+    Set procedures for planning, starting, and ending activities under the authority and
+    revised notice when an activity changes or ends.
+  route: house
+  route_note: >-
+    The House bill had it (sec. 1041); the Senate amendment did not. The Senate receded
+    with an amendment to the notice rules.
+
+- statute: sec284-counterdrug-1990
+  by: ndaa-annual
+  fy: 1991
+  section: "1004"
+  stat: "104 Stat. 1629"
+  action: enacted
+  what: >-
+    Authorized the Defense Department to support the counterdrug activities of other
+    federal agencies and of state, local, and foreign law enforcement.
+
+- statute: sec284-counterdrug-1990
+  by: ndaa-annual
+  fy: 2017
+  section: "1011"
+  stat: "130 Stat. 2381"
+  action: codified
+  what: >-
+    Made the authority permanent as 10 U.S.C. 284 (first numbered 384) and extended it to
+    support for countering transnational organized crime.
+  route: senate
+  route_note: >-
+    The Senate bill had it (sec. 1006); the House amendment did not. The House receded
+    with an amendment.
+
+- statute: sec284-counterdrug-1990
+  by: ndaa-annual
+  fy: 2026
+  section: "1010"
+  stat: "139 Stat. 1030"
+  action: amended
+  what: >-
+    Added to the annual report on support provided under 10 U.S.C. 284: objectives,
+    plans to sustain what the support built, and the support given to each agency.
+  route: senate
+  route_note: >-
+    The Senate bill had it (secs. 1033 and 6011); the House bill did not. The agreement
+    includes the Senate provision with clarifying amendments.
+
+- statute: sec2808-milcon-1982
+  by: ndaa-annual
+  fy: 2021
+  section: "2801"
+  stat: "134 Stat. 4317"
+  action: amended
+  what: >-
+    Capped the total cost of construction under the authority during a national
+    emergency, generally at 500 million dollars, and barred the use of military family
+    housing funds.
+  route: house
+  route_note: >-
+    The House bill had it (sec. 2801); the Senate amendment did not. The Senate receded
+    with an amendment barring the use of family housing funds.
+
+- statute: sec394-cyber-2018
+  by: ndaa-annual
+  fy: 2016
+  section: "1642"
+  stat: "129 Stat. 1116"
+  action: enacted
+  what: >-
+    Added 10 U.S.C. 130g, authorizing the Secretary of Defense to prepare and, when
+    authorized, conduct military cyber operations in response to malicious cyber
+    activity by a foreign power.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 1631); the House bill did not. The House receded
+    with an amendment that the authority be exercised only when properly authorized.
+
+- statute: sec394-cyber-2018
+  by: ndaa-annual
+  fy: 2018
+  section: "1631"
+  stat: "131 Stat. 1736"
+  action: amended
+  what: >-
+    Added written notice to the defense committees of sensitive military cyber operations
+    and of reviews of cyber weapons (then 10 U.S.C. 130j and 130k).
+  route: house
+  route_note: >-
+    The House bill had it (sec. 1651); the Senate amendment did not. The Senate receded
+    with an amendment putting weapon reviews on a quarterly schedule.
+
+- statute: sec394-cyber-2018
+  by: ndaa-annual
+  fy: 2019
+  section: "1631"
+  stat: "132 Stat. 2123"
+  action: amended
+  what: >-
+    Moved 10 U.S.C. 130g, 130j, and 130k into chapter 19 as sections 394, 395, and 396.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 1624). The House receded.
+
+- statute: sec394-cyber-2018
+  by: ndaa-annual
+  fy: 2019
+  section: "1632"
+  stat: "132 Stat. 2123"
+  action: amended
+  what: >-
+    Broadened section 394 to military cyber activities and operations, including
+    clandestine ones, to defend the United States and its allies, and provided that a
+    clandestine military cyber operation is a traditional military activity under the
+    covert action statute.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 1622); the House bill did not. The House receded
+    with an amendment stating that the provision is not an authorization for the use of
+    military force.
+
+# Intelligence and surveillance ------------------------------------------------------
+
+- statute: nsa-1947
+  by: nsa-amendments-1949
+  action: amended
+  what: >-
+    Converted the National Military Establishment into the Department of Defense, took
+    the service secretaries out of the cabinet, and created the Chairman of the Joint
+    Chiefs of Staff.
+
+- statute: nsa-1947
+  by: dod-reorg-1958
+  action: amended
+  what: >-
+    Ran operational command from the President through the Secretary of Defense to the
+    unified and specified commands, leaving the military departments to organize, train,
+    and equip.
+
+- statute: nsa-1947
+  by: intel-oversight-1980
+  action: amended
+  what: >-
+    Added Title V, which requires keeping the two intelligence committees fully and
+    currently informed of intelligence activities.
+
+- statute: nsa-1947
+  by: goldwater-nichols-1986
+  section: "603"
+  action: amended
+  what: >-
+    Added the requirement for an annual National Security Strategy report from the
+    President.
+
+- statute: nsa-1947
+  by: iaa-1991
+  section: "602"
+  stat: "105 Stat. 441"
+  action: amended
+  what: >-
+    Replaced Title V's oversight section with new sections 501 to 503, including the
+    covert action rules: written findings, reports to the committees, and a definition of
+    covert action (now 50 U.S.C. 3091 to 3093).
+
+- statute: nsa-1947
+  by: irtpa-2004
+  action: amended
+  what: >-
+    Created the Director of National Intelligence, with budget and tasking authority over
+    the intelligence community, and the National Counterterrorism Center.
+
+- statute: hughes-ryan-1974
+  by: intel-oversight-1980
+  action: amended
+  what: >-
+    Cut the committees that had to be told of covert operations from as many as eight to
+    the two intelligence committees.
+
+- statute: hughes-ryan-1974
+  by: iaa-1991
+  section: "601"
+  stat: "105 Stat. 441"
+  action: superseded
+  what: >-
+    Repealed it (Sec. 662 of the Foreign Assistance Act). Section 602 of the same act
+    replaced it with the covert action provisions of the National Security Act, now
+    50 U.S.C. 3093.
+
+- statute: intel-oversight-1980
+  by: iaa-1991
+  section: "602"
+  stat: "105 Stat. 441"
+  action: amended
+  what: >-
+    Replaced the 1980 act's oversight section with new sections 501 to 503 of the
+    National Security Act. The written-finding rules and the statutory definition of
+    covert action date from this rewrite.
+
+- statute: fisa-1978
+  by: patriot-2001
+  section: "206, 215, 218"
+  action: amended
+  what: >-
+    Required foreign intelligence to be only 'a significant purpose' of surveillance
+    (sec. 218), broadened orders for business records and other tangible things
+    (sec. 215), and authorized roving wiretaps (sec. 206).
+
+- statute: fisa-1978
+  by: irtpa-2004
+  section: "6001"
+  action: amended
+  what: >-
+    Added the lone wolf provision, allowing surveillance of non-U.S. persons engaged in
+    international terrorism without showing a link to a foreign power.
+
+- statute: fisa-1978
+  by: fisa-amendments-2008
+  action: amended
+  what: >-
+    Added Title VII, including Section 702 programmatic collection and individual court
+    orders to target U.S. persons abroad.
+
+- statute: fisa-1978
+  by: usa-freedom-2015
+  action: amended
+  what: >-
+    Ended bulk collection under the business records, pen register, and national security
+    letter authorities and created a panel of outside experts to argue before the
+    Foreign Intelligence Surveillance Court.
+
+- statute: fisa-1978
+  by: risaa-2024
+  action: amended
+  what: >-
+    Tightened FBI query rules, broadened the definition of electronic communication
+    service provider, and made other procedural changes.
+
+- statute: fisa-amendments-2008
+  by: risaa-2024
+  action: extended
+  what: >-
+    Reauthorized Title VII, including Section 702, for two years, to April 2026.
+
+- statute: patriot-2001
+  by: usa-freedom-2015
+  action: amended
+  what: >-
+    Rewrote Section 215 to end bulk collection and extended the expiring provisions to
+    December 2019.
+
+- statute: aedpa-1996
+  by: patriot-2001
+  section: "805"
+  action: amended
+  what: >-
+    Expanded the definition of material support for terrorism.
+
+# Foreign aid, fragility, and sanctions ---------------------------------------------
+
+- statute: lend-lease-1941
+  by: mdaa-1949
+  action: superseded
+  what: >-
+    Lend-Lease authority had ended with the war. The 1949 act created the postwar
+    program of military aid to allies that took its place.
+
+- statute: mdaa-1949
+  by: msa-1954
+  section: "542(a)(5)"
+  stat: "68 Stat. 861"
+  action: superseded
+  what: >-
+    Repealed it, with the other postwar aid statutes, and consolidated military
+    assistance in the Mutual Security Act of 1954.
+
+- statute: mutual-security-1951
+  by: msa-1954
+  section: "542(a)(9)"
+  stat: "68 Stat. 861"
+  action: superseded
+  what: >-
+    Repealed it, with the 1952 and 1953 mutual security acts and the other postwar aid
+    statutes, and replaced them with one consolidated act.
+
+- statute: msa-1954
+  by: faa-1961
+  section: "642(a)(2)"
+  stat: "75 Stat. 460"
+  action: superseded
+  what: >-
+    Repealed it, except for a list of sections kept in force, and replaced it with the
+    Foreign Assistance Act's separate economic and military aid programs.
+
+- statute: faa-1961
+  by: hughes-ryan-1974
+  action: amended
+  what: >-
+    Added Sec. 662, which barred CIA spending on operations abroad, other than
+    intelligence gathering, unless the President found each one important to national
+    security and reported it in a timely fashion to the appropriate committees.
+
+- statute: faa-1961
+  by: symington-glenn
+  action: amended
+  what: >-
+    Added Secs. 669 and 670, cutting off aid to countries that transfer or receive
+    nuclear enrichment or reprocessing equipment outside safeguards.
+
+- statute: twea-1917
+  by: ieepa-1977
+  action: amended
+  what: >-
+    The same 1977 law limited TWEA Sec. 5(b) to time of war and moved peacetime
+    emergency economic powers to IEEPA.
+
+- statute: ieepa-1977
+  by: patriot-2001
+  section: "106"
+  action: amended
+  what: >-
+    Allowed property to be blocked while an investigation is pending.
+
+- statute: aea-1954
+  by: inara-2015
+  action: amended
+  what: >-
+    Added Sec. 135, congressional review of any agreement with Iran on its nuclear
+    program, with a period during which statutory sanctions relief is barred.
+
+- statute: glomag-2016
+  by: ndaa-annual
+  fy: 2017
+  section: "1261-1265"
+  stat: "130 Stat. 2533"
+  action: enacted
+  what: >-
+    Enacted the Global Magnitsky Act as Subtitle F of Title XII: authority to sanction
+    foreign persons responsible for gross human rights violations or significant
+    corruption, with a six-year sunset.
+  route: senate
+  route_note: >-
+    The Senate bill had it (secs. 1281 to 1284); the House amendment did not. The House
+    receded with amendments that added the sunset and revised the congressional referral
+    and waiver provisions.
+
+- statute: caesar-2019
+  by: ndaa-annual
+  fy: 2020
+  section: "7401-7438"
+  stat: "133 Stat. 2291"
+  action: enacted
+  what: >-
+    Enacted the Caesar Act as Title LXXIV of Division F: sanctions on foreign persons who
+    give significant support to, or deal significantly with, the Syrian government, set
+    to expire five years after enactment.
+  route: final
+  route_note: >-
+    The explanatory statement says only that the conference agreement includes it.
+
+- statute: caesar-2019
+  by: ndaa-annual
+  fy: 2025
+  section: "5123"
+  stat: "138 Stat. 2436"
+  action: extended
+  what: >-
+    Extended the act's sunset (Sec. 7438) to December 31, 2029.
+  route: final
+  route_note: >-
+    The explanatory statement says only that the agreement contains it.
+
+- statute: caesar-2019
+  by: ndaa-annual
+  fy: 2026
+  section: "8369"
+  stat: "139 Stat. 1905"
+  action: repealed
+  what: >-
+    Repealed the act. The President must report to Congress within 90 days, and every
+    180 days for four years after that, certifying whether the Syrian government meets
+    conditions the section lists.
+  route: senate
+  route_note: >-
+    The Senate bill had it (sec. 6211); the House bill did not. The agreement includes
+    the Senate provision with a clarifying amendment.
+
+- statute: leahy-laws
+  by: ndaa-annual
+  fy: 2015
+  section: "1204"
+  stat: "128 Stat. 3531"
+  action: codified
+  what: >-
+    Made the Defense Department Leahy law permanent as 10 U.S.C. 2249e: no Defense
+    training, equipment, or other assistance to a foreign security unit if the Secretary
+    has credible information that it committed a gross violation of human rights.
+  route: senate
+  route_note: >-
+    The Senate committee's bill had it (sec. 1202); the House bill did not. The agreement
+    includes the Senate provision, with an annual report on vetting added from the House
+    side.
+
+- statute: leahy-laws
+  by: ndaa-annual
+  fy: 2017
+  section: "1241(l)"
+  stat: "130 Stat. 2509"
+  action: amended
+  what: >-
+    Moved the Defense Department Leahy law into the new security cooperation chapter as
+    10 U.S.C. 362 and amended it.
+  route: both
+  route_note: >-
+    Part of the security cooperation reform in Sec. 1241, which both chambers' bills
+    carried; the House receded to the Senate text with amendments.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2016
+  section: "1250"
+  stat: "129 Stat. 1068"
+  action: enacted
+  what: >-
+    Created the Ukraine Security Assistance Initiative: 300 million dollars of fiscal 2016
+    funds for the Defense Department, with the State Department, to train, equip, and give
+    intelligence support to Ukraine's forces, 50 million of it for defensive lethal aid,
+    through December 31, 2017.
+  route: both
+  route_note: >-
+    The House bill (sec. 1532) would have authorized 200 million dollars and the Senate
+    amendment (sec. 1251) 300 million. The House receded, with the lethal aid condition.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2017
+  section: "1237"
+  stat: "130 Stat. 2494"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2018 and authorized 350 million dollars for
+    fiscal 2017.
+  route: both
+  route_note: >-
+    The Senate bill (sec. 1231) and the House amendment (sec. 1235) both amended it. The
+    House receded with an amendment setting the end date and amount.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2018
+  section: "1234"
+  stat: "131 Stat. 1659"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2020, authorized 350 million dollars for
+    fiscal 2018, and added kinds of aid such as air and coastal defense radars and
+    treatment of wounded soldiers.
+  route: both
+  route_note: >-
+    The Senate amendment and the House bill (sec. 1234) both extended it. The House
+    receded with an amendment adding categories of aid.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2019
+  section: "1246"
+  stat: "132 Stat. 2049"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2021, authorized 250 million dollars for
+    fiscal 2019 with 50 million for lethal aid, and added training to maintain and use the
+    systems provided.
+  route: both
+  route_note: >-
+    The House bill (sec. 1234) and the Senate amendment (sec. 1233) both extended it. The
+    Senate receded with an amendment adding training.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2020
+  section: "1244"
+  stat: "133 Stat. 1658"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2022, authorized 300 million dollars for
+    fiscal 2020, required the State Department's concurrence instead of coordination, and
+    added coastal defense and anti-ship missile systems.
+  route: both
+  route_note: >-
+    The Senate bill (sec. 1234) and the House amendment both extended it. The Senate
+    receded with an amendment setting the amount.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2021
+  section: "1235"
+  stat: "134 Stat. 3938"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2023 and authorized 250 million dollars for
+    fiscal 2021, with 75 million for lethal aid.
+  route: both
+  route_note: >-
+    The House bill (sec. 1233) and the Senate amendment (sec. 1233) both extended it. The
+    Senate receded with an amendment that reserved the lethal aid amount.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2022
+  section: "1232"
+  stat: "135 Stat. 1974"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2024 and authorized 300 million dollars for
+    fiscal 2022.
+  route: both
+  route_note: >-
+    The House bill (sec. 1233) and the Senate amendment (sec. 1233) both extended it. The
+    agreement includes the Senate provision.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2023
+  section: "1241"
+  stat: "136 Stat. 2841"
+  action: amended
+  what: >-
+    Authorized 800 million dollars for fiscal 2023, allowed equipment to replenish stocks
+    that allies and partners gave Ukraine, and kept the end date at December 31, 2024.
+  route: both
+  route_note: >-
+    The House bill (sec. 1232) and the Senate amendment (sec. 1233) both amended it. The
+    agreement includes the House provision with an amendment.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2024
+  section: "1241"
+  stat: "137 Stat. 458"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2026 and authorized 300 million dollars for
+    each of fiscal 2024 and 2025.
+  route: both
+  route_note: >-
+    The House bill (sec. 1223) and the Senate amendment (sec. 1331) both extended it. The
+    Senate receded with an amendment setting the end date and amounts.
+
+- statute: usai-2016
+  by: ndaa-annual
+  fy: 2026
+  section: "1243"
+  stat: "139 Stat. 1102"
+  action: extended
+  what: >-
+    Extended the initiative to December 31, 2029 and authorized 400 million dollars for
+    each of fiscal 2026 and 2027.
+  route: both
+  route_note: >-
+    The Senate bill (secs. 1223, 1226, and 1227) and the House bill (sec. 1302) both
+    extended it to 2028. The agreement includes the Senate provision, amended to run to
+    2029.
+
+# Defense organization and arms transfers -------------------------------------------
+
+- statute: nunn-cohen-1986
+  by: ndaa-annual
+  fy: 1987
+  section: "1311"
+  stat: "100 Stat. 3983"
+  action: enacted
+  what: >-
+    Created U.S. Special Operations Command as a unified combatant command
+    (10 U.S.C. 167).
+
+- statute: seccoop-2016
+  by: ndaa-annual
+  fy: 2017
+  section: "1241-1253"
+  stat: "130 Stat. 2497"
+  action: enacted
+  what: >-
+    Created chapter 16 of title 10, gathering the Defense Department's security
+    cooperation authorities in one place, with a general authority to build partner
+    capacity (10 U.S.C. 333), assessment requirements, and workforce reforms.
+  route: both
+  route_note: >-
+    The Senate bill had it (sec. 1252) and the House amendment a similar provision
+    (sec. 1261). The House receded with amendments, among them narrowing the
+    capacity-building authority.
+
+- statute: nunn-lugar-1991
+  by: ndaa-annual
+  fy: 2015
+  section: "1311 and following"
+  stat: "128 Stat. 3595"
+  action: restated
+  what: >-
+    Enacted the Department of Defense Cooperative Threat Reduction Act (50 U.S.C. 3701
+    and following), which gathered the program's authorities in one permanent statute,
+    and repealed sections 212, 221, 222, and 231 of the 1991 act (sec. 1351).
+  route: senate
+  route_note: >-
+    The Senate committee's bill had it (sec. 1311 and following); the House bill did not.
+    The agreement includes the Senate provision.
+
+- statute: smith-mundt-1948
+  by: ndaa-annual
+  fy: 2013
+  section: "1078"
+  stat: "126 Stat. 1957"
+  action: amended
+  what: >-
+    Rewrote Sec. 501 so the State Department and the Broadcasting Board of Governors may
+    make materials prepared for foreign audiences available in the United States, ending
+    the ban on domestic dissemination.
+  route: house
+  route_note: >-
+    The House bill had it (sec. 1097); the Senate amendment did not. The Senate receded
+    with a technical and clarifying amendment.
+
+- statute: firrma-2018
+  by: ndaa-annual
+  fy: 2019
+  section: "1701-1728"
+  stat: "132 Stat. 2174"
+  action: enacted
+  what: >-
+    Enacted FIRRMA as Subtitle A of Title XVII: CFIUS review of certain non-controlling
+    investments and real estate transactions, and mandatory filings for some deals.
+  route: senate
+  route_note: >-
+    The Senate amendment had FIRRMA (sec. 1701 and following); the House bill did not.
+    The House receded with an amendment that added the export control and anti-boycott
+    laws to the same title.
+
+- statute: ecra-2018
+  by: ndaa-annual
+  fy: 2019
+  section: "1741-1781"
+  stat: "132 Stat. 2208"
+  action: enacted
+  what: >-
+    Enacted the Export Control Reform Act as Subtitle B of Title XVII: permanent
+    authority for dual-use export controls, replacing the lapsed Export Administration
+    Act, with a process to identify emerging and foundational technologies.
+  route: final
+  route_note: >-
+    Neither the House bill nor the Senate amendment had it. The conferees added it,
+    with the Anti-Boycott Act of 2018, to the Senate's FIRRMA title.
+
+- statute: dpa-1950
+  by: firrma-2018
+  action: amended
+  what: >-
+    Rewrote Sec. 721, which governs reviews by the Committee on Foreign Investment in the
+    United States.
+
+- statute: dpa-1950
+  by: ndaa-annual
+  fy: 2019
+  section: "1791"
+  stat: "132 Stat. 2238"
+  action: extended
+  what: >-
+    Extended the act's expiring authorities (Sec. 717(a)) from September 30, 2019 to
+    September 30, 2025.
+  route: final
+  route_note: >-
+    Part of Title XVII, which the conferees built on the Senate's FIRRMA provisions; the
+    explanatory statement describes the title as a whole.
+
+- statute: dpa-1950
+  by: ndaa-annual
+  fy: 2026
+  section: "8101"
+  stat: "139 Stat. 1837"
+  action: extended
+  what: >-
+    Extended the act's expiring authorities by a year, to September 30, 2026.
+  route: senate
+  route_note: >-
+    The Senate bill had it (sec. 6027); the House bill did not. The agreement includes
+    the Senate provision.
+
+- statute: ucmj-1950
+  by: ndaa-annual
+  fy: 2017
+  section: "5001 and following (Division E)"
+  stat: "130 Stat. 2894"
+  action: amended
+  what: >-
+    The Military Justice Act of 2016, a broad revision of the UCMJ: it reorganized the
+    punitive articles and changed court-martial procedure and sentencing.
+  route: both
+  route_note: >-
+    The Senate bill and the House amendment both carried the Military Justice Act of
+    2016. The conference agreement includes it.
+
+- statute: ucmj-1950
+  by: ndaa-annual
+  fy: 2022
+  section: "531-539C"
+  stat: "135 Stat. 1692"
+  action: amended
+  what: >-
+    Created offices of special trial counsel, outside the chain of command, with
+    authority to decide whether to refer charges of sexual assault, murder, and other
+    covered offenses, effective two years after enactment.
+  route: both
+  route_note: >-
+    The House bill (sec. 532) and the Senate amendment (sec. 531 and related provisions)
+    both proposed changes. The agreement took the Senate's section with amendments that
+    made the special trial counsel's referral decision binding.
+
+- statute: selective-service-1948
+  by: ndaa-annual
+  fy: 2026
+  section: "535"
+  stat: "139 Stat. 871"
+  action: amended
+  what: >-
+    Rewrote Sec. 3 so that men aged 18 to 26 are registered automatically by the
+    Selective Service System, using information from federal agencies, effective one
+    year after enactment.
+  route: house
+  route_note: >-
+    The House bill had it (sec. 534); the Senate bill did not. The agreement includes the
+    House provision.
+
+- statute: state-basic-1956
+  by: farra-1998
+  action: amended
+  what: >-
+    Restructured the State Department to absorb the Arms Control and Disarmament Agency
+    and the U.S. Information Agency.
+
+- statute: dick-act-1903
+  by: national-defense-act-1916
+  action: superseded
+  what: >-
+    Carried the Dick Act's system forward and rewrote the Guard's federal status: it
+    removed limits on federal use of the Guard and added a dual oath to state and nation.
+
+- statute: national-defense-act-1916
+  by: title10-usc
+  action: superseded
+  what: >-
+    The 1956 act that enacted Titles 10 and 32 as positive law (70A Stat. 1) restated
+    the 1916 act's remaining provisions in [[title10-usc|Title 10]] and
+    [[title32-usc|Title 32]].
+
+# Civilian harm and protection -------------------------------------------------------
+
+- statute: civcas-report-2017
+  by: ndaa-annual
+  fy: 2018
+  section: "1057"
+  stat: "131 Stat. 1572"
+  action: enacted
+  what: >-
+    Required an annual Defense Department report on civilian casualties caused by U.S.
+    military operations.
+  route: both
+  route_note: >-
+    The House bill (sec. 1055) would have required a report on strikes against terrorist
+    targets and the Senate amendment (sec. 1070) a report on civilian casualties. The
+    House receded with a clarifying amendment.
+
+- statute: civcas-report-2017
+  by: ndaa-annual
+  fy: 2019
+  section: "1062"
+  stat: "132 Stat. 1970"
+  action: amended
+  what: >-
+    Revised the annual report's requirements.
+  route: both
+  route_note: >-
+    The House bill (sec. 1051) and the Senate amendment (sec. 1046) both amended it. The
+    House receded.
+
+- statute: civcas-report-2017
+  by: ndaa-annual
+  fy: 2020
+  section: "1703"
+  stat: "133 Stat. 1797"
+  action: extended
+  what: >-
+    Extended the report for seven years and added a description of how the Department
+    investigates allegations of civilian casualties.
+  route: both
+  route_note: >-
+    The Senate bill (sec. 1053) and the House amendment (sec. 1063) both extended it. The
+    Senate receded with an amendment setting a seven-year extension.
+
+- statute: civcas-policy-2018
+  by: ndaa-annual
+  fy: 2019
+  section: "936"
+  stat: "132 Stat. 1939"
+  action: enacted
+  what: >-
+    Required the Under Secretary of Defense for Policy to designate a senior civilian
+    official, at the assistant secretary level or above, to develop and oversee
+    Department policy on civilian casualties.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 932); the House bill did not. The House receded
+    with a clarifying amendment.
+
+- statute: civcas-policy-2018
+  by: ndaa-annual
+  fy: 2020
+  section: "1282"
+  stat: "133 Stat. 1706"
+  action: amended
+  what: >-
+    Added to the policy's required elements, among them acknowledging individuals
+    misidentified as combatants and offering ex gratia payments or other assistance that
+    is reasonable and culturally appropriate.
+  route: house
+  route_note: >-
+    The House amendment had it (sec. 1268); the Senate bill did not. The Senate receded
+    with an amendment.
+
+- statute: ex-gratia-2019
+  by: ndaa-annual
+  fy: 2020
+  section: "1213"
+  stat: "133 Stat. 1629"
+  action: enacted
+  what: >-
+    Authorized up to 3 million dollars a year, through December 31, 2022, for ex gratia
+    payments for damage, injury, or death incident to the use of force by U.S. forces.
+  route: house
+  route_note: >-
+    The House amendment had it (sec. 1215), at 5 million dollars for named countries; the
+    Senate bill did not. The Senate receded with an amendment lowering the amount and
+    dropping the country list.
+
+- statute: ex-gratia-2019
+  by: ndaa-annual
+  fy: 2022
+  section: "1331"
+  stat: "135 Stat. 2006"
+  action: extended
+  what: >-
+    Extended the authority to December 31, 2023 and changed the conditions on payments.
+  route: both
+  route_note: >-
+    The House bill (secs. 1311 and 1314) and the Senate amendment (sec. 1274) both
+    extended it. The agreement includes the House provision with a technical amendment.
+
+- statute: cp-coe-2022
+  by: ndaa-annual
+  fy: 2023
+  section: "1082"
+  stat: "136 Stat. 2798"
+  action: enacted
+  what: >-
+    Established the Civilian Protection Center of Excellence (10 U.S.C. 184) to advance
+    practices for preventing, mitigating, and responding to civilian harm.
+  route: both
+  route_note: >-
+    The House bill (sec. 1085) and the Senate amendment (sec. 1043) both proposed a
+    center. The agreement includes the House provision with an amendment.

@@ -10,7 +10,7 @@ toc: true
 [Previous: Unit 5. Emergency and economic powers](emergencies-sanctions.qmd) | [All units](../index.qmd#the-units) | [Next: Unit 7. Surveillance law](surveillance.qmd)
 :::
 
-The intelligence oversight system grew out of the 1970s investigations. It moved from Hughes-Ryan's requirement of a presidential finding for CIA operations abroad to the current rule that the intelligence committees be kept fully and currently informed. After September 11, Congress separated leadership of the intelligence community from leadership of the CIA. Read this unit with the Title 10 and Title 50 page.
+The intelligence oversight system grew out of the 1970s investigations. It moved from Hughes-Ryan's requirement of a presidential finding for CIA operations abroad to the current rule that the intelligence committees be kept fully and currently informed, and in 1991 to written findings and a statutory definition of covert action. After September 11, Congress separated leadership of the intelligence community from leadership of the CIA. Read this unit with the Title 10 and Title 50 page.
 
 ## What you should be able to do
 
@@ -36,6 +36,14 @@ Section 32 of the Foreign Assistance Act of 1974, which added section 662 to the
 Enacted as part of the FY1981 intelligence authorization, it added the oversight title to the National Security Act.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/94/1975), [current code](https://www.govinfo.gov/link/uscode/50/3091?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="intel-oversight-1980"> I have read this</label>
+:::
+
+::: {.reading-card .domain-intelligence data-statute="iaa-1991"}
+[Intelligence Authorization Act, FY1991](../../statutes/iaa-1991.qmd) [1991]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
+
+Rewrote the law of intelligence oversight and covert action. Title VI requires a written presidential finding for each covert action, defines covert action, sets the rules for reporting findings to Congress, and repealed the Hughes-Ryan Amendment.
+
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/105/429), [current code](https://www.govinfo.gov/link/uscode/50/3093?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="iaa-1991"> I have read this</label>
 :::
 
 ::: {.reading-card .domain-intelligence data-statute="nsa-1947"}
@@ -86,7 +94,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "sec394-cyber-2018", "sec127e-2004", "fara-1938")
+unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "iaa-1991", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "sec394-cyber-2018", "sec127e-2004", "fara-1938")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -137,7 +145,7 @@ Try to answer each question before opening it.
 ::: {.callout-tip collapse="true" icon="false"}
 ## 1. What did the Hughes-Ryan Amendment require?
 
-That no funds be spent on CIA operations abroad other than intelligence collection unless the President found the operation important to national security and reported it to Congress. It has been superseded. See [Hughes-Ryan Amendment](../../statutes/hughes-ryan-1974.qmd) and [Intel Oversight Act](../../statutes/intel-oversight-1980.qmd).
+That no funds be spent on CIA operations abroad other than intelligence collection unless the President found the operation important to national security and reported it to Congress. The Intelligence Authorization Act for Fiscal Year 1991 repealed and replaced it. See [Hughes-Ryan Amendment](../../statutes/hughes-ryan-1974.qmd) and [Intelligence Authorization Act, FY1991](../../statutes/iaa-1991.qmd).
 :::
 
 ::: {.callout-tip collapse="true" icon="false"}
