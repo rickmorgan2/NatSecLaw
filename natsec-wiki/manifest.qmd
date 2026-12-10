@@ -25,7 +25,7 @@ statutes |>
   dplyr::transmute(
     Statute = page_link(id, title),
     Year = year,
-    Domain = factor(domain_label),
+    Topic = factor(topic_label),
     Layer = factor(layer_label),
     Status = factor(status_label),
     `Public law` = public_law,
@@ -44,7 +44,7 @@ statutes |>
 
 | File | Contents |
 |---|---|
-| `data/statutes/*.yml` | The wiki content, one entry per statute, in files grouped by domain. `08_civilian_harm.yml` holds the civilian harm statutes. |
+| `data/statutes/*.yml` | The wiki content, one entry per statute, in files grouped by subject. `08_civilian_harm.yml` holds the civilian harm statutes. |
 | `data/edges.csv` | The knowledge graph: one row per relationship between two statutes. |
 | `data/study/units.yml` | The study guide's units: objectives, reading paths, key terms, and review questions. |
 | `data/reference_sources.csv` | General reference sources. |

@@ -3,7 +3,7 @@
   short: War Powers Resolution
   year: 1973
   enacted: "1973-11-07"
-  domain: war-powers
+  topics: [use-of-force]
   layer: framework
   public_law: "93-148"
   stat: "87 Stat. 555"
@@ -64,7 +64,7 @@
   short: 2001 AUMF
   year: 2001
   enacted: "2001-09-18"
-  domain: war-powers
+  topics: [use-of-force]
   layer: authorizing
   public_law: "107-40"
   stat: "115 Stat. 224"
@@ -96,7 +96,7 @@
   short: 2002 Iraq AUMF
   year: 2002
   enacted: "2002-10-16"
-  domain: war-powers
+  topics: [use-of-force]
   layer: authorizing
   public_law: "107-243"
   stat: "116 Stat. 1498"
@@ -132,7 +132,7 @@
   short: 1991 Gulf War AUMF
   year: 1991
   enacted: "1991-01-14"
-  domain: war-powers
+  topics: [use-of-force]
   layer: authorizing
   public_law: "102-1"
   stat: "105 Stat. 3"
@@ -164,7 +164,7 @@
   short: Gulf of Tonkin Resolution
   year: 1964
   enacted: "1964-08-10"
-  domain: war-powers
+  topics: [use-of-force]
   layer: authorizing
   public_law: "88-408"
   stat: "78 Stat. 384"
@@ -191,7 +191,7 @@
   short: National Emergencies Act
   year: 1976
   enacted: "1976-09-14"
-  domain: war-powers
+  topics: [emergencies, use-of-force]
   layer: framework
   public_law: "94-412"
   stat: "90 Stat. 1255"
@@ -223,7 +223,7 @@
   title: Insurrection Act
   short: Insurrection Act
   year: 1807
-  domain: war-powers
+  topics: [military-at-home]
   layer: framework
   stat: "2 Stat. 443"
   usc: "10 U.S.C. 251-255"
@@ -253,7 +253,7 @@
   short: Posse Comitatus Act
   year: 1878
   enacted: "1878-06-18"
-  domain: war-powers
+  topics: [military-at-home]
   layer: framework
   stat: "20 Stat. 152"
   usc: "18 U.S.C. 1385"
@@ -281,7 +281,7 @@
   short: Case-Zablocki Act
   year: 1972
   enacted: "1972-08-22"
-  domain: war-powers
+  topics: [diplomacy-aid, use-of-force]
   layer: provision
   public_law: "92-403"
   stat: "86 Stat. 619"
@@ -311,7 +311,7 @@
   short: UN Participation Act
   year: 1945
   enacted: "1945-12-20"
-  domain: war-powers
+  topics: [use-of-force, diplomacy-aid, emergencies]
   layer: framework
   public_law: "79-264"
   stat: "59 Stat. 619"
@@ -339,7 +339,7 @@
   short: Detainee Treatment Act
   year: 2005
   enacted: "2005-12-30"
-  domain: war-powers
+  topics: [use-of-force, civilian-harm]
   layer: provision
   public_law: "109-148"
   stat: "119 Stat. 2739"
@@ -373,7 +373,7 @@
   short: Military Commissions Act
   year: 2006
   enacted: "2006-10-17"
-  domain: war-powers
+  topics: [use-of-force]
   layer: authorizing
   public_law: "109-366"
   stat: "120 Stat. 2600"
@@ -403,7 +403,7 @@
   short: 1971 FMS Act amendments
   year: 1971
   enacted: "1971-01-12"
-  domain: war-powers
+  topics: [use-of-force, arms-technology, purse]
   layer: provision
   public_law: "91-672"
   stat: "84 Stat. 2053"

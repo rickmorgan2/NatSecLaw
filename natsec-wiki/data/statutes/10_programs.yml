@@ -6,7 +6,7 @@
   short: Foreign Military Sales
   year: 1968
   enacted: "1968-10-22"
-  domain: defense-arms
+  topics: [arms-technology]
   layer: provision
   public_law: "90-629"
   stat: "82 Stat. 1323"
@@ -48,7 +48,7 @@
   short: Foreign Military Financing
   year: 1968
   enacted: "1968-10-22"
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: provision
   public_law: "90-629"
   stat: "82 Stat. 1324"
@@ -101,7 +101,7 @@
   short: IMET
   year: 1976
   enacted: "1976-06-30"
-  domain: aid-sanctions
+  topics: [diplomacy-aid]
   layer: provision
   public_law: "94-329"
   stat: "90 Stat. 732"
@@ -154,7 +154,7 @@
   short: Peacekeeping Operations
   year: 1978
   enacted: "1978-09-26"
-  domain: aid-sanctions
+  topics: [diplomacy-aid]
   layer: provision
   public_law: "95-384"
   stat: "92 Stat. 736"
@@ -203,7 +203,7 @@
   short: Presidential drawdown (Sec. 506)
   year: 1961
   enacted: "1961-09-04"
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: provision
   public_law: "87-195"
   stat: "75 Stat. 437"
@@ -250,7 +250,7 @@
   short: Excess Defense Articles
   year: 1986
   enacted: "1986-11-14"
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: provision
   public_law: "99-661"
   stat: "100 Stat. 3960"
@@ -287,7 +287,7 @@
   short: Ukraine Security Assistance Initiative
   year: 2015
   enacted: "2015-11-25"
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: provision
   public_law: "114-92"
   stat: "129 Stat. 1068"

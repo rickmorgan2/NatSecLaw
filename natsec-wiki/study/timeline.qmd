@@ -16,14 +16,14 @@ Each generation of national security law answered the problems of the one before
 #| results: asis
 items <- dplyr::bind_rows(
   statutes |> dplyr::transmute(
-    id, year, era, kind = "statute", domain, name = title,
+    id, year, era, kind = "statute", topic, name = title,
     badges = paste0("<span class=\"status status-", status, "\">", status_label, "</span> ",
                     "<span class=\"layer-badge\">", layer_label, "</span>"),
     href = paste0("../statutes/", id, ".html"),
     text = plain_wiki(first_sentence(summary), statutes)
   ),
   cases |> dplyr::transmute(
-    id, year, era, kind = "case", domain, name = paste0(name, ", ", citation),
+    id, year, era, kind = "case", topic, name = paste0(name, ", ", citation),
     badges = "<span class=\"status status-case\">Supreme Court</span>",
     href = paste0("../cases/", id, ".html"),
     text = paste("<em>Question:</em>", question, "<em>Held:</em>", plain_wiki(first_sentence(holding), statutes))
@@ -36,7 +36,7 @@ for (e in era_breaks$era) {
   cat("## ", e, "\n\n", sep = "")
   cat("<div class=\"timeline\">\n")
   cat(paste0(
-    "<div class=\"tl-item domain-", s$domain, dplyr::if_else(s$kind == "case", " tl-case", ""), "\"",
+    "<div class=\"tl-item topic-", s$topic, dplyr::if_else(s$kind == "case", " tl-case", ""), "\"",
     dplyr::if_else(s$kind == "statute", paste0(" data-statute=\"", s$id, "\""), ""), ">",
     "<div class=\"tl-year\">", s$year, "</div>",
     "<div class=\"tl-body\"><a href=\"", s$href, "\"><strong>", s$name, "</strong></a> ", s$badges,

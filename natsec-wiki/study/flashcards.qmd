@@ -19,10 +19,10 @@ unit_of <- function(id) {
 statute_cards <- statutes |>
   dplyr::left_join(dplyr::select(links, id, enact_link, code_link), by = "id") |>
   dplyr::transmute(
-    kind = "statute", id, front = short, hint = paste(year, "·", domain_name),
+    kind = "statute", id, front = short, hint = paste(year, "·", topic_name),
     back = plain_wiki(summary, statutes),
     meta = paste(status_label, "·", layer_label, dplyr::if_else(is.na(usc), "", paste("·", usc))),
-    domain, historic, url = paste0("../statutes/", id, ".html"),
+    topic, topics = purrr::map_chr(topics, paste, collapse = " "), historic, url = paste0("../statutes/", id, ".html"),
     official = dplyr::coalesce(enact_link, code_link),
     units = purrr::map_chr(id, unit_of)
   )
@@ -32,7 +32,7 @@ case_cards <- cases |>
     kind = "case", id, front = short, hint = paste0(year, " · Supreme Court. ", question),
     back = paste("<strong>Held:</strong>", plain_wiki(holding, statutes)),
     meta = paste0(name, ", ", citation, " (", year, ")"),
-    domain, historic = FALSE, url = paste0("../cases/", id, ".html"),
+    topic, topics = purrr::map_chr(topics, paste, collapse = " "), historic = FALSE, url = paste0("../cases/", id, ".html"),
     official = opinion_url,
     units = purrr::map_chr(id, unit_of)
   )
@@ -40,7 +40,7 @@ case_cards <- cases |>
 term_cards <- purrr::map(units, \(u) purrr::map(u$terms, \(t) tibble::tibble(
   kind = "term", id = paste0(u$id, "-", tolower(gsub("[^A-Za-z]+", "-", t$term))),
   front = t$term, hint = paste0("Key term, Unit ", u$number), back = t$definition,
-  meta = u$title, domain = "", historic = FALSE, url = paste0("units/", u$id, ".html"),
+  meta = u$title, topic = "", topics = "", historic = FALSE, url = paste0("units/", u$id, ".html"),
   official = NA_character_, units = u$id
 )) |> purrr::list_rbind()) |>
   purrr::list_rbind()
@@ -52,14 +52,14 @@ cards <- dplyr::bind_rows(statute_cards, case_cards, term_cards)
 #| results: asis
 unit_opts <- paste0("<option value=\"", purrr::map_chr(units, "id"), "\">Unit ", purrr::map_int(units, "number"), ": ",
                     purrr::map_chr(units, "title"), "</option>", collapse = "")
-dom_opts <- paste0("<option value=\"", names(domain_short), "\">", domain_short, "</option>", collapse = "")
+topic_opts <- paste0("<option value=\"", names(topic_labels), "\">", topic_labels, "</option>", collapse = "")
 cat(
   "<div class=\"fc-controls\">",
   "<label>Deck <select id=\"fc-kind\"><option value=\"all\">Everything</option>",
   "<option value=\"statute\">Statutes</option><option value=\"case\">Court cases</option>",
   "<option value=\"term\">Key terms</option></select></label>",
   "<label>Unit <select id=\"fc-unit\"><option value=\"\">All units</option>", unit_opts, "</select></label>",
-  "<label>Domain <select id=\"fc-domain\"><option value=\"\">All domains</option>", dom_opts, "</select></label>",
+  "<label>Topic <select id=\"fc-topic\"><option value=\"\">All topics</option>", topic_opts, "</select></label>",
   "<label class=\"inline-toggle\"><input type=\"checkbox\" id=\"fc-due\"> Only cards due for review</label>",
   "<button type=\"button\" id=\"fc-shuffle\" class=\"link-button\">Shuffle</button>",
   "</div>",
@@ -108,13 +108,14 @@ cat(
   function val(id) { return document.getElementById(id).value; }
 
   function build(shuffle) {
-    var kind = val("fc-kind"), unit = val("fc-unit"), dom = val("fc-domain");
+    var kind = val("fc-kind"), unit = val("fc-unit"), topic = val("fc-topic");
     var onlyDue = document.getElementById("fc-due").checked;
     var hide = window.wikiHideHistoric && window.wikiHideHistoric();
     deck = all.filter(function (c) {
       if (kind !== "all" && c.kind !== kind) return false;
       if (unit && (" " + c.units + " ").indexOf(" " + unit + " ") < 0) return false;
-      if (dom && c.domain !== dom) return false;
+      // a card matches a topic under its lead topic or any other
+      if (topic && (" " + c.topics + " ").indexOf(" " + topic + " ") < 0) return false;
       if (hide && c.historic) return false;
       if (onlyDue && !due(c.id)) return false;
       return true;
@@ -137,7 +138,7 @@ cat(
     var doneCount = deck.filter(function (x) { return mastered(x.id); }).length;
     card.classList.toggle("flipped", flipped);
     card.classList.toggle("is-known", mastered(c.id));
-    card.setAttribute("data-domain", c.domain || "");
+    card.setAttribute("data-topic", c.topic || "");
     card.innerHTML = flipped
       ? '<div class="fc-back"><p>' + c.back + '</p><p class="fc-meta">' + c.meta + '</p><p class="fc-links"><a href="' + c.url + '">Open the page</a>' +
         (c.official ? ' · <a href="' + c.official + '" target="_blank" rel="noopener">' + (c.kind === "case" ? "Opinion" : "Official text") + '</a>' : '') + '</p></div>'
@@ -149,7 +150,7 @@ cat(
   function flip() { flipped = !flipped; draw(); }
 
   document.addEventListener("DOMContentLoaded", function () {
-    ["fc-kind", "fc-unit", "fc-domain", "fc-due"].forEach(function (id) {
+    ["fc-kind", "fc-unit", "fc-topic", "fc-due"].forEach(function (id) {
       document.getElementById(id).addEventListener("change", function () { build(false); });
     });
     document.getElementById("fc-shuffle").addEventListener("click", function () { build(true); });

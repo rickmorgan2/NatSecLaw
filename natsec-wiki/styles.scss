@@ -8,15 +8,17 @@ $rule:       #d9dde3;
 $link:       #274b7a;
 $official:   #1f5f8b;
 
-// domain colors, matched to R/helpers.R
-$war-powers:          #b5403a;
-$intelligence:        #3b5b92;
-$aid-sanctions:       #2e7d6b;
-$defense-arms:        #b07a1e;
-$foreign-policy:      #6b4c8a;
-$civilian-protection: #a23b72;
-$purse:               #5f7d2b;
-$foundations:         #44505f;
+// topic colors, matched to topic_colors in R/helpers.R (D-026)
+$t-foundations:      #44505f;
+$t-organization:     #b28324;
+$t-use-of-force:     #9c1f43;
+$t-purse:            #617209;
+$t-emergencies:      #328173;
+$t-intelligence:     #2c5dae;
+$t-military-at-home: #713408;
+$t-diplomacy-aid:    #6c4289;
+$t-arms-technology:  #6690bb;
+$t-civilian-harm:    #c54864;
 
 $body-bg:    $paper;
 $body-color: $ink;
@@ -34,15 +36,17 @@ $font-size-root: 17px;
 
 /*-- scss:rules --*/
 
-$domains: (
-  "war-powers": $war-powers,
-  "intelligence": $intelligence,
-  "aid-sanctions": $aid-sanctions,
-  "defense-arms": $defense-arms,
-  "foreign-policy": $foreign-policy,
-  "civilian-protection": $civilian-protection,
-  "purse": $purse,
-  "foundations": $foundations
+$topics: (
+  "foundations": $t-foundations,
+  "organization": $t-organization,
+  "use-of-force": $t-use-of-force,
+  "purse": $t-purse,
+  "emergencies": $t-emergencies,
+  "intelligence": $t-intelligence,
+  "military-at-home": $t-military-at-home,
+  "diplomacy-aid": $t-diplomacy-aid,
+  "arms-technology": $t-arms-technology,
+  "civilian-harm": $t-civilian-harm
 );
 
 // serif for reading text, sans for navigation and data
@@ -135,7 +139,7 @@ main.content .cite-bar p { font-family: $font-family-sans-serif; }
 }
 .cite-law .cite + .cite-label { margin-left: 0.6rem; }
 
-.domain-badge {
+.topic-badge {
   padding: 0.05rem 0.55rem;
   border: 1px solid $ink;
   border-radius: 3px;
@@ -144,14 +148,14 @@ main.content .cite-bar p { font-family: $font-family-sans-serif; }
   white-space: nowrap;
 }
 
-@each $name, $color in $domains {
-  .cite-bar.domain-#{$name},
-  .reading-card.domain-#{$name},
-  .domain-block.domain-#{$name},
-  .flux-item.domain-#{$name},
-  .tl-item.domain-#{$name} { border-left-color: $color; }
-  .sf-dot.domain-#{$name} { background: $color; }
-  .domain-badge.domain-#{$name} { color: $color; border-color: $color; }
+@each $name, $color in $topics {
+  .cite-bar.topic-#{$name},
+  .reading-card.topic-#{$name},
+  .topic-block.topic-#{$name},
+  .flux-item.topic-#{$name},
+  .tl-item.topic-#{$name} { border-left-color: $color; }
+  .sf-dot.topic-#{$name} { background: $color; }
+  .topic-badge.topic-#{$name} { color: $color; border-color: $color; }
 }
 
 // status badge
@@ -250,7 +254,7 @@ main.content .change p:first-child { font-family: $font-family-sans-serif; }
   padding: 0.7rem 1rem;
   background: #ffffff;
   border: 1px solid $rule;
-  border-left: 4px solid $defense-arms;
+  border-left: 4px solid $t-organization;
   break-inside: avoid;
 
   h3 { margin-top: 0; font-size: 1.1rem; }
@@ -332,8 +336,8 @@ a.door {
 .door-count { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; }
 .door-text { font-size: 0.95rem; line-height: 1.45; }
 
-// home page: what each domain covers
-.domain-block {
+// home page: what each topic covers
+.topic-block {
   margin: 0 0 1.2rem;
   padding: 0.7rem 1rem 0.8rem;
   background: #ffffff;
@@ -344,7 +348,7 @@ a.door {
   p { margin-bottom: 0.5rem; }
 }
 
-.domain-links {
+.topic-links {
   font-family: $font-family-sans-serif;
   font-size: 0.9rem;
 
@@ -393,7 +397,8 @@ a.door {
   .sf-name a { font-weight: 600; }
   .sf-sum { display: block; margin-top: 0.15rem; color: $ink-soft; font-size: 0.88rem; line-height: 1.4; }
   .sf-year { font-variant-numeric: tabular-nums; }
-  .sf-domain, .sf-layer { font-family: $font-family-sans-serif; font-size: 0.88rem; }
+  .sf-topic, .sf-layer { font-family: $font-family-sans-serif; font-size: 0.88rem; }
+  .sf-also { display: block; margin-top: 0.1rem; color: $ink-soft; font-size: 0.78rem; }
   .sf-cite { min-width: 9rem; color: $ink-soft; font-size: 0.85rem; }
 }
 
@@ -780,6 +785,8 @@ a.stack-chip {
   p:first-child a { font-weight: 700; font-family: $font-family-sans-serif; font-size: 1.05rem; }
   .reading-year { color: $ink-soft; font-family: $font-family-sans-serif; margin: 0 0.3rem; }
   .reading-links { font-family: $font-family-sans-serif; font-size: 0.88rem; }
+  .reading-note-label { font-family: $font-family-sans-serif; font-weight: 700; font-size: 0.85rem; color: $ink-soft; margin-right: 0.15rem; }
+  p:has(> .reading-note-label) { margin-top: 0.45rem; }
 }
 
 .read-check {
@@ -845,8 +852,8 @@ dl dt { font-family: $font-family-sans-serif; margin-top: 0.8rem; }
   .fc-links { font-family: $font-family-sans-serif !important; font-size: 0.9rem !important; }
 }
 
-@each $name, $color in $domains {
-  .fc-card[data-domain="#{$name}"] { border-top-color: $color; }
+@each $name, $color in $topics {
+  .fc-card[data-topic="#{$name}"] { border-top-color: $color; }
 }
 
 .fc-buttons {
@@ -926,6 +933,10 @@ table.dataTable a {
   font-size: 0.82rem;
 }
 
+// the footer is one block across the page; Quarto's center and right slots stay empty
+.nav-footer .nav-footer-left { flex: 1 1 100%; text-align: left; }
+.nav-footer .nav-footer-center, .nav-footer .nav-footer-right { display: none; }
+
 // wide tables scroll inside their own box rather than widening the page
 .table-scroll {
   overflow-x: auto;
@@ -961,7 +972,7 @@ table.dataTable a {
   .unit-table td:nth-child(3) { display: none; }
   .bar { width: 3.2rem; }
 
-  // graph controls: domain chips scroll sideways in one row; filters share a grid
+  // graph controls: topic chips scroll sideways in one row; filters share a grid
   .graph-controls { gap: 0.45rem; }
 
   .graph-row:first-child {

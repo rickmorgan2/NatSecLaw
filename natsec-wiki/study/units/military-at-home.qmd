@@ -12,6 +12,8 @@ toc: true
 
 The default rule is that federal troops do not enforce civilian law. The Posse Comitatus Act states the rule; the Insurrection Act is the main exception. Whether the rule applies often turns on the National Guard's status: under governor control in Title 32 or federalized under Title 10. Counterdrug support and mobilization authorities fill in the rest.
 
+Work through it as a set of questions. Are the forces federal, or National Guard under a governor? If federal, does an act of Congress, most often the Insurrection Act, authorize them to enforce the law? If not, what support short of arrests and searches may they give? The militia statutes from 1792 to 1933 explain how the Guard came to hold both a state and a federal status, which is why its duty status decides so much.
+
 ## What you should be able to do
 
 - State the Posse Comitatus rule and its main statutory exception.
@@ -20,52 +22,64 @@ The default rule is that federal troops do not enforce civilian law. The Posse C
 
 ## Reading path
 
-Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
+Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
 
-::: {.reading-card .domain-war-powers data-statute="posse-comitatus-1878"}
+::: {.reading-card .topic-military-at-home data-statute="posse-comitatus-1878"}
 [Posse Comitatus Act](../../statutes/posse-comitatus-1878.qmd) [1878]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 A one-sentence criminal statute that bars using federal military forces to execute the laws unless the Constitution or an act of Congress expressly authorizes it.
 
+[Study note.]{.reading-note-label} Read the single sentence and its limits: it covers federal forces, not the National Guard in state status, and gives way where the Constitution or an act of Congress expressly authorizes. 10 U.S.C. 271 to 284 allow support short of direct participation in searches, seizures, and arrests.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/20/152), [current code](https://www.govinfo.gov/link/uscode/18/1385?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="posse-comitatus-1878"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="insurrection-1807"}
+::: {.reading-card .topic-military-at-home data-statute="insurrection-1807"}
 [Insurrection Act](../../statutes/insurrection-1807.qmd) [1807]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 A set of provisions, first enacted in 1807 and broadened in 1861 and 1871, that lets the President use the armed forces and federalized militia inside the United States to suppress insurrection, enforce federal law, or protect civil rights when ordinary enforcement fails.
 
+[Study note.]{.reading-note-label} Read 10 U.S.C. 251 to 254, numbered 331 to 334 until 2016: the grounds for using troops at home and the proclamation to disperse. It is the main statutory exception to Posse Comitatus. Its page shows the 2006 expansion and its 2008 repeal.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/2/443), [current code](https://www.govinfo.gov/link/uscode/10/251?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="insurrection-1807"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="reserve-mobilization"}
+::: {.reading-card .topic-military-at-home data-statute="reserve-mobilization"}
 [Reserve & Guard Mobilization](../../statutes/reserve-mobilization.qmd) [1952]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
-The set of Title 10 provisions, descended from the Armed Forces Reserve Act of 1952 and earlier militia acts, that let the federal government order reserve forces and the National Guard to active duty.
+The set of Title 10 provisions, descended from the Armed Forces Reserve Act of 1952 and earlier militia acts, that let the federal government order reserve forces and the National Guard to active duty. Each tier has its own trigger, size limit, and duration.
+
+[Study note.]{.reading-note-label} Sort the tiers by trigger, size, and length, from the 365-day presidential call-up to full mobilization, and read Sec. 12406, the federal call-up of the Guard for invasion, rebellion, or inability to execute the laws. Then contrast Title 32 status.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/66/481), [current code](https://www.govinfo.gov/link/uscode/10/12301?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="reserve-mobilization"> I have read this</label>
 :::
 
-::: {.reading-card .domain-foundations data-statute="dick-act-1903"}
+::: {.reading-card .topic-military-at-home data-statute="dick-act-1903"}
 [Militia Act of 1903](../../statutes/dick-act-1903.qmd) [1903]{.reading-year} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 
 Replaced the 1792 militia system. It divided the militia into an organized part, the National Guard, and an unorganized reserve, and gave the Guard federal funding and equipment in exchange for meeting Army standards.
 
+[Study note.]{.reading-note-label} Read for the bargain that created the modern Guard: federal money, arms, and inspection in exchange for meeting Army standards.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/32/775), [current code](https://www.govinfo.gov/link/uscode/32/101?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dick-act-1903"> I have read this</label>
 :::
 
-::: {.reading-card .domain-foundations data-statute="national-defense-act-1916"}
+::: {.reading-card .topic-military-at-home data-statute="national-defense-act-1916"}
 [National Defense Act (1916)](../../statutes/national-defense-act-1916.qmd) [1916]{.reading-year} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 
 The first comprehensive statute organizing U.S. land forces. It defined the Army as the Regular Army, the National Guard, and a federal reserve, and it let the President draft the Guard into federal service for use overseas.
 
+[Study note.]{.reading-note-label} Read for the dual oath and the power to draft the Guard into federal service for use overseas, the start of the Guard's double status.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/39/166), [current code](https://www.govinfo.gov/link/uscode/10/10101?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="national-defense-act-1916"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="sec284-counterdrug-1990"}
+::: {.reading-card .topic-military-at-home data-statute="sec284-counterdrug-1990"}
 [Section 284 (counterdrug)](../../statutes/sec284-counterdrug-1990.qmd) [1990]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
 Authorizes the Defense Department to support the counterdrug and counter transnational organized crime work of other federal agencies and of state, local, and foreign law enforcement, when they ask for it.
+
+[Study note.]{.reading-note-label} Read the kinds of support the Defense Department may give when a law enforcement agency asks, including the border construction authority in Sec. 284(b)(7), and keep Posse Comitatus in mind: support, not arrests.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/104/1485), [current code](https://www.govinfo.gov/link/uscode/10/284?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec284-counterdrug-1990"> I have read this</label>
 :::

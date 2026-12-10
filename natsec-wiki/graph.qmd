@@ -14,16 +14,16 @@ cases    <- load_cases()
 short_of <- c(stats::setNames(statutes$short, statutes$id), stats::setNames(cases$short, cases$id))
 ```
 
-**How to use it.** Statutes are circles, squares, and triangles; Supreme Court cases are diamonds. Pick a domain to fade the others, or narrow by code title or layer. Select a statute to see what it is and to filter the table below to its connections; select a line to see why two statutes are linked. Switch to **Authority layers** to see the hierarchy from the Constitution down to single code sections. On a phone, pinch to zoom, drag to move around, and use **Full screen** for more room.
+**How to use it.** Statutes are circles, squares, and triangles; Supreme Court cases are diamonds. Pick a topic to fade the others, or narrow by code title or layer. A law shows under every topic it has; its color is its lead topic. Select a statute to see what it is and to filter the table below to its connections; select a line to see why two statutes are linked. Switch to **Authority layers** to see the hierarchy from the Constitution down to single code sections. On a phone, pinch to zoom, drag to move around, and use **Full screen** for more room.
 
 ::: {#graph-stage .graph-stage}
 
 ```{r}
 #| results: asis
-# controls: domain chips, code title and layer filters, finder, view switch
+# controls: topic chips, code title and layer filters, finder, view switch
 titles <- sort(unique(unlist(statutes$usc_titles)))
-counts <- statutes |> dplyr::count(domain)
-domain_n <- stats::setNames(counts$n, counts$domain)[names(domain_labels)]
+# laws under each topic, lead or other
+topic_n <- purrr::map_int(names(topic_labels), \(k) sum(has_topic(statutes$topics, k)))
 opts <- function(values, labels) paste0("<option value=\"", values, "\">", labels, "</option>", collapse = "")
 finder <- dplyr::bind_rows(dplyr::select(statutes, id, short), dplyr::select(cases, id, short)) |> dplyr::arrange(short)
 
@@ -31,10 +31,10 @@ finder <- dplyr::bind_rows(dplyr::select(statutes, id, short), dplyr::select(cas
 cat(
   "```{=html}",
   "<div id=\"graph-controls\" class=\"graph-controls\">",
-  "<div class=\"graph-row\"><span class=\"graph-row-label\">Domain</span>",
-  paste0("<button type=\"button\" class=\"graph-chip\" data-domain=\"", names(domain_labels), "\" aria-pressed=\"false\">",
-         "<span class=\"swatch\" style=\"background:", domain_colors[names(domain_labels)], "\"></span>",
-         domain_short[names(domain_labels)], " <span class=\"chip-n\">", domain_n, "</span></button>", collapse = ""),
+  "<div class=\"graph-row\"><span class=\"graph-row-label\">Topic</span>",
+  paste0("<button type=\"button\" class=\"graph-chip\" data-topic=\"", names(topic_labels), "\" aria-pressed=\"false\">",
+         "<span class=\"swatch\" style=\"background:", topic_colors[names(topic_labels)], "\"></span>",
+         topic_short[names(topic_labels)], " <span class=\"chip-n\">", topic_n, "</span></button>", collapse = ""),
   "</div>",
   "<div class=\"graph-row graph-selects\">",
   "<label>Code title <select id=\"graph-title\"><option value=\"\">Any</option>", opts(titles, paste("Title", titles)), "</select></label>",
@@ -62,6 +62,10 @@ cat(
 ```
 
 ```{r}
+# lead topic, then the others, for the info panel
+topic_line <- \(tops) purrr::map_chr(tops, \(x) paste0(topic_labels[[x[1]]],
+  if (length(x) > 1) paste0(" (also ", paste(topic_short[x[-1]], collapse = ", "), ")")))
+
 # node size reflects how many connections a statute has
 degree <- tibble::tibble(id = c(edges$from, edges$to)) |>
   dplyr::count(id, name = "value")
@@ -69,12 +73,13 @@ degree <- tibble::tibble(id = c(edges$from, edges$to)) |>
 nodes <- statutes |>
   dplyr::left_join(degree, by = "id") |>
   dplyr::left_join(dplyr::select(links, id, enact_link, code_link), by = "id") |>
+  dplyr::mutate(topic_text = topic_line(topics)) |>
   dplyr::transmute(
     id,
     kind = "statute",
     label = short,
     value = dplyr::coalesce(value, 0L),
-    color = unname(domain_colors[domain]),
+    color = unname(topic_colors[topic]),
     basecolor = color,
     # shape encodes legal status
     shape = dplyr::case_when(
@@ -83,9 +88,9 @@ nodes <- statutes |>
       .default = "triangleDown"
     ),
     level = unname(layer_level[layer]),
-    domain, layer, historic,
+    topic, topics = purrr::map_chr(topics, paste, collapse = " "), layer, historic,
     titles = purrr::map_chr(usc_titles, \(x) paste(x, collapse = ",")),
-    fulltitle = title, year, status_label, layer_label, domain_label,
+    fulltitle = title, year, status_label, layer_label, topic_label = topic_text,
     blurb = plain_wiki(first_sentence(summary), statutes),
     official = dplyr::coalesce(enact_link, code_link),
     title = paste0("<b>", title, "</b><br>", year, " | ", status_label, " | ", layer_label),
@@ -99,13 +104,15 @@ case_edges <- purrr::map2(cases$id, cases$statutes, \(cid, st) tibble::tibble(
   purrr::list_rbind()
 
 case_nodes <- cases |>
+  dplyr::mutate(topic_text = topic_line(topics)) |>
   dplyr::transmute(
     id, kind = "case", label = short,
     value = as.integer(purrr::map_int(statutes, length)),
-    color = unname(domain_colors[domain]), basecolor = color,
-    shape = "diamond", level = 5L, domain, layer = "case", historic = FALSE, titles = "",
+    color = unname(topic_colors[topic]), basecolor = color,
+    shape = "diamond", level = 5L, topic, topics = purrr::map_chr(topics, paste, collapse = " "),
+    layer = "case", historic = FALSE, titles = "",
     fulltitle = paste0(name, ", ", citation, " (", year, ")"), year,
-    status_label = "Court case", layer_label = "Supreme Court", domain_label,
+    status_label = "Court case", layer_label = "Supreme Court", topic_label = topic_text,
     blurb = paste("<b>Question:</b>", question, "<br><b>Held:</b>", plain_wiki(first_sentence(holding), statutes)),
     official = opinion_url,
     title = paste0("<b>", name, "</b><br>", citation, " (", year, ")"),
@@ -181,7 +188,7 @@ cat(
 
 ## Every connection
 
-The same relationships as a searchable table. Each row reads left to right. The table follows the graph: select a statute or focus a domain above and it narrows to match.
+The same relationships as a searchable table. Each row reads left to right. The table follows the graph: select a statute or focus a topic above and it narrows to match.
 
 <p id="conn-status" class="conn-status"></p>
 

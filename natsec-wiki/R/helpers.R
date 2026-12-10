@@ -3,39 +3,49 @@
 
 # controlled vocabularies ------------------------------------------------------
 
-domain_labels <- c(
-  "war-powers"          = "War powers and use of force",
-  "intelligence"        = "Intelligence and surveillance",
-  "aid-sanctions"       = "Foreign aid, fragility and sanctions",
-  "defense-arms"        = "Defense organization and arms transfers",
-  "foreign-policy"      = "Related foreign policy",
-  "civilian-protection" = "Civilian harm and protection",
-  "purse"               = "Appropriations and the power of the purse",
-  "foundations"         = "Constitutional and code foundations"
+# Topics are subjects, in the order of the study units that teach them (D-026). Each
+# statute and case lists its topics, lead topic first; the lead sets its color and badge.
+topic_labels <- c(
+  "foundations"      = "Constitution and the Code",
+  "organization"     = "Defense organization",
+  "use-of-force"     = "Use of force",
+  "purse"            = "The power of the purse",
+  "emergencies"      = "Emergency and economic powers",
+  "intelligence"     = "Intelligence and surveillance",
+  "military-at-home" = "The military at home",
+  "diplomacy-aid"    = "Diplomacy and foreign assistance",
+  "arms-technology"  = "Arms transfers and technology",
+  "civilian-harm"    = "Civilian harm and protection"
 )
 
-# short names for menus, chips, and listing categories. Quarto joins an item's
-# categories with commas, so these must never contain one.
-domain_short <- c(
-  "war-powers"          = "War powers",
-  "intelligence"        = "Intelligence",
-  "aid-sanctions"       = "Aid and sanctions",
-  "defense-arms"        = "Defense and arms",
-  "foreign-policy"      = "Foreign policy",
-  "civilian-protection" = "Civilian harm",
-  "purse"               = "Power of the purse",
-  "foundations"         = "Foundations"
+# short names for chips, filters, and badges; never with a comma
+topic_short <- c(
+  "foundations"      = "Constitution and Code",
+  "organization"     = "Defense organization",
+  "use-of-force"     = "Use of force",
+  "purse"            = "Power of the purse",
+  "emergencies"      = "Emergency powers",
+  "intelligence"     = "Intelligence",
+  "military-at-home" = "Military at home",
+  "diplomacy-aid"    = "Diplomacy and aid",
+  "arms-technology"  = "Arms and technology",
+  "civilian-harm"    = "Civilian harm"
 )
 
-domain_colors <- c(
-  "war-powers"          = "#b5403a",
-  "intelligence"        = "#3b5b92",
-  "aid-sanctions"       = "#2e7d6b",
-  "defense-arms"        = "#b07a1e",
-  "foreign-policy"      = "#6b4c8a",
-  "civilian-protection" = "#a23b72",
-  "purse"               = "#5f7d2b",
-  "foundations"         = "#44505f"
+# chosen with the data-viz palette validator to keep every pair as far apart as ten
+# hues allow, for normal and red-green color vision; every colored element also
+# carries its topic in text. Match the $topics map in styles.scss.
+topic_colors <- c(
+  "foundations"      = "#44505f",
+  "organization"     = "#b28324",
+  "use-of-force"     = "#9c1f43",
+  "purse"            = "#617209",
+  "emergencies"      = "#328173",
+  "intelligence"     = "#2c5dae",
+  "military-at-home" = "#713408",
+  "diplomacy-aid"    = "#6c4289",
+  "arms-technology"  = "#6690bb",
+  "civilian-harm"    = "#c54864"
 )
 
 status_labels <- c(
@@ -194,7 +204,8 @@ load_statutes <- function(dir = "data/statutes") {
     short        = chr_field(recs, "short"),
     year         = as.integer(chr_field(recs, "year")),
     enacted      = chr_field(recs, "enacted"),
-    domain       = chr_field(recs, "domain"),
+    # every topic, lead first
+    topics       = purrr::map(list_field(recs, "topics"), as.character),
     layer        = chr_field(recs, "layer"),
     public_law   = chr_field(recs, "public_law"),
     stat         = chr_field(recs, "stat"),
@@ -216,8 +227,9 @@ load_statutes <- function(dir = "data/statutes") {
     usc_titles   = purrr::map2(usc, list_field(recs, "usc_titles"), code_titles)
   ) |>
     dplyr::mutate(
-      domain_label = unname(domain_labels[domain]),
-      domain_name  = unname(domain_short[domain]),
+      topic        = purrr::map_chr(topics, \(x) if (length(x)) x[[1]] else NA_character_),
+      topic_label  = unname(topic_labels[topic]),
+      topic_name   = unname(topic_short[topic]),
       status_label = unname(status_labels[status]),
       layer_label  = unname(layer_labels[layer]),
       historic     = status %in% historic_status,
@@ -243,11 +255,14 @@ load_units <- function(path = "data/study/units.yml") {
   units[order(purrr::map_int(units, "number"))]
 }
 
-# what each domain covers (home page), in the order of domain_labels
-load_domains <- function(path = "data/domains.yml") {
+# what each topic covers (home page), in the order of topic_labels
+load_topics <- function(path = "data/topics.yml") {
   recs <- yaml::read_yaml(path)
-  recs[order(match(purrr::map_chr(recs, "id"), names(domain_labels)))]
+  recs[order(match(purrr::map_chr(recs, "id"), names(topic_labels)))]
 }
+
+# does each row's topic list include topic k (lead or other)?
+has_topic <- function(topics, k) purrr::map_lgl(topics, \(x) k %in% x)
 
 # every glossary term: unit key terms, then the extra terms in data/glossary.yml.
 # href is relative to the site root; anchor is the term's id on the glossary page
@@ -274,7 +289,7 @@ load_cases <- function(path = "data/cases.yml") {
     year         = as.integer(chr_field(recs, "year")),
     decided      = chr_field(recs, "decided"),
     vote         = chr_field(recs, "vote"),
-    domain       = chr_field(recs, "domain"),
+    topics       = purrr::map(list_field(recs, "topics"), as.character),
     question     = chr_field(recs, "question"),
     holding      = chr_field(recs, "holding"),
     significance = chr_field(recs, "significance"),
@@ -287,8 +302,9 @@ load_cases <- function(path = "data/cases.yml") {
     tags         = purrr::map(list_field(recs, "tags"), as.character)
   ) |>
     dplyr::mutate(
-      domain_label = unname(domain_labels[domain]),
-      domain_name  = unname(domain_short[domain]),
+      topic        = purrr::map_chr(topics, \(x) if (length(x)) x[[1]] else NA_character_),
+      topic_label  = unname(topic_labels[topic]),
+      topic_name   = unname(topic_short[topic]),
       era          = era_of(year),
       # official text: the bound U.S. Reports on GovInfo, else the listed slip opinion
       opinion_url  = dplyr::coalesce(usreports_url(citation), opinion)
@@ -551,20 +567,20 @@ statute_md <- function(id, short_of, prefix = "statutes/", subject = TRUE) {
 # graphs -----------------------------------------------------------------------
 
 # a small network of a set of statutes and the edges among them, for unit and lens pages
-# HTML legend for a mini_graph: only the domains, statuses and relationships
+# HTML legend for a mini_graph: only the lead topics, statuses and relationships
 # that actually appear among these ids. Print it from a results: asis chunk.
 mini_graph_legend <- function(ids, statutes, edges) {
   s <- statutes[statutes$id %in% ids, ]
   rel <- unique(edges$relation[edges$from %in% ids & edges$to %in% ids])
   rel <- names(relation_labels)[names(relation_labels) %in% rel]
-  doms <- names(domain_labels)[names(domain_labels) %in% s$domain]
+  tops <- names(topic_labels)[names(topic_labels) %in% s$topic]
   item <- function(inner, label) {
     paste0("<span class=\"legend-item\">", inner, label, "</span>")
   }
   rows <- c(
-    paste0("<div><strong>Domain (color)</strong>",
-           paste0(item(paste0("<span class=\"swatch\" style=\"background:", domain_colors[doms], "\"></span>"),
-                       domain_short[doms]), collapse = " "),
+    paste0("<div><strong>Lead topic (color)</strong>",
+           paste0(item(paste0("<span class=\"swatch\" style=\"background:", topic_colors[tops], "\"></span>"),
+                       topic_short[tops]), collapse = " "),
            "</div>"),
     paste0("<div><strong>Status (shape)</strong>",
            if (any(!s$historic)) item("<span class=\"shape shape-dot\"></span>", "In force or partly lapsed"),
@@ -588,7 +604,7 @@ mini_graph <- function(ids, statutes, edges, prefix = "../statutes/", height = "
   nodes <- statutes |>
     dplyr::filter(id %in% ids) |>
     dplyr::transmute(
-      id, label = short, color = unname(domain_colors[domain]),
+      id, label = short, color = unname(topic_colors[topic]),
       shape = dplyr::if_else(historic, "triangleDown", "dot"),
       historic,
       title = paste0("<b>", title, "</b><br>", year, " | ", status_label, " | ", layer_label,

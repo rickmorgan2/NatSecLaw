@@ -3,7 +3,7 @@
   short: UCMJ
   year: 1950
   enacted: "1950-05-05"
-  domain: defense-arms
+  topics: [organization, civilian-harm]
   layer: framework
   public_law: "81-506"
   stat: "64 Stat. 107"
@@ -39,7 +39,7 @@
   short: DoD Reorganization Act (1958)
   year: 1958
   enacted: "1958-08-06"
-  domain: defense-arms
+  topics: [organization]
   layer: framework
   public_law: "85-599"
   stat: "72 Stat. 514"
@@ -72,7 +72,7 @@
   title: Reserve and National Guard Mobilization Authorities
   short: Reserve & Guard Mobilization
   year: 1952
-  domain: war-powers
+  topics: [military-at-home, organization, use-of-force]
   layer: framework
   public_law: "82-476"
   stat: "66 Stat. 481"
@@ -120,7 +120,7 @@
   short: Section 127e
   year: 2004
   enacted: "2004-10-28"
-  domain: war-powers
+  topics: [use-of-force, intelligence]
   layer: provision
   public_law: "108-375"
   stat: "118 Stat. 1811"
@@ -153,7 +153,7 @@
   short: Section 394 (cyber)
   year: 2018
   enacted: "2018-08-13"
-  domain: war-powers
+  topics: [use-of-force, intelligence]
   layer: provision
   public_law: "115-232"
   stat: "132 Stat. 1636"
@@ -188,7 +188,7 @@
   short: Section 284 (counterdrug)
   year: 1990
   enacted: "1990-11-05"
-  domain: war-powers
+  topics: [military-at-home]
   layer: provision
   public_law: "101-510"
   stat: "104 Stat. 1485"
@@ -220,7 +220,7 @@
   short: Section 2808 (construction)
   year: 1982
   enacted: "1982-07-12"
-  domain: war-powers
+  topics: [emergencies, purse, organization]
   layer: provision
   public_law: "97-214"
   stat: "96 Stat. 153"

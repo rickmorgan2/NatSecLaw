@@ -1,6 +1,9 @@
 # Study guide units, in curriculum order.
 # R/build_pages.R writes study/units/<id>.qmd from each entry.
 # core: the reading path, in order. further: optional reading.
+# overview: the unit's introduction; [[id]] links allowed, paragraphs separated by a blank line.
+# notes: a study note for each core reading, keyed by statute id: what to read in it and how
+# it connects to the rest of the unit. Shown on the reading card under the law's summary.
 # cases: court cases to read, from data/cases.yml. issues: Issues for Congress, each with
 # q, context, and sides (the main arguments, stated neutrally); no answer key.
 # Answers, contexts, and sides may use [[id]] wiki links to statutes or cases.
@@ -16,11 +19,47 @@
     Congress using those powers early: calling out the militia, policing private
     war-making, and controlling enemy aliens. Start here, then learn how the U.S.
     Code files the laws that followed.
+
+    The readings move from the text to its first uses. The clauses come first, then
+    the eleven declarations of war, the formal route Congress has not taken since
+    1942. The founding-era statutes follow: the militia acts gave the President
+    conditional power to use force at home, the [[neutrality-1794]] and the
+    [[logan-1799]] kept private citizens out of war-making and diplomacy, and the
+    [[alien-enemies-1798]] gave the President wartime powers over enemy nationals that
+    are still in force. The four court cases show judges drawing the line between the
+    branches, from [[curtiss-wright-1936]]'s broad view of presidential discretion
+    abroad to Justice Jackson's three categories in [[youngstown-1952]].
   objectives:
     - Name the constitutional clauses that divide war and foreign affairs powers.
     - Explain why formal declarations of war stopped after 1942.
     - Distinguish an enacted statute from its place in the U.S. Code.
   core: [constitution-war-powers, declarations-of-war, militia-acts-1792, neutrality-1794, alien-enemies-1798, logan-1799]
+  notes:
+    constitution-war-powers: >-
+      Read the clauses side by side. Congress's list in Article I, Section 8 is long and
+      specific; the President's powers in Article II are few and general. Most disputes
+      in this wiki are about the ground between them, such as whether the commander in
+      chief may start hostilities that Congress has not authorized.
+    declarations-of-war: >-
+      Notice what a declaration does besides authorize force: it switches on standby
+      statutes written for 'time of war', such as the [[alien-enemies-1798]]. Then ask
+      why Congress has used statutory authorizations instead since June 1942 (Unit 3).
+    militia-acts-1792: >-
+      Read for the conditions Congress put on the first calling-forth power, such as the
+      proclamation ordering insurgents to disperse. That requirement survives in today's
+      Insurrection Act (10 U.S.C. 254), which you meet in Unit 9.
+    neutrality-1794: >-
+      Congress has policed private war-making since 1794. Note that each offense is
+      limited to acts against a country with which the United States is at peace.
+    alien-enemies-1798: >-
+      Read the trigger closely: a declared war, or an invasion or predatory incursion by
+      a foreign nation or government. Its 2025 use against members of a Venezuelan gang,
+      the first outside a declared war, raised whether that trigger was met; the status
+      note follows the litigation.
+    logan-1799: >-
+      Read for its three elements: a citizen acting without authority, correspondence
+      with a foreign government, and intent to influence that government in a dispute
+      with the United States, or to defeat U.S. measures.
   further: [title10-usc, title50-usc, title22-usc, title32-usc]
   cases: [curtiss-wright-1936, youngstown-1952, chadha-1983, zivotofsky-2015]
   terms:
@@ -61,11 +100,50 @@
     department a working chain of command. It also wrote one code of military
     justice, a standing draft law, and a tool for mobilizing industry. These are
     framework statutes: most later laws plug into the institutions they created.
+
+    Read the 1947 act as a first draft. It set up a loose National Military
+    Establishment under a Secretary of Defense with limited authority; the 1949
+    amendments made it an executive department, and the 1958 act ran operational
+    command from the President through the Secretary to the unified commands. By 1962
+    the defense provisions had moved into [[title10-usc|Title 10]], which is why the
+    [[goldwater-nichols-1986]] in Unit 8 amends that title rather than the 1947 act.
+    The CIA Act, the UCMJ, the draft law, and the Defense Production Act complete the
+    set of standing institutions and powers that later statutes rely on.
   objectives:
     - Describe what the National Security Act of 1947 created and what the 1949 and 1958 amendments fixed.
     - Explain why the operational chain of command bypasses the military departments.
     - Identify the Korean War era statutes still used today.
   core: [nsa-1947, nsa-amendments-1949, cia-act-1949, dod-reorg-1958, ucmj-1950, dpa-1950, selective-service-1948]
+  notes:
+    nsa-1947: >-
+      Read Title I, which created the National Security Council and the CIA, and Title
+      II, which set up the National Military Establishment. Its 'Changes by later laws'
+      section shows how the next readings rebuilt Title II and how the 1980, 1991, and
+      2004 laws added the intelligence provisions you meet in Unit 6.
+    nsa-amendments-1949: >-
+      Compare it with the 1947 text: an executive department replaces the loose
+      establishment, the service secretaries leave the cabinet and the National Security
+      Council, and a Chairman of the Joint Chiefs appears, without command authority.
+    cia-act-1949: >-
+      Read Secs. 5, 6, and 8 for the authorities that let the CIA work in secret:
+      confidential transfers of funds, exemption from disclosing its organization and
+      staff, and spending accounted for on the Director's certificate.
+    dod-reorg-1958: >-
+      Read for the chain of command: orders run from the President through the Secretary
+      of Defense to the unified and specified commands, and the military departments
+      organize, train, and equip. Goldwater-Nichols finished this design in 1986.
+    ucmj-1950: >-
+      Skim the structure: who is subject to the code (Art. 2), nonjudicial punishment
+      (Art. 15), the three kinds of courts-martial, the punitive articles, and the
+      civilian Court of Appeals for the Armed Forces at the top.
+    dpa-1950: >-
+      Read Title I (priority orders), Title III (financing production), and Title VII,
+      which also holds Section 721, the basis of foreign investment review in Unit 11.
+      Parts of the act expire unless Congress extends them; check the status note.
+    selective-service-1948: >-
+      Read for what still operates: registration and the Selective Service System.
+      Induction authority lapsed in 1973, and Sec. 535 of the FY2026 NDAA makes
+      registration automatic from December 18, 2026.
   further: [smith-mundt-1948, lend-lease-1941, mdaa-1949, mutual-security-1951, msa-1954, aea-1954]
   terms:
     - term: Framework statute
@@ -105,11 +183,48 @@
     60-day clock. Every later authorization for use of military force was written
     to satisfy it. This unit traces the line from the Tonkin Gulf Resolution to the
     2001 AUMF, and to the repeal of the two Iraq authorizations in 2025.
+
+    Every authorization in the path answers the same drafting questions: against whom
+    force may be used, for what purpose, where, for how long, and with what reports to
+    Congress. Compare them on those terms. The court cases show what an authorization
+    does and does not cover: the Court read the 2001 AUMF to include detention in
+    [[hamdi-2004]], held in [[hamdan-2006]] that the military commissions' procedures
+    violated the UCMJ and the Geneva Conventions, and in [[boumediene-2008]] held that
+    Guantanamo detainees may seek habeas corpus.
   objectives:
     - Explain the War Powers Resolution's reporting requirement and 60-day clock.
     - Compare the scope of the 1991, 2001, and 2002 authorizations.
     - Describe how U.N. Security Council mandates relate to congressional authorization.
   core: [wpr-1973, tonkin-1964, aumf-gulf-1991, aumf-2001, aumf-iraq-2002, unpa-1945]
+  notes:
+    wpr-1973: >-
+      Read Secs. 3, 4(a)(1), and 5(b) and (c) together: consultation, the 48-hour
+      report, the 60-day clock, and the concurrent resolution that [[chadha-1983]]
+      called into question. Then read Sec. 8: authority to use force is not to be
+      inferred from appropriations acts or treaties.
+    tonkin-1964: >-
+      Read it as the background to the War Powers Resolution: approval of 'all necessary
+      measures' with no end date other than a presidential determination or a
+      concurrent resolution. Congress repealed it in a 1971 law.
+    aumf-gulf-1991: >-
+      Note the structure: force tied to Security Council Resolution 678, a presidential
+      determination to Congress before force is used, and a statement that it is the
+      specific authorization the War Powers Resolution requires.
+    aumf-2001: >-
+      Read Sec. 2(a) word by word. The authority runs to those connected with the
+      September 11 attacks, so its use against groups formed later rests on how that
+      link is read. Note what is absent: a named enemy, a geographic limit, and an end
+      date.
+    aumf-iraq-2002: >-
+      Read it beside the 1991 authorization. Both tie force to Security Council
+      resolutions and declare themselves specific statutory authorization, but this one
+      adds the broader purpose of defending against the continuing threat posed by Iraq.
+      Both were repealed in December 2025.
+    unpa-1945: >-
+      Read Sec. 5, which lets the President carry out Security Council sanctions, and
+      Sec. 6, which requires Congress to approve any agreement placing U.S. forces at the
+      Council's disposal; none has been concluded. Compare the 1991 authorization, in
+      which Congress itself authorized force to carry out a Council resolution.
   further: [case-zablocki-1972, fms-amendments-1971, declarations-of-war, constitution-war-powers]
   cases: [hamdi-2004, hamdan-2006, boumediene-2008]
   terms:
@@ -157,12 +272,53 @@
     Impoundment Control Act, keeps the executive within the amounts and purposes
     Congress sets. Funding limits have ended a war and restricted a covert program.
     This unit covers the vocabulary appropriations staff use every day.
+
+    Start with the two annual acts and learn their parts: the titles that provide
+    money account by account, and the general provisions that carry standing policy.
+    Then read the two fiscal laws that make the purse enforceable. [[sec8005-transfer]]
+    and [[sec7008-coup]] show general provisions at work; the [[case-church-1973]] and
+    the [[boland-1982]] show Congress using funding limits to end a war and to restrict
+    a covert program. [[train-v-ny-1975]] shows the Supreme Court resolving an
+    impoundment dispute on the statute alone.
   objectives:
     - Distinguish an authorization from an appropriation, and explain what happens when only one is enacted.
     - Explain apportionment, transfer, reprogramming, rescission, and deferral.
     - Describe how Congress has used funding limits to end or restrict operations.
     - Explain what the Impoundment Control Act requires and how it has been tested since 2025.
   core: [defense-approps-annual, sfops-approps-annual, antideficiency, impoundment-1974, sec8005-transfer, sec7008-coup, case-church-1973, boland-1982]
+  notes:
+    defense-approps-annual: >-
+      Learn the title structure (personnel, operation and maintenance, procurement,
+      research, and so on), then the Title VIII general provisions, where standing
+      limits on the use of funds live. Keep the [[ndaa-annual|NDAA]] in mind as its
+      authorizing counterpart.
+    sfops-approps-annual: >-
+      Find Title IV, which funds FMF, IMET, and peacekeeping, and the Title VII general
+      provisions numbered from Sec. 7001, which carry standing conditions such as the
+      coup restriction. Much foreign aid policy is set here each year.
+    antideficiency: >-
+      Read 31 U.S.C. 1341 and 1342 first: no spending beyond or ahead of an
+      appropriation, and no voluntary services except in emergencies. Together they
+      decide what stops and what continues in a shutdown.
+    impoundment-1974: >-
+      Read Secs. 1012 and 1013 for the two kinds of impoundment, rescissions and
+      deferrals, and Sec. 1016 for the Comptroller General's power to sue. The disputes
+      since 2025 over pocket rescissions turn on these sections.
+    sec8005-transfer: >-
+      Read for its limits: an annual cap, higher-priority needs based on unforeseen
+      military requirements, never an item Congress denied, and prompt notice. The 2019
+      border barrier transfers tested those limits.
+    sec7008-coup: >-
+      Read the trigger, a duly elected head of government deposed by a coup or decree in
+      which the military plays a decisive role, then the exceptions and how aid resumes.
+      The fiscal 2026 act added a national security waiver.
+    case-church-1973: >-
+      The clearest case of Congress ending a war through the purse: a dated bar on funds
+      for U.S. combat in or over Indochina.
+    boland-1982: >-
+      Compare the drafting across the series: the 1982 bar turned on purpose, funds 'for
+      the purpose of' overthrowing Nicaragua's government, while the 1984 version barred
+      any direct or indirect support by the agencies involved in intelligence activities.
   further: [ndaa-annual, constitution-war-powers, sec2808-milcon-1982, sec284-counterdrug-1990, cia-act-1949]
   cases: [train-v-ny-1975]
   terms:
@@ -224,11 +380,51 @@
     programs into statute and limit the President's ability to lift them. This is
     the clearest example in the wiki of the layer structure: framework statutes
     below, specific authorizations on top.
+
+    Follow one program through the layers. A declaration under the NEA names the
+    threat; an executive order under IEEPA blocks property and bars transactions; the
+    Treasury Department's Office of Foreign Assets Control administers the program.
+    Statutes such as [[caatsa-2017|CAATSA]] and the [[iran-sanctions-1996]] then require
+    some sanctions or limit their removal, and the [[inara-2015]] gives Congress a
+    review period before statutory relief. The cases mark the edges:
+    [[dames-moore-1981]] upheld broad IEEPA powers used in the Iran hostage settlement,
+    and [[learning-resources-2026]] held that IEEPA does not authorize tariffs.
   objectives:
     - Trace a sanctions program from emergency declaration to blocking order.
     - Explain what changed when IEEPA replaced the peacetime use of TWEA.
     - Identify statutes that limit a President's ability to lift sanctions.
   core: [nea-1976, ieepa-1977, twea-1917, caatsa-2017, glomag-2016, iran-sanctions-1996, inara-2015]
+  notes:
+    nea-1976: >-
+      Read Secs. 201, 202, and 301: how an emergency is declared, how it lapses unless
+      renewed each year, how Congress can end it by joint resolution, and the duty to
+      name the powers being used. After [[chadha-1983]], ending one over a veto takes
+      two-thirds of each chamber.
+    ieepa-1977: >-
+      Read Sec. 202, the threat requirement; Sec. 203, the powers; and Sec. 203(b), the
+      exceptions for personal communications, humanitarian donations, informational
+      materials, and travel. Most sanctions programs are executive orders issued under
+      these sections.
+    twea-1917: >-
+      Read Sec. 5(b) for the powers IEEPA later copied, then the 1977 change: TWEA became
+      a wartime statute, though programs in place then could be extended a year at a
+      time.
+    caatsa-2017: >-
+      Read Sec. 216, the procedure for congressional review before Russia sanctions are
+      eased, and Sec. 231, sanctions on significant dealings with Russia's defense and
+      intelligence sectors.
+    glomag-2016: >-
+      Note the two grounds, gross violations of human rights and significant corruption,
+      and the executive order that applies a broader standard. Committees may recommend
+      targets, a practical tool for staff.
+    iran-sanctions-1996: >-
+      The model of secondary sanctions: penalties on foreign firms investing in Iran's
+      energy sector, chosen from a menu, with waiver authority. Congress has extended its
+      end date several times, most recently to 2031.
+    inara-2015: >-
+      Read for the review mechanism: the agreement goes to Congress within five days,
+      statutory sanctions relief is barred during the review period, and compliance is
+      certified every 90 days. Compare CAATSA's review procedure for Russia.
   further: [helms-burton-1996, caesar-2019, sec232-1962, aedpa-1996, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026]
   cases: [dames-moore-1981, learning-resources-2026, hlp-2010]
   terms:
@@ -271,11 +467,53 @@
     statutory definition of covert action. After September 11, Congress separated
     leadership of the intelligence community from leadership of the CIA. Read this
     unit with the Title 10 and Title 50 page.
+
+    Read the first three laws as a sequence. Hughes-Ryan required a presidential
+    finding for covert operations, the 1980 act concentrated oversight in the two
+    intelligence committees, and the 1991 act wrote today's covert action rules into
+    the National Security Act. The National Security Act, the CIA Act, and IRTPA show
+    how the agencies are organized and led; the Espionage Act and CIPA show how secrets
+    are protected, and tried, in criminal cases. Much of this oversight happens in
+    closed sessions, so the statutory reporting duties are the main way the committees
+    learn what the agencies are doing.
   objectives:
     - Explain what a covert action finding is and who must receive notice.
     - Describe what IRTPA changed about intelligence community leadership.
     - Explain how CIPA lets classified cases go to trial.
   core: [hughes-ryan-1974, intel-oversight-1980, iaa-1991, nsa-1947, cia-act-1949, irtpa-2004, espionage-1917, cipa-1980]
+  notes:
+    hughes-ryan-1974: >-
+      The first statutory check on covert operations: a presidential finding for each
+      one, reported to as many as eight committees. The next two readings narrow the
+      audience and formalize the rules.
+    intel-oversight-1980: >-
+      Read the 'fully and currently informed' standard, including significant
+      anticipated activities, and the limited notice to eight leaders in extraordinary
+      circumstances. Note that the committees' approval is expressly not required before
+      an activity begins.
+    iaa-1991: >-
+      Read new Secs. 503(a), (c), and (e): a finding must be written and may not be
+      retroactive, when notice is due, and the definition of covert action with its
+      exceptions, among them traditional military activities.
+    nsa-1947: >-
+      Return to the 1947 act to see where oversight now sits: Title V holds the
+      reporting duties and covert action rules (50 U.S.C. 3091 to 3093), and Title I the
+      Director of National Intelligence.
+    cia-act-1949: >-
+      Reread Secs. 5, 6, and 8 with oversight in mind: they let the agency fund and staff
+      itself out of public view, the gap the intelligence committees are meant to fill.
+    irtpa-2004: >-
+      Read for the Director of National Intelligence's budget and tasking authority, the
+      National Counterterrorism Center, and the Privacy and Civil Liberties Oversight
+      Board.
+    espionage-1917: >-
+      Read 18 U.S.C. 793 and 794. Section 793 reaches people with lawful access who
+      retain or disclose defense information without authority, not only spies, which is
+      why it is used in leak cases.
+    cipa-1980: >-
+      Read Secs. 4 to 6 for the tools, deletions, summaries, substitutions, and pretrial
+      hearings, that let a classified case go to trial without forcing the government to
+      choose between disclosure and dismissal.
   further: [sec394-cyber-2018, sec127e-2004, fara-1938]
   pages: [{label: "Title 10 and Title 50", href: "../../title10-title50.qmd"}]
   terms:
@@ -319,11 +557,41 @@
     in 2015 ended bulk telephone records collection. The live questions concern
     sunsets and how agencies may search lawfully collected data for Americans'
     information.
+
+    Keep two kinds of authority apart: individual court orders under FISA's original
+    titles, and programmatic collection under Section 702, approved through annual
+    certifications. Most legislative fights since 2001 have been about the second, and
+    about how agencies may search what they collect. Track the sunsets, because much
+    of this law expires unless Congress acts; each statute page lists the extensions
+    under 'Changes by later laws'. [[clapper-2013]] explains why challenges to Section
+    702 in ordinary courts rarely reach the merits.
   objectives:
     - Explain what the FISA court must find before approving traditional surveillance.
     - Describe how Section 702 differs from an individual FISA order.
     - Track the sunset and reauthorization history of Section 702.
   core: [fisa-1978, patriot-2001, fisa-amendments-2008, usa-freedom-2015, risaa-2024]
+  notes:
+    fisa-1978: >-
+      Read Title I's core requirement: probable cause, found by the Foreign Intelligence
+      Surveillance Court, that the target is a foreign power or an agent of one. Then
+      note the later titles for physical searches, pen registers, and business records,
+      added in the 1990s.
+    patriot-2001: >-
+      Read Secs. 215 and 218 for what they did to FISA: orders for 'any tangible things',
+      and the 'significant purpose' test. Section 215 became the basis for bulk
+      collection of telephone records, which the USA FREEDOM Act ended.
+    fisa-amendments-2008: >-
+      Read Sec. 702 for how programmatic collection differs from an individual order:
+      annual certifications approved by the court, with targeting, minimization, and
+      querying procedures, aimed at non-U.S. persons reasonably believed to be abroad.
+      Then check its status: it lapsed in mid-June 2026.
+    usa-freedom-2015: >-
+      Read for the ban on bulk collection, the specific selection term requirement, and
+      the amici who can argue before the court in novel cases.
+    risaa-2024: >-
+      Read the FBI query rules and the broadened definition of electronic communication
+      service provider, its most contested change. Its two-year extension ran to April
+      2026.
   further: [cisa-2015, hsa-2002, nsa-1947, paa-2007, fisa-reauth-2012, fisa-reauth-2017]
   cases: [clapper-2013]
   terms:
@@ -364,11 +632,48 @@
     defense authorization carries most new defense law, including targeted Title
     10 authorities for special operations surrogates, cyber operations, and
     emergency construction. Read this unit with the Title 10 and Title 50 page.
+
+    Goldwater-Nichols rebuilt the structure that the 1947 and 1958 laws created,
+    writing it into Title 10: the chain of command runs from the President through the
+    Secretary of Defense to the combatant commanders, the Chairman of the Joint Chiefs
+    advises but does not command, and the services organize, train, and equip. The
+    remaining readings show the annual NDAA at work, adding narrowly drawn authorities
+    that let forces act short of war, each with its own notice to the defense
+    committees.
   objectives:
     - Describe the chain of command under Goldwater-Nichols.
     - Explain why the annual NDAA is the main vehicle for national security legislation.
     - Distinguish Section 127e support from partner capacity building under Chapter 16.
   core: [goldwater-nichols-1986, nunn-cohen-1986, ndaa-annual, sec127e-2004, sec394-cyber-2018, sec2808-milcon-1982]
+  notes:
+    goldwater-nichols-1986: >-
+      Read for three things: the chain of command from the President through the
+      Secretary to the combatant commanders, the Chairman as principal military adviser,
+      and joint duty as a condition of promotion to general or flag rank. Note that it
+      amended Title 10, where the 1947 act's defense provisions had moved, and that the
+      FY2017 NDAA revised the Chairman's role.
+    nunn-cohen-1986: >-
+      Congress designing a command over the Pentagon's objections: a unified command
+      with service-like authority to train, equip, and budget, and a civilian assistant
+      secretary to oversee it.
+    ndaa-annual: >-
+      Read for how the act is built and why it passes every year. Then see
+      [How the NDAA works](../../ndaa.qmd) for how a provision gets in, and
+      [What each NDAA changed](../../ndaa-history.qmd) for what recent acts did to laws
+      in this wiki.
+    sec127e-2004: >-
+      Read for the distinction the unit asks about: surrogate forces supporting U.S.
+      operations, under a capped authority with chief of mission concurrence and notice
+      to the defense committees. Compare partner capacity building under Chapter 16 in
+      Unit 10.
+    sec394-cyber-2018: >-
+      Read Sec. 394(c), which treats a clandestine military cyber operation as a
+      traditional military activity, outside the covert action finding process, and Sec.
+      395's 48-hour notice to the armed services committees.
+    sec2808-milcon-1982: >-
+      Read the trigger: a declared war, or a national emergency that requires use of the
+      armed forces. It ties this unit to the emergency powers in Unit 5 and the purse in
+      Unit 4; the 2019 border barrier construction relied on it.
   further: [dod-reorg-1958, seccoop-2016, sec284-counterdrug-1990, title10-usc]
   pages: [{label: "Title 10 and Title 50", href: "../../title10-title50.qmd"}]
   terms:
@@ -410,11 +715,43 @@
     exception. Whether the rule applies often turns on the National Guard's
     status: under governor control in Title 32 or federalized under Title 10.
     Counterdrug support and mobilization authorities fill in the rest.
+
+    Work through it as a set of questions. Are the forces federal, or National Guard
+    under a governor? If federal, does an act of Congress, most often the Insurrection
+    Act, authorize them to enforce the law? If not, what support short of arrests and
+    searches may they give? The militia statutes from 1792 to 1933 explain how the
+    Guard came to hold both a state and a federal status, which is why its duty status
+    decides so much.
   objectives:
     - State the Posse Comitatus rule and its main statutory exception.
     - Explain how Guard duty status determines which rules apply.
     - Describe the tiers of reserve and Guard mobilization authority.
   core: [posse-comitatus-1878, insurrection-1807, reserve-mobilization, dick-act-1903, national-defense-act-1916, sec284-counterdrug-1990]
+  notes:
+    posse-comitatus-1878: >-
+      Read the single sentence and its limits: it covers federal forces, not the
+      National Guard in state status, and gives way where the Constitution or an act of
+      Congress expressly authorizes. 10 U.S.C. 271 to 284 allow support short of direct
+      participation in searches, seizures, and arrests.
+    insurrection-1807: >-
+      Read 10 U.S.C. 251 to 254, numbered 331 to 334 until 2016: the grounds for using
+      troops at home and the proclamation to disperse. It is the main statutory exception
+      to Posse Comitatus. Its page shows the 2006 expansion and its 2008 repeal.
+    reserve-mobilization: >-
+      Sort the tiers by trigger, size, and length, from the 365-day presidential call-up
+      to full mobilization, and read Sec. 12406, the federal call-up of the Guard for
+      invasion, rebellion, or inability to execute the laws. Then contrast Title 32
+      status.
+    dick-act-1903: >-
+      Read for the bargain that created the modern Guard: federal money, arms, and
+      inspection in exchange for meeting Army standards.
+    national-defense-act-1916: >-
+      Read for the dual oath and the power to draft the Guard into federal service for
+      use overseas, the start of the Guard's double status.
+    sec284-counterdrug-1990: >-
+      Read the kinds of support the Defense Department may give when a law enforcement
+      agency asks, including the border construction authority in Sec. 284(b)(7), and
+      keep Posse Comitatus in mind: support, not arrests.
   further: [militia-acts-1792, militia-act-1795, nda-amendments-1920, nda-amendments-1933, title32-usc, hsa-2002, alien-enemies-1798]
   terms:
     - term: Title 32 status
@@ -455,24 +792,61 @@
     appropriations act adds more, such as the coup restriction. The Global
     Fragility Act, the Women, Peace, and Security Act, and the Elie Wiesel Act
     direct strategy toward conflict prevention.
+
+    Keep the two tracks distinct. Security assistance under Title 22 is run under
+    State Department policy direction, funded in the
+    [[sfops-approps-annual|State-foreign operations act]], and overseen by the foreign
+    affairs and appropriations committees. Security cooperation under Title 10 is run
+    by the Defense Department, funded through defense appropriations, and overseen by
+    the armed services committees. Conditions such as Leahy vetting run across both,
+    and the annual appropriations acts add more each year.
   objectives:
     - Compare State Department (Title 22) and Defense Department (Title 10) security assistance.
     - Explain how Leahy vetting works and where it applies.
     - Describe the strategies the 2017 to 2019 prevention statutes require.
   core: [faa-1961, imet, pko-551, seccoop-2016, leahy-laws, gfa-2019, wps-2017, wiesel-2018]
+  notes:
+    faa-1961: >-
+      Skim the architecture: Part I for development, Part II for security assistance,
+      the human rights conditions in Secs. 116 and 502B, and advance notice to Congress
+      in Sec. 634A. Several readings in this unit are sections of this act or conditions
+      on it.
+    imet: >-
+      Read Sec. 541 for who may be trained, including civilians, and why:
+      professionalization, civilian control of the military, and respect for human
+      rights as well as technical skill.
+    pko-551: >-
+      Read Sec. 551, and note what the account does not pay for: U.S. assessed dues for
+      UN peacekeeping come from a separate State Department account.
+    seccoop-2016: >-
+      Read 10 U.S.C. 333, the global train-and-equip authority, which needs State
+      Department concurrence, and 10 U.S.C. 383 on assessment, monitoring, and
+      evaluation. Section 333 was an Insurrection Act section until 2016, so check the
+      date of anything you read that cites it.
+    leahy-laws: >-
+      Read the two parallel provisions, 22 U.S.C. 2378d for State and 10 U.S.C. 362 for
+      Defense, and the remedy that lets assistance resume: effective steps to bring those
+      responsible to justice.
+    gfa-2019: >-
+      Read for the method: a ten-year strategy, priority countries, country plans with
+      reports to Congress, and a dedicated fund. Check the status note for what has
+      expired.
+    wps-2017: >-
+      Read for what it requires: a government-wide strategy with agency plans, training
+      for diplomatic, development, and defense personnel, and reports to Congress.
+    wiesel-2018: >-
+      Read for the policy that preventing atrocities is a national security interest,
+      and for the annual report to Congress on atrocity risks and the government's
+      response.
   further: [sec7008-coup, pda-506, millennium-challenge-2003, farra-1998, state-basic-1956, fsa-1980, nunn-lugar-1991, mutual-security-1951, smith-mundt-1948]
   pages: [{label: "Title 10 and Title 50: neighboring titles", href: "../../title10-title50.qmd#neighboring-titles"}]
   terms:
     - term: Security cooperation
-      definition: Defense Department activities with foreign security forces, such as training, equipping, and advising, mostly under Title 10 Chapter 16.
+      definition: "Defense Department activities with foreign security forces, such as training, equipping, and advising, under Title 10. Most of the authorities were gathered into Chapter 16 in 2016, and the armed services committees oversee them."
     - term: Security assistance
-      definition: Programs under Title 22, run by the State Department, that provide defense articles, training, and services to foreign governments.
+      definition: "Programs authorized mainly in Title 22, funded in the State-foreign operations act, and run under State Department policy direction, that provide defense articles, training, and services to foreign governments, such as FMF, IMET, and Peacekeeping Operations."
     - term: Leahy vetting
       definition: Screening foreign security force units for credible information of gross violations of human rights before they receive U.S. assistance.
-    - term: Security assistance
-      definition: "Programs authorized mainly in Title 22 and funded in the State-foreign operations act, under State Department policy direction, such as FMF, IMET, and Peacekeeping Operations."
-    - term: Security cooperation
-      definition: "Defense Department activities with foreign forces under Title 10, consolidated in Chapter 16 in 2016, and overseen by the armed services committees."
   questions:
     - q: What do the Leahy Laws bar?
       a: U.S. assistance to any unit of a foreign security force when there is credible information that the unit committed a gross violation of human rights. There are two parallel provisions, one for State and one for Defense. See [[leahy-laws]].
@@ -507,11 +881,53 @@
     now rest on the Export Control Reform Act, and foreign investment review runs
     through CFIUS as expanded by FIRRMA. Nonproliferation conditions and the Taiwan
     Relations Act show how Congress attaches policy to transfers.
+
+    Separate three regimes. Arms exports fall under the AECA, with State Department
+    licenses for commercial sales and congressional review of major sales. Dual-use
+    exports fall under ECRA and are run by the Commerce Department. Foreign investment
+    in U.S. businesses is reviewed by CFIUS under Section 721 of the
+    [[dpa-1950|Defense Production Act]]. Within the first regime, FMF pays and FMS
+    delivers, which is how most U.S. weapons reach partners.
   objectives:
     - Explain the congressional review process for major arms sales.
     - Distinguish arms export controls from dual-use export controls.
     - Describe what FIRRMA added to foreign investment review.
   core: [aeca-1976, fms, fmf, symington-glenn, ecra-2018, firrma-2018, aea-1954, tra-1979]
+  notes:
+    aeca-1976: >-
+      Read Sec. 36(b) and (c) first: notice of major sales and the joint resolution of
+      disapproval, which the President can veto, and the emergency waiver of the review
+      period. Then read Secs. 3 and 4 on permitted uses and retransfer, and Sec. 38 on
+      commercial licenses.
+    fms: >-
+      Read Secs. 21 and 22 for the two ways a sale is filled, from stocks or by
+      procurement, and note that the buyer pays in advance, so the articles need no
+      appropriation.
+    fmf: >-
+      Connect Sec. 23 to the appropriations act: Sec. 23 authorizes the financing, the
+      annual State-foreign operations act provides the money and adds conditions, and the
+      partner usually spends it through Foreign Military Sales.
+    symington-glenn: >-
+      Read the two triggers, unsafeguarded enrichment or reprocessing transfers and
+      nuclear testing, and note how presidential and country-specific waivers have
+      shaped their use.
+    ecra-2018: >-
+      Read for the move from emergency powers to a permanent statute, and Sec. 1758 on
+      emerging and foundational technologies. The AECA covers munitions; ECRA covers
+      dual-use items.
+    firrma-2018: >-
+      Read for what CFIUS can now review beyond takeovers: non-controlling stakes in
+      sensitive businesses and real estate near sensitive sites, with mandatory filings
+      for some deals. It amended Section 721 of the Defense Production Act.
+    aea-1954: >-
+      Read Sec. 123 for the nine nonproliferation criteria and congressional review of
+      nuclear cooperation agreements, Sec. 135, added by the [[inara-2015]], and the
+      concept of Restricted Data.
+    tra-1979: >-
+      Read Secs. 2 and 3: concern about any non-peaceful effort to determine Taiwan's
+      future, the commitment to make defensive arms available, and the requirement to
+      maintain U.S. capacity to resist coercion. Arms sales to Taiwan go through the
+      AECA like other sales.
   further: [pda-506, usai-2016, eda-516, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978]
   terms:
     - term: Congressional notification
@@ -560,11 +976,45 @@
     The Leahy Laws apply the same logic to foreign partners. Since 2025 the main
     question has been how far the Defense Department may scale these programs back
     while the statutes remain in force.
+
+    Read the four statutes in the order Congress enacted them and notice how each
+    built on the last: a public report, then a policy with a responsible official, then
+    a standing payment authority, then a permanent center written into Title 10. Later
+    defense authorizations amended the report and the payment authority, adding detail
+    and extending them to 2030 and 2033; each page lists those changes. The Detainee
+    Treatment Act belongs here as the other statute on how U.S. forces treat people in
+    their power.
   objectives:
     - Explain why the Foreign Claims Act does not cover combat harm and what fills the gap.
     - List the four civilian harm statutes enacted from FY2018 to FY2023 and what each requires.
     - Describe the 2025 and 2026 dispute over statutory compliance.
   core: [foreign-claims-1942, civcas-report-2017, civcas-policy-2018, ex-gratia-2019, cp-coe-2022, leahy-laws, dta-2005]
+  notes:
+    foreign-claims-1942: >-
+      Read 10 U.S.C. 2734(b)(3), the combat exclusion: no claim may arise from combat,
+      which is why combat harm needs the ex gratia authority later in this path.
+    civcas-report-2017: >-
+      Read the required elements and the publication rule, then the later changes on its
+      page: the FY2019, FY2020, FY2023, and FY2025 NDAAs each added detail or time.
+    civcas-policy-2018: >-
+      Read Sec. 936(b) for what the policy must cover: uniform standards for recording
+      strikes and investigating allegations, a public way to submit allegations, and
+      processes for acknowledging harm and offering payments.
+    ex-gratia-2019: >-
+      Read Sec. 1213(a) to (d) and (i): the annual cap, the conditions, the rule that a
+      payment admits no liability, the allegation procedures added in 2021, and the
+      provision making it the sole authority for such payments.
+    cp-coe-2022: >-
+      Read the list of functions in 10 U.S.C. 184. Because they are in statute, the 2025
+      and 2026 staffing cuts raised the question whether a much smaller center still
+      complies.
+    leahy-laws: >-
+      Read it again with civilian harm in mind: the Leahy laws condition assistance to
+      foreign units, while the other readings here govern U.S. operations.
+    dta-2005: >-
+      Read Secs. 1002 and 1003: the Army Field Manual limit on Defense Department
+      interrogations, extended to every agency in 2015, and the ban on cruel, inhuman, or
+      degrading treatment wherever a person is held.
   further: [mil-commissions-2006, ucmj-1950, aumf-2001, wps-2017, wiesel-2018, aeca-1976]
   terms:
     - term: Civilian harm mitigation and response

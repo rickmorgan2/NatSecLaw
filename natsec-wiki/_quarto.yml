@@ -67,9 +67,9 @@ website:
             href: about.qmd
           - text: "Manifest"
             href: manifest.qmd
+  # one block across the page (styles.scss hides the empty center and right slots)
   page-footer:
-    left: "Independent reference project. Not affiliated with any congressional office. Not legal advice; check citations against the linked official text. Text © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE). U.S. government works are public domain."
-    right: "Version 2. Last updated December 9, 2026; each page shows when it was last checked."
+    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE). U.S. government works are public domain. Last updated December 10, 2026."
 
 format:
   html:

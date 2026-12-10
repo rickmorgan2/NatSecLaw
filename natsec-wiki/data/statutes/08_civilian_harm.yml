@@ -6,7 +6,7 @@
   short: Foreign Claims Act
   year: 1942
   enacted: "1942-01-02"
-  domain: civilian-protection
+  topics: [civilian-harm]
   layer: provision
   stat: "55 Stat. 880"
   usc: "10 U.S.C. 2734"
@@ -40,7 +40,7 @@
   short: Civilian Casualty Report
   year: 2017
   enacted: "2017-12-12"
-  domain: civilian-protection
+  topics: [civilian-harm]
   layer: provision
   public_law: "115-91"
   stat: "131 Stat. 1572"
@@ -76,7 +76,7 @@
   short: Civilian Casualty Policy
   year: 2018
   enacted: "2018-08-13"
-  domain: civilian-protection
+  topics: [civilian-harm]
   layer: provision
   public_law: "115-232"
   stat: "132 Stat. 1939"
@@ -121,7 +121,7 @@
   short: Ex Gratia Payments
   year: 2019
   enacted: "2019-12-20"
-  domain: civilian-protection
+  topics: [civilian-harm]
   layer: provision
   public_law: "116-92"
   stat: "133 Stat. 1629"
@@ -157,7 +157,7 @@
   short: Civilian Protection Center
   year: 2022
   enacted: "2022-12-23"
-  domain: civilian-protection
+  topics: [civilian-harm]
   layer: provision
   public_law: "117-263"
   stat: "136 Stat. 2799"

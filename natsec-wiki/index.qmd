@@ -11,7 +11,7 @@ edges    <- load_edges()
 units    <- load_units()
 cases    <- load_cases()
 insts    <- load_institutions()
-domains  <- load_domains()
+topics   <- load_topics()
 in_flux  <- sum(grepl("Check current status", statutes$status_note))
 ```
 
@@ -20,7 +20,7 @@ in_flux  <- sum(grepl("Check current status", statutes$status_note))
 cat(
   "The federal laws and Supreme Court decisions that decide how the United States goes to war, gathers intelligence, ",
   "arms and aids other countries, imposes sanctions, and pays for all of it, along with the constitutional powers they rest on. ",
-  "Written for congressional staff and interns, it covers ", nrow(statutes), " statutes and ", nrow(cases), " cases. ",
+  "It covers ", nrow(statutes), " statutes and ", nrow(cases), " cases. ",
   "Every entry links to its official text, and the [knowledge graph](graph.qmd) maps the ", nrow(edges),
   " recorded connections among them. Executive orders, regulations, and lower-court rulings appear only where a statute or case depends on them.\n\n",
   sep = ""
@@ -36,7 +36,7 @@ cat(
   "```{=html}",
   "<nav class=\"doors\" aria-label=\"Main sections\">",
   door("statutes/index.html", "Statutes", paste(nrow(statutes), "laws"),
-       "Look up any law: its bottom line, key provisions, status, and official text. Filter by domain, layer, status, or code title."),
+       "Look up any law: its bottom line, key provisions, status, and official text. Filter by topic, layer, status, or code title."),
   door("cases/index.html", "Court cases", paste(nrow(cases), "decisions"),
        "The Supreme Court decisions that define how the statutes work, each with the question before the Court and the holding."),
   door("ndaa.html", "The NDAA", paste(length(unique(stats::na.omit(load_changes(statutes = statutes)$fy))), "acts traced"),
@@ -56,23 +56,23 @@ cat(
 
 ## What this guide covers
 
-Each law belongs to one of eight domains. Each domain below links to its key laws, the full list of its statutes, the study units that teach it, and the court cases decided in it.
+The laws are sorted into ten topics, in the order the study guide teaches them. A law can sit under more than one topic: the National Security Act of 1947, for example, built both the defense establishment and the CIA. Each topic below links to its key laws, every statute under it, the study units that teach it, and the court cases decided in it.
 
 ```{r}
 #| results: asis
 unit_by_id <- stats::setNames(units, purrr::map_chr(units, "id"))
-for (d in domains) {
+for (d in topics) {
   us <- unit_by_id[d$units]
-  cs <- cases[cases$domain == d$id, ] |> dplyr::arrange(year)
+  cs <- cases[has_topic(cases$topics, d$id), ] |> dplyr::arrange(year)
   cat(
-    paste0(":::: {.domain-block .domain-", d$id, "}"),
-    paste0("### ", domain_labels[[d$id]], " {#domain-", d$id, "}"),
+    paste0(":::: {.topic-block .topic-", d$id, "}"),
+    paste0("### ", topic_labels[[d$id]], " {#topic-", d$id, "}"),
     "",
     link_wiki(d$summary, statutes, prefix = "statutes/"),
     "",
-    "::: {.domain-links}",
+    "::: {.topic-links}",
     # index.html, not index.qmd: Quarto leaves .qmd links that carry a query string unconverted
-    paste0("- **Statutes:** [all ", sum(statutes$domain == d$id), " in this domain](statutes/index.html?domain=", d$id, ")"),
+    paste0("- **Statutes:** [all ", sum(has_topic(statutes$topics, d$id)), " under this topic](statutes/index.html?topic=", d$id, ")"),
     paste0("- **Study:** ", paste0("[Unit ", purrr::map_int(us, "number"), ": ", purrr::map_chr(us, "title"),
                                    "](study/units/", names(us), ".qmd)", collapse = "; ")),
     if (nrow(cs)) paste0("- **Cases:** ", paste0("[", cs$short, "](cases/", cs$id, ".qmd)", collapse = ", ")),

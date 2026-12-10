@@ -11,7 +11,7 @@ members  <- load_members()
 units    <- load_units()
 cases    <- load_cases()
 insts    <- load_institutions()
-domains  <- load_domains()
+topics   <- load_topics()
 acts     <- load_ndaa_acts()
 changes  <- load_changes(statutes = statutes, acts = acts)
 
@@ -23,6 +23,9 @@ unit_cases <- unlist(purrr::map(units, "cases"))
 answer_txt <- unlist(purrr::map(units, \(u) purrr::map_chr(u$questions, "a")))
 prov_txt   <- unlist(statutes$provisions)
 issue_txt  <- unlist(purrr::map(units, \(u) purrr::map(u$issues, \(i) c(i$context, unlist(i$sides)))))
+unit_txt   <- unlist(purrr::map(units, \(u) c(u$overview, unlist(u$notes))))
+# study notes belong to readings on the unit's path
+notes_ok   <- purrr::map_lgl(units, \(u) all(names(u$notes) %in% u$core))
 case_stat  <- unlist(purrr::map(cases$statutes, \(x) purrr::map_chr(x, "id")))
 inst_stat  <- unlist(purrr::map(insts, "statutes"))
 fund_acts  <- purrr::map2(statutes$id, statutes$funding, \(id, f) if (length(f$act)) c(id = id, act = f$act))
@@ -49,15 +52,19 @@ if (length(not_in_wiki)) message("Public laws cited in entries but not in the wi
 
 stopifnot(
   "duplicate statute ids"         = !anyDuplicated(statutes$id),
-  "unknown domain in statutes"    = all(statutes$domain %in% names(domain_labels)),
+  "statute without topics, or an unknown or repeated topic" =
+    all(purrr::map_lgl(statutes$topics, \(x) length(x) > 0 && all(x %in% names(topic_labels)) && !anyDuplicated(x))),
   "unknown status in statutes"    = all(statutes$status %in% names(status_labels)),
   "missing or unknown layer"      = all(statutes$layer %in% names(layer_labels)),
   "edge points to unknown id"     = all(c(edges$from, edges$to) %in% statutes$id),
   "unknown relation in edges"     = all(edges$relation %in% edge_relations),
   "[[wiki link]] to unknown id"   = all(wiki_ids(c(statutes$summary, statutes$significance, prov_txt, answer_txt, issue_txt,
-                                                   cases$holding, cases$significance, cases$response, cases$standing)) %in% c(statutes$id, cases$id)),
+                                                   unit_txt, cases$holding, cases$significance, cases$response,
+                                                   cases$standing)) %in% c(statutes$id, cases$id)),
+  "study note for a statute not on the unit's reading path" = all(notes_ok),
   "case id clashes with a statute" = !any(cases$id %in% statutes$id) && !anyDuplicated(cases$id),
-  "unknown domain in cases"       = all(cases$domain %in% names(domain_labels)),
+  "case without topics, or an unknown or repeated topic" =
+    all(purrr::map_lgl(cases$topics, \(x) length(x) > 0 && all(x %in% names(topic_labels)) && !anyDuplicated(x))),
   "case points to unknown statute" = all(case_stat %in% statutes$id),
   "case without official opinion" = all(!is.na(cases$opinion_url)),
   "wikipedia link not on en.wikipedia.org" = all(is.na(cases$wikipedia) | grepl("^https://en\\.wikipedia\\.org/wiki/", cases$wikipedia)),
@@ -69,10 +76,10 @@ stopifnot(
   "member file points to unknown id" = all(unlist(member_ids) %in% statutes$id),
   "study unit points to unknown id"  = all(unit_ids %in% statutes$id),
   "duplicate unit ids"            = !anyDuplicated(purrr::map_chr(units, "id")),
-  "domains.yml must list every domain once" = setequal(purrr::map_chr(domains, "id"), names(domain_labels)) &&
-                                              length(domains) == length(domain_labels),
-  "domains.yml points to unknown unit" = all(unlist(purrr::map(domains, "units")) %in% purrr::map_chr(units, "id")),
-  "[[wiki link]] in domains.yml to unknown id" = all(wiki_ids(purrr::map_chr(domains, "summary")) %in% c(statutes$id, cases$id)),
+  "topics.yml must list every topic once" = setequal(purrr::map_chr(topics, "id"), names(topic_labels)) &&
+                                            length(topics) == length(topic_labels),
+  "topics.yml points to unknown unit" = all(unlist(purrr::map(topics, "units")) %in% purrr::map_chr(units, "id")),
+  "[[wiki link]] in topics.yml to unknown id" = all(wiki_ids(purrr::map_chr(topics, "summary")) %in% c(statutes$id, cases$id)),
   "duplicate fiscal year in ndaa_acts.yml" = !anyDuplicated(acts$fy),
   "change to an unknown statute"  = all(changes$statute %in% statutes$id),
   "change by an unknown law"      = all(changes$by %in% statutes$id),
@@ -132,7 +139,16 @@ members_md <- function(s) {
   )
 }
 
-# where a statute sits: layer, dependencies, code titles, study units, member lenses
+# "Topics." line: each topic links to the statute list filtered to it, lead topic first
+topics_md <- function(tops) {
+  n <- purrr::map_int(tops, \(k) sum(has_topic(statutes$topics, k)))
+  links <- paste0("[", topic_labels[tops], "](index.html?topic=", tops, ") (",
+                  if (length(tops) > 1) c("lead topic, ", rep("", length(tops) - 1)) else "", n, " statutes)")
+  paste0("- **", if (length(tops) > 1) "Topics" else "Topic", ".** ", and_join(links),
+         ". Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).")
+}
+
+# where a statute sits: topics, layer, dependencies, code titles, study units, member lenses
 position_md <- function(s) {
   builds_on  <- edges |> dplyr::filter(from == s$id, relation %in% dependency_relations) |> dplyr::pull(to) |> unique()
   built_upon <- edges |> dplyr::filter(to == s$id, relation %in% dependency_relations) |> dplyr::pull(from) |> unique()
@@ -163,8 +179,7 @@ position_md <- function(s) {
     "## Where it sits",
     "",
     # index.html, not index.qmd: Quarto leaves .qmd links that carry a query string unconverted
-    paste0("- **Domain.** [", s$domain_label, "](../index.qmd#domain-", s$domain, "); see [all ",
-           sum(statutes$domain == s$domain), " statutes in it](index.html?domain=", s$domain, ")."),
+    topics_md(s$topics[[1]]),
     paste0("- **Layer.** ", s$layer_label, ". ", layer_desc[[s$layer]], " ([How the layers work](../study/index.qmd#the-authority-stack))"),
     if (length(builds_on)) paste0("- **Builds on.** ", sib_links(builds_on), "."),
     if (length(built_upon)) paste0("- **Built upon by.** ", sib_links(built_upon), "."),
@@ -210,7 +225,10 @@ courts_md <- function(id) {
 and_join <- function(x) if (length(x) <= 2) paste(x, collapse = " and ") else
   paste0(paste(x[-length(x)], collapse = ", "), ", and ", x[length(x)])
 
-sec_word <- function(x) if (grepl("[,-]| and |following", x)) "secs. " else "sec. "
+# "sec. 1045", "secs. 101-103"; a cite that names its own unit ("Titles I to V") takes none
+sec_word <- function(x) {
+  if (grepl("^(Title|Chapter|Division|Subtitle)", x)) "" else if (grepl("[,-]| and | to |following", x)) "secs. " else "sec. "
+}
 
 # the changing law, linked from a statute page; an NDAA links to its act on the NDAA page
 law_link <- function(r, article = FALSE) {
@@ -313,7 +331,7 @@ law_md <- function(label, text, url, tip) {
   paste0("[", label, "]{.cite-label} ", cite)
 }
 
-# the bar under the title: domain, status, and layer, then the enacted law and its
+# the bar under the title: lead topic, status, and layer, then the enacted law and its
 # place in the U.S. Code, each linked once to its official text
 header_md <- function(s, l) {
   enacted <- paste(stats::na.omit(c(if (!is.na(s$public_law)) paste("Pub. L.", s$public_law), s$stat)), collapse = ", ")
@@ -322,9 +340,9 @@ header_md <- function(s, l) {
     law_md("Codified", s$usc, l$code_link, "Current U.S. Code on GovInfo (official)")
   )
   c(
-    paste0(":::: {.cite-bar .domain-", s$domain, "}"),
+    paste0(":::: {.cite-bar .topic-", s$topic, "}"),
     "::: {.cite-badges}",
-    paste0("[", s$domain_name, "]{.domain-badge .domain-", s$domain, "} [", s$status_label, "]{.status .status-", s$status,
+    paste0("[", s$topic_name, "]{.topic-badge .topic-", s$topic, "} [", s$status_label, "]{.status .status-", s$status,
            "} [", s$layer_label, "]{.layer-badge}"),
     ":::",
     if (length(law)) c("::: {.cite-law}", paste(law, collapse = " "), ":::"),
@@ -340,11 +358,11 @@ page_md <- function(s, l) {
     stats::na.omit(c(s$stat, s$usc))
   )
 
-  # no categories: the bar under the title shows domain, status, and layer once
+  # no categories: the bar under the title shows the lead topic, status, and layer once
   front <- list(
     title      = s$title,
     year       = s$year,
-    domain     = s$domain_name,
+    topic      = s$topic_name,
     layer      = s$layer_label,
     status     = s$status_label,
     cite       = paste(cites, collapse = "; ")
@@ -434,7 +452,7 @@ for (i in seq_len(nrow(statutes))) {
 
 # statute list: one table with filters, sorting, and a shareable URL -------------
 # Written as raw HTML so each row can carry the data attributes that
-# assets/statute-table.js filters and sorts on; ?domain=, ?layer=, ?status=,
+# assets/statute-table.js filters and sorts on; ?topic=, ?layer=, ?status=,
 # ?title=, and ?q= in the URL preset the filters.
 
 esc <- \(x) htmltools::htmlEscape(dplyr::coalesce(as.character(x), ""))
@@ -450,19 +468,28 @@ select_md <- function(id, label, all, values, labels, counts) {
 }
 count_in <- \(x, levels) as.integer(table(factor(x, levels = levels)))
 all_titles <- sort(unique(unlist(code_nums)))
+# laws under each topic, counting other topics as well as leads
+topic_counts <- purrr::map_int(names(topic_labels), \(k) sum(has_topic(statutes$topics, k)))
+# the lead topic, then the others in smaller type
+topic_cell <- purrr::map2_chr(statutes$topic, statutes$topics, \(lead, all) {
+  also <- setdiff(all, lead)
+  paste0("<span class=\"sf-dot topic-", lead, "\"></span>", esc(topic_short[[lead]]),
+         if (length(also)) paste0("<span class=\"sf-also\">also ", esc(paste(topic_short[also], collapse = ", ")), "</span>"))
+})
 
 rows <- paste0(
-  "<tr data-statute=\"", statutes$id, "\" data-domain=\"", statutes$domain, "\" data-layer=\"", statutes$layer,
+  "<tr data-statute=\"", statutes$id, "\" data-topics=\" ", purrr::map_chr(statutes$topics, paste, collapse = " "),
+  " \" data-layer=\"", statutes$layer,
   "\" data-status=\"", statutes$status, "\" data-titles=\" ", purrr::map_chr(code_nums, paste, collapse = " "), " \"",
   " data-year=\"", statutes$year, "\" data-name=\"", esc(tolower(statutes$title)), "\"",
-  " data-domain-rank=\"", match(statutes$domain, names(domain_labels)), "\"",
+  " data-topic-rank=\"", match(statutes$topic, names(topic_labels)), "\"",
   " data-layer-rank=\"", match(statutes$layer, names(layer_labels)), "\"",
   " data-status-rank=\"", match(statutes$status, names(status_labels)), "\"",
   " data-tags=\"", esc(purrr::map_chr(statutes$tags, paste, collapse = " ")), "\">",
   "<td class=\"sf-name\"><a href=\"", statutes$id, ".html\">", esc(statutes$title), "</a>",
   "<span class=\"sf-sum\">", esc(plain_wiki(first_sentence(statutes$summary), statutes)), "</span></td>",
   "<td class=\"sf-year\">", statutes$year, "</td>",
-  "<td class=\"sf-domain\"><span class=\"sf-dot domain-", statutes$domain, "\"></span>", esc(statutes$domain_name), "</td>",
+  "<td class=\"sf-topic\">", topic_cell, "</td>",
   "<td class=\"sf-layer\">", esc(statutes$layer_label), "</td>",
   "<td class=\"sf-status\"><span class=\"status status-", statutes$status, "\">", esc(statutes$status_label), "</span></td>",
   "<td class=\"sf-cite\">", esc(cite_txt), "</td></tr>"
@@ -473,7 +500,7 @@ sort_th <- \(key, label, cls) paste0("<th class=\"", cls, "\" data-sort=\"", key
 write_if_changed(c(
   "---",
   "title: \"Statutes\"",
-  paste0("subtitle: \"All ", nrow(statutes), " laws in the wiki, each with its bottom line. Filter by domain, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
+  paste0("subtitle: \"All ", nrow(statutes), " laws in the wiki, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
   "toc: false",
   "page-layout: full",
   "---",
@@ -484,7 +511,7 @@ write_if_changed(c(
   "<div class=\"statute-filters\" role=\"search\">",
   "<label for=\"sf-q\" class=\"sf-search\">Search",
   "<input type=\"search\" id=\"sf-q\" placeholder=\"Name, citation, or subject\" autocomplete=\"off\"></label>",
-  select_md("domain", "Domain", "All domains", names(domain_labels), domain_labels, count_in(statutes$domain, names(domain_labels))),
+  select_md("topic", "Topic", "All topics", names(topic_labels), topic_labels, topic_counts),
   select_md("layer", "Layer", "All layers", names(layer_labels), layer_labels, count_in(statutes$layer, names(layer_labels))),
   select_md("status", "Status", "All statuses", names(status_labels), status_labels, count_in(statutes$status, names(status_labels))),
   select_md("title", "U.S. Code title", "All titles", all_titles, paste("Title", all_titles),
@@ -495,7 +522,7 @@ write_if_changed(c(
   "<p id=\"sf-count\" class=\"sf-count\" aria-live=\"polite\"></p>",
   "<table class=\"table statute-table\">",
   paste0("<thead><tr>", sort_th("name", "Statute", "sf-name"), sort_th("year", "Year", "sf-year"),
-         sort_th("domain", "Domain", "sf-domain"), sort_th("layer", "Layer", "sf-layer"),
+         sort_th("topic", "Topic", "sf-topic"), sort_th("layer", "Layer", "sf-layer"),
          sort_th("status", "Status", "sf-status"), "<th class=\"sf-cite\">Citation</th></tr></thead>"),
   "<tbody>",
   rows,
@@ -506,7 +533,7 @@ write_if_changed(c(
   "</script>",
   "```",
   "",
-  "**About this list.** *Year* is the year a law was enacted, which can differ from the year in its title: the Millennium Challenge Act of 2003 and the Elie Wiesel Genocide and Atrocities Prevention Act of 2018 were signed into law in January 2004 and January 2019. Laws marked with a dagger (†) have been repealed or superseded. The [layers](../study/index.qmd#the-authority-stack) place each law between the Constitution and a single code section; the [home page](../index.qmd#what-this-guide-covers) says what each domain covers.",
+  "**About this list.** *Year* is the year a law was enacted, which can differ from the year in its title: the Millennium Challenge Act of 2003 and the Elie Wiesel Genocide and Atrocities Prevention Act of 2018 were signed into law in January 2004 and January 2019. Laws marked with a dagger (†) have been repealed or superseded. The [layers](../study/index.qmd#the-authority-stack) place each law between the Constitution and a single code section; the [home page](../index.qmd#what-this-guide-covers) says what each topic covers. A law can have several topics: the first, its lead topic, sets its color, and the topic filter finds it under any of them.",
   ""
 ), "statutes/index.qmd")
 
@@ -536,7 +563,9 @@ for (m in members) {
 dir.create("study/units", showWarnings = FALSE, recursive = TRUE)
 prune("study/units", paste0(purrr::map_chr(units, "id"), ".qmd"))
 
-reading_card <- function(id, core = TRUE) {
+# a reading on a unit's path: what the law does (its full summary), then the unit's
+# study note on what to read in it and how it connects
+reading_card <- function(id, core = TRUE, note = NULL) {
   s <- statutes[statutes$id == id, ]
   l <- links[links$id == id, ]
   read <- c(
@@ -544,12 +573,13 @@ reading_card <- function(id, core = TRUE) {
     if (!is.na(l$code_link)) paste0("[current code](", l$code_link, ")")
   )
   c(
-    paste0("::: {.reading-card .domain-", s$domain, " data-statute=\"", id, "\"}"),
+    paste0("::: {.reading-card .topic-", s$topic, " data-statute=\"", id, "\"}"),
     paste0("[", s$short, "](../../statutes/", id, ".qmd) [", s$year, "]{.reading-year} ",
            "[", s$status_label, "]{.status .status-", s$status, "} [", s$layer_label, "]{.layer-badge}"),
     "",
-    plain_wiki(first_sentence(s$summary), statutes),
+    plain_wiki(s$summary, statutes),
     "",
+    if (length(note)) c(paste0("[Study note.]{.reading-note-label} ", link_wiki(note, statutes, prefix = "../../statutes/")), ""),
     paste0("[Read it: ", paste(read, collapse = ", "), "]{.reading-links} ",
            if (core) paste0("<label class=\"read-check\"><input type=\"checkbox\" data-read=\"", id, "\"> I have read this</label>")),
     ":::",
@@ -561,7 +591,7 @@ reading_card <- function(id, core = TRUE) {
 case_card <- function(id) {
   cs <- cases[cases$id == id, ]
   c(
-    paste0("::: {.reading-card .case-card .domain-", cs$domain, "}"),
+    paste0("::: {.reading-card .case-card .topic-", cs$topic, "}"),
     paste0("[", cs$short, "](../../cases/", id, ".qmd) [", cs$citation, " (", cs$year, ")]{.reading-year} [Court case]{.layer-badge}"),
     "",
     paste0("*Question:* ", cs$question),
@@ -628,7 +658,8 @@ for (k in seq_along(units)) {
     "<!-- Generated by R/build_pages.R from data/study/units.yml. -->",
     "",
     nav,
-    u$overview,
+    # a blank line between paragraphs in the YAML arrives as one newline; make it a markdown break
+    gsub("\n+", "\n\n", link_wiki(u$overview, statutes, prefix = "../../statutes/")),
     "",
     "## What you should be able to do",
     "",
@@ -636,9 +667,9 @@ for (k in seq_along(units)) {
     "",
     "## Reading path",
     "",
-    "Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.",
+    "Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.",
     "",
-    unlist(purrr::map(u$core, reading_card)),
+    unlist(purrr::map(u$core, \(id) reading_card(id, note = u$notes[[id]]))),
     if (length(u$cases)) c("### Court cases", "", unlist(purrr::map(unlist(u$cases), case_card))),
     if (length(u$pages)) c(
       paste0("Also read: ", paste0("[", purrr::map_chr(u$pages, "label"), "](", purrr::map_chr(u$pages, "href"), ")", collapse = "; "), "."),
@@ -686,11 +717,11 @@ case_md <- function(cs) {
   st_lines <- purrr::map_chr(st, \(x) paste0("- [", short_of[[x$id]], "](../statutes/", x$id, ".qmd){.subj}. ", x$effect))
   in_units <- purrr::keep(units, \(u) cs$id %in% unlist(u$cases))
   src <- purrr::map_chr(cs$sources[[1]], \(x) paste0("- [", x$label, "](", x$url, ")"))
-  # no subtitle or categories: the bar under the title carries the citation, domain, and date
+  # no subtitle or categories: the bar under the title carries the citation, lead topic, and date
   front <- list(
     title = cs$name,
     year = cs$year,
-    domain = cs$domain_name
+    topic = cs$topic_name
   )
   c(
     "---",
@@ -699,9 +730,9 @@ case_md <- function(cs) {
     "",
     "<!-- Generated by R/build_pages.R from data/cases.yml. Edit the YAML, not this file. -->",
     "",
-    paste0(":::: {.cite-bar .domain-", cs$domain, "}"),
+    paste0(":::: {.cite-bar .topic-", cs$topic, "}"),
     "::: {.cite-badges}",
-    paste0("[", cs$domain_name, "]{.domain-badge .domain-", cs$domain, "} [Supreme Court]{.status .status-case} ",
+    paste0("[", cs$topic_name, "]{.topic-badge .topic-", cs$topic, "} [Supreme Court]{.status .status-case} ",
            "[Decided ", long_date(cs$decided), "]{.cite} [", cs$vote, "]{.cite}"),
     ":::",
     "::: {.cite-law}",
@@ -776,7 +807,7 @@ write_if_changed(c(
 
 dir.create("_includes", showWarnings = FALSE)
 wiki_map <- purrr::set_names(
-  purrr::pmap(list(statutes$status, statutes$historic, statutes$short, statutes$domain),
+  purrr::pmap(list(statutes$status, statutes$historic, statutes$short, statutes$topic),
               \(st, h, sh, d) list(s = st, h = h, n = sh, d = d)),
   statutes$id
 )
@@ -797,7 +828,9 @@ write_if_changed(c(
 
 statutes |>
   dplyr::transmute(
-    id, title, year, enacted, domain = domain_label, layer = layer_label, status = status_label,
+    id, title, year, enacted, topic = topic_label,
+    other_topics = purrr::map_chr(topics, \(x) paste(topic_labels[x[-1]], collapse = "; ")),
+    layer = layer_label, status = status_label,
     public_law, statutes_at_large = stat, us_code = usc,
     usc_titles = purrr::map_chr(usc_titles, \(x) paste(x, collapse = "; ")),
     wiki_page = paste0("statutes/", id, ".html")
@@ -807,7 +840,7 @@ statutes |>
 readr::write_csv(sources, "data/manifest_sources.csv", na = "")
 
 cases |>
-  dplyr::transmute(id, name, citation, year, decided, vote, domain = domain_label,
+  dplyr::transmute(id, name, citation, year, decided, vote, topic = topic_label,
                    statutes = purrr::map_chr(statutes, \(x) paste(purrr::map_chr(x, "id"), collapse = "; ")),
                    opinion = opinion_url, wiki_page = paste0("cases/", id, ".html")) |>
   readr::write_csv("data/manifest_cases.csv", na = "")

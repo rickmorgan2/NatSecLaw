@@ -12,6 +12,8 @@ toc: true
 
 For most of its history the United States addressed civilian harm through policy and discretionary payments, not statute. The Foreign Claims Act covers only noncombat harm. Starting in 2017, Congress wrote a framework into the annual defense authorizations: a public annual casualty report, a required civilian casualty policy with a senior official, a standing ex gratia authority for combat harm, and a Civilian Protection Center of Excellence in Title 10. The Leahy Laws apply the same logic to foreign partners. Since 2025 the main question has been how far the Defense Department may scale these programs back while the statutes remain in force.
 
+Read the four statutes in the order Congress enacted them and notice how each built on the last: a public report, then a policy with a responsible official, then a standing payment authority, then a permanent center written into Title 10. Later defense authorizations amended the report and the payment authority, adding detail and extending them to 2030 and 2033; each page lists those changes. The Detainee Treatment Act belongs here as the other statute on how U.S. forces treat people in their power.
+
 ## What you should be able to do
 
 - Explain why the Foreign Claims Act does not cover combat harm and what fills the gap.
@@ -20,60 +22,74 @@ For most of its history the United States addressed civilian harm through policy
 
 ## Reading path
 
-Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
+Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
 
-::: {.reading-card .domain-civilian-protection data-statute="foreign-claims-1942"}
+::: {.reading-card .topic-civilian-harm data-statute="foreign-claims-1942"}
 [Foreign Claims Act](../../statutes/foreign-claims-1942.qmd) [1942]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Lets the military departments appoint claims commissions to settle claims by inhabitants of foreign countries for property loss, injury, or death caused by U.S. forces or incident to their noncombat activities abroad.
+Lets the military departments appoint claims commissions to settle claims by inhabitants of foreign countries for property loss, injury, or death caused by U.S. forces or incident to their noncombat activities abroad. The statute states its purpose as promoting and maintaining friendly relations through the prompt settlement of meritorious claims.
+
+[Study note.]{.reading-note-label} Read 10 U.S.C. 2734(b)(3), the combat exclusion: no claim may arise from combat, which is why combat harm needs the ex gratia authority later in this path.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/55/880), [current code](https://www.govinfo.gov/link/uscode/10/2734?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="foreign-claims-1942"> I have read this</label>
 :::
 
-::: {.reading-card .domain-civilian-protection data-statute="civcas-report-2017"}
+::: {.reading-card .topic-civilian-harm data-statute="civcas-report-2017"}
 [Civilian Casualty Report](../../statutes/civcas-report-2017.qmd) [2017]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Requires the Secretary of Defense to report to the congressional defense committees by May 1 each year on civilian casualties caused by U.S. military operations in the previous year.
+Requires the Secretary of Defense to report to the congressional defense committees by May 1 each year on civilian casualties caused by U.S. military operations in the previous year. The unclassified report must be made public when it is submitted unless the Secretary certifies in writing that publication would threaten U.S. national security interests.
+
+[Study note.]{.reading-note-label} Read the required elements and the publication rule, then the later changes on its page: the FY2019, FY2020, FY2023, and FY2025 NDAAs each added detail or time.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/91), [current code](https://www.govinfo.gov/link/uscode/10/113?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="civcas-report-2017"> I have read this</label>
 :::
 
-::: {.reading-card .domain-civilian-protection data-statute="civcas-policy-2018"}
+::: {.reading-card .topic-civilian-harm data-statute="civcas-policy-2018"}
 [Civilian Casualty Policy](../../statutes/civcas-policy-2018.qmd) [2018]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Directs the Under Secretary of Defense for Policy to designate a senior civilian official, at or above the Assistant Secretary level, to develop and oversee compliance with Defense Department policy on civilian casualties from U.S. military operations.
+Directs the Under Secretary of Defense for Policy to designate a senior civilian official, at or above the Assistant Secretary level, to develop and oversee compliance with Defense Department policy on civilian casualties from U.S. military operations. The statute lists what that policy must cover, from recording strikes to acknowledging harm and offering payments.
+
+[Study note.]{.reading-note-label} Read Sec. 936(b) for what the policy must cover: uniform standards for recording strikes and investigating allegations, a public way to submit allegations, and processes for acknowledging harm and offering payments.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [current code](https://www.govinfo.gov/link/uscode/10/134?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="civcas-policy-2018"> I have read this</label>
 :::
 
-::: {.reading-card .domain-civilian-protection data-statute="ex-gratia-2019"}
+::: {.reading-card .topic-civilian-harm data-statute="ex-gratia-2019"}
 [Ex Gratia Payments](../../statutes/ex-gratia-2019.qmd) [2019]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Authorizes the Secretary of Defense to make ex gratia payments to foreign civilians for property damage, injury, or death incident to the use of force by U.S. forces, a coalition that includes the United States, or a military organization supporting either.
+Authorizes the Secretary of Defense to make ex gratia payments to foreign civilians for property damage, injury, or death incident to the use of force by U.S. forces, a coalition that includes the United States, or a military organization supporting either. A payment is not an admission of legal liability, and the section is the sole authority for such payments.
+
+[Study note.]{.reading-note-label} Read Sec. 1213(a) to (d) and (i): the annual cap, the conditions, the rule that a payment admits no liability, the allegation procedures added in 2021, and the provision making it the sole authority for such payments.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/116/public/92), [current code](https://www.govinfo.gov/link/uscode/10/2731?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ex-gratia-2019"> I have read this</label>
 :::
 
-::: {.reading-card .domain-civilian-protection data-statute="cp-coe-2022"}
+::: {.reading-card .topic-civilian-harm data-statute="cp-coe-2022"}
 [Civilian Protection Center](../../statutes/cp-coe-2022.qmd) [2022]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Requires the Secretary of Defense to operate a Civilian Protection Center of Excellence as the Department's focal point for civilian casualties and other civilian harm from U.S. military operations.
+Requires the Secretary of Defense to operate a Civilian Protection Center of Excellence as the Department's focal point for civilian casualties and other civilian harm from U.S. military operations. The statute assigns it specific functions, from standardized harm reporting to a repository of casualty data and lessons learned.
+
+[Study note.]{.reading-note-label} Read the list of functions in 10 U.S.C. 184. Because they are in statute, the 2025 and 2026 staffing cuts raised the question whether a much smaller center still complies.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/117/public/263), [current code](https://www.govinfo.gov/link/uscode/10/184?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cp-coe-2022"> I have read this</label>
 :::
 
-::: {.reading-card .domain-aid-sanctions data-statute="leahy-laws"}
+::: {.reading-card .topic-diplomacy-aid data-statute="leahy-laws"}
 [Leahy Laws](../../statutes/leahy-laws.qmd) [1997]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Two parallel provisions that bar U.S. assistance to any unit of a foreign security force when there is credible information that the unit committed a gross violation of human rights.
+Two parallel provisions that bar U.S. assistance to any unit of a foreign security force when there is credible information that the unit committed a gross violation of human rights. They began as an appropriations rider sponsored by Senator Patrick Leahy.
+
+[Study note.]{.reading-note-label} Read it again with civilian harm in mind: the Leahy laws condition assistance to foreign units, while the other readings here govern U.S. operations.
 
 [Read it: [current code](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="leahy-laws"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="dta-2005"}
+::: {.reading-card .topic-use-of-force data-statute="dta-2005"}
 [Detainee Treatment Act](../../statutes/dta-2005.qmd) [2005]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Known as the McCain Amendment, it prohibits cruel, inhuman, or degrading treatment of anyone in U.S. custody, wherever held, and ties Defense Department interrogations to the Army Field Manual.
+Known as the McCain Amendment, it prohibits cruel, inhuman, or degrading treatment of anyone in U.S. custody, wherever held, and ties Defense Department interrogations to the Army Field Manual. It was enacted as Title X of the FY2006 defense appropriations act and again in that year's defense authorization.
+
+[Study note.]{.reading-note-label} Read Secs. 1002 and 1003: the Army Field Manual limit on Defense Department interrogations, extended to every agency in 2015, and the ban on cruel, inhuman, or degrading treatment wherever a person is held.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/109/public/148), [current code](https://www.govinfo.gov/link/uscode/42/2000dd?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dta-2005"> I have read this</label>
 :::

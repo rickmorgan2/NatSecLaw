@@ -12,6 +12,8 @@ toc: true
 
 Every statute in this wiki rests on a handful of clauses in Articles I and II. Congress holds the war, money, and military-rulemaking powers; the President is commander in chief and conducts diplomacy. The founding-era statutes show Congress using those powers early: calling out the militia, policing private war-making, and controlling enemy aliens. Start here, then learn how the U.S. Code files the laws that followed.
 
+The readings move from the text to its first uses. The clauses come first, then the eleven declarations of war, the formal route Congress has not taken since 1942. The founding-era statutes follow: the militia acts gave the President conditional power to use force at home, the [Neutrality Act](../../statutes/neutrality-1794.qmd) and the [Logan Act](../../statutes/logan-1799.qmd) kept private citizens out of war-making and diplomacy, and the [Alien Enemies Act](../../statutes/alien-enemies-1798.qmd) gave the President wartime powers over enemy nationals that are still in force. The four court cases show judges drawing the line between the branches, from [Curtiss-Wright](../../cases/curtiss-wright-1936.qmd)'s broad view of presidential discretion abroad to Justice Jackson's three categories in [Youngstown](../../cases/youngstown-1952.qmd).
+
 ## What you should be able to do
 
 - Name the constitutional clauses that divide war and foreign affairs powers.
@@ -20,59 +22,71 @@ Every statute in this wiki rests on a handful of clauses in Articles I and II. C
 
 ## Reading path
 
-Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
+Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
 
-::: {.reading-card .domain-foundations data-statute="constitution-war-powers"}
+::: {.reading-card .topic-foundations data-statute="constitution-war-powers"}
 [Constitution (war powers)](../../statutes/constitution-war-powers.qmd) [1788]{.reading-year} [In force]{.status .status-in-force} [Constitution]{.layer-badge}
 
-The Constitution divides national security powers between Congress and the President and leaves the boundary largely undefined.
+The Constitution divides national security powers between Congress and the President and leaves the boundary largely undefined. Every statute in this wiki is an exercise of, or an argument about, one of these clauses.
+
+[Study note.]{.reading-note-label} Read the clauses side by side. Congress's list in Article I, Section 8 is long and specific; the President's powers in Article II are few and general. Most disputes in this wiki are about the ground between them, such as whether the commander in chief may start hostilities that Congress has not authorized.
 
 [Read it: ]{.reading-links} <label class="read-check"><input type="checkbox" data-read="constitution-war-powers"> I have read this</label>
 :::
 
-::: {.reading-card .domain-foundations data-statute="declarations-of-war"}
+::: {.reading-card .topic-use-of-force data-statute="declarations-of-war"}
 [Declarations of War](../../statutes/declarations-of-war.qmd) [1812]{.reading-year} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 
-Congress has declared war eleven times, in five conflicts: the War of 1812, the Mexican-American War, the Spanish-American War, and the two world wars.
+Congress has declared war eleven times, in five conflicts: the War of 1812, the Mexican-American War, the Spanish-American War, and the two world wars. Each declaration was a joint resolution or act signed by the President.
+
+[Study note.]{.reading-note-label} Notice what a declaration does besides authorize force: it switches on standby statutes written for 'time of war', such as the [Alien Enemies Act](../../statutes/alien-enemies-1798.qmd). Then ask why Congress has used statutory authorizations instead since June 1942 (Unit 3).
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/2/755)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="declarations-of-war"> I have read this</label>
 :::
 
-::: {.reading-card .domain-foundations data-statute="militia-acts-1792"}
+::: {.reading-card .topic-military-at-home data-statute="militia-acts-1792"}
 [Militia Acts of 1792](../../statutes/militia-acts-1792.qmd) [1792]{.reading-year} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 
-Two acts passed a week apart. The first let the President call out state militias to repel invasion, suppress insurrection, and enforce federal law.
+Two acts passed a week apart. The first let the President call out state militias to repel invasion, suppress insurrection, and enforce federal law. The second required the states to enroll and organize a militia of adult male citizens.
+
+[Study note.]{.reading-note-label} Read for the conditions Congress put on the first calling-forth power, such as the proclamation ordering insurgents to disperse. That requirement survives in today's Insurrection Act (10 U.S.C. 254), which you meet in Unit 9.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/1/264), [current code](https://www.govinfo.gov/link/uscode/10/246?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="militia-acts-1792"> I have read this</label>
 :::
 
-::: {.reading-card .domain-foundations data-statute="neutrality-1794"}
+::: {.reading-card .topic-diplomacy-aid data-statute="neutrality-1794"}
 [Neutrality Act](../../statutes/neutrality-1794.qmd) [1794]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
-Makes it a crime for private persons to wage war from U.S. territory against a country with which the United States is at peace.
+Makes it a crime for private persons to wage war from U.S. territory against a country with which the United States is at peace. It was passed to keep Americans from dragging the country into the wars of the French Revolution.
+
+[Study note.]{.reading-note-label} Congress has policed private war-making since 1794. Note that each offense is limited to acts against a country with which the United States is at peace.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/1/381), [current code](https://www.govinfo.gov/link/uscode/18/960?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="neutrality-1794"> I have read this</label>
 :::
 
-::: {.reading-card .domain-foundations data-statute="alien-enemies-1798"}
+::: {.reading-card .topic-emergencies data-statute="alien-enemies-1798"}
 [Alien Enemies Act](../../statutes/alien-enemies-1798.qmd) [1798]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 The only one of the Alien and Sedition Acts still in force. During a declared war, or an invasion or predatory incursion by a foreign nation or government, the President may detain, restrict, and remove nationals of the hostile country.
 
+[Study note.]{.reading-note-label} Read the trigger closely: a declared war, or an invasion or predatory incursion by a foreign nation or government. Its 2025 use against members of a Venezuelan gang, the first outside a declared war, raised whether that trigger was met; the status note follows the litigation.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/1/577), [current code](https://www.govinfo.gov/link/uscode/50/21?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="alien-enemies-1798"> I have read this</label>
 :::
 
-::: {.reading-card .domain-foundations data-statute="logan-1799"}
+::: {.reading-card .topic-diplomacy-aid data-statute="logan-1799"}
 [Logan Act](../../statutes/logan-1799.qmd) [1799]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
 Bars private citizens from corresponding with a foreign government, without authority, in order to influence its conduct in a dispute with the United States or to defeat U.S. measures.
+
+[Study note.]{.reading-note-label} Read for its three elements: a citizen acting without authority, correspondence with a foreign government, and intent to influence that government in a dispute with the United States, or to defeat U.S. measures.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/1/613), [current code](https://www.govinfo.gov/link/uscode/18/953?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="logan-1799"> I have read this</label>
 :::
 
 ### Court cases
 
-::: {.reading-card .case-card .domain-foundations}
+::: {.reading-card .case-card .topic-foundations}
 [Curtiss-Wright](../../cases/curtiss-wright-1936.qmd) [299 U.S. 304 (1936)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether a 1934 joint resolution letting the President ban arms sales to the countries fighting the Chaco War, Bolivia and Paraguay, was an unconstitutional delegation of legislative power.
@@ -82,7 +96,7 @@ Bars private citizens from corresponding with a foreign government, without auth
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-299/pdf/USREPORTS-299-304.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="curtiss-wright-1936"> I have read this</label>
 :::
 
-::: {.reading-card .case-card .domain-foundations}
+::: {.reading-card .case-card .topic-foundations}
 [Youngstown](../../cases/youngstown-1952.qmd) [343 U.S. 579 (1952)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether President Truman, to avert a strike during the Korean War, could seize the nation's steel mills without statutory authority.
@@ -92,7 +106,7 @@ Bars private citizens from corresponding with a foreign government, without auth
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="youngstown-1952"> I have read this</label>
 :::
 
-::: {.reading-card .case-card .domain-foundations}
+::: {.reading-card .case-card .topic-foundations}
 [INS v. Chadha](../../cases/chadha-1983.qmd) [462 U.S. 919 (1983)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether one house of Congress could, by resolution, override an executive decision to suspend an individual's deportation, as the immigration statute then allowed.
@@ -102,7 +116,7 @@ Bars private citizens from corresponding with a foreign government, without auth
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-462/pdf/USREPORTS-462-919.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="chadha-1983"> I have read this</label>
 :::
 
-::: {.reading-card .case-card .domain-foundations}
+::: {.reading-card .case-card .topic-foundations}
 [Zivotofsky v. Kerry](../../cases/zivotofsky-2015.qmd) [576 U.S. 1 (2015)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether Congress could require the State Department, on request, to list "Israel" as the place of birth in the passports of U.S. citizens born in Jerusalem, contrary to the executive's policy of not recognizing any state's sovereignty over the city.

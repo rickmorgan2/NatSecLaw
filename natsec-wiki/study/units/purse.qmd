@@ -12,6 +12,8 @@ toc: true
 
 An authorization says what the government may do; an appropriation decides whether it can pay for it. Two annual acts, Defense and State-foreign operations, fund nearly everything in this wiki, and their general provisions carry standing policy. Fiscal law, chiefly the Antideficiency Act and the Impoundment Control Act, keeps the executive within the amounts and purposes Congress sets. Funding limits have ended a war and restricted a covert program. This unit covers the vocabulary appropriations staff use every day.
 
+Start with the two annual acts and learn their parts: the titles that provide money account by account, and the general provisions that carry standing policy. Then read the two fiscal laws that make the purse enforceable. [Sec. 8005 transfers](../../statutes/sec8005-transfer.qmd) and [Coup restriction (Sec. 7008)](../../statutes/sec7008-coup.qmd) show general provisions at work; the [Case-Church Amendment](../../statutes/case-church-1973.qmd) and the [Boland Amendments](../../statutes/boland-1982.qmd) show Congress using funding limits to end a war and to restrict a covert program. [Train v. New York](../../cases/train-v-ny-1975.qmd) shows the Supreme Court resolving an impoundment dispute on the statute alone.
+
 ## What you should be able to do
 
 - Distinguish an authorization from an appropriation, and explain what happens when only one is enacted.
@@ -21,75 +23,91 @@ An authorization says what the government may do; an appropriation decides wheth
 
 ## Reading path
 
-Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
+Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
 
-::: {.reading-card .domain-purse data-statute="defense-approps-annual"}
+::: {.reading-card .topic-purse data-statute="defense-approps-annual"}
 [Defense appropriations (annual)](../../statutes/defense-approps-annual.qmd) [1949]{.reading-year} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 
-The annual law that provides the Defense Department's money. The NDAA sets policy and authorizes amounts; this act makes funds available to obligate, account by account, and attaches general provisions that limit how they may be used.
+The annual law that provides the Defense Department's money. The NDAA sets policy and authorizes amounts; this act makes funds available to obligate, account by account, and attaches general provisions that limit how they may be used. The series began with the National Military Establishment Appropriation Act, 1950 (Pub. L. 81-434), the first single appropriation for the newly unified military.
+
+[Study note.]{.reading-note-label} Learn the title structure (personnel, operation and maintenance, procurement, research, and so on), then the Title VIII general provisions, where standing limits on the use of funds live. Keep the [NDAA](../../statutes/ndaa-annual.qmd) in mind as its authorizing counterpart.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="defense-approps-annual"> I have read this</label>
 :::
 
-::: {.reading-card .domain-purse data-statute="sfops-approps-annual"}
+::: {.reading-card .topic-purse data-statute="sfops-approps-annual"}
 [State-foreign ops appropriations](../../statutes/sfops-approps-annual.qmd) [1961]{.reading-year} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 
-The annual law that funds the State Department and foreign assistance, including the security assistance accounts that pay for Foreign Military Financing, IMET, and Peacekeeping Operations.
+The annual law that funds the State Department and foreign assistance, including the security assistance accounts that pay for Foreign Military Financing, IMET, and Peacekeeping Operations. Its general provisions, numbered from Sec. 7001, carry many of the standing conditions on foreign aid, such as the coup restriction. Foreign assistance has had its own annual appropriation since the first one under the Foreign Assistance Act, the Foreign Assistance and Related Agencies Appropriation Act, 1962 (Pub. L. 87-329).
+
+[Study note.]{.reading-note-label} Find Title IV, which funds FMF, IMET, and peacekeeping, and the Title VII general provisions numbered from Sec. 7001, which carry standing conditions such as the coup restriction. Much foreign aid policy is set here each year.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sfops-approps-annual"> I have read this</label>
 :::
 
-::: {.reading-card .domain-purse data-statute="antideficiency"}
+::: {.reading-card .topic-purse data-statute="antideficiency"}
 [Antideficiency Act](../../statutes/antideficiency.qmd) [1905]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
-The fiscal law that makes the purse enforceable. Federal officials may not spend or obligate more than Congress has appropriated, may not commit the government to pay before an appropriation is made, and may not accept voluntary services.
+The fiscal law that makes the purse enforceable. Federal officials may not spend or obligate more than Congress has appropriated, may not commit the government to pay before an appropriation is made, and may not accept voluntary services. Violations must be reported to the President, Congress, and the Comptroller General and can bring discipline or criminal penalties.
+
+[Study note.]{.reading-note-label} Read 31 U.S.C. 1341 and 1342 first: no spending beyond or ahead of an appropriation, and no voluntary services except in emergencies. Together they decide what stops and what continues in a shutdown.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/33/1257), [current code](https://www.govinfo.gov/link/uscode/31/1341?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="antideficiency"> I have read this</label>
 :::
 
-::: {.reading-card .domain-purse data-statute="impoundment-1974"}
+::: {.reading-card .topic-purse data-statute="impoundment-1974"}
 [Impoundment Control Act](../../statutes/impoundment-1974.qmd) [1974]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
-Title X of the Congressional Budget and Impoundment Control Act of 1974. It requires the President to spend appropriated funds unless Congress agrees otherwise.
+Title X of the Congressional Budget and Impoundment Control Act of 1974. It requires the President to spend appropriated funds unless Congress agrees otherwise. A proposal to cancel funds (a rescission) must go to Congress, and the funds must be released if Congress does not pass a rescission bill within 45 days of continuous session; delays (deferrals) are allowed only for limited reasons and not past the end of the fiscal year.
+
+[Study note.]{.reading-note-label} Read Secs. 1012 and 1013 for the two kinds of impoundment, rescissions and deferrals, and Sec. 1016 for the Comptroller General's power to sue. The disputes since 2025 over pocket rescissions turn on these sections.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/88/332), [current code](https://www.govinfo.gov/link/uscode/2/683?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="impoundment-1974"> I have read this</label>
 :::
 
-::: {.reading-card .domain-purse data-statute="sec8005-transfer"}
+::: {.reading-card .topic-purse data-statute="sec8005-transfer"}
 [Sec. 8005 transfers](../../statutes/sec8005-transfer.qmd) [2026]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-The recurring section of the annual Defense appropriations act that lets the Secretary of Defense, with the approval of the Director of the Office of Management and Budget, move funds between accounts up to a cap set each year ($6 billion for fiscal 2026).
+The recurring section of the annual Defense appropriations act that lets the Secretary of Defense, with the approval of the Director of the Office of Management and Budget, move funds between accounts up to a cap set each year ($6 billion for fiscal 2026). Transfers must be for higher-priority items based on unforeseen military requirements and may never fund an item Congress has denied.
+
+[Study note.]{.reading-note-label} Read for its limits: an annual cap, higher-priority needs based on unforeseen military requirements, never an item Congress denied, and prompt notice. The 2019 border barrier transfers tested those limits.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec8005-transfer"> I have read this</label>
 :::
 
-::: {.reading-card .domain-purse data-statute="sec7008-coup"}
+::: {.reading-card .topic-purse data-statute="sec7008-coup"}
 [Coup restriction (Sec. 7008)](../../statutes/sec7008-coup.qmd) [2026]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Bars the use of foreign assistance funds to finance assistance directly to the government of a country whose duly elected head of government is deposed by a military coup or decree, or by a coup or decree in which the military plays a decisive role.
+Bars the use of foreign assistance funds to finance assistance directly to the government of a country whose duly elected head of government is deposed by a military coup or decree, or by a coup or decree in which the military plays a decisive role. Aid may resume when the Secretary of State certifies that a democratically elected government has taken office.
+
+[Study note.]{.reading-note-label} Read the trigger, a duly elected head of government deposed by a coup or decree in which the military plays a decisive role, then the exceptions and how aid resumes. The fiscal 2026 act added a national security waiver.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec7008-coup"> I have read this</label>
 :::
 
-::: {.reading-card .domain-purse data-statute="case-church-1973"}
+::: {.reading-card .topic-purse data-statute="case-church-1973"}
 [Case-Church Amendment](../../statutes/case-church-1973.qmd) [1973]{.reading-year} [Lapsed]{.status .status-lapsed} [Targeted provision]{.layer-badge}
 
 The funding cutoff that ended U.S. combat in Indochina. Section 307 of the Second Supplemental Appropriations Act, 1973 barred the use of its funds to support, directly or indirectly, combat by U.S. forces in or over Cambodia, Laos, North Vietnam, and South Vietnam or off their shores, and barred any previously appropriated funds for that purpose after August 15, 1973.
 
+[Study note.]{.reading-note-label} The clearest case of Congress ending a war through the purse: a dated bar on funds for U.S. combat in or over Indochina.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/87/129)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="case-church-1973"> I have read this</label>
 :::
 
-::: {.reading-card .domain-purse data-statute="boland-1982"}
+::: {.reading-card .topic-purse data-statute="boland-1982"}
 [Boland Amendments](../../statutes/boland-1982.qmd) [1982]{.reading-year} [Lapsed]{.status .status-lapsed} [Targeted provision]{.layer-badge}
 
-A series of appropriations limits on U.S. support for the Contras fighting Nicaragua's government.
+A series of appropriations limits on U.S. support for the Contras fighting Nicaragua's government. The first, in December 1982 (in Pub. L. 97-377), barred funds for the purpose of overthrowing that government. The strictest, Sec. 8066 of Pub. L. 98-473 (October 1984), barred the CIA, the Defense Department, and any other agency involved in intelligence activities from spending funds during fiscal year 1985 to support military or paramilitary operations in Nicaragua, directly or indirectly.
+
+[Study note.]{.reading-note-label} Compare the drafting across the series: the 1982 bar turned on purpose, funds 'for the purpose of' overthrowing Nicaragua's government, while the 1984 version barred any direct or indirect support by the agencies involved in intelligence activities.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/98/1935)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="boland-1982"> I have read this</label>
 :::
 
 ### Court cases
 
-::: {.reading-card .case-card .domain-purse}
+::: {.reading-card .case-card .topic-purse}
 [Train v. New York](../../cases/train-v-ny-1975.qmd) [420 U.S. 35 (1975)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether the Administrator of the Environmental Protection Agency, at President Nixon's direction, could allot to the states less than the full amounts authorized for sewage treatment grants under the Federal Water Pollution Control Act Amendments of 1972.

@@ -10,7 +10,7 @@ A Quarto website, rendered with R, hosted locally or on GitHub Pages, that works
 - Court cases: one page per Supreme Court decision, linked to the official opinion and to the statutes it decided.
 - A Who's who page of committees, agencies, and courts, each linked to the laws behind it.
 - A study guide: an authority stack (every statute placed in a layer), twelve ordered units with reading paths, case readings, key terms, Issues for Congress, and review questions, plus flashcards with spaced review, a timeline, and a glossary.
-- A knowledge graph: typed, directed relationships between statutes, drawn with visNetwork, with domain focus, a layered view, and a table that follows the selection.
+- A knowledge graph: typed, directed relationships between statutes, drawn with visNetwork, with topic focus, a layered view, and a table that follows the selection.
 - Member lenses for Rep. Jason Crow (CO-06) and Rep. Sara Jacobs (CA-51) are parked in `parked/members/` and off the site for now (D-017).
 - A Sources page listing every source, with official government sources marked.
 - A site-wide "Current law only" switch that hides repealed and superseded laws.
@@ -43,7 +43,7 @@ data/study/units.yml        study units (source of truth)
 data/cases.yml              Supreme Court cases (source of truth)
 data/institutions.yml       Who's who entries (source of truth)
 data/glossary.yml           glossary terms not tied to a unit, such as the NDAA terms (source of truth)
-data/domains.yml            what each domain covers and the units that teach it, for the home page (source of truth)
+data/topics.yml             what each topic covers and the units that teach it, for the home page (source of truth)
 data/changes.yml            later laws that enacted, amended, extended, restated, repealed, or superseded an entry (source of truth)
 data/ndaa_acts.yml          the defense authorization acts that changes.yml cites: bill, public law, Stat, date, explanatory statement
 data/reference_sources.csv  general sources
@@ -62,10 +62,10 @@ statutes/*.qmd              GENERATED, never edit; statutes/index.qmd is the fil
 study/units/*.qmd           GENERATED from units.yml
 cases/*.qmd                 GENERATED from cases.yml, including cases/index.qmd
 data/manifest_*.csv, data/all_sources.csv   GENERATED (manifest_cases.csv lists the cases)
-index.qmd (home: section cards and what each domain covers) graph.qmd ndaa.qmd ndaa-history.qmd in-flux.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
+index.qmd (home: section cards and what each topic covers) graph.qmd ndaa.qmd ndaa-history.qmd in-flux.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
 study/index.qmd flashcards.qmd timeline.qmd glossary.qmd                     study pages
 docs/                       GENERATED site; ignored by git, published to the gh-pages branch by `deploy.R publish`
-styles.scss                 theme; domain colors must match R/helpers.R
+styles.scss                 theme; topic colors must match R/helpers.R
 _quarto.yml                 project config; execute-dir is the project root, so every page can source R/helpers.R
 ```
 
@@ -79,7 +79,7 @@ To change content, edit YAML or CSV and render. To change behavior, edit the R, 
   short: War Powers Resolution # graph label, about 25 characters or fewer
   year: 1973                   # year enacted (integer)
   enacted: "1973-11-07"        # optional ISO date, quoted
-  domain: war-powers           # one of the domain keys below
+  topics: [use-of-force]      # one or more topic keys (below), lead topic first
   layer: framework             # one of the layer keys below
   public_law: "93-148"         # optional, "congress-number", quoted
   stat: "87 Stat. 555"         # optional Statutes at Large cite; first page of the law where possible
@@ -129,7 +129,7 @@ Every statute needs at least one of `public_law`, `stat`, `usc`, or `usc_path` s
 
 `R/helpers.R` builds them from citations; do not hand-write these URLs in statute entries.
 
-Link each document once per page. On statute pages the bar under the title holds the domain, status, and layer badges, then the citations: "Enacted" (public law and Statutes at Large cite, one link to the enacted text) and "Codified" (one link to the current U.S. Code). Case pages link the opinion there the same way. Pages carry no Quarto `categories`, so no second row of chips. The Sources section says the official text is linked at the top and lists only the other sources. The site-wide Sources page still lists every official link.
+Link each document once per page. On statute pages the bar under the title holds the lead topic, status, and layer badges, then the citations: "Enacted" (public law and Statutes at Large cite, one link to the enacted text) and "Codified" (one link to the current U.S. Code). Case pages link the opinion there the same way. Pages carry no Quarto `categories`, so no second row of chips. The Sources section says the official text is linked at the top and lists only the other sources. The site-wide Sources page still lists every official link.
 
 - Public law text: `https://www.govinfo.gov/link/plaw/{congress}/public/{number}`, 104th Congress onward.
 - Statutes at Large: `https://www.govinfo.gov/link/statute/{volume}/{page}`. GovInfo covers every volume from 1789. Volumes with a letter (70A) or hyphenated pages fall back to the volume page.
@@ -162,13 +162,15 @@ Rules:
 Rules, enforced by the build where they can be:
 
 1. A superseded or repealed entry needs a `superseded` or `repealed` record naming the law that did it; the notice at the top of its page names that law.
-2. If an entry was changed by a later law, describe the change and name the law in a record, and add that law as an entry if it is not one already. NDAAs are covered by `ndaa-annual` and the acts in `ndaa_acts.yml`. The build lists public laws cited in entry text that are not entries; treat that list as a to-do list. Short-term extensions may stay cited in the status note.
-3. Every record needs an edge between `by` and `statute` in `edges.csv`, except a code title page that restated the law.
-4. Verify each NDAA record against the act's GovInfo text (section and Stat page) and the explanatory statement's entry for the section (route). The statement is a conference report (CRPT) in some years and a Congressional Record insertion (CREC) in others; `ndaa_acts.yml` links each one.
+2. A record must say what matters about the later law for this entry, not only the narrowest textual change. Lead with the main effect, then the sections. When the later law's main effect came through provisions that had moved elsewhere, say so: the defense organization provisions of the National Security Act moved into Title 10 in 1956 and 1962, so the Goldwater-Nichols record on that page explains the Title 10 rewrite before its two changes to the 1947 act. The text shows on both laws' pages, so name the acts rather than writing "this act". Avoid records that say only "revised the requirements"; read the section and say what it did.
+3. Where an entry's status note or provisions say it was amended or extended by a later law, there should be a record for it, so the cards and the status note tell the same story.
+4. If an entry was changed by a later law, describe the change and name the law in a record, and add that law as an entry if it is not one already. NDAAs are covered by `ndaa-annual` and the acts in `ndaa_acts.yml`. The build lists public laws cited in entry text that are not entries; treat that list as a to-do list. Short-term extensions may stay cited in the status note.
+5. Every record needs an edge between `by` and `statute` in `edges.csv`, except a code title page that restated the law.
+6. Verify each NDAA record against the act's GovInfo text (section and Stat page) and the explanatory statement's entry for the section (route). The statement is a conference report (CRPT) in some years and a Congressional Record insertion (CREC) in others; `ndaa_acts.yml` links each one.
 
 ## Court cases
 
-Each entry in `data/cases.yml` has `id` (shortname-year), `name`, `short` (graph label, short enough not to collide in the layered view), `citation` ("343 U.S. 579", or "607 U.S. ___" with `opinion` set), `year`, `decided` (ISO date), `vote`, `domain`, `question` (a "Whether ..." clause, shown first on the case page, the cases index, unit cards, flashcards, the graph, and the timeline; D-018), `holding` (lead with the result), `significance`, optional `response` (how Congress responded) and `standing` (whether it is still good law), `wikipedia` (the English Wikipedia article, shown as secondary background reading), `statutes` (a list of `id` and `effect`, one sentence on what the case did to that statute), and `tags`. Verify the citation, date, vote, and holding against the opinion itself; quote dissents only as dissents.
+Each entry in `data/cases.yml` has `id` (shortname-year), `name`, `short` (graph label, short enough not to collide in the layered view), `citation` ("343 U.S. 579", or "607 U.S. ___" with `opinion` set), `year`, `decided` (ISO date), `vote`, `topics` (lead first, as for statutes), `question` (a "Whether ..." clause, shown first on the case page, the cases index, unit cards, flashcards, the graph, and the timeline; D-018), `holding` (lead with the result), `significance`, optional `response` (how Congress responded) and `standing` (whether it is still good law), `wikipedia` (the English Wikipedia article, shown as secondary background reading), `statutes` (a list of `id` and `effect`, one sentence on what the case did to that statute), and `tags`. Verify the citation, date, vote, and holding against the opinion itself; quote dissents only as dissents.
 
 ## Who's who
 
@@ -180,7 +182,7 @@ The glossary page and the term popups both read `load_glossary()`: unit key term
 
 ## Study units
 
-Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `overview`, `objectives`, `core` (the reading path, in order), `further`, optional `cases` (case ids), optional `pages` (extra links, `href` relative to `study/units/`), `terms` (`term`, `definition`, optional `aliases` and `hover: false`), `questions` (`q`, `a`), and `issues` (Issues for Congress: `q`, `context`, and `sides`, two or more neutral statements of the main arguments, with no answer key). Answers, contexts, and sides may use `[[id]]` links to statutes or cases. Answers must be supported by the linked entries. The build lists any statute not in a unit; every statute should be in at least one.
+Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `overview` (two short paragraphs separated by a blank line: what the unit covers, then how the readings fit together), `objectives`, `core` (the reading path, in order), `notes` (a study note for each core reading, keyed by statute id: what to read in it and how it connects; the build stops if a note names a statute not in `core`), `further`, optional `cases` (case ids), optional `pages` (extra links, `href` relative to `study/units/`), `terms` (`term`, `definition`, optional `aliases` and `hover: false`), `questions` (`q`, `a`), and `issues` (Issues for Congress: `q`, `context`, and `sides`, two or more neutral statements of the main arguments, with no answer key). Overviews, notes, answers, contexts, and sides may use `[[id]]` links to statutes or cases. Notes and answers must be supported by the linked entries. A reading card shows the law's full summary, then its study note. The build lists any statute not in a unit; every statute should be in at least one.
 
 ## Hosting
 
@@ -188,7 +190,7 @@ Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `ov
 
 ## Controlled vocabularies
 
-Domain keys: `war-powers`, `intelligence`, `aid-sanctions`, `defense-arms`, `foreign-policy`, `civilian-protection`, `purse`, `foundations`.
+Topic keys (D-026), in study-unit order: `foundations` (Constitution and the Code), `organization` (Defense organization), `use-of-force`, `purse`, `emergencies` (Emergency and economic powers), `intelligence`, `military-at-home`, `diplomacy-aid` (Diplomacy and foreign assistance), `arms-technology`, `civilian-harm`. Each statute and case lists one or more, lead topic first. The lead is the subject of the law's main purpose, usually the unit where it is a core reading; add other topics where the law is also a core reading or substantially governs the subject. Most laws have none or one. The intelligence community's structure stays under `intelligence`, not `organization`.
 
 Status keys: `in-force`, `partly-expired`, `lapsed`, `repealed`, `superseded`. The "Current law only" switch hides `repealed` and `superseded`.
 
@@ -209,7 +211,7 @@ Edge relations, read as "from RELATION to":
 
 `amends`, `relies_on`, `enacted_in`, `succeeds`, `part_of`, and `funded_by` are dependencies: they build each page's "Builds on" and "Built upon by" lists.
 
-Adding a domain, status, layer, or relation means editing the vectors at the top of `R/helpers.R` (domain labels, `domain_short` with no commas, colors), the `$domains` map and color variables in `styles.scss`, `DOMAIN_ORDER` in `assets/graph.js`, and the tables in `about.qmd`.
+Adding a topic means editing `topic_labels`, `topic_short` (no commas), and `topic_colors` in `R/helpers.R` (check new colors with the data-viz palette validator), the `$topics` map and `$t-` color variables in `styles.scss`, `TOPIC_ORDER` and the legacy `?domain=` map in `assets/graph.js`, the legacy map in `assets/statute-table.js`, and `data/topics.yml`. Adding a status, layer, or relation means editing the vectors at the top of `R/helpers.R` and the tables in `about.qmd`.
 
 ## Generated markup gotchas
 
@@ -246,7 +248,7 @@ The owner's R skill is high. Use the native pipe, namespace-qualified calls (`dp
 
 ## Typical requests and how to handle them
 
-- "Add statute X": return a YAML entry (with `layer`) for the right domain file, new rows for `edges.csv`, and the unit it belongs in. Check that every ID you reference exists in the inventory below.
+- "Add statute X": return a YAML entry (with `topics` and `layer`) for the file closest in subject, new rows for `edges.csv`, and the unit it belongs in. Check that every ID you reference exists in the inventory below.
 - "Update the status of X": search first, then return the revised `status`, `status_note`, and `sources`.
 - "Add a relationship": return the CSV row with a one-sentence note.
 - "Add a member": member lenses are parked (D-017). To restore them, follow `parked/members/README.md`.
@@ -283,6 +285,8 @@ Resolved December 9, 2026: `iran-sanctions-1996`, extended to December 31, 2031 
 Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation. Ten were added December 9, 2026 (the Global Magnitsky sunset repeal, the 2016 and 2026 Iran Sanctions Act extensions, the 2007 IEEPA penalties act, the Protect America Act, the 2012 and 2017 Section 702 reauthorizations, the Nuclear Non-Proliferation Act of 1978, and the 1920 and 1933 National Defense Act amendments). Still open:
 
 - The 1994 law that moved the Symington and Glenn amendments into the AECA (Nuclear Proliferation Prevention Act of 1994; verify the cite).
+- Changes that entries mention but no record covers yet (rule 3), found December 10, 2026: the 1983 expedited procedures for War Powers joint resolutions (Pub. L. 98-164, sec. 1013, per the `wpr-1973` provisions; verify); the 1985 switch from concurrent to joint resolutions for ending national emergencies (Pub. L. 99-93, per the `nea-1976` provisions; verify the section); the 2018 act that created CISA, which amended `hsa-2002` (also listed under statutes below). `aeca-1976` has no change records at all, though it has been amended many times.
+- Pub. L. 87-651 (1962), which moved the Defense Department organization provisions from the National Security Act into Title 10, is cited in the `nsa-1947` record that uses the Title 10 page as the changing law. It can stay a citation.
 - The 1982 recodification of Title 31 (Pub. L. 97-258), which restated the Antideficiency Act.
 - Continuing resolutions that extended the DPA and CISA 2015 (Pub. L. 119-103 and earlier); a continuing resolutions series entry may be the right home.
 - Cited for context, not changes: Pub. L. 119-28 (Rescissions Act of 2025), and the appropriations acts Pub. L. 81-434, 87-329, and 97-377.
@@ -296,178 +300,188 @@ Electronic Communications Privacy Act; Intelligence Identities Protection Act; 1
 
 Use these IDs exactly. Regenerate this section from the data when entries change.
 
-### War powers and use of force (`war-powers`)
+### Constitution and the Code (`foundations`)
 
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `insurrection-1807` | Insurrection Act | 1807 | framework | in-force | 10 |
-| `posse-comitatus-1878` | Posse Comitatus Act | 1878 | framework | in-force | 10, 18 |
-| `unpa-1945` | United Nations Participation Act of 1945 | 1945 | framework | in-force | 22 |
-| `reserve-mobilization` | Reserve and National Guard Mobilization Authorities | 1952 | framework | in-force | 10 |
-| `tonkin-1964` | Gulf of Tonkin Resolution | 1964 | authorizing | repealed |  |
-| `fms-amendments-1971` | An Act to Amend the Foreign Military Sales Act (1971) | 1971 | provision | in-force | 22 |
-| `case-zablocki-1972` | Case-Zablocki Act | 1972 | provision | in-force | 1 |
-| `wpr-1973` | War Powers Resolution | 1973 | framework | in-force | 50 |
-| `nea-1976` | National Emergencies Act | 1976 | framework | in-force | 50 |
-| `sec2808-milcon-1982` | Emergency Military Construction Authority (10 U.S.C. 2808) | 1982 | provision | in-force | 10 |
-| `sec284-counterdrug-1990` | Defense Support for Counterdrug Activities (10 U.S.C. 284) | 1990 | provision | in-force | 10 |
-| `aumf-gulf-1991` | Authorization for Use of Military Force Against Iraq Resolution (1991) | 1991 | authorizing | repealed | 50 |
-| `aumf-2001` | Authorization for Use of Military Force (2001) | 2001 | authorizing | in-force | 50 |
-| `aumf-iraq-2002` | Authorization for Use of Military Force Against Iraq Resolution of 2002 | 2002 | authorizing | repealed | 50 |
-| `sec127e-2004` | Support of Special Operations to Combat Terrorism (10 U.S.C. 127e) | 2004 | provision | in-force | 10 |
-| `dta-2005` | Detainee Treatment Act of 2005 | 2005 | provision | in-force | 10, 42 |
-| `mil-commissions-2006` | Military Commissions Act of 2006 | 2006 | authorizing | in-force | 10 |
-| `sec394-cyber-2018` | Military Cyber Operations Authority (10 U.S.C. 394-395) | 2018 | provision | in-force | 10 |
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `constitution-war-powers` | U.S. Constitution: War and Foreign Affairs Powers | 1788 | constitution | in-force | use-of-force, military-at-home, purse |  |
+| `title22-usc` | Title 22, U.S. Code: Foreign Relations and Intercourse | 1926 | code | in-force | diplomacy-aid | 22 |
+| `title50-usc` | Title 50, U.S. Code: War and National Defense | 1926 | code | in-force | intelligence, emergencies | 50 |
+| `title10-usc` | Title 10, U.S. Code: Armed Forces | 1956 | code | in-force | organization, use-of-force, military-at-home | 10 |
+| `title32-usc` | Title 32, U.S. Code: National Guard | 1956 | code | in-force | military-at-home | 32 |
+
+### Defense organization (`organization`)
+
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `nsa-1947` | National Security Act of 1947 | 1947 | framework | in-force | intelligence | 50 |
+| `selective-service-1948` | Military Selective Service Act | 1948 | framework | partly-expired |  | 50 |
+| `nsa-amendments-1949` | National Security Act Amendments of 1949 | 1949 | framework | in-force |  | 10 |
+| `ucmj-1950` | Uniform Code of Military Justice | 1950 | framework | in-force | civilian-harm | 10 |
+| `dod-reorg-1958` | Department of Defense Reorganization Act of 1958 | 1958 | framework | in-force |  | 10 |
+| `ndaa-annual` | National Defense Authorization Act (annual series) | 1961 | authorizing | in-force | purse | 10, 50 |
+| `goldwater-nichols-1986` | Goldwater-Nichols Department of Defense Reorganization Act of 1986 | 1986 | framework | in-force |  | 10 |
+| `nunn-cohen-1986` | Nunn-Cohen Amendment | 1986 | framework | in-force |  | 10 |
+
+### Use of force (`use-of-force`)
+
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `declarations-of-war` | Declarations of War (1812-1942) | 1812 | authorizing | in-force | foundations |  |
+| `unpa-1945` | United Nations Participation Act of 1945 | 1945 | framework | in-force | diplomacy-aid, emergencies | 22 |
+| `tonkin-1964` | Gulf of Tonkin Resolution | 1964 | authorizing | repealed |  |  |
+| `fms-amendments-1971` | An Act to Amend the Foreign Military Sales Act (1971) | 1971 | provision | in-force | arms-technology, purse | 22 |
+| `wpr-1973` | War Powers Resolution | 1973 | framework | in-force |  | 50 |
+| `aumf-gulf-1991` | Authorization for Use of Military Force Against Iraq Resolution (1991) | 1991 | authorizing | repealed |  | 50 |
+| `aumf-2001` | Authorization for Use of Military Force (2001) | 2001 | authorizing | in-force |  | 50 |
+| `aumf-iraq-2002` | Authorization for Use of Military Force Against Iraq Resolution of 2002 | 2002 | authorizing | repealed |  | 50 |
+| `sec127e-2004` | Support of Special Operations to Combat Terrorism (10 U.S.C. 127e) | 2004 | provision | in-force | intelligence | 10 |
+| `dta-2005` | Detainee Treatment Act of 2005 | 2005 | provision | in-force | civilian-harm | 10, 42 |
+| `mil-commissions-2006` | Military Commissions Act of 2006 | 2006 | authorizing | in-force |  | 10 |
+| `sec394-cyber-2018` | Military Cyber Operations Authority (10 U.S.C. 394-395) | 2018 | provision | in-force | intelligence | 10 |
+
+### The power of the purse (`purse`)
+
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `antideficiency` | Antideficiency Act | 1905 | framework | in-force |  | 31 |
+| `defense-approps-annual` | Department of Defense Appropriations Act (annual series) | 1949 | authorizing | in-force |  | 10 |
+| `sfops-approps-annual` | State, Foreign Operations, and Related Programs Appropriations Act (annual series) | 1961 | authorizing | in-force | diplomacy-aid | 22 |
+| `case-church-1973` | Case-Church Amendment | 1973 | provision | lapsed | use-of-force |  |
+| `impoundment-1974` | Impoundment Control Act of 1974 | 1974 | framework | in-force |  | 2 |
+| `boland-1982` | Boland Amendments | 1982 | provision | lapsed | intelligence | 50 |
+| `sec7008-coup` | Coup Restriction (State-Foreign Operations Appropriations, Sec. 7008) | 2026 | provision | in-force | diplomacy-aid | 22 |
+| `sec8005-transfer` | General Transfer Authority (Defense Appropriations Act, Sec. 8005) | 2026 | provision | in-force |  | 10 |
+
+### Emergency and economic powers (`emergencies`)
+
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `alien-enemies-1798` | Alien Enemies Act of 1798 | 1798 | framework | in-force | foundations, use-of-force | 50 |
+| `twea-1917` | Trading with the Enemy Act of 1917 | 1917 | framework | in-force |  | 50 |
+| `dpa-1950` | Defense Production Act of 1950 | 1950 | framework | partly-expired | organization, arms-technology | 50 |
+| `sec232-1962` | Trade Expansion Act of 1962, Section 232 | 1962 | provision | in-force |  | 19 |
+| `nea-1976` | National Emergencies Act | 1976 | framework | in-force | use-of-force | 50 |
+| `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force |  | 50 |
+| `sec2808-milcon-1982` | Emergency Military Construction Authority (10 U.S.C. 2808) | 1982 | provision | in-force | purse, organization | 10 |
+| `aedpa-1996` | Antiterrorism and Effective Death Penalty Act of 1996 | 1996 | authorizing | in-force |  | 8, 18 |
+| `helms-burton-1996` | Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996 | 1996 | authorizing | in-force |  | 22 |
+| `iran-sanctions-1996` | Iran Sanctions Act of 1996 | 1996 | authorizing | in-force |  | 50 |
+| `ieepa-enhancement-2007` | International Emergency Economic Powers Enhancement Act | 2007 | provision | in-force |  | 50 |
+| `inara-2015` | Iran Nuclear Agreement Review Act of 2015 | 2015 | authorizing | in-force | arms-technology | 42 |
+| `glomag-2016` | Global Magnitsky Human Rights Accountability Act | 2016 | authorizing | in-force |  | 22 |
+| `isa-extension-2016` | Iran Sanctions Extension Act | 2016 | provision | superseded |  | 50 |
+| `caatsa-2017` | Countering America's Adversaries Through Sanctions Act | 2017 | authorizing | in-force |  | 22 |
+| `caesar-2019` | Caesar Syria Civilian Protection Act of 2019 | 2019 | authorizing | repealed |  | 22 |
+| `russia-belarus-ntr-2022` | Suspending Normal Trade Relations with Russia and Belarus Act | 2022 | authorizing | in-force |  |  |
+| `graham-sanctions-2026` | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026 | authorizing | in-force |  |  |
 
 ### Intelligence and surveillance (`intelligence`)
 
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `espionage-1917` | Espionage Act of 1917 | 1917 | framework | in-force | 18 |
-| `nsa-1947` | National Security Act of 1947 | 1947 | framework | in-force | 50 |
-| `cia-act-1949` | Central Intelligence Agency Act of 1949 | 1949 | framework | in-force | 50 |
-| `hughes-ryan-1974` | Hughes-Ryan Amendment | 1974 | provision | superseded | 22 |
-| `fisa-1978` | Foreign Intelligence Surveillance Act of 1978 | 1978 | framework | partly-expired | 50 |
-| `cipa-1980` | Classified Information Procedures Act | 1980 | framework | in-force | 18 |
-| `intel-oversight-1980` | Intelligence Oversight Act of 1980 | 1980 | framework | in-force | 50 |
-| `iaa-1991` | Intelligence Authorization Act, Fiscal Year 1991 | 1991 | framework | in-force | 50 |
-| `patriot-2001` | USA PATRIOT Act | 2001 | authorizing | partly-expired | 18, 31, 50 |
-| `hsa-2002` | Homeland Security Act of 2002 | 2002 | framework | in-force | 6 |
-| `irtpa-2004` | Intelligence Reform and Terrorism Prevention Act of 2004 | 2004 | framework | in-force | 50 |
-| `paa-2007` | Protect America Act of 2007 | 2007 | authorizing | superseded | 50 |
-| `fisa-amendments-2008` | FISA Amendments Act of 2008 | 2008 | authorizing | lapsed | 50 |
-| `fisa-reauth-2012` | FISA Amendments Act Reauthorization Act of 2012 | 2012 | provision | superseded |  |
-| `cisa-2015` | Cybersecurity Information Sharing Act of 2015 | 2015 | authorizing | partly-expired | 6 |
-| `usa-freedom-2015` | USA FREEDOM Act of 2015 | 2015 | authorizing | partly-expired | 50 |
-| `fisa-reauth-2017` | FISA Amendments Reauthorization Act of 2017 | 2018 | authorizing | partly-expired |  |
-| `risaa-2024` | Reforming Intelligence and Securing America Act | 2024 | authorizing | lapsed | 50 |
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `espionage-1917` | Espionage Act of 1917 | 1917 | framework | in-force |  | 18 |
+| `fara-1938` | Foreign Agents Registration Act of 1938 | 1938 | framework | in-force | diplomacy-aid | 22 |
+| `cia-act-1949` | Central Intelligence Agency Act of 1949 | 1949 | framework | in-force | purse | 50 |
+| `hughes-ryan-1974` | Hughes-Ryan Amendment | 1974 | provision | superseded |  | 22 |
+| `fisa-1978` | Foreign Intelligence Surveillance Act of 1978 | 1978 | framework | partly-expired |  | 50 |
+| `cipa-1980` | Classified Information Procedures Act | 1980 | framework | in-force |  | 18 |
+| `intel-oversight-1980` | Intelligence Oversight Act of 1980 | 1980 | framework | in-force |  | 50 |
+| `iaa-1991` | Intelligence Authorization Act, Fiscal Year 1991 | 1991 | framework | in-force |  | 50 |
+| `patriot-2001` | USA PATRIOT Act | 2001 | authorizing | partly-expired | emergencies | 18, 31, 50 |
+| `hsa-2002` | Homeland Security Act of 2002 | 2002 | framework | in-force |  | 6 |
+| `irtpa-2004` | Intelligence Reform and Terrorism Prevention Act of 2004 | 2004 | framework | in-force |  | 50 |
+| `paa-2007` | Protect America Act of 2007 | 2007 | authorizing | superseded |  | 50 |
+| `fisa-amendments-2008` | FISA Amendments Act of 2008 | 2008 | authorizing | lapsed |  | 50 |
+| `fisa-reauth-2012` | FISA Amendments Act Reauthorization Act of 2012 | 2012 | provision | superseded |  |  |
+| `cisa-2015` | Cybersecurity Information Sharing Act of 2015 | 2015 | authorizing | partly-expired |  | 6 |
+| `usa-freedom-2015` | USA FREEDOM Act of 2015 | 2015 | authorizing | partly-expired |  | 50 |
+| `fisa-reauth-2017` | FISA Amendments Reauthorization Act of 2017 | 2018 | authorizing | partly-expired |  |  |
+| `risaa-2024` | Reforming Intelligence and Securing America Act | 2024 | authorizing | lapsed |  | 50 |
 
-### Foreign aid, fragility and sanctions (`aid-sanctions`)
+### The military at home (`military-at-home`)
 
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `twea-1917` | Trading with the Enemy Act of 1917 | 1917 | framework | in-force | 50 |
-| `mdaa-1949` | Mutual Defense Assistance Act of 1949 | 1949 | authorizing | superseded |  |
-| `mutual-security-1951` | Mutual Security Act of 1951 | 1951 | authorizing | superseded |  |
-| `msa-1954` | Mutual Security Act of 1954 | 1954 | authorizing | superseded |  |
-| `faa-1961` | Foreign Assistance Act of 1961 | 1961 | framework | in-force | 22 |
-| `imet` | International Military Education and Training (Foreign Assistance Act, Sec. 541) | 1976 | provision | in-force | 22 |
-| `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force | 50 |
-| `pko-551` | Peacekeeping Operations (Foreign Assistance Act, Sec. 551) | 1978 | provision | in-force | 22 |
-| `helms-burton-1996` | Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996 | 1996 | authorizing | in-force | 22 |
-| `iran-sanctions-1996` | Iran Sanctions Act of 1996 | 1996 | authorizing | in-force | 50 |
-| `leahy-laws` | Leahy Laws | 1997 | provision | in-force | 10, 22 |
-| `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force | 22 |
-| `millennium-challenge-2003` | Millennium Challenge Act of 2003 | 2004 | authorizing | in-force | 22 |
-| `ieepa-enhancement-2007` | International Emergency Economic Powers Enhancement Act | 2007 | provision | in-force | 50 |
-| `inara-2015` | Iran Nuclear Agreement Review Act of 2015 | 2015 | authorizing | in-force | 42 |
-| `glomag-2016` | Global Magnitsky Human Rights Accountability Act | 2016 | authorizing | in-force | 22 |
-| `isa-extension-2016` | Iran Sanctions Extension Act | 2016 | provision | superseded | 50 |
-| `caatsa-2017` | Countering America's Adversaries Through Sanctions Act | 2017 | authorizing | in-force | 22 |
-| `wps-2017` | Women, Peace, and Security Act of 2017 | 2017 | authorizing | in-force | 22 |
-| `caesar-2019` | Caesar Syria Civilian Protection Act of 2019 | 2019 | authorizing | repealed | 22 |
-| `wiesel-2018` | Elie Wiesel Genocide and Atrocities Prevention Act of 2018 | 2019 | authorizing | in-force | 22 |
-| `gfa-2019` | Global Fragility Act of 2019 | 2019 | authorizing | partly-expired | 22 |
-| `russia-belarus-ntr-2022` | Suspending Normal Trade Relations with Russia and Belarus Act | 2022 | authorizing | in-force |  |
-| `graham-sanctions-2026` | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026 | authorizing | in-force |  |
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `militia-acts-1792` | Militia Acts of 1792 | 1792 | framework | superseded | foundations | 10 |
+| `militia-act-1795` | Militia Act of 1795 | 1795 | framework | superseded |  |  |
+| `insurrection-1807` | Insurrection Act | 1807 | framework | in-force |  | 10 |
+| `posse-comitatus-1878` | Posse Comitatus Act | 1878 | framework | in-force |  | 10, 18 |
+| `dick-act-1903` | Militia Act of 1903 (Dick Act) | 1903 | framework | superseded | organization | 32 |
+| `national-defense-act-1916` | National Defense Act of 1916 | 1916 | framework | superseded | organization | 10, 32 |
+| `nda-amendments-1920` | National Defense Act Amendments of 1920 | 1920 | framework | superseded | organization |  |
+| `nda-amendments-1933` | National Defense Act Amendments of 1933 | 1933 | framework | superseded | organization |  |
+| `reserve-mobilization` | Reserve and National Guard Mobilization Authorities | 1952 | framework | in-force | organization, use-of-force | 10 |
+| `sec284-counterdrug-1990` | Defense Support for Counterdrug Activities (10 U.S.C. 284) | 1990 | provision | in-force |  | 10 |
 
-### Defense organization and arms transfers (`defense-arms`)
+### Diplomacy and foreign assistance (`diplomacy-aid`)
 
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `lend-lease-1941` | Lend-Lease Act | 1941 | authorizing | superseded |  |
-| `selective-service-1948` | Military Selective Service Act | 1948 | framework | partly-expired | 50 |
-| `nsa-amendments-1949` | National Security Act Amendments of 1949 | 1949 | framework | in-force | 10 |
-| `dpa-1950` | Defense Production Act of 1950 | 1950 | framework | partly-expired | 50 |
-| `ucmj-1950` | Uniform Code of Military Justice | 1950 | framework | in-force | 10 |
-| `aea-1954` | Atomic Energy Act of 1954 | 1954 | framework | in-force | 42 |
-| `dod-reorg-1958` | Department of Defense Reorganization Act of 1958 | 1958 | framework | in-force | 10 |
-| `ndaa-annual` | National Defense Authorization Act (annual series) | 1961 | authorizing | in-force | 10, 50 |
-| `pda-506` | Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506) | 1961 | provision | in-force | 22 |
-| `fmf` | Foreign Military Financing (Arms Export Control Act, Sec. 23) | 1968 | provision | in-force | 22 |
-| `fms` | Foreign Military Sales (Arms Export Control Act, Secs. 21-22) | 1968 | provision | in-force | 22 |
-| `aeca-1976` | Arms Export Control Act | 1976 | framework | in-force | 22 |
-| `symington-glenn` | Symington and Glenn Amendments | 1976 | provision | in-force | 22 |
-| `nnpa-1978` | Nuclear Non-Proliferation Act of 1978 | 1978 | framework | in-force | 22, 42 |
-| `tra-1979` | Taiwan Relations Act | 1979 | authorizing | in-force | 22 |
-| `eda-516` | Excess Defense Articles (Foreign Assistance Act, Sec. 516) | 1986 | provision | in-force | 22 |
-| `goldwater-nichols-1986` | Goldwater-Nichols Department of Defense Reorganization Act of 1986 | 1986 | framework | in-force | 10 |
-| `nunn-cohen-1986` | Nunn-Cohen Amendment | 1986 | framework | in-force | 10 |
-| `nunn-lugar-1991` | Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar) | 1991 | authorizing | in-force | 22, 50 |
-| `usai-2016` | Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250) | 2015 | provision | in-force | 10 |
-| `seccoop-2016` | Security Cooperation Reform (FY2017 NDAA, Title 10 Chapter 16) | 2016 | framework | in-force | 10 |
-| `ecra-2018` | Export Control Reform Act of 2018 | 2018 | framework | in-force | 50 |
-| `firrma-2018` | Foreign Investment Risk Review Modernization Act of 2018 | 2018 | framework | in-force | 50 |
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `neutrality-1794` | Neutrality Act of 1794 | 1794 | framework | in-force | foundations | 18 |
+| `logan-1799` | Logan Act | 1799 | provision | in-force | foundations | 18 |
+| `smith-mundt-1948` | U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt) | 1948 | framework | in-force |  | 22 |
+| `mutual-security-1951` | Mutual Security Act of 1951 | 1951 | authorizing | superseded | arms-technology |  |
+| `msa-1954` | Mutual Security Act of 1954 | 1954 | authorizing | superseded | arms-technology |  |
+| `state-basic-1956` | State Department Basic Authorities Act of 1956 | 1956 | framework | in-force |  | 22 |
+| `faa-1961` | Foreign Assistance Act of 1961 | 1961 | framework | in-force | arms-technology | 22 |
+| `case-zablocki-1972` | Case-Zablocki Act | 1972 | provision | in-force | use-of-force | 1 |
+| `imet` | International Military Education and Training (Foreign Assistance Act, Sec. 541) | 1976 | provision | in-force |  | 22 |
+| `pko-551` | Peacekeeping Operations (Foreign Assistance Act, Sec. 551) | 1978 | provision | in-force |  | 22 |
+| `fsa-1980` | Foreign Service Act of 1980 | 1980 | framework | in-force |  | 22 |
+| `leahy-laws` | Leahy Laws | 1997 | provision | in-force | civilian-harm, arms-technology | 10, 22 |
+| `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force |  | 22 |
+| `millennium-challenge-2003` | Millennium Challenge Act of 2003 | 2004 | authorizing | in-force |  | 22 |
+| `seccoop-2016` | Security Cooperation Reform (FY2017 NDAA, Title 10 Chapter 16) | 2016 | framework | in-force | arms-technology | 10 |
+| `wps-2017` | Women, Peace, and Security Act of 2017 | 2017 | authorizing | in-force | civilian-harm | 22 |
+| `wiesel-2018` | Elie Wiesel Genocide and Atrocities Prevention Act of 2018 | 2019 | authorizing | in-force | civilian-harm | 22 |
+| `gfa-2019` | Global Fragility Act of 2019 | 2019 | authorizing | partly-expired |  | 22 |
 
-### Related foreign policy (`foreign-policy`)
+### Arms transfers and technology (`arms-technology`)
 
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `fara-1938` | Foreign Agents Registration Act of 1938 | 1938 | framework | in-force | 22 |
-| `smith-mundt-1948` | U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt) | 1948 | framework | in-force | 22 |
-| `state-basic-1956` | State Department Basic Authorities Act of 1956 | 1956 | framework | in-force | 22 |
-| `sec232-1962` | Trade Expansion Act of 1962, Section 232 | 1962 | provision | in-force | 19 |
-| `fsa-1980` | Foreign Service Act of 1980 | 1980 | framework | in-force | 22 |
-| `aedpa-1996` | Antiterrorism and Effective Death Penalty Act of 1996 | 1996 | authorizing | in-force | 8, 18 |
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `lend-lease-1941` | Lend-Lease Act | 1941 | authorizing | superseded | diplomacy-aid |  |
+| `mdaa-1949` | Mutual Defense Assistance Act of 1949 | 1949 | authorizing | superseded | diplomacy-aid |  |
+| `aea-1954` | Atomic Energy Act of 1954 | 1954 | framework | in-force |  | 42 |
+| `pda-506` | Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506) | 1961 | provision | in-force | diplomacy-aid | 22 |
+| `fmf` | Foreign Military Financing (Arms Export Control Act, Sec. 23) | 1968 | provision | in-force | diplomacy-aid | 22 |
+| `fms` | Foreign Military Sales (Arms Export Control Act, Secs. 21-22) | 1968 | provision | in-force |  | 22 |
+| `aeca-1976` | Arms Export Control Act | 1976 | framework | in-force | civilian-harm | 22 |
+| `symington-glenn` | Symington and Glenn Amendments | 1976 | provision | in-force | diplomacy-aid | 22 |
+| `nnpa-1978` | Nuclear Non-Proliferation Act of 1978 | 1978 | framework | in-force |  | 22, 42 |
+| `tra-1979` | Taiwan Relations Act | 1979 | authorizing | in-force | diplomacy-aid | 22 |
+| `eda-516` | Excess Defense Articles (Foreign Assistance Act, Sec. 516) | 1986 | provision | in-force | diplomacy-aid | 22 |
+| `nunn-lugar-1991` | Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar) | 1991 | authorizing | in-force | diplomacy-aid | 22, 50 |
+| `usai-2016` | Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250) | 2015 | provision | in-force | diplomacy-aid | 10 |
+| `ecra-2018` | Export Control Reform Act of 2018 | 2018 | framework | in-force |  | 50 |
+| `firrma-2018` | Foreign Investment Risk Review Modernization Act of 2018 | 2018 | framework | in-force | emergencies | 50 |
 
-### Civilian harm and protection (`civilian-protection`)
+### Civilian harm and protection (`civilian-harm`)
 
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `foreign-claims-1942` | Foreign Claims Act | 1942 | provision | in-force | 10 |
-| `civcas-report-2017` | Annual Report on Civilian Casualties (FY2018 NDAA Sec. 1057) | 2017 | provision | in-force | 10 |
-| `civcas-policy-2018` | Civilian Casualty Policy (FY2019 NDAA Sec. 936) | 2018 | provision | in-force | 10 |
-| `ex-gratia-2019` | Ex Gratia Payments for Civilian Harm (FY2020 NDAA Sec. 1213) | 2019 | provision | in-force | 10 |
-| `cp-coe-2022` | Civilian Protection Center of Excellence (10 U.S.C. 184) | 2022 | provision | in-force | 10 |
-
-### Appropriations and the power of the purse (`purse`)
-
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `antideficiency` | Antideficiency Act | 1905 | framework | in-force | 31 |
-| `defense-approps-annual` | Department of Defense Appropriations Act (annual series) | 1949 | authorizing | in-force | 10 |
-| `sfops-approps-annual` | State, Foreign Operations, and Related Programs Appropriations Act (annual series) | 1961 | authorizing | in-force | 22 |
-| `case-church-1973` | Case-Church Amendment | 1973 | provision | lapsed |  |
-| `impoundment-1974` | Impoundment Control Act of 1974 | 1974 | framework | in-force | 2 |
-| `boland-1982` | Boland Amendments | 1982 | provision | lapsed | 50 |
-| `sec7008-coup` | Coup Restriction (State-Foreign Operations Appropriations, Sec. 7008) | 2026 | provision | in-force | 22 |
-| `sec8005-transfer` | General Transfer Authority (Defense Appropriations Act, Sec. 8005) | 2026 | provision | in-force | 10 |
-
-### Constitutional and code foundations (`foundations`)
-
-| id | title | year | layer | status | code titles |
-|---|---|---|---|---|---|
-| `constitution-war-powers` | U.S. Constitution: War and Foreign Affairs Powers | 1788 | constitution | in-force |  |
-| `militia-acts-1792` | Militia Acts of 1792 | 1792 | framework | superseded | 10 |
-| `neutrality-1794` | Neutrality Act of 1794 | 1794 | framework | in-force | 18 |
-| `militia-act-1795` | Militia Act of 1795 | 1795 | framework | superseded |  |
-| `alien-enemies-1798` | Alien Enemies Act of 1798 | 1798 | framework | in-force | 50 |
-| `logan-1799` | Logan Act | 1799 | provision | in-force | 18 |
-| `declarations-of-war` | Declarations of War (1812-1942) | 1812 | authorizing | in-force |  |
-| `dick-act-1903` | Militia Act of 1903 (Dick Act) | 1903 | framework | superseded | 32 |
-| `national-defense-act-1916` | National Defense Act of 1916 | 1916 | framework | superseded | 10, 32 |
-| `nda-amendments-1920` | National Defense Act Amendments of 1920 | 1920 | framework | superseded |  |
-| `title22-usc` | Title 22, U.S. Code: Foreign Relations and Intercourse | 1926 | code | in-force | 22 |
-| `title50-usc` | Title 50, U.S. Code: War and National Defense | 1926 | code | in-force | 50 |
-| `nda-amendments-1933` | National Defense Act Amendments of 1933 | 1933 | framework | superseded |  |
-| `title10-usc` | Title 10, U.S. Code: Armed Forces | 1956 | code | in-force | 10 |
-| `title32-usc` | Title 32, U.S. Code: National Guard | 1956 | code | in-force | 32 |
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `foreign-claims-1942` | Foreign Claims Act | 1942 | provision | in-force |  | 10 |
+| `civcas-report-2017` | Annual Report on Civilian Casualties (FY2018 NDAA Sec. 1057) | 2017 | provision | in-force |  | 10 |
+| `civcas-policy-2018` | Civilian Casualty Policy (FY2019 NDAA Sec. 936) | 2018 | provision | in-force |  | 10 |
+| `ex-gratia-2019` | Ex Gratia Payments for Civilian Harm (FY2020 NDAA Sec. 1213) | 2019 | provision | in-force |  | 10 |
+| `cp-coe-2022` | Civilian Protection Center of Excellence (10 U.S.C. 184) | 2022 | provision | in-force |  | 10 |
 
 ### Supreme Court cases (`data/cases.yml`)
 
-| id | name | citation | year | domain | statutes |
+| id | name | citation | year | topics | statutes |
 |---|---|---|---|---|---|
-| `curtiss-wright-1936` | United States v. Curtiss-Wright Export Corp. | 299 U.S. 304 | 1936 | foundations | constitution-war-powers |
-| `youngstown-1952` | Youngstown Sheet & Tube Co. v. Sawyer | 343 U.S. 579 | 1952 | foundations | constitution-war-powers, dpa-1950, selective-service-1948 |
+| `curtiss-wright-1936` | United States v. Curtiss-Wright Export Corp. | 299 U.S. 304 | 1936 | foundations, diplomacy-aid | constitution-war-powers |
+| `youngstown-1952` | Youngstown Sheet & Tube Co. v. Sawyer | 343 U.S. 579 | 1952 | foundations, emergencies | constitution-war-powers, dpa-1950, selective-service-1948 |
 | `train-v-ny-1975` | Train v. City of New York | 420 U.S. 35 | 1975 | purse | impoundment-1974 |
-| `dames-moore-1981` | Dames & Moore v. Regan | 453 U.S. 654 | 1981 | aid-sanctions | ieepa-1977 |
-| `chadha-1983` | Immigration and Naturalization Service v. Chadha | 462 U.S. 919 | 1983 | foundations | wpr-1973, nea-1976, aeca-1976 |
-| `hamdi-2004` | Hamdi v. Rumsfeld | 542 U.S. 507 | 2004 | war-powers | aumf-2001 |
-| `hamdan-2006` | Hamdan v. Rumsfeld | 548 U.S. 557 | 2006 | war-powers | ucmj-1950, dta-2005 |
-| `boumediene-2008` | Boumediene v. Bush | 553 U.S. 723 | 2008 | war-powers | mil-commissions-2006, dta-2005 |
-| `hlp-2010` | Holder v. Humanitarian Law Project | 561 U.S. 1 | 2010 | foreign-policy | aedpa-1996 |
+| `dames-moore-1981` | Dames & Moore v. Regan | 453 U.S. 654 | 1981 | emergencies | ieepa-1977 |
+| `chadha-1983` | Immigration and Naturalization Service v. Chadha | 462 U.S. 919 | 1983 | foundations, use-of-force, emergencies, arms-technology | wpr-1973, nea-1976, aeca-1976 |
+| `hamdi-2004` | Hamdi v. Rumsfeld | 542 U.S. 507 | 2004 | use-of-force | aumf-2001 |
+| `hamdan-2006` | Hamdan v. Rumsfeld | 548 U.S. 557 | 2006 | use-of-force | ucmj-1950, dta-2005 |
+| `boumediene-2008` | Boumediene v. Bush | 553 U.S. 723 | 2008 | use-of-force | mil-commissions-2006, dta-2005 |
+| `hlp-2010` | Holder v. Humanitarian Law Project | 561 U.S. 1 | 2010 | emergencies | aedpa-1996 |
 | `clapper-2013` | Clapper v. Amnesty International USA | 568 U.S. 398 | 2013 | intelligence | fisa-amendments-2008 |
-| `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations | constitution-war-powers |
-| `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | aid-sanctions | ieepa-1977 |
+| `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations, diplomacy-aid | constitution-war-powers |
+| `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies | ieepa-1977 |
 
-Totals: 117 statutes, 235 edges, 12 court cases, 28 Who's who entries, 112 change records (61 from 21 NDAAs, 51 from other laws).
+Totals: 117 statutes, 237 edges, 12 court cases, 28 Who's who entries, 123 change records (68 from 21 NDAAs, 55 from other laws), 82 study notes.

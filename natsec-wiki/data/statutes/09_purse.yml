@@ -4,7 +4,7 @@
   title: Department of Defense Appropriations Act (annual series)
   short: Defense appropriations (annual)
   year: 1949
-  domain: purse
+  topics: [purse]
   layer: authorizing
   public_law: "119-75"
   stat: "140 Stat. 174"
@@ -56,7 +56,7 @@
   title: State, Foreign Operations, and Related Programs Appropriations Act (annual series)
   short: State-foreign ops appropriations
   year: 1961
-  domain: purse
+  topics: [purse, diplomacy-aid]
   layer: authorizing
   public_law: "119-75"
   stat: "140 Stat. 513"
@@ -107,7 +107,7 @@
   short: Sec. 8005 transfers
   year: 2026
   enacted: "2026-02-03"
-  domain: purse
+  topics: [purse]
   layer: provision
   public_law: "119-75"
   stat: "140 Stat. 196"
@@ -152,7 +152,7 @@
   short: Coup restriction (Sec. 7008)
   year: 2026
   enacted: "2026-02-03"
-  domain: purse
+  topics: [purse, diplomacy-aid]
   layer: provision
   public_law: "119-75"
   stat: "140 Stat. 539"
@@ -199,7 +199,7 @@
   short: Case-Church Amendment
   year: 1973
   enacted: "1973-07-01"
-  domain: purse
+  topics: [purse, use-of-force]
   layer: provision
   public_law: "93-50"
   stat: "87 Stat. 129"
@@ -234,7 +234,7 @@
   short: Boland Amendments
   year: 1982
   enacted: "1984-10-12"
-  domain: purse
+  topics: [purse, intelligence]
   layer: provision
   public_law: "98-473"
   stat: "98 Stat. 1935"
@@ -274,7 +274,7 @@
   short: Impoundment Control Act
   year: 1974
   enacted: "1974-07-12"
-  domain: purse
+  topics: [purse]
   layer: framework
   public_law: "93-344"
   stat: "88 Stat. 332"
@@ -334,7 +334,7 @@
   short: Antideficiency Act
   year: 1905
   enacted: "1905-03-03"
-  domain: purse
+  topics: [purse]
   layer: framework
   stat: "33 Stat. 1257"
   usc: "31 U.S.C. 1341-1342, 1349-1351, 1511-1519"

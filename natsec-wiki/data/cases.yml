@@ -10,7 +10,7 @@
   year: 1936
   decided: "1936-12-21"
   vote: "7 to 1"
-  domain: foundations
+  topics: [foundations, diplomacy-aid]
   wikipedia: "https://en.wikipedia.org/wiki/United_States_v._Curtiss-Wright_Export_Corp."
   question: >-
     Whether a 1934 joint resolution letting the President ban arms sales to the
@@ -43,7 +43,7 @@
   year: 1952
   decided: "1952-06-02"
   vote: "6 to 3"
-  domain: foundations
+  topics: [foundations, emergencies]
   wikipedia: "https://en.wikipedia.org/wiki/Youngstown_Sheet_%26_Tube_Co._v._Sawyer"
   question: >-
     Whether President Truman, to avert a strike during the Korean War, could seize
@@ -85,7 +85,7 @@
   year: 1975
   decided: "1975-02-18"
   vote: "9 to 0"
-  domain: purse
+  topics: [purse]
   wikipedia: "https://en.wikipedia.org/wiki/Train_v._City_of_New_York"
   question: >-
     Whether the Administrator of the Environmental Protection Agency, at President
@@ -118,7 +118,7 @@
   year: 1981
   decided: "1981-07-02"
   vote: "Opinion by Justice Rehnquist"
-  domain: aid-sanctions
+  topics: [emergencies]
   wikipedia: "https://en.wikipedia.org/wiki/Dames_%26_Moore_v._Regan"
   question: >-
     Whether the President, to carry out the Algiers Accords that ended the Iran
@@ -149,7 +149,7 @@
   year: 1983
   decided: "1983-06-23"
   vote: "7 to 2"
-  domain: foundations
+  topics: [foundations, use-of-force, emergencies, arms-technology]
   wikipedia: "https://en.wikipedia.org/wiki/Immigration_and_Naturalization_Service_v._Chadha"
   question: >-
     Whether one house of Congress could, by resolution, override an executive
@@ -187,7 +187,7 @@
   year: 2004
   decided: "2004-06-28"
   vote: "Plurality opinion; judgment 6 to 3"
-  domain: war-powers
+  topics: [use-of-force]
   wikipedia: "https://en.wikipedia.org/wiki/Hamdi_v._Rumsfeld"
   question: >-
     Whether the government could hold a U.S. citizen captured in Afghanistan as an
@@ -216,7 +216,7 @@
   year: 2006
   decided: "2006-06-29"
   vote: "5 to 3"
-  domain: war-powers
+  topics: [use-of-force]
   wikipedia: "https://en.wikipedia.org/wiki/Hamdan_v._Rumsfeld"
   question: >-
     Whether the military commissions the President established by order to try
@@ -250,7 +250,7 @@
   year: 2008
   decided: "2008-06-12"
   vote: "5 to 4"
-  domain: war-powers
+  topics: [use-of-force]
   wikipedia: "https://en.wikipedia.org/wiki/Boumediene_v._Bush"
   question: >-
     Whether foreign nationals detained at Guantanamo Bay have the constitutional
@@ -283,7 +283,7 @@
   year: 2010
   decided: "2010-06-21"
   vote: "6 to 3"
-  domain: foreign-policy
+  topics: [emergencies]
   wikipedia: "https://en.wikipedia.org/wiki/Holder_v._Humanitarian_Law_Project"
   question: >-
     Whether the federal ban on providing material support to designated foreign
@@ -313,7 +313,7 @@
   year: 2013
   decided: "2013-02-26"
   vote: "5 to 4"
-  domain: intelligence
+  topics: [intelligence]
   wikipedia: "https://en.wikipedia.org/wiki/Clapper_v._Amnesty_International_USA"
   question: >-
     Whether lawyers, journalists, and human rights groups who communicate with
@@ -342,7 +342,7 @@
   year: 2015
   decided: "2015-06-08"
   vote: "6 to 3"
-  domain: foundations
+  topics: [foundations, diplomacy-aid]
   wikipedia: "https://en.wikipedia.org/wiki/Zivotofsky_v._Kerry"
   question: >-
     Whether Congress could require the State Department, on request, to list
@@ -375,7 +375,7 @@
   year: 2026
   decided: "2026-02-20"
   vote: "6 to 3"
-  domain: aid-sanctions
+  topics: [emergencies]
   wikipedia: "https://en.wikipedia.org/wiki/Learning_Resources,_Inc._v._Trump"
   opinion: "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf"
   question: >-

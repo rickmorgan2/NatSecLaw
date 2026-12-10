@@ -47,7 +47,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-006: Civilian harm is its own domain and study unit
 
 - **Date:** 2026-11-10
-- **Status:** Accepted.
+- **Status:** Accepted. The domain became the Civilian harm and protection topic under D-026.
 - **Context:** The owner asked to include civilian harm reduction.
 - **Decision:** Add the `civilian-protection` domain with five statutes (Foreign Claims Act; FY2018 NDAA Sec. 1057; FY2019 Sec. 936; FY2020 Sec. 1213; 10 U.S.C. 184), Unit 11, and both members' civilian harm records.
 - **Consequences:** Civilian harm is a standing priority for new content and for the watch list.
@@ -95,7 +95,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-012: Appropriations are covered as law, in a new purse domain and unit
 
 - **Date:** 2026-11-24
-- **Status:** Accepted. Implemented in 8f9d9dd and published November 24, 2026.
+- **Status:** Accepted. Implemented in 8f9d9dd and published November 24, 2026. The domain became The power of the purse topic under D-026.
 - **Context:** Appropriations appeared only as the vehicle for other laws; the power of the purse had no home.
 - **Decision:** A new domain and study unit for appropriations and the power of the purse, placed after war powers: annual Defense and State-Foreign Operations appropriations series entries, recurring provisions (the coup restriction, general transfer authority), historic funding limits (Case-Church, Boland), and fiscal law (Impoundment Control Act, Antideficiency Act).
 - **Consequences:** Units after war powers are renumbered. Member items that rely on funding limits link here.
@@ -164,7 +164,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-021: Home page as a guide to the site; statutes get their own filterable list
 
 - **Date:** 2026-12-09
-- **Status:** Accepted; committed in 04084d0. Replaces the "How it works" menu and domain dropdown committed in 4e62907.
+- **Status:** Accepted; committed in 04084d0. Replaces the "How it works" menu and domain dropdown committed in 4e62907. Domains on the home page and in the statute list became topics under D-026 (`?topic=`; old `?domain=` links still work).
 - **Context:** The home page was the statute table, with domain chips, then a domain dropdown, above it. The owner found the chips clunky, wanted "what the guide covers" to be the home page with its content linked, wanted the NDAA tab back on the top bar, and asked for a more functional site.
 - **Decision:**
   - The home page (`index.qmd`) opens with what the guide covers, then six cards: Statutes, Court cases, The NDAA, Study guide, Who's who, and Laws in flux. Below them, one block per domain from `data/domains.yml` gives a summary with links to its key laws, its filtered statute list, the units that teach it, and its cases.
@@ -213,3 +213,16 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
   - The workflow uses current action versions (checkout v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5), does not cancel a running deployment, and retries the deploy step once after a minute.
   - `Rscript R/deploy.R open`, or double-clicking `Open wiki.cmd`, rebuilds when a site source is newer than the last build, then serves a temporary copy of `docs/` and opens the browser.
 - **Consequences:** Main's history holds only sources. GitHub's Pages settings did not change: deploys still run from main, which the github-pages environment allows. A machine without the build tools can still view the published site but cannot publish. The local site exists only after a render.
+
+## D-026: Topics replace domains
+
+- **Date:** 2026-12-10
+- **Status:** Accepted. Implemented in `natsec-wiki/R/helpers.R` (`topic_labels`, `topic_short`, `topic_colors`, `load_topics()`, `has_topic()`), `R/build_pages.R`, `data/topics.yml` (replacing `data/domains.yml`), the `topics:` field of every statute and case, `assets/graph.js`, `assets/statute-table.js`, `styles.scss`, and the home, graph, flashcard, timeline, in-flux, and study pages.
+- **Context:** The owner doubted domains fit, given the overlap: each law had exactly one, so the National Security Act of 1947 sat under intelligence though it also built the defense establishment, and the National Emergencies Act under war powers though every sanctions program runs on it. The eight domains also mixed kinds of category (a subject, a function, an era) and bundled unrelated fields (defense organization with arms transfers; foreign aid with sanctions), while the twelve study units already sorted the laws by subject. The owner reviewed a drafted assignment table for every law and case (topics-draft.md, kept locally in `archive/`) and answered its open calls.
+- **Decision:**
+  - Each statute and case lists one or more topics, lead topic first. The lead sets its color and the badge in the bar under the title; the statute list filter, graph focus, flashcards, and home page count it under every topic it has. "Where it sits" lists all of them.
+  - Ten topics, ordered by the study units that teach them: Constitution and the Code; Defense organization; Use of force; The power of the purse; Emergency and economic powers; Intelligence and surveillance; The military at home; Diplomacy and foreign assistance; Arms transfers and technology; Civilian harm and protection.
+  - The owner's calls: split use of force from the military at home; the 1947 act leads Defense organization, with the intelligence community's structure kept under Intelligence; the Guard acts of 1903 to 1933 lead the military at home; the Defense Production Act, the Alien Enemies Act, Section 2808, AEDPA, Section 232, and Humanitarian Law Project lead Emergency and economic powers; the Detainee Treatment Act leads Use of force; the Taiwan Relations Act leads Arms transfers; FARA leads Intelligence.
+  - Layer stays one per law.
+  - New colors were chosen with the data-viz palette validator. Across all ten, the worst red-green colorblind separation rose from 0.9 (war powers red and purse green, nearly identical) to 5.9, and every color stays at 3:1 contrast or better on white. Ten hues cannot clear the validator's all-pairs floors, so every colored element also names its topic in text.
+- **Consequences:** Filter links use `?topic=`; old `?domain=` links still open the nearest topic in the statute list and the graph. Adding a topic means editing the vectors in `R/helpers.R`, the `$topics` map in `styles.scss`, `TOPIC_ORDER` and the legacy map in `assets/graph.js`, the legacy map in `assets/statute-table.js`, and `data/topics.yml`. The statute YAML files keep their old domain-named file names; they group entries loosely and carry no meaning.

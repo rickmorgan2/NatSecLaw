@@ -12,6 +12,8 @@ toc: true
 
 FISA created a court process for foreign intelligence surveillance inside the United States. After September 11 Congress widened collection, then in 2008 added Section 702 for targeting foreigners abroad through U.S. providers, then in 2015 ended bulk telephone records collection. The live questions concern sunsets and how agencies may search lawfully collected data for Americans' information.
 
+Keep two kinds of authority apart: individual court orders under FISA's original titles, and programmatic collection under Section 702, approved through annual certifications. Most legislative fights since 2001 have been about the second, and about how agencies may search what they collect. Track the sunsets, because much of this law expires unless Congress acts; each statute page lists the extensions under 'Changes by later laws'. [Clapper v. Amnesty](../../cases/clapper-2013.qmd) explains why challenges to Section 702 in ordinary courts rarely reach the merits.
+
 ## What you should be able to do
 
 - Explain what the FISA court must find before approving traditional surveillance.
@@ -20,51 +22,61 @@ FISA created a court process for foreign intelligence surveillance inside the Un
 
 ## Reading path
 
-Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
+Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
 
-::: {.reading-card .domain-intelligence data-statute="fisa-1978"}
+::: {.reading-card .topic-intelligence data-statute="fisa-1978"}
 [FISA](../../statutes/fisa-1978.qmd) [1978]{.reading-year} [Partly expired]{.status .status-partly-expired} [Framework statute]{.layer-badge}
 
-Created a judicial process for foreign intelligence surveillance inside the United States.
+Created a judicial process for foreign intelligence surveillance inside the United States. The government must persuade a special court that the target is a foreign power or an agent of one before it may wiretap or search.
+
+[Study note.]{.reading-note-label} Read Title I's core requirement: probable cause, found by the Foreign Intelligence Surveillance Court, that the target is a foreign power or an agent of one. Then note the later titles for physical searches, pen registers, and business records, added in the 1990s.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/92/1783), [current code](https://www.govinfo.gov/link/uscode/50/1801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-1978"> I have read this</label>
 :::
 
-::: {.reading-card .domain-intelligence data-statute="patriot-2001"}
+::: {.reading-card .topic-intelligence data-statute="patriot-2001"}
 [USA PATRIOT Act](../../statutes/patriot-2001.qmd) [2001]{.reading-year} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 
 An omnibus counterterrorism law passed six weeks after September 11. It widened surveillance and information-sharing authorities, expanded anti-money-laundering rules, and broadened terrorism offenses and immigration exclusions.
 
+[Study note.]{.reading-note-label} Read Secs. 215 and 218 for what they did to FISA: orders for 'any tangible things', and the 'significant purpose' test. Section 215 became the basis for bulk collection of telephone records, which the USA FREEDOM Act ended.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/56)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="patriot-2001"> I have read this</label>
 :::
 
-::: {.reading-card .domain-intelligence data-statute="fisa-amendments-2008"}
+::: {.reading-card .topic-intelligence data-statute="fisa-amendments-2008"}
 [FISA Amendments Act (702)](../../statutes/fisa-amendments-2008.qmd) [2008]{.reading-year} [Lapsed]{.status .status-lapsed} [Specific authorization]{.layer-badge}
 
 Added Title VII to FISA. Section 702 lets the government target non-U.S. persons reasonably believed to be abroad, with compelled help from U.S. communications providers, under annual court-approved certifications instead of individual warrants.
 
+[Study note.]{.reading-note-label} Read Sec. 702 for how programmatic collection differs from an individual order: annual certifications approved by the court, with targeting, minimization, and querying procedures, aimed at non-U.S. persons reasonably believed to be abroad. Then check its status: it lapsed in mid-June 2026.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/110/public/261), [current code](https://www.govinfo.gov/link/uscode/50/1881a?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-amendments-2008"> I have read this</label>
 :::
 
-::: {.reading-card .domain-intelligence data-statute="usa-freedom-2015"}
+::: {.reading-card .topic-intelligence data-statute="usa-freedom-2015"}
 [USA FREEDOM Act](../../statutes/usa-freedom-2015.qmd) [2015]{.reading-year} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 
 The legislative response to the 2013 Snowden disclosures. It ended bulk collection of domestic telephone records and required that records requests be tied to a specific selection term.
 
+[Study note.]{.reading-note-label} Read for the ban on bulk collection, the specific selection term requirement, and the amici who can argue before the court in novel cases.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/23)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="usa-freedom-2015"> I have read this</label>
 :::
 
-::: {.reading-card .domain-intelligence data-statute="risaa-2024"}
+::: {.reading-card .topic-intelligence data-statute="risaa-2024"}
 [RISAA](../../statutes/risaa-2024.qmd) [2024]{.reading-year} [Lapsed]{.status .status-lapsed} [Specific authorization]{.layer-badge}
 
 Reauthorized Section 702 for two years, the shortest extension to date, and made the most extensive changes to FISA since 2008, concentrated on how the FBI may search collected data for information about Americans.
+
+[Study note.]{.reading-note-label} Read the FBI query rules and the broadened definition of electronic communication service provider, its most contested change. Its two-year extension ran to April 2026.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/118/public/49)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="risaa-2024"> I have read this</label>
 :::
 
 ### Court cases
 
-::: {.reading-card .case-card .domain-intelligence}
+::: {.reading-card .case-card .topic-intelligence}
 [Clapper v. Amnesty](../../cases/clapper-2013.qmd) [568 U.S. 398 (2013)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether lawyers, journalists, and human rights groups who communicate with people abroad had standing to challenge Section 702 of FISA, which authorizes surveillance targeting non-U.S. persons outside the United States.

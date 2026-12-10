@@ -3,7 +3,7 @@
   short: Goldwater-Nichols Act
   year: 1986
   enacted: "1986-10-01"
-  domain: defense-arms
+  topics: [organization]
   layer: framework
   public_law: "99-433"
   stat: "100 Stat. 992"
@@ -22,12 +22,16 @@
     - "The Chairman of the Joint Chiefs advises in his own right; the position of Vice Chairman was created."
     - "The services organize, train, and equip forces but do not command them in operations."
     - "Joint duty assignment made a requirement for promotion to general or flag rank."
-    - "Sec. 603: requires the President's annual National Security Strategy report."
+    - "Sec. 203: the Chairman may attend and take part in National Security Council meetings; Sec. 603: the President's annual National Security Strategy report. These are its two changes to the National Security Act of 1947."
   significance: >-
     It was a response to the failures of interservice coordination in the Iran
-    hostage rescue attempt and Grenada. It amends the [[nsa-1947]] and was followed
-    weeks later by the [[nunn-cohen-1986]]. Proposals for a 'Goldwater-Nichols for the
-    interagency' use it as shorthand for forcing joint action by statute.
+    hostage rescue attempt and Grenada. It rebuilt the command structure the
+    [[nsa-1947]] created, but mostly by amending [[title10-usc|Title 10]], where those
+    provisions had been carried by 1962; it finished the design of the
+    [[dod-reorg-1958]]. It was followed weeks later by the [[nunn-cohen-1986]], and the
+    FY2017 [[ndaa-annual|defense authorization]] revised the Chairman's role and the
+    assignment of forces. Proposals for a 'Goldwater-Nichols for the interagency' use it
+    as shorthand for forcing joint action by statute.
   tags: [Department of Defense, organization, joint chiefs, combatant commands, civil-military relations]
 
 - id: nunn-cohen-1986
@@ -35,7 +39,7 @@
   short: Nunn-Cohen Amendment
   year: 1986
   enacted: "1986-11-14"
-  domain: defense-arms
+  topics: [organization]
   layer: framework
   public_law: "99-661"
   stat: "100 Stat. 3816"
@@ -63,7 +67,7 @@
   title: National Defense Authorization Act (annual series)
   short: NDAA (annual)
   year: 1961
-  domain: defense-arms
+  topics: [organization, purse]
   layer: authorizing
   usc: "Title 10 U.S.C. (various)"
   usc_titles: [10, 50]
@@ -112,7 +116,7 @@
   short: Security Cooperation (Ch. 16)
   year: 2016
   enacted: "2016-12-23"
-  domain: defense-arms
+  topics: [diplomacy-aid, arms-technology]
   layer: framework
   public_law: "114-328"
   stat: "130 Stat. 2000"
@@ -143,7 +147,7 @@
   short: Defense Production Act
   year: 1950
   enacted: "1950-09-08"
-  domain: defense-arms
+  topics: [emergencies, organization, arms-technology]
   layer: framework
   public_law: "81-774"
   stat: "64 Stat. 798"
@@ -183,7 +187,7 @@
   short: Arms Export Control Act
   year: 1976
   enacted: "1976-06-30"
-  domain: defense-arms
+  topics: [arms-technology, civilian-harm]
   layer: framework
   public_law: "94-329"
   stat: "90 Stat. 729"
@@ -214,7 +218,7 @@
   title: Symington and Glenn Amendments
   short: Symington-Glenn Amendments
   year: 1976
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: provision
   usc: "22 U.S.C. 2799aa, 2799aa-1"
   usc_path: "22/2799aa"
@@ -242,7 +246,7 @@
   short: Atomic Energy Act
   year: 1954
   enacted: "1954-08-30"
-  domain: defense-arms
+  topics: [arms-technology]
   layer: framework
   public_law: "83-703"
   stat: "68 Stat. 919"
@@ -273,7 +277,7 @@
   short: Nunn-Lugar Act
   year: 1991
   enacted: "1991-12-12"
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: authorizing
   public_law: "102-228"
   stat: "105 Stat. 1691"
@@ -303,7 +307,7 @@
   short: Export Control Reform Act
   year: 2018
   enacted: "2018-08-13"
-  domain: defense-arms
+  topics: [arms-technology]
   layer: framework
   public_law: "115-232"
   stat: "132 Stat. 1636"
@@ -333,7 +337,7 @@
   short: FIRRMA (CFIUS)
   year: 2018
   enacted: "2018-08-13"
-  domain: defense-arms
+  topics: [arms-technology, emergencies]
   layer: framework
   public_law: "115-232"
   stat: "132 Stat. 1636"
@@ -362,7 +366,7 @@
   short: Taiwan Relations Act
   year: 1979
   enacted: "1979-04-10"
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: authorizing
   public_law: "96-8"
   stat: "93 Stat. 14"
@@ -392,7 +396,7 @@
   short: Nuclear Non-Proliferation Act
   year: 1978
   enacted: "1978-03-10"
-  domain: defense-arms
+  topics: [arms-technology]
   layer: framework
   public_law: "95-242"
   stat: "92 Stat. 120"

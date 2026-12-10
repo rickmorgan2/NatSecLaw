@@ -1,5 +1,5 @@
 function (el, x) {
-  // Controller for the main knowledge graph (graph.qmd): domain, code title, and layer
+  // Controller for the main knowledge graph (graph.qmd): topic, code title, and layer
   // focus; node and edge selection; the layered view; full screen; phone sizing; and the
   // linked connections table.
   // visNetwork keeps the vis.Network on an inner element named "graph" + the widget id
@@ -11,7 +11,7 @@ function (el, x) {
   nodesDS.get().forEach(function (n) { base[n.id] = n; });
   edgesDS.get().forEach(function (e) { ebase[e.id] = e; });
 
-  var state = { domains: [], title: "", layer: "", selected: null, edge: null, view: "network", full: false, cases: true };
+  var state = { topics: [], title: "", layer: "", selected: null, edge: null, view: "network", full: false, cases: true };
   var FADE = "#e4e7ec", FADE_BORDER = "#cdd2d9", FADE_TEXT = "#b4bac3", INK = "#1b2a41";
 
   var phoneMQ = window.matchMedia("(max-width: 767.98px)");
@@ -34,12 +34,13 @@ function (el, x) {
 
   function matches(n) {
     if (!n) return false;
-    if (state.domains.length && state.domains.indexOf(n.domain) < 0) return false;
+    // a node matches a topic under its lead topic or any other (n.topics is space-separated)
+    if (state.topics.length && !state.topics.some(function (t) { return (" " + n.topics + " ").indexOf(" " + t + " ") >= 0; })) return false;
     if (state.title && ("," + n.titles + ",").indexOf("," + state.title + ",") < 0) return false;
     if (state.layer && n.layer !== state.layer) return false;
     return true;
   }
-  function focusActive() { return state.domains.length || state.title || state.layer; }
+  function focusActive() { return state.topics.length || state.title || state.layer; }
 
   function nodeColor(c) {
     return { background: c, border: c, highlight: { background: c, border: INK }, hover: { background: c, border: INK } };
@@ -84,8 +85,8 @@ function (el, x) {
 
   function syncControls() {
     if (!root) return;
-    root.querySelectorAll("[data-domain]").forEach(function (b) {
-      var on = state.domains.indexOf(b.getAttribute("data-domain")) >= 0;
+    root.querySelectorAll("[data-topic]").forEach(function (b) {
+      var on = state.topics.indexOf(b.getAttribute("data-topic")) >= 0;
       b.classList.toggle("active", on);
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
@@ -103,10 +104,10 @@ function (el, x) {
   }
 
   if (root) {
-    root.querySelectorAll("[data-domain]").forEach(function (b) {
+    root.querySelectorAll("[data-topic]").forEach(function (b) {
       b.addEventListener("click", function () {
-        var d = b.getAttribute("data-domain"), i = state.domains.indexOf(d);
-        if (i >= 0) state.domains.splice(i, 1); else state.domains.push(d);
+        var d = b.getAttribute("data-topic"), i = state.topics.indexOf(d);
+        if (i >= 0) state.topics.splice(i, 1); else state.topics.push(d);
         apply();
       });
     });
@@ -121,7 +122,7 @@ function (el, x) {
       apply();
     });
     root.querySelector("#graph-reset").addEventListener("click", function () {
-      state.domains = []; state.title = ""; state.layer = ""; state.selected = null; state.edge = null;
+      state.topics = []; state.title = ""; state.layer = ""; state.selected = null; state.edge = null;
       net.unselectAll(); apply(); fitView(true);
     });
     root.querySelectorAll("[data-view]").forEach(function (b) {
@@ -173,7 +174,7 @@ function (el, x) {
       box.innerHTML = close +
         "<div class=\"graph-info-head\"><span class=\"swatch\" style=\"background:" + n.basecolor + "\"></span>" +
         "<strong>" + n.fulltitle + "</strong></div>" +
-        "<div class=\"graph-info-meta\">" + n.year + " · " + n.status_label + " · " + n.layer_label + " · " + n.domain_label + "</div>" +
+        "<div class=\"graph-info-meta\">" + n.year + " · " + n.status_label + " · " + n.layer_label + " · " + n.topic_label + "</div>" +
         "<p>" + n.blurb + "</p>" +
         "<p class=\"graph-info-links\"><a href=\"" + n.url + "\">" + (n.kind === "case" ? "Open the case page" : "Open the wiki page") + "</a>" +
         (n.official ? " · <a href=\"" + n.official + "\" target=\"_blank\" rel=\"noopener\">" +
@@ -256,9 +257,10 @@ function (el, x) {
   });
 
   // layered view ----------------------------------------------------------------
-  // Each layer is a band; its statutes wrap into rows sorted by domain, then year.
+  // Each layer is a band; its statutes wrap into rows sorted by lead topic, then year.
   var LAYER_NAMES = { 0: "Constitution", 1: "Framework statutes", 2: "Specific authorizations", 3: "Targeted provisions", 4: "U.S. Code titles", 5: "Supreme Court cases" };
-  var DOMAIN_ORDER = ["foundations", "war-powers", "purse", "intelligence", "defense-arms", "aid-sanctions", "civilian-protection", "foreign-policy"];
+  var TOPIC_ORDER = ["foundations", "organization", "use-of-force", "purse", "emergencies", "intelligence",
+    "military-at-home", "diplomacy-aid", "arms-technology", "civilian-harm"];
   var COL_W = 250, ROW_H = 100, BAND_GAP = 170;
   // fewer, taller columns on a phone so the labels stay readable at full width
   function cols() { return isPhone() ? 3 : 7; }
@@ -277,7 +279,7 @@ function (el, x) {
     bands = [];
     Object.keys(byLevel).sort().forEach(function (lvl) {
       var list = byLevel[lvl].sort(function (a, b) {
-        return (DOMAIN_ORDER.indexOf(a.domain) - DOMAIN_ORDER.indexOf(b.domain)) || (a.year - b.year);
+        return (TOPIC_ORDER.indexOf(a.topic) - TOPIC_ORDER.indexOf(b.topic)) || (a.year - b.year);
       });
       var rows = Math.ceil(list.length / COLS);
       bands.push({ level: +lvl, top: y - ROW_H / 2 - 40, bottom: y + (rows - 1) * ROW_H + ROW_H / 2 });
@@ -368,10 +370,16 @@ function (el, x) {
     if (state.view === "layers") { layerLayout(); fitView(true); }
   });
 
-  // links can preset the view: ?focus=<id>, ?domain=<key>[,<key>], ?title=<n>, ?layer=<key>, ?view=layers
+  // links can preset the view: ?focus=<id>, ?topic=<key>[,<key>], ?title=<n>, ?layer=<key>, ?view=layers.
+  // Links made before topics replaced domains (D-026) still open the nearest topic.
   var params = new URLSearchParams(window.location.search);
-  if (params.get("domain")) state.domains = params.get("domain").split(",").filter(function (d) {
-    return Object.keys(base).some(function (id) { return base[id].domain === d; });
+  var LEGACY = { "war-powers": "use-of-force", "intelligence": "intelligence", "aid-sanctions": "diplomacy-aid",
+    "defense-arms": "organization", "foreign-policy": "diplomacy-aid", "civilian-protection": "civilian-harm",
+    "purse": "purse", "foundations": "foundations" };
+  var wanted = params.get("topic") ? params.get("topic").split(",")
+    : params.get("domain") ? params.get("domain").split(",").map(function (d) { return LEGACY[d]; }) : [];
+  state.topics = wanted.filter(function (d, i) {
+    return d && wanted.indexOf(d) === i && TOPIC_ORDER.indexOf(d) >= 0;
   });
   if (params.get("title")) state.title = params.get("title");
   if (params.get("layer")) state.layer = params.get("layer");

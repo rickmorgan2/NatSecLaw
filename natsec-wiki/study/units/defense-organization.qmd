@@ -12,6 +12,8 @@ toc: true
 
 Goldwater-Nichols set today's command structure and made jointness the rule. Nunn-Cohen gave special operations its own command and budget line. The annual defense authorization carries most new defense law, including targeted Title 10 authorities for special operations surrogates, cyber operations, and emergency construction. Read this unit with the Title 10 and Title 50 page.
 
+Goldwater-Nichols rebuilt the structure that the 1947 and 1958 laws created, writing it into Title 10: the chain of command runs from the President through the Secretary of Defense to the combatant commanders, the Chairman of the Joint Chiefs advises but does not command, and the services organize, train, and equip. The remaining readings show the annual NDAA at work, adding narrowly drawn authorities that let forces act short of war, each with its own notice to the defense committees.
+
 ## What you should be able to do
 
 - Describe the chain of command under Goldwater-Nichols.
@@ -20,52 +22,64 @@ Goldwater-Nichols set today's command structure and made jointness the rule. Nun
 
 ## Reading path
 
-Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
+Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
 
-::: {.reading-card .domain-defense-arms data-statute="goldwater-nichols-1986"}
+::: {.reading-card .topic-organization data-statute="goldwater-nichols-1986"}
 [Goldwater-Nichols Act](../../statutes/goldwater-nichols-1986.qmd) [1986]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 The most important reorganization of the Defense Department since 1947. It took operational control away from the service chiefs, ran the chain of command from the President through the Secretary of Defense to the combatant commanders, and made the Chairman of the Joint Chiefs the principal military adviser.
 
+[Study note.]{.reading-note-label} Read for three things: the chain of command from the President through the Secretary to the combatant commanders, the Chairman as principal military adviser, and joint duty as a condition of promotion to general or flag rank. Note that it amended Title 10, where the 1947 act's defense provisions had moved, and that the FY2017 NDAA revised the Chairman's role.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/100/992), [current code](https://www.govinfo.gov/link/uscode/10/151?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="goldwater-nichols-1986"> I have read this</label>
 :::
 
-::: {.reading-card .domain-defense-arms data-statute="nunn-cohen-1986"}
+::: {.reading-card .topic-organization data-statute="nunn-cohen-1986"}
 [Nunn-Cohen Amendment](../../statutes/nunn-cohen-1986.qmd) [1986]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 Section 1311 of the FY1987 defense authorization. It created U.S. Special Operations Command as a unified combatant command with its own budget line and a civilian assistant secretary to oversee it.
 
+[Study note.]{.reading-note-label} Congress designing a command over the Pentagon's objections: a unified command with service-like authority to train, equip, and budget, and a civilian assistant secretary to oversee it.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/100/3816), [current code](https://www.govinfo.gov/link/uscode/10/167?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nunn-cohen-1986"> I have read this</label>
 :::
 
-::: {.reading-card .domain-defense-arms data-statute="ndaa-annual"}
+::: {.reading-card .topic-organization data-statute="ndaa-annual"}
 [NDAA (annual)](../../statutes/ndaa-annual.qmd) [1961]{.reading-year} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 
-The annual law that authorizes funding levels and sets policy for the Defense Department and the nuclear weapons programs of the Energy Department.
+The annual law that authorizes funding levels and sets policy for the Defense Department and the nuclear weapons programs of the Energy Department. It has been enacted every year for more than six decades, which makes it the most reliable vehicle in Congress for national security legislation of all kinds.
+
+[Study note.]{.reading-note-label} Read for how the act is built and why it passes every year. Then see [How the NDAA works](../../ndaa.qmd) for how a provision gets in, and [What each NDAA changed](../../ndaa-history.qmd) for what recent acts did to laws in this wiki.
 
 [Read it: ]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ndaa-annual"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="sec127e-2004"}
+::: {.reading-card .topic-use-of-force data-statute="sec127e-2004"}
 [Section 127e](../../statutes/sec127e-2004.qmd) [2004]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
-Lets the Secretary of Defense fund foreign forces, irregular forces, groups, or individuals who support or facilitate ongoing U.S. special operations against terrorism.
+Lets the Secretary of Defense fund foreign forces, irregular forces, groups, or individuals who support or facilitate ongoing U.S. special operations against terrorism. These are surrogate forces working to U.S. objectives, as distinct from partner forces being built up for their own missions.
+
+[Study note.]{.reading-note-label} Read for the distinction the unit asks about: surrogate forces supporting U.S. operations, under a capped authority with chief of mission concurrence and notice to the defense committees. Compare partner capacity building under Chapter 16 in Unit 10.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/108/public/375), [current code](https://www.govinfo.gov/link/uscode/10/127e?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec127e-2004"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="sec394-cyber-2018"}
+::: {.reading-card .topic-use-of-force data-statute="sec394-cyber-2018"}
 [Section 394 (cyber)](../../statutes/sec394-cyber-2018.qmd) [2018]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
 Affirms the Defense Department's authority to conduct military operations in cyberspace, including clandestine ones and ones short of hostilities, and classifies clandestine military cyber activity as traditional military activity instead of covert action.
 
+[Study note.]{.reading-note-label} Read Sec. 394(c), which treats a clandestine military cyber operation as a traditional military activity, outside the covert action finding process, and Sec. 395's 48-hour notice to the armed services committees.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [current code](https://www.govinfo.gov/link/uscode/10/394?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec394-cyber-2018"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="sec2808-milcon-1982"}
+::: {.reading-card .topic-emergencies data-statute="sec2808-milcon-1982"}
 [Section 2808 (construction)](../../statutes/sec2808-milcon-1982.qmd) [1982]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
 One of the standby powers unlocked by a national emergency. When a declared war or emergency requires use of the armed forces, the Secretary of Defense may build military construction projects that Congress never authorized, using unspent military construction funds.
+
+[Study note.]{.reading-note-label} Read the trigger: a declared war, or a national emergency that requires use of the armed forces. It ties this unit to the emergency powers in Unit 5 and the purse in Unit 4; the 2019 border barrier construction relied on it.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/96/153), [current code](https://www.govinfo.gov/link/uscode/10/2808?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec2808-milcon-1982"> I have read this</label>
 :::

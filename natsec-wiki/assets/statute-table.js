@@ -1,8 +1,10 @@
 // Statute list (statutes/index.html): filters, column sorting, and a shareable URL.
 // R/build_pages.R inlines this file into the generated page. Each row carries
-// data-domain, data-layer, data-status, data-titles (" 10 50 "), data-year, data-name,
-// rank attributes for sorting, and data-tags for search. The site-wide switch in
-// _includes/site.html hides rows marked .historic-row; this script only counts them.
+// data-topics (" use-of-force intelligence ", lead first), data-layer, data-status,
+// data-titles (" 10 50 "), data-year, data-name, rank attributes for sorting, and
+// data-tags for search. A law matches a topic filter under any of its topics. The
+// site-wide switch in _includes/site.html hides rows marked .historic-row; this script
+// only counts them.
 (function () {
   var table = document.querySelector(".statute-table");
   if (!table) return;
@@ -10,7 +12,7 @@
   var rows = Array.prototype.slice.call(tbody.rows);
   var q = document.getElementById("sf-q");
   var sel = {
-    domain: document.getElementById("sf-domain"),
+    topic: document.getElementById("sf-topic"),
     layer: document.getElementById("sf-layer"),
     status: document.getElementById("sf-status"),
     title: document.getElementById("sf-title")
@@ -18,11 +20,15 @@
   var count = document.getElementById("sf-count");
   var empty = document.getElementById("sf-empty");
   var sortKey = "year", sortDir = 1;
+  // links made before topics replaced domains (D-026) still open the nearest topic
+  var LEGACY = { "war-powers": "use-of-force", "intelligence": "intelligence", "aid-sanctions": "diplomacy-aid",
+    "defense-arms": "organization", "foreign-policy": "diplomacy-aid", "civilian-protection": "civilian-harm",
+    "purse": "purse", "foundations": "foundations" };
 
   var sortValue = {
     name: function (tr) { return tr.getAttribute("data-name"); },
     year: function (tr) { return +tr.getAttribute("data-year"); },
-    domain: function (tr) { return +tr.getAttribute("data-domain-rank"); },
+    topic: function (tr) { return +tr.getAttribute("data-topic-rank"); },
     layer: function (tr) { return +tr.getAttribute("data-layer-rank"); },
     status: function (tr) { return +tr.getAttribute("data-status-rank"); }
   };
@@ -31,7 +37,10 @@
     for (var k in sel) {
       var v = sel[k].value;
       if (!v) continue;
-      if (k === "title" ? tr.getAttribute("data-titles").indexOf(" " + v + " ") < 0 : tr.getAttribute("data-" + k) !== v) return false;
+      // topics and code titles are space-padded lists; layer and status hold one value
+      if (k === "title" || k === "topic") {
+        if (tr.getAttribute("data-" + k + "s").indexOf(" " + v + " ") < 0) return false;
+      } else if (tr.getAttribute("data-" + k) !== v) return false;
     }
     if (!words.length) return true;
     var text = (tr.textContent + " " + tr.getAttribute("data-tags") + " " + tr.getAttribute("data-statute")).toLowerCase();
@@ -67,7 +76,7 @@
     var p = new URLSearchParams(window.location.search);
     q.value = p.get("q") || "";
     for (var k in sel) {
-      var v = p.get(k);
+      var v = p.get(k) || (k === "topic" ? LEGACY[p.get("domain")] : null);
       var known = v && Array.prototype.some.call(sel[k].options, function (o) { return o.value === v; });
       sel[k].value = known ? v : "";
     }

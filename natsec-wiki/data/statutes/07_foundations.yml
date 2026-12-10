@@ -2,7 +2,7 @@
   title: "U.S. Constitution: War and Foreign Affairs Powers"
   short: Constitution (war powers)
   year: 1788
-  domain: foundations
+  topics: [foundations, use-of-force, military-at-home, purse]
   layer: constitution
   usc: "U.S. Const. art. I, sec. 8; art. II, secs. 2-3"
   status: in-force
@@ -41,7 +41,7 @@
   title: Declarations of War (1812-1942)
   short: Declarations of War
   year: 1812
-  domain: foundations
+  topics: [use-of-force, foundations]
   layer: authorizing
   stat: "2 Stat. 755; 9 Stat. 9; 30 Stat. 364; 40 Stat. 1, 429; 55 Stat. 795-797; 56 Stat. 307"
   checked: "2026-12-09"
@@ -92,7 +92,7 @@
   short: Militia Acts of 1792
   year: 1792
   enacted: "1792-05-02"
-  domain: foundations
+  topics: [military-at-home, foundations]
   layer: framework
   stat: "1 Stat. 264; 1 Stat. 271"
   usc: "10 U.S.C. 246"
@@ -125,7 +125,7 @@
   short: Neutrality Act
   year: 1794
   enacted: "1794-06-05"
-  domain: foundations
+  topics: [diplomacy-aid, foundations]
   layer: framework
   stat: "1 Stat. 381"
   usc: "18 U.S.C. 958-962"
@@ -153,7 +153,7 @@
   short: Alien Enemies Act
   year: 1798
   enacted: "1798-07-06"
-  domain: foundations
+  topics: [emergencies, foundations, use-of-force]
   layer: framework
   stat: "1 Stat. 577"
   usc: "50 U.S.C. 21-24"
@@ -198,7 +198,7 @@
   short: Logan Act
   year: 1799
   enacted: "1799-01-30"
-  domain: foundations
+  topics: [diplomacy-aid, foundations]
   layer: provision
   stat: "1 Stat. 613"
   usc: "18 U.S.C. 953"
@@ -226,7 +226,7 @@
   short: Militia Act of 1903
   year: 1903
   enacted: "1903-01-21"
-  domain: foundations
+  topics: [military-at-home, organization]
   layer: framework
   public_law: "57-33"
   stat: "32 Stat. 775"
@@ -256,7 +256,7 @@
   short: National Defense Act (1916)
   year: 1916
   enacted: "1916-06-03"
-  domain: foundations
+  topics: [military-at-home, organization]
   layer: framework
   public_law: "64-85"
   stat: "39 Stat. 166"
@@ -290,7 +290,7 @@
   short: NSA Amendments (1949)
   year: 1949
   enacted: "1949-08-10"
-  domain: defense-arms
+  topics: [organization]
   layer: framework
   public_law: "81-216"
   stat: "63 Stat. 578"
@@ -319,7 +319,7 @@
   short: Lend-Lease Act
   year: 1941
   enacted: "1941-03-11"
-  domain: defense-arms
+  topics: [arms-technology, diplomacy-aid]
   layer: authorizing
   public_law: "77-11"
   stat: "55 Stat. 31"
@@ -352,7 +352,7 @@
   short: Mutual Security Act
   year: 1951
   enacted: "1951-10-10"
-  domain: aid-sanctions
+  topics: [diplomacy-aid, arms-technology]
   layer: authorizing
   public_law: "82-165"
   stat: "65 Stat. 373"
@@ -381,7 +381,7 @@
   short: Selective Service Act
   year: 1948
   enacted: "1948-06-24"
-  domain: defense-arms
+  topics: [organization]
   layer: framework
   public_law: "80-759"
   stat: "62 Stat. 604"
@@ -425,7 +425,7 @@
   short: Title 10 U.S.C.
   year: 1956
   enacted: "1956-08-10"
-  domain: foundations
+  topics: [foundations, organization, use-of-force, military-at-home]
   layer: code
   code_title: 10
   public_law: "84-1028"
@@ -458,7 +458,7 @@
   title: "Title 50, U.S. Code: War and National Defense"
   short: Title 50 U.S.C.
   year: 1926
-  domain: foundations
+  topics: [foundations, intelligence, emergencies]
   layer: code
   code_title: 50
   usc: "50 U.S.C. 1 et seq."
@@ -490,7 +490,7 @@
   title: "Title 22, U.S. Code: Foreign Relations and Intercourse"
   short: Title 22 U.S.C.
   year: 1926
-  domain: foundations
+  topics: [foundations, diplomacy-aid]
   layer: code
   code_title: 22
   usc: "22 U.S.C. 1 et seq."
@@ -518,7 +518,7 @@
   short: Title 32 U.S.C.
   year: 1956
   enacted: "1956-08-10"
-  domain: foundations
+  topics: [foundations, military-at-home]
   layer: code
   code_title: 32
   public_law: "84-1028"
@@ -551,7 +551,7 @@
   short: Militia Act of 1795
   year: 1795
   enacted: "1795-02-28"
-  domain: foundations
+  topics: [military-at-home]
   layer: framework
   stat: "1 Stat. 424"
   status: superseded
@@ -586,7 +586,7 @@
   short: Mutual Defense Assistance Act
   year: 1949
   enacted: "1949-10-06"
-  domain: aid-sanctions
+  topics: [arms-technology, diplomacy-aid]
   layer: authorizing
   public_law: "81-329"
   stat: "63 Stat. 714"
@@ -618,7 +618,7 @@
   short: Mutual Security Act of 1954
   year: 1954
   enacted: "1954-08-26"
-  domain: aid-sanctions
+  topics: [diplomacy-aid, arms-technology]
   layer: authorizing
   public_law: "83-665"
   stat: "68 Stat. 832"
@@ -648,7 +648,7 @@
   short: National Defense Act of 1920
   year: 1920
   enacted: "1920-06-04"
-  domain: foundations
+  topics: [military-at-home, organization]
   layer: framework
   public_law: "66-242"
   stat: "41 Stat. 759"
@@ -681,7 +681,7 @@
   short: National Guard Act of 1933
   year: 1933
   enacted: "1933-06-15"
-  domain: foundations
+  topics: [military-at-home, organization]
   layer: framework
   public_law: "73-64"
   stat: "48 Stat. 153"

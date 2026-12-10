@@ -12,6 +12,8 @@ toc: true
 
 After Vietnam, Congress tried to rebuild its share of the decision to fight. The War Powers Resolution set a framework of consultation, reports, and a 60-day clock. Every later authorization for use of military force was written to satisfy it. This unit traces the line from the Tonkin Gulf Resolution to the 2001 AUMF, and to the repeal of the two Iraq authorizations in 2025.
 
+Every authorization in the path answers the same drafting questions: against whom force may be used, for what purpose, where, for how long, and with what reports to Congress. Compare them on those terms. The court cases show what an authorization does and does not cover: the Court read the 2001 AUMF to include detention in [Hamdi](../../cases/hamdi-2004.qmd), held in [Hamdan](../../cases/hamdan-2006.qmd) that the military commissions' procedures violated the UCMJ and the Geneva Conventions, and in [Boumediene](../../cases/boumediene-2008.qmd) held that Guantanamo detainees may seek habeas corpus.
+
 ## What you should be able to do
 
 - Explain the War Powers Resolution's reporting requirement and 60-day clock.
@@ -20,59 +22,71 @@ After Vietnam, Congress tried to rebuild its share of the decision to fight. The
 
 ## Reading path
 
-Read these in order. Each card links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
+Read these in order. Each card says what the law does and, in a study note, what to read in it and how it connects to the rest of the unit. Each links to the wiki page and to the official text. Ticking a box saves your progress in this browser only.
 
-::: {.reading-card .domain-war-powers data-statute="wpr-1973"}
+::: {.reading-card .topic-use-of-force data-statute="wpr-1973"}
 [War Powers Resolution](../../statutes/wpr-1973.qmd) [1973]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
-Passed over President Nixon's veto, the War Powers Resolution is Congress's framework statute for sharing the decision to commit U.S. forces to hostilities.
+Passed over President Nixon's veto, the War Powers Resolution is Congress's framework statute for sharing the decision to commit U.S. forces to hostilities. It requires consultation before forces are introduced, a report to Congress within 48 hours, and withdrawal within 60 days (plus a 30-day drawdown) unless Congress declares war or passes a specific authorization.
+
+[Study note.]{.reading-note-label} Read Secs. 3, 4(a)(1), and 5(b) and (c) together: consultation, the 48-hour report, the 60-day clock, and the concurrent resolution that [INS v. Chadha](../../cases/chadha-1983.qmd) called into question. Then read Sec. 8: authority to use force is not to be inferred from appropriations acts or treaties.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/87/555), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="wpr-1973"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="tonkin-1964"}
+::: {.reading-card .topic-use-of-force data-statute="tonkin-1964"}
 [Gulf of Tonkin Resolution](../../statutes/tonkin-1964.qmd) [1964]{.reading-year} [Repealed]{.status .status-repealed} [Specific authorization]{.layer-badge}
 
-A joint resolution approving 'all necessary measures' by the President to repel attacks on U.S. forces and prevent further aggression in Southeast Asia.
+A joint resolution approving 'all necessary measures' by the President to repel attacks on U.S. forces and prevent further aggression in Southeast Asia. It became the legal foundation for the escalation of the Vietnam War.
+
+[Study note.]{.reading-note-label} Read it as the background to the War Powers Resolution: approval of 'all necessary measures' with no end date other than a presidential determination or a concurrent resolution. Congress repealed it in a 1971 law.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/78/384)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="tonkin-1964"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="aumf-gulf-1991"}
+::: {.reading-card .topic-use-of-force data-statute="aumf-gulf-1991"}
 [1991 Gulf War AUMF](../../statutes/aumf-gulf-1991.qmd) [1991]{.reading-year} [Repealed]{.status .status-repealed} [Specific authorization]{.layer-badge}
 
 Authorized the President to use force under U.N. Security Council Resolution 678 to expel Iraqi forces from Kuwait, after a presidential determination that diplomatic means had been exhausted.
 
+[Study note.]{.reading-note-label} Note the structure: force tied to Security Council Resolution 678, a presidential determination to Congress before force is used, and a statement that it is the specific authorization the War Powers Resolution requires.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/105/3), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-gulf-1991"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="aumf-2001"}
+::: {.reading-card .topic-use-of-force data-statute="aumf-2001"}
 [2001 AUMF](../../statutes/aumf-2001.qmd) [2001]{.reading-year} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 
 Enacted a week after the September 11 attacks, this joint resolution authorizes the President to use all necessary and appropriate force against the nations, organizations, or persons that planned, authorized, committed, or aided the attacks, or that harbored those who did.
 
+[Study note.]{.reading-note-label} Read Sec. 2(a) word by word. The authority runs to those connected with the September 11 attacks, so its use against groups formed later rests on how that link is read. Note what is absent: a named enemy, a geographic limit, and an end date.
+
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/40), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-2001"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="aumf-iraq-2002"}
+::: {.reading-card .topic-use-of-force data-statute="aumf-iraq-2002"}
 [2002 Iraq AUMF](../../statutes/aumf-iraq-2002.qmd) [2002]{.reading-year} [Repealed]{.status .status-repealed} [Specific authorization]{.layer-badge}
 
-Authorized the President to use the armed forces to defend U.S. national security against the continuing threat posed by Iraq and to enforce relevant U.N. Security Council resolutions.
+Authorized the President to use the armed forces to defend U.S. national security against the continuing threat posed by Iraq and to enforce relevant U.N. Security Council resolutions. It was the domestic legal basis for the 2003 invasion.
+
+[Study note.]{.reading-note-label} Read it beside the 1991 authorization. Both tie force to Security Council resolutions and declare themselves specific statutory authorization, but this one adds the broader purpose of defending against the continuing threat posed by Iraq. Both were repealed in December 2025.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/243), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-iraq-2002"> I have read this</label>
 :::
 
-::: {.reading-card .domain-war-powers data-statute="unpa-1945"}
+::: {.reading-card .topic-use-of-force data-statute="unpa-1945"}
 [UN Participation Act](../../statutes/unpa-1945.qmd) [1945]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 Governs U.S. participation in the United Nations: how representatives are appointed, how the United States carries out Security Council decisions, and the terms on which U.S. forces may be made available to the Council.
+
+[Study note.]{.reading-note-label} Read Sec. 5, which lets the President carry out Security Council sanctions, and Sec. 6, which requires Congress to approve any agreement placing U.S. forces at the Council's disposal; none has been concluded. Compare the 1991 authorization, in which Congress itself authorized force to carry out a Council resolution.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/59/619), [current code](https://www.govinfo.gov/link/uscode/22/287?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="unpa-1945"> I have read this</label>
 :::
 
 ### Court cases
 
-::: {.reading-card .case-card .domain-war-powers}
+::: {.reading-card .case-card .topic-use-of-force}
 [Hamdi](../../cases/hamdi-2004.qmd) [542 U.S. 507 (2004)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether the government could hold a U.S. citizen captured in Afghanistan as an enemy combatant, and what process he was due to contest that designation.
@@ -82,7 +96,7 @@ Governs U.S. participation in the United Nations: how representatives are appoin
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-542/pdf/USREPORTS-542-507.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="hamdi-2004"> I have read this</label>
 :::
 
-::: {.reading-card .case-card .domain-war-powers}
+::: {.reading-card .case-card .topic-use-of-force}
 [Hamdan](../../cases/hamdan-2006.qmd) [548 U.S. 557 (2006)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether the military commissions the President established by order to try Guantanamo detainees were lawful.
@@ -92,7 +106,7 @@ Governs U.S. participation in the United Nations: how representatives are appoin
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-548/pdf/USREPORTS-548-557.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="hamdan-2006"> I have read this</label>
 :::
 
-::: {.reading-card .case-card .domain-war-powers}
+::: {.reading-card .case-card .topic-use-of-force}
 [Boumediene](../../cases/boumediene-2008.qmd) [553 U.S. 723 (2008)]{.reading-year} [Court case]{.layer-badge}
 
 *Question:* Whether foreign nationals detained at Guantanamo Bay have the constitutional privilege of habeas corpus, and whether the Military Commissions Act could remove it.

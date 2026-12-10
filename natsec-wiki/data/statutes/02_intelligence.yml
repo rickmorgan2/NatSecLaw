@@ -3,7 +3,7 @@
   short: National Security Act
   year: 1947
   enacted: "1947-07-26"
-  domain: intelligence
+  topics: [organization, intelligence]
   layer: framework
   public_law: "80-253"
   stat: "61 Stat. 495"
@@ -20,14 +20,18 @@
     Secretary of Defense.
   provisions:
     - "Title I: National Security Council and Central Intelligence Agency; since 2004 also the Director of National Intelligence."
-    - "Title II: the National Military Establishment, which 1949 amendments turned into the Department of Defense."
+    - "Title II: the National Military Establishment, which 1949 amendments turned into the Department of Defense. Its defense organization provisions moved into Title 10 in 1956 and 1962."
     - "Title V (added 1980, expanded 1991): congressional oversight of intelligence, including covert action findings at 50 U.S.C. 3093."
     - "Sec. 108 (50 U.S.C. 3043): the annual National Security Strategy report, added in 1986."
   significance: >-
-    Most later reorganizations are amendments to this act, including
-    the [[goldwater-nichols-1986]], the [[intel-oversight-1980]], and [[irtpa-2004]]. If a
-    question concerns who is in charge of what in national security, the answer
-    usually starts here.
+    The intelligence reorganizations are amendments to this act, among them the
+    [[intel-oversight-1980]] and [[irtpa-2004]]. The defense side moved: by the 1960s
+    the provisions on the Secretary of Defense, the Joint Chiefs, and the combatant
+    commands had been carried into [[title10-usc|Title 10]], so the
+    [[goldwater-nichols-1986]] rebuilt the military structure this act created by
+    amending Title 10, touching this act in only two places. If a question concerns who
+    is in charge of what in national security, the answer usually starts here, then
+    moves to Title 10 for the military and Title 50 for intelligence.
   tags: [National Security Council, CIA, Department of Defense, organization, covert action]
 
 - id: cia-act-1949
@@ -35,7 +39,7 @@
   short: CIA Act
   year: 1949
   enacted: "1949-06-20"
-  domain: intelligence
+  topics: [intelligence, purse]
   layer: framework
   public_law: "81-110"
   stat: "63 Stat. 208"
@@ -62,7 +66,7 @@
   short: Espionage Act
   year: 1917
   enacted: "1917-06-15"
-  domain: intelligence
+  topics: [intelligence]
   layer: framework
   public_law: "65-24"
   stat: "40 Stat. 217"
@@ -92,7 +96,7 @@
   short: Hughes-Ryan Amendment
   year: 1974
   enacted: "1974-12-30"
-  domain: intelligence
+  topics: [intelligence]
   layer: provision
   public_law: "93-559"
   stat: "88 Stat. 1795"
@@ -122,7 +126,7 @@
   short: FISA
   year: 1978
   enacted: "1978-10-25"
-  domain: intelligence
+  topics: [intelligence]
   layer: framework
   public_law: "95-511"
   stat: "92 Stat. 1783"
@@ -154,7 +158,7 @@
   short: Intel Oversight Act
   year: 1980
   enacted: "1980-10-14"
-  domain: intelligence
+  topics: [intelligence]
   layer: framework
   public_law: "96-450"
   stat: "94 Stat. 1975"
@@ -185,7 +189,7 @@
   short: CIPA
   year: 1980
   enacted: "1980-10-15"
-  domain: intelligence
+  topics: [intelligence]
   layer: framework
   public_law: "96-456"
   stat: "94 Stat. 2025"
@@ -212,7 +216,7 @@
   short: USA PATRIOT Act
   year: 2001
   enacted: "2001-10-26"
-  domain: intelligence
+  topics: [intelligence, emergencies]
   layer: authorizing
   public_law: "107-56"
   stat: "115 Stat. 272"
@@ -244,7 +248,7 @@
   short: Homeland Security Act
   year: 2002
   enacted: "2002-11-25"
-  domain: intelligence
+  topics: [intelligence]
   layer: framework
   public_law: "107-296"
   stat: "116 Stat. 2135"
@@ -274,7 +278,7 @@
   short: IRTPA
   year: 2004
   enacted: "2004-12-17"
-  domain: intelligence
+  topics: [intelligence]
   layer: framework
   public_law: "108-458"
   stat: "118 Stat. 3638"
@@ -306,7 +310,7 @@
   short: FISA Amendments Act (702)
   year: 2008
   enacted: "2008-07-10"
-  domain: intelligence
+  topics: [intelligence]
   layer: authorizing
   public_law: "110-261"
   stat: "122 Stat. 2436"
@@ -354,7 +358,7 @@
   short: USA FREEDOM Act
   year: 2015
   enacted: "2015-06-02"
-  domain: intelligence
+  topics: [intelligence]
   layer: authorizing
   public_law: "114-23"
   stat: "129 Stat. 268"
@@ -383,7 +387,7 @@
   short: RISAA
   year: 2024
   enacted: "2024-04-20"
-  domain: intelligence
+  topics: [intelligence]
   layer: authorizing
   public_law: "118-49"
   stat: "138 Stat. 862"
@@ -422,7 +426,7 @@
   short: Cyber Info Sharing Act
   year: 2015
   enacted: "2015-12-18"
-  domain: intelligence
+  topics: [intelligence]
   layer: authorizing
   public_law: "114-113"
   stat: "129 Stat. 2935"
@@ -468,7 +472,7 @@
   short: Intelligence Authorization Act, FY1991
   year: 1991
   enacted: "1991-08-14"
-  domain: intelligence
+  topics: [intelligence]
   layer: framework
   public_law: "102-88"
   stat: "105 Stat. 429"
@@ -504,7 +508,7 @@
   short: Protect America Act
   year: 2007
   enacted: "2007-08-05"
-  domain: intelligence
+  topics: [intelligence]
   layer: authorizing
   public_law: "110-55"
   stat: "121 Stat. 552"
@@ -536,7 +540,7 @@
   short: FISA reauthorization (2012)
   year: 2012
   enacted: "2012-12-30"
-  domain: intelligence
+  topics: [intelligence]
   layer: provision
   public_law: "112-238"
   stat: "126 Stat. 1631"
@@ -562,7 +566,7 @@
   short: FISA reauthorization (2017)
   year: 2018
   enacted: "2018-01-19"
-  domain: intelligence
+  topics: [intelligence]
   layer: authorizing
   public_law: "115-118"
   stat: "132 Stat. 3"

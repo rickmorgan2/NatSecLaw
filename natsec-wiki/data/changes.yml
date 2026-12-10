@@ -11,7 +11,11 @@
 #   section     section(s) of the changing law, as cited
 #   stat        Statutes at Large page where the section begins; the link opens that page
 #   action      enacted | amended | extended | codified | restated | repealed | superseded | clarified
-#   what        one or two sentences on what changed; [[id]] links allowed
+#   what        what the later law did to this law, leading with what matters most for it,
+#               then the specific sections; [[id]] links allowed. It shows on both laws'
+#               pages, so name the acts ("the 1947 act") rather than writing "this act".
+#               If the later law's main effect came through provisions that had moved,
+#               such as defense organization into Title 10, say so.
 #   route       ndaa-annual only: house | senate | both | final (how the provision got in)
 #   route_note  ndaa-annual only: what the explanatory statement says, in brief
 #
@@ -58,7 +62,9 @@
     Rewrote 10 U.S.C. 333 to let the President use the armed forces, including the
     National Guard in federal service, to restore order after a natural disaster,
     epidemic, terrorist attack, or other condition that left state authorities unable
-    to maintain it.
+    to maintain it. The section is now 10 U.S.C. 253: the FY2017 NDAA (sec. 1241)
+    renumbered the act's sections 331 to 335 as 251 to 255, and 333 is now the security
+    cooperation authority to build partner capacity.
   route: senate
   route_note: >-
     The Senate amendment had it (sec. 1042); the House bill did not. The House receded
@@ -71,8 +77,8 @@
   stat: "122 Stat. 325"
   action: amended
   what: >-
-    Repealed the 2006 changes and restored the earlier text of 10 U.S.C. 333 and of the
-    related Selected Reserve call-up provision.
+    Repealed the 2006 changes and restored the earlier text of 10 U.S.C. 333 (now 253)
+    and of the related Selected Reserve call-up provision.
   route: both
   route_note: >-
     The House bill (sec. 1054) and the Senate amendment (sec. 1022) both repealed the
@@ -119,6 +125,23 @@
     The Senate amendment had three detainee provisions (secs. 1074, 1075, and 1092); the
     House bill had none. The conferees combined them into a new title and added the
     defense for personnel (sec. 1404).
+
+- statute: dta-2005
+  by: ndaa-annual
+  fy: 2016
+  section: "1045"
+  stat: "129 Stat. 977"
+  action: extended
+  what: >-
+    Applied the act's Army Field Manual limit on interrogation, which had covered
+    Defense Department detainees, to anyone in the custody or effective control of any
+    U.S. government agency, or held in a U.S. facility, in any armed conflict
+    (42 U.S.C. 2000dd-2).
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 1040); the House bill did not. The House receded
+    with an amendment that excludes law enforcement and schedules a review of the Field
+    Manual.
 
 - statute: dta-2005
   by: mil-commissions-2006
@@ -279,7 +302,10 @@
   stat: "131 Stat. 1550"
   action: amended
   what: >-
-    Revised the oversight and reporting requirements of 10 U.S.C. 127e.
+    Gave the Assistant Secretary of Defense for Special Operations and Low-Intensity
+    Conflict primary responsibility in the Secretary's office for overseeing support
+    under 10 U.S.C. 127e, and moved the annual report to 120 days after the fiscal year
+    ends, with an update six months later.
   route: both
   route_note: >-
     The House bill (sec. 1025) and the Senate amendment (sec. 1202) both revised its
@@ -292,7 +318,10 @@
   stat: "133 Stat. 1585"
   action: amended
   what: >-
-    Changed the notice required when the authority is used.
+    Limited support to authorized ongoing operations and expanded the notice to the
+    defense committees: the operation, the forces that will receive support, the support
+    itself, the legal and operational authorities including execute orders, and how long
+    the support is expected to last.
   route: house
   route_note: >-
     The House amendment had it (sec. 1037); the Senate bill did not. The Senate receded
@@ -434,27 +463,55 @@
     Chiefs of Staff.
 
 - statute: nsa-1947
+  by: title10-usc
+  action: restated
+  what: >-
+    Moved the 1947 act's defense organization provisions into [[title10-usc|Title 10]].
+    The Joint Chiefs of Staff section was enacted there in 1956 (70A Stat. 1), and in
+    1962 Title II of Pub. L. 87-651 moved the provisions on the Department of Defense,
+    the Secretary of Defense, and the combatant commands. Later defense reorganizations,
+    including the [[goldwater-nichols-1986]], amend Title 10 rather than the 1947 act.
+
+- statute: nsa-1947
   by: dod-reorg-1958
+  section: "2, 3, and 5"
+  stat: "72 Stat. 514"
   action: amended
   what: >-
-    Ran operational command from the President through the Secretary of Defense to the
-    unified and specified commands, leaving the military departments to organize, train,
-    and equip.
+    Rewrote the declaration of policy to call for a clear and direct line of command
+    (sec. 2), strengthened the Secretary of Defense's authority over the department
+    (sec. 3), and added sec. 202(j): the President, through the Secretary, establishes
+    unified and specified combatant commands, whose commanders have full operational
+    command of assigned forces while the military departments administer and support
+    them (sec. 5).
 
 - statute: nsa-1947
   by: intel-oversight-1980
+  section: "407(b)"
+  stat: "94 Stat. 1981"
   action: amended
   what: >-
-    Added Title V, which requires keeping the two intelligence committees fully and
-    currently informed of intelligence activities.
+    Added Title V, Accountability for Intelligence Activities: intelligence agencies must
+    keep the two intelligence committees fully and currently informed, including of
+    significant anticipated activities, without needing their approval. In extraordinary
+    circumstances the President may limit prior notice to eight congressional leaders.
 
 - statute: nsa-1947
   by: goldwater-nichols-1986
-  section: "603"
+  section: "203 and 603"
+  stat: "100 Stat. 1011"
   action: amended
   what: >-
-    Added the requirement for an annual National Security Strategy report from the
-    President.
+    Rebuilt the defense structure the 1947 act created, mostly by amending
+    [[title10-usc|Title 10]], where those provisions had moved by 1986: it made the
+    Chairman of the Joint Chiefs the principal military adviser to the President, the
+    National Security Council, and the Secretary of Defense, and ran the chain of command
+    from the President through the Secretary to the combatant commanders. It changed the
+    1947 act itself in two places. Sec. 203 let the Chairman attend and take part in
+    Council meetings (sec. 101(e); the current text, 50 U.S.C. 3021(c)(2), lists the
+    Chairman among the officials the President may designate to attend). Sec. 603
+    (100 Stat. 1074) required an annual National Security Strategy report from the
+    President, due with the budget (sec. 104, renumbered 108 in 1992; 50 U.S.C. 3043).
 
 - statute: nsa-1947
   by: iaa-1991
@@ -468,17 +525,23 @@
 
 - statute: nsa-1947
   by: irtpa-2004
+  section: "1011 and 1021"
+  stat: "118 Stat. 3643"
   action: amended
   what: >-
-    Created the Director of National Intelligence, with budget and tasking authority over
-    the intelligence community, and the National Counterterrorism Center.
+    Created the Director of National Intelligence to head the intelligence community,
+    with budget and tasking authority, separating that role from leadership of the CIA
+    (sec. 1011), and created the National Counterterrorism Center (sec. 1021).
 
 - statute: hughes-ryan-1974
   by: intel-oversight-1980
+  section: "407(a)"
+  stat: "94 Stat. 1981"
   action: amended
   what: >-
-    Cut the committees that had to be told of covert operations from as many as eight to
-    the two intelligence committees.
+    Ended reporting of covert operations to as many as eight committees: each operation
+    became a significant anticipated intelligence activity, reported to the two
+    intelligence committees under the new Title V of the National Security Act.
 
 - statute: hughes-ryan-1974
   by: iaa-1991
@@ -503,6 +566,7 @@
 - statute: fisa-1978
   by: patriot-2001
   section: "206, 215, 218"
+  stat: "115 Stat. 282"
   action: amended
   what: >-
     Required foreign intelligence to be only 'a significant purpose' of surveillance
@@ -512,6 +576,7 @@
 - statute: fisa-1978
   by: irtpa-2004
   section: "6001"
+  stat: "118 Stat. 3742"
   action: amended
   what: >-
     Added the lone wolf provision, allowing surveillance of non-U.S. persons engaged in
@@ -519,45 +584,83 @@
 
 - statute: fisa-1978
   by: fisa-amendments-2008
+  section: "101, 102, and 201"
+  stat: "122 Stat. 2437"
   action: amended
   what: >-
-    Added Title VII, including Section 702 programmatic collection and individual court
-    orders to target U.S. persons abroad.
+    Added Title VII: Section 702 collection targeting non-U.S. persons reasonably
+    believed to be abroad, under annual court-approved certifications, and individual
+    court orders to target U.S. persons abroad (sec. 101). It also made FISA and the
+    criminal wiretap laws the exclusive means for electronic surveillance (sec. 102) and
+    added Title VIII, which protects providers that assisted the government, including
+    in the program run after September 11 (sec. 201).
 
 - statute: fisa-1978
   by: usa-freedom-2015
+  section: "101, 103, 201, 401, and 402"
+  stat: "129 Stat. 269"
   action: amended
   what: >-
-    Ended bulk collection under the business records, pen register, and national security
-    letter authorities and created a panel of outside experts to argue before the
-    Foreign Intelligence Surveillance Court.
+    Barred bulk collection under FISA's business records and pen register authorities
+    by requiring a specific selection term (secs. 103 and 201), replaced the telephone
+    records program with a narrower order for call detail records held by providers
+    (sec. 101), created a panel of amici curiae to assist the Foreign Intelligence
+    Surveillance Court (sec. 401), and required declassification review of the court's
+    significant opinions (sec. 402).
 
 - statute: fisa-1978
   by: risaa-2024
+  section: "2, 10, 13, and 25"
+  stat: "138 Stat. 862"
   action: amended
   what: >-
-    Tightened FBI query rules, broadened the definition of electronic communication
-    service provider, and made other procedural changes.
+    Required FBI personnel to get approval from a supervisor or authorized attorney
+    before querying Section 702 data with a U.S. person query term, among other query
+    limits (sec. 2); added accuracy and completeness requirements for applications
+    (sec. 10) and criminal penalties for violating FISA (sec. 13); and broadened the
+    definition of electronic communication service provider (sec. 25).
 
 - statute: fisa-amendments-2008
   by: risaa-2024
+  section: "19"
+  stat: "138 Stat. 891"
   action: extended
   what: >-
-    Reauthorized Title VII, including Section 702, for two years, to April 2026.
+    Reauthorized Title VII, including Section 702, for two years from enactment, to
+    April 2026.
 
 - statute: patriot-2001
   by: usa-freedom-2015
+  section: "101 to 103 and 705"
+  stat: "129 Stat. 269"
   action: amended
   what: >-
-    Rewrote Section 215 to end bulk collection and extended the expiring provisions to
-    December 2019.
+    Rewrote the business records authority that Section 215 had expanded, barring bulk
+    collection and creating a narrower order for call detail records (secs. 101 to
+    103), and extended the expiring provisions, among them the business records and
+    roving wiretap authorities, to December 15, 2019 (sec. 705).
 
 - statute: aedpa-1996
   by: patriot-2001
   section: "805"
+  stat: "115 Stat. 377"
   action: amended
   what: >-
-    Expanded the definition of material support for terrorism.
+    Added 'expert advice or assistance' to the definition of material support in
+    18 U.S.C. 2339A(b), the definition the act's ban on support to designated foreign
+    terrorist organizations (18 U.S.C. 2339B) also uses.
+
+- statute: aedpa-1996
+  by: irtpa-2004
+  section: "6603"
+  stat: "118 Stat. 3762"
+  action: amended
+  what: >-
+    Rewrote the material support definition to cover any property or service and
+    defined 'training' and 'expert advice or assistance'; required proof that the
+    defendant knew the organization was designated or engaged in terrorism; and reached
+    conduct abroad by U.S. nationals and others. The Supreme Court upheld the ban, as
+    amended, in [[hlp-2010]].
 
 # Foreign aid, fragility, and sanctions ---------------------------------------------
 
@@ -597,6 +700,8 @@
 
 - statute: faa-1961
   by: hughes-ryan-1974
+  section: "32"
+  stat: "88 Stat. 1804"
   action: amended
   what: >-
     Added Sec. 662, which barred CIA spending on operations abroad, other than
@@ -612,20 +717,29 @@
 
 - statute: twea-1917
   by: ieepa-1977
+  section: "101"
+  stat: "91 Stat. 1625"
   action: amended
   what: >-
-    The same 1977 law limited TWEA Sec. 5(b) to time of war and moved peacetime
-    emergency economic powers to IEEPA.
+    Title I of the same 1977 law limited TWEA Sec. 5(b) to time of war and moved
+    peacetime emergency economic powers to IEEPA, which is Title II.
 
 - statute: ieepa-1977
   by: patriot-2001
   section: "106"
+  stat: "115 Stat. 277"
   action: amended
   what: >-
-    Allowed property to be blocked while an investigation is pending.
+    Let the President block property while an investigation is pending; when the
+    United States is in armed hostilities or has been attacked, confiscate property of
+    the foreign persons, organizations, or countries that planned, authorized, aided,
+    or engaged in them; and give a reviewing court classified evidence ex parte and in
+    camera.
 
 - statute: aea-1954
   by: inara-2015
+  section: "2"
+  stat: "129 Stat. 201"
   action: amended
   what: >-
     Added Sec. 135, congressional review of any agreement with Iran on its nuclear
@@ -866,6 +980,69 @@
 
 # Defense organization and arms transfers -------------------------------------------
 
+- statute: dod-reorg-1958
+  by: goldwater-nichols-1986
+  section: "211"
+  stat: "100 Stat. 1011"
+  action: amended
+  what: >-
+    Replaced the combatant command provision the 1958 act wrote (sec. 202(j) of the
+    National Security Act, carried into Title 10 as section 124 in 1962, a number since
+    reused) with chapter 6 of Title 10.
+    The chain of command runs from the President to the Secretary of Defense and from
+    the Secretary to the combatant commander, and the commander's authority over
+    assigned forces is spelled out: directing operations, joint training, and logistics;
+    organizing and employing forces; and assigning command functions.
+
+- statute: title10-usc
+  by: goldwater-nichols-1986
+  section: "Titles I to V"
+  stat: "100 Stat. 994"
+  action: amended
+  what: >-
+    Rewrote the defense organization chapters of Title 10: the Department and the
+    Secretary of Defense (chapter 2); the Joint Chiefs, with the Chairman as principal
+    military adviser to the President, the National Security Council, and the
+    Secretary, a new Vice Chairman, and the Joint Staff under the Chairman (chapter 5);
+    the combatant commands and their commanders' authority (chapter 6); joint officer
+    management, with joint duty required for promotion to general or flag rank (Title
+    IV); and the headquarters staffs of the military departments (Title V).
+
+- statute: goldwater-nichols-1986
+  by: ndaa-annual
+  fy: 2017
+  section: "921"
+  stat: "130 Stat. 2351"
+  action: amended
+  what: >-
+    Rewrote the Chairman's functions (10 U.S.C. 153) around strategic direction and
+    planning, global military integration, including advice on moving forces among the
+    combatant commands to meet threats that cross regions and domains, joint readiness,
+    and joint capability development. It lengthened the Chairman's term from two years
+    to four, starting in 2019, and let the other Joint Chiefs give military advice
+    after first informing the Secretary and the Chairman.
+  route: both
+  route_note: >-
+    The Senate bill (sec. 921) and the House amendment (secs. 907 and 908) both had
+    provisions. The House receded with an amendment that staggers the Chairman's and
+    Vice Chairman's four-year terms and sets out the Chairman's role in global
+    integration.
+
+- statute: goldwater-nichols-1986
+  by: ndaa-annual
+  fy: 2017
+  section: "924"
+  stat: "130 Stat. 2358"
+  action: amended
+  what: >-
+    Changed the 1986 rule that the military departments assign all their forces to the
+    combatant commands: they now assign specified forces as the Secretary of Defense
+    directs, and forces not assigned stay with their departments (10 U.S.C. 162).
+  route: both
+  route_note: >-
+    The Senate bill (sec. 1041) and the House amendment (sec. 909) had similar
+    provisions. The House receded.
+
 - statute: nunn-cohen-1986
   by: ndaa-annual
   fy: 1987
@@ -885,7 +1062,9 @@
   what: >-
     Created chapter 16 of title 10, gathering the Defense Department's security
     cooperation authorities in one place, with a general authority to build partner
-    capacity (10 U.S.C. 333), assessment requirements, and workforce reforms.
+    capacity (10 U.S.C. 333), assessment requirements, and workforce reforms. The same
+    section renumbered the Insurrection Act's sections 331 to 335 as 251 to 255, and the
+    new chapter took over the old numbers.
   route: both
   route_note: >-
     The Senate bill had it (sec. 1252) and the House amendment a similar provision
@@ -954,10 +1133,15 @@
 
 - statute: dpa-1950
   by: firrma-2018
+  section: "1703 and following"
+  stat: "132 Stat. 2177"
   action: amended
   what: >-
-    Rewrote Sec. 721, which governs reviews by the Committee on Foreign Investment in the
-    United States.
+    Rewrote much of Sec. 721, the statute behind reviews by the Committee on Foreign
+    Investment in the United States: it widened the transactions the committee may
+    review to some non-controlling investments and real estate deals (sec. 1703),
+    required declarations for some deals (sec. 1706), and changed review timing
+    (sec. 1709).
 
 - statute: dpa-1950
   by: ndaa-annual
@@ -1077,7 +1261,12 @@
   stat: "132 Stat. 1970"
   action: amended
   what: >-
-    Revised the annual report's requirements.
+    Required the report to list each mission, strike, engagement, raid, or incident, to
+    separate those killed from those injured, to describe how it makes ex gratia
+    payments, and to note
+    updates to earlier reports. The unclassified version must answer every required
+    element and be published when submitted unless the Secretary certifies a threat to
+    national security.
   route: both
   route_note: >-
     The House bill (sec. 1051) and the Senate amendment (sec. 1046) both amended it. The
@@ -1090,8 +1279,11 @@
   stat: "133 Stat. 1797"
   action: extended
   what: >-
-    Extended the report for seven years and added a description of how the Department
-    investigates allegations of civilian casualties.
+    Extended the requirement from five to seven years after the 2017 enactment and
+    expanded the report: how the Department investigates allegations, including its use
+    of witnesses, survivors, and outside reports; steps to mitigate harm; payments or
+    other assistance to those harmed; reasons for differences from nongovernmental
+    counts; and the definitions of combatant and non-combatant used.
   route: both
   route_note: >-
     The Senate bill (sec. 1053) and the House amendment (sec. 1063) both extended it. The
@@ -1149,11 +1341,75 @@
   stat: "135 Stat. 2006"
   action: extended
   what: >-
-    Extended the authority to December 31, 2023 and changed the conditions on payments.
+    Extended the authority to December 31, 2023, recast payments as answers to requests
+    from civilians rather than claims, and required the Secretary to set procedures to
+    receive, evaluate, and respond to allegations of civilian harm, by formal
+    acknowledgment, a nonmonetary expression of condolence, or an ex gratia payment.
   route: both
   route_note: >-
     The House bill (secs. 1311 and 1314) and the Senate amendment (sec. 1274) both
     extended it. The agreement includes the House provision with a technical amendment.
+
+- statute: ex-gratia-2019
+  by: ndaa-annual
+  fy: 2023
+  section: "1221"
+  stat: "136 Stat. 2836"
+  action: extended
+  what: >-
+    Extended the authority ten years, from December 31, 2023 to December 31, 2033.
+  route: both
+  route_note: >-
+    The House bill (sec. 1332) would have made the authority permanent and the Senate
+    amendment (sec. 1273) would have extended it one year. The agreement includes the
+    Senate provision, amended to a ten-year extension.
+
+- statute: ex-gratia-2019
+  by: ndaa-annual
+  fy: 2024
+  section: "1209"
+  stat: "137 Stat. 449"
+  action: amended
+  what: >-
+    Expanded the quarterly report to the defense committees to cover every pending or
+    denied payment or request: when it was made, how the Department is responding, and
+    why a payment was denied, refused, or not offered.
+  route: both
+  route_note: >-
+    The House bill (sec. 1212) and the Senate amendment (sec. 1396) both expanded the
+    reporting. The Senate receded with a clarifying amendment.
+
+- statute: civcas-report-2017
+  by: ndaa-annual
+  fy: 2023
+  section: "1056"
+  stat: "136 Stat. 2779"
+  action: amended
+  what: >-
+    Added detail to each incident in the report: the nearest identifiable place, the
+    justification or authority for each strike, casualty ranges with the numbers of
+    men, women, and children where practicable, a summary of each completed
+    assessment, and whether investigators interviewed witnesses, visited the site, or
+    considered outside information. It also required a description of new or updated
+    civilian harm policies.
+  route: house
+  route_note: >-
+    The House bill had it (sec. 1071); the Senate amendment did not. The agreement
+    includes the House provision with a clarifying amendment.
+
+- statute: civcas-report-2017
+  by: ndaa-annual
+  fy: 2025
+  section: "1064"
+  stat: "138 Stat. 2070"
+  action: extended
+  what: >-
+    Replaced the report's seven-year end date with December 31, 2030.
+  route: both
+  route_note: >-
+    The House bill (sec. 1053) would have extended the report five years, and the
+    Senate committee bill (sec. 1054) had a similar provision. The agreement includes
+    the Senate provision.
 
 - statute: cp-coe-2022
   by: ndaa-annual
