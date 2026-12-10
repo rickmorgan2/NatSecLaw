@@ -170,11 +170,13 @@
     - "Title I: priorities and allocations, requiring companies to accept and prioritize rated orders."
     - "Title III: loans, loan guarantees, purchase commitments, and direct investment to expand domestic production."
     - "Title VII: voluntary agreements with industry, industrial base surveys, and Section 721 on review of foreign investment."
+    - "Title VIII, added in 2025 by the [[coins-2025|COINS Act]]: limits on U.S. investment in sensitive technology in China and other countries of concern, in force to December 18, 2032."
     - "'National defense' is defined broadly to include energy, critical infrastructure, and emergency preparedness."
   significance: >-
     Its use has widened from munitions to pandemic supplies, critical minerals,
     and energy. Its permanent Section 721 is the home of the Committee on Foreign
-    Investment in the United States, rewritten by [[firrma-2018|FIRRMA]].
+    Investment in the United States, rewritten by [[firrma-2018|FIRRMA]], and since 2025
+    its Title VIII covers U.S. investment going the other way.
   tags: [industrial base, emergency powers, supply chains, sunset, foreign investment]
   sources:
     - label: "CRS IN12484, Reauthorizing the Defense Production Act (updated Feb. 12, 2026)"
@@ -358,7 +360,8 @@
   significance: >-
     The committee dates to a 1975 executive order and the 1988 Exon-Florio
     amendment. This act rewrote Section 721 of the [[dpa-1950]] and was enacted with
-    the [[ecra-2018]] in the same title of [[ndaa-annual|the FY2019 NDAA]].
+    the [[ecra-2018]] in the same title of [[ndaa-annual|the FY2019 NDAA]]. It covers
+    money coming in; the [[coins-2025|COINS Act]] of 2025 covers U.S. investment going out.
   tags: [foreign investment, CFIUS, technology, China, critical infrastructure]
 
 - id: tra-1979
@@ -522,3 +525,50 @@
     Science, and Transportation Committee, and this one reached law on the
     [[ndaa-annual|NDAA]].
   tags: [Coast Guard, authorization, Department of Homeland Security, maritime]
+
+- id: coins-2025
+  title: Comprehensive Outbound Investment National Security Act of 2025
+  short: COINS Act (outbound investment)
+  year: 2025
+  enacted: "2025-12-18"
+  topics: [arms-technology, emergencies]
+  layer: framework
+  public_law: "119-60"
+  stat: "139 Stat. 1920"
+  # GovInfo's U.S. Code does not hold these sections yet, so the cite starts with words and gets no link
+  usc: "DPA Title VIII, 50 U.S.C. 4581-4589"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force until December 18, 2032, seven years after enactment (sec. 8505). The act
+    calls for Treasury rules within 450 days, about March 13, 2027. Treasury proposed
+    them on October 26, 2026 (91 Fed. Reg. 67396), and comments closed on December 7.
+    Until final rules take effect, the outbound investment rule issued in 2024 (31 CFR
+    Part 850) still applies. Check current status.
+  summary: >-
+    Limits U.S. investment in sensitive technology in China and other countries of
+    concern. The Treasury Department may prohibit U.S. persons from investing in
+    advanced semiconductors, artificial intelligence, quantum information, high-performance
+    computing, and hypersonics there, and must require notice of other investments in
+    those fields. Enacted as Title LXXXV of the FY2026 defense authorization, it writes
+    into law a program that began with a 2023 executive order.
+  provisions:
+    - "Sec. 8521 adds Title VIII to the Defense Production Act. Its Sec. 801 lets Treasury prohibit U.S. persons, and foreign entities they control, from knowingly making covered investments in prohibited technology; exemptions in the national interest must be reported to Congress within five business days."
+    - "New Sec. 802: notice to Treasury, within 30 days of completion, of other covered investments in the listed technologies."
+    - "New Sec. 809: the countries of concern are China (with Hong Kong and Macau), Cuba, Iran, North Korea, Russia, and Venezuela under Nicolas Maduro, a government Treasury says no longer exists. Treasury may add technologies by rule. Publicly traded securities and ordinary bank lending are excepted."
+    - "New Secs. 803 and 807: yearly reports to Congress on enforcement and notifications, civil penalties at the IEEPA level, and forced divestment of prohibited investments."
+    - "Sec. 8511: the President may use IEEPA powers to bar U.S. persons from investing in, or buying significant amounts of the equity or debt of, Chinese companies in the defense or surveillance technology sectors."
+    - "Sec. 8531: a report every two years on whether Chinese companies on other U.S. lists, such as the Entity List, belong on the Treasury list that bars U.S. investors from buying their securities."
+  significance: >-
+    It is the outbound half of investment screening. [[firrma-2018|CFIUS]] reviews foreign
+    money coming into the United States, and [[ecra-2018|export controls]] cover goods,
+    software, and technology going out; this act covers U.S. money going out. The program
+    began under Executive Order 14105, issued under [[ieepa-1977|IEEPA]]. Placing it in the
+    [[dpa-1950]] gives it a basis that does not depend on a declared emergency, adds two
+    technologies and five countries to the order's coverage, and sets an end date.
+  tags: [outbound investment, China, semiconductors, artificial intelligence, Treasury Department, sunset]
+  sources:
+    - label: "Federal Register, Outbound Investment Security Program Regulations, proposed rule (October 26, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/67396"
+    - label: "Federal Register, Executive Order 14105 (August 9, 2023)"
+      url: "https://www.govinfo.gov/link/fr/88/54867"

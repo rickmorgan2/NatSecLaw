@@ -1,24 +1,38 @@
 ---
 title: "Glossary"
-subtitle: "Every key term from the study units and the NDAA page, in alphabetical order. Underlined terms elsewhere on the site show these definitions when you hover over or tap them."
+subtitle: "Every key term from the study units and the NDAA page: what it means, how it works, and where it comes up."
 toc: false
 ---
+
+Each entry starts with a short definition, the one that pops up when you hover over or tap an underlined term elsewhere on the site. The paragraph under it explains how the term works in practice.
 
 ```{r}
 source("R/helpers.R")
 units <- load_units()
+statutes <- load_statutes()
+terms <- merge_glossary(load_glossary(units))
+terms$letter <- toupper(substr(gsub("[^A-Za-z0-9]", "", terms$term), 1, 1))
+# the one term that starts with a number
+terms$letter[grepl("[0-9]", terms$letter)] <- "#"
 ```
 
 ```{r}
 #| results: asis
-# the first entry for a term carries its anchor, the target of the term popups
-terms <- load_glossary(units) |>
-  dplyr::arrange(tolower(term)) |>
-  dplyr::mutate(first = !duplicated(anchor))
+# jump bar, then the terms by letter; a term's anchor is where its popup links
+letter_id <- \(x) paste0("letter-", ifelse(x == "#", "num", tolower(x)))
+bar <- unique(terms$letter)
+cat("::: {.gloss-letters}\n", paste0("[", ifelse(bar == "#", "0-9", bar), "](#", letter_id(bar), ")", collapse = " "), "\n:::\n\n", sep = "")
 
-for (k in seq_len(nrow(terms))) {
-  t <- terms[k, ]
-  cat(if (t$first) paste0("[**", t$term, "**]{#", t$anchor, "}") else paste0("**", t$term, "**"), "\n", sep = "")
-  cat(":   ", t$definition, " *From [", t$source, "](../", t$href, ").*\n\n", sep = "")
+for (l in bar) {
+  cat("## ", if (l == "#") "0-9" else l, " {#", letter_id(l), " .gloss-letter}\n\n", sep = "")
+  rows <- terms[terms$letter == l, ]
+  for (k in seq_len(nrow(rows))) {
+    t <- rows[k, ]
+    from <- paste0("[", t$sources[[1]], "](../", t$hrefs[[1]], ")", collapse = "; ")
+    cat("[**", t$term, "**]{#", t$anchor, "}\n\n",
+        ":   ", t$definition, "\n\n",
+        if (!is.na(t$more)) paste0("    ", link_wiki(t$more, statutes, prefix = "../statutes/"), "\n\n"),
+        "    [Where it comes up: ", from, "]{.gloss-source}\n\n", sep = "")
+  }
 }
 ```

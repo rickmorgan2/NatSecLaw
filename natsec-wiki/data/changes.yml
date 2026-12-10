@@ -1729,6 +1729,9 @@
   action: enacted
   what: >-
     Enacted the Department of State Authorization Act for Fiscal Year 2026 as Division E.
+    It wrote the Department's senior officers and bureaus into law, and it requires
+    notice to Congress before a bureau's jurisdiction changes or staff at certain posts
+    are cut deeply.
   route: senate
   route_note: >-
     The Senate bill carried it as Division J; the House bill had no similar division,
@@ -1743,7 +1746,11 @@
   stat: "139 Stat. 1606"
   action: enacted
   what: >-
-    Enacted the Intelligence Authorization Act for Fiscal Year 2026 as Division F.
+    Enacted the Intelligence Authorization Act for Fiscal Year 2026 as Division F. It
+    ended the National Counterproliferation and Biosecurity Center and the Office of
+    Engagement, both under the Director of National Intelligence, and set rules on
+    artificial intelligence, the terrorist watchlist, and FBI investigations of
+    candidates and officeholders.
   route: senate
   route_note: >-
     The Senate bill carried it as Division F; the House bill had no similar division.
@@ -1756,7 +1763,9 @@
   stat: "139 Stat. 1658"
   action: enacted
   what: >-
-    Enacted the Coast Guard Authorization Act of 2025 as Division G.
+    Enacted the Coast Guard Authorization Act of 2025 as Division G: two years of
+    funding and strength levels, with policy on acquisitions, personnel, shipping, oil
+    spills, and the response to sexual assault and harassment.
   route: both
   route_note: >-
     The House bill authorized Coast Guard appropriations (secs. 6101 and 6102 of Division
@@ -1786,3 +1795,30 @@
     Director appoints to oversee counterproliferation work under sec. 119A (sec. 6404),
     and repealed sec. 122, ending the Office of Engagement (sec. 6405). The center and the
     authority to create centers both dated from the [[irtpa-2004]].
+
+- statute: coins-2025
+  by: ndaa-annual
+  fy: 2026
+  section: "8501-8531"
+  stat: "139 Stat. 1920"
+  action: enacted
+  what: >-
+    Enacted the Comprehensive Outbound Investment National Security Act as Title LXXXV of
+    Division H: Treasury rules that prohibit, or require notice of, U.S. investments in
+    sensitive technologies in China and other countries of concern, set to expire seven
+    years after enactment.
+  route: senate
+  route_note: >-
+    The Senate bill had it (secs. 1701 to 1741); the House bill did not. The agreement
+    includes the Senate provision with an amendment.
+
+- statute: dpa-1950
+  by: coins-2025
+  section: "8521"
+  stat: "139 Stat. 1924"
+  action: amended
+  what: >-
+    Added Title VIII (50 U.S.C. 4581 to 4589), which lets the Treasury Department prohibit
+    U.S. investments in sensitive technologies in China and other countries of concern
+    and requires notice of others. Title VIII has its own end date, December 18, 2032
+    (sec. 8505), apart from the act's other expiring authorities.

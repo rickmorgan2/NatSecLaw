@@ -150,14 +150,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Positive law title**
-:   A U.S. Code title Congress has itself enacted, so the Code text is the law. Titles 10 and 32 are positive law; Titles 22 and 50 are not, so for them the Statutes at Large control.
+Each term links to a fuller explanation in the glossary.
 
-**Statutes at Large**
-:   The official chronological publication of every law as enacted, cited by volume and page, for example 87 Stat. 555.
+[Positive law title](../glossary.qmd#g-positive-law-title)
+:   A U.S. Code title that Congress has itself enacted, so the text in the Code is the law.
 
-**Declaration of war**
-:   A joint resolution or act under Article I declaring that a state of war exists. Congress has passed eleven, in five wars, the last in 1942.
+[Statutes at Large](../glossary.qmd#g-statutes-at-large)
+:   The official record of every law Congress enacts, in the order passed, cited by volume and page, such as 87 Stat. 555.
+
+[Declaration of war](../glossary.qmd#g-declaration-of-war)
+:   An act of Congress declaring that the country is at war. Congress has passed eleven, the last in 1942.
 
 ## Issues for Congress
 

@@ -216,6 +216,8 @@ main.content .change p:first-child { font-family: $font-family-sans-serif; }
 .action-amended, .action-clarified { background: #3b5b92; }
 .action-extended { background: #9a6a12; }
 .action-repealed, .action-superseded { background: #8c2f39; }
+.change-law { color: $ink-soft; }
+.act-cite { font-family: $font-family-sans-serif; font-size: 0.88rem; color: $ink-soft; }
 .change .change-label { font-family: $font-family-sans-serif; font-size: 0.85rem; font-weight: 600; color: $ink-soft; }
 .change:has(.action-repealed), .change:has(.action-superseded) { border-left-color: #8c2f39; }
 
@@ -248,8 +250,8 @@ main.content .change p:first-child { font-family: $font-family-sans-serif; }
   .gloss { text-decoration: none; }
 }
 
-// numbered stages on the NDAA page
-.stage {
+// numbered stages, and the divisions of the act, on the NDAA page
+.stage, .division {
   margin: 0 0 1rem;
   padding: 0.7rem 1rem;
   background: #ffffff;
@@ -260,6 +262,28 @@ main.content .change p:first-child { font-family: $font-family-sans-serif; }
   h3 { margin-top: 0; font-size: 1.1rem; }
   .stage-when { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; margin: 0 0 0.4rem; }
   p:last-child, ul:last-child { margin-bottom: 0; }
+}
+
+// the titles inside each division: names and section numbers stay together
+.division table {
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+
+  td, th { vertical-align: top; }
+  td:nth-child(2), th:nth-child(2) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td em:first-of-type { color: $ink-soft; }
+}
+@media (max-width: 575.98px) {
+  .division {
+    padding: 0.7rem 0.8rem;
+
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { padding: 0.5rem 0; border-top: 1px solid $rule; }
+    td { padding: 0; border: 0; text-align: left !important; }
+    td:nth-child(2) { font-size: 0.85rem; color: $ink-soft; }
+    td:nth-child(2)::before { content: "From section "; }
+  }
 }
 
 // repealed and superseded marking, and the site-wide switch
@@ -810,6 +834,18 @@ a.stack-chip {
 
 dl dt { font-family: $font-family-sans-serif; margin-top: 0.8rem; }
 
+// glossary page: letters, then each term's short definition and the fuller explanation under it
+.gloss-letters p { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; font-family: $font-family-sans-serif; font-weight: 600; }
+h2.gloss-letter { font-size: 1.15rem; margin-top: 1.6rem; color: $ink-soft; }
+section:has(> h2.gloss-letter) {
+  dt { font-size: 1.08rem; margin-top: 1.1rem; scroll-margin-top: 4.5rem; }
+  dd { margin-bottom: 0.4rem; }
+  dd p { max-width: 44rem; margin-bottom: 0.45rem; }
+  dt span[id] { scroll-margin-top: 4.5rem; }
+  dd > p:nth-child(2):not(:last-child) { border-left: 3px solid $rule; padding-left: 0.8rem; font-size: 0.98rem; }
+  .gloss-source { font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; }
+}
+
 // flashcards
 .fc-controls {
   display: flex;
@@ -846,9 +882,27 @@ dl dt { font-family: $font-family-sans-serif; margin-top: 0.8rem; }
 
   .fc-title { font-family: $font-family-sans-serif; font-size: 1.8rem; font-weight: 700; }
   .fc-hint { color: $ink-soft; margin-top: 0.4rem; font-family: $font-family-sans-serif; }
+  .fc-prompt { margin: 1rem auto 0; max-width: 34rem; font-family: $font-family-serif; font-size: 1.05rem; }
   .fc-tap { color: #9aa3b0; font-size: 0.8rem; margin-top: 1.5rem; font-family: $font-family-sans-serif; }
-  .fc-back p { font-family: $font-family-serif; font-size: 1.05rem; }
-  .fc-meta { color: $ink-soft; font-size: 0.9rem !important; font-family: $font-family-sans-serif !important; }
+  .fc-back { width: 100%; }
+  .fc-back p { font-family: $font-family-serif; font-size: 1.05rem; margin-bottom: 0.6rem; max-width: none; }
+  .fc-back ul { margin-bottom: 0.6rem; padding-left: 1.2rem; }
+  .fc-back li { font-size: 0.98rem; line-height: 1.5; margin-bottom: 0.25rem; max-width: none; }
+  .fc-back .fc-label {
+    font-family: $font-family-sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: $ink-soft;
+    margin: 0.9rem 0 0.2rem;
+  }
+  .fc-meta {
+    color: $ink-soft;
+    font-size: 0.9rem !important;
+    font-family: $font-family-sans-serif !important;
+    border-top: 1px solid $rule;
+    padding-top: 0.6rem;
+    margin-top: 0.9rem;
+  }
   .fc-links { font-family: $font-family-sans-serif !important; font-size: 0.9rem !important; }
 }
 

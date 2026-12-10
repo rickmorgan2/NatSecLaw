@@ -142,32 +142,34 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Authorization**
-:   A law that establishes or continues an agency or program and may recommend funding levels, but does not itself provide money.
+Each term links to a fuller explanation in the glossary.
 
-**Appropriation**
-:   Budget authority provided by law to incur obligations and make payments for specified purposes. No money may be drawn from the Treasury without one.
+[Authorization](../glossary.qmd#g-authorization)
+:   A law that creates or continues a program or agency and may recommend funding for it. It does not provide money.
 
-**Obligation**
-:   A binding commitment, such as a contract or grant, that will require a payment. The Antideficiency Act bars obligations beyond, or in advance of, an appropriation.
+[Appropriation](../glossary.qmd#g-appropriation)
+:   A law that provides money: the authority to commit funds and make payments for stated purposes.
 
-**Apportionment**
-:   The Office of Management and Budget's division of an appropriation by time period or project, which agencies need before they may obligate funds.
+[Obligation](../glossary.qmd#g-obligation)
+:   A binding commitment to pay, such as a signed contract or an awarded grant.
 
-**Transfer**
-:   Moving budget authority from one appropriation account to another. Allowed only when a statute authorizes it, as Sec. 8005 does for the Defense Department.
+[Apportionment](../glossary.qmd#g-apportionment)
+:   The Office of Management and Budget's release of an appropriation to an agency in portions, by time period or project.
 
-**Reprogramming**
-:   Shifting funds within an account from one purpose to another, governed mainly by notification to the Appropriations Committees rather than by statute.
+[Transfer](../glossary.qmd#g-transfer)
+:   Moving money from one appropriation account to another. It needs authority in law.
 
-**Rescission**
-:   A law cancelling budget authority before it is obligated. The President may propose one under the Impoundment Control Act.
+[Reprogramming](../glossary.qmd#g-reprogramming)
+:   Shifting money from one purpose to another within the same appropriation account.
 
-**Deferral**
-:   A temporary withholding of funds, allowed under the Impoundment Control Act only for limited reasons and not past the end of the fiscal year.
+[Rescission](../glossary.qmd#g-rescission)
+:   A law that cancels money Congress has already provided, before it is obligated.
 
-**Continuing resolution**
-:   A joint resolution that funds agencies, usually at the prior year's rate, when regular appropriations are not enacted. It generally bars new programs and production increases.
+[Deferral](../glossary.qmd#g-deferral)
+:   A temporary hold on spending, allowed only for limited reasons and not past the end of the fiscal year.
+
+[Continuing resolution](../glossary.qmd#g-continuing-resolution)
+:   A stopgap law that funds agencies, usually at the prior year's rate, when regular appropriations are late.
 
 ## Issues for Congress
 

@@ -121,11 +121,13 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Title 32 status**
-:   National Guard duty under the command of a state governor, often with federal funding. Posse Comitatus does not apply.
+Each term links to a fuller explanation in the glossary.
 
-**Federalization**
-:   Ordering Guard members into federal service under Title 10, which places them under the President and within Posse Comitatus limits unless an exception applies.
+[Title 32 status](../glossary.qmd#g-title-32-status)
+:   National Guard duty under a governor's command, usually paid for by the federal government.
+
+[Federalization](../glossary.qmd#g-federalization)
+:   Ordering National Guard members into federal service, which moves them from their governor's command to the President's.
 
 ## Issues for Congress
 

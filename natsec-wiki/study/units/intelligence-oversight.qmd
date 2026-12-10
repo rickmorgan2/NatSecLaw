@@ -130,14 +130,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Covert action**
-:   Activity to influence conditions abroad where the U.S. role is intended not to be apparent or acknowledged. It requires a written presidential finding and notice to the intelligence committees. Defined at 50 U.S.C. 3093(e).
+Each term links to a fuller explanation in the glossary.
 
-**Finding**
-:   A written presidential determination that a covert action is necessary to support identifiable foreign policy objectives.
+[Covert action](../glossary.qmd#g-covert-action)
+:   Activity to influence conditions abroad in which the U.S. role is not meant to be apparent or acknowledged.
 
-**Traditional military activities**
-:   The exception that keeps military operations out of the covert action definition, and with it outside the finding process.
+[Finding](../glossary.qmd#g-finding)
+:   The President's written decision that a covert action is necessary to support identifiable foreign policy objectives and is important to national security.
+
+[Traditional military activities](../glossary.qmd#g-traditional-military-activities)
+:   Military operations that Congress left out of the definition of covert action, so they need no presidential finding.
 
 ## Issues for Congress
 

@@ -43,7 +43,7 @@ In force. Enacted as Division G of the FY2026 defense authorization; it authoriz
 ::: {.change}
 [2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 7001-7701 ([139 Stat. 1658](https://www.govinfo.gov/link/statute/139/1658 "Enacted text on GovInfo, at the page where the section begins"))
 
-Enacted the Coast Guard Authorization Act of 2025 as Division G.
+Enacted the Coast Guard Authorization Act of 2025 as Division G: two years of funding and strength levels, with policy on acquisitions, personnel, shipping, oil spills, and the response to sexual assault and harassment.
 
 [How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill authorized Coast Guard appropriations (secs. 6101 and 6102 of Division F), and the Senate bill carried similar provisions (secs. 5001 to 5190 of Division H). The agreement includes the Senate provisions with amendments. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
 

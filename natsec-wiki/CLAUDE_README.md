@@ -45,7 +45,7 @@ data/institutions.yml       Who's who entries (source of truth)
 data/glossary.yml           glossary terms not tied to a unit, such as the NDAA terms (source of truth)
 data/topics.yml             what each topic covers and the units that teach it, for the home page (source of truth)
 data/changes.yml            later laws that enacted, amended, extended, restated, repealed, or superseded an entry (source of truth)
-data/ndaa_acts.yml          the defense authorization acts that changes.yml cites: bill, public law, Stat, date, explanatory statement
+data/ndaa_acts.yml          the defense authorization acts that changes.yml cites: bill, public law, Stat, date, explanatory statement, and a one-sentence summary (highlights)
 data/reference_sources.csv  general sources
 data/research_sources.csv   sources consulted for the current edition
 R/helpers.R                 loaders, vocabularies, layers, eras, colors, official link builders, mini_graph()
@@ -135,7 +135,7 @@ Link each document once per page. On statute pages the bar under the title holds
 
 - Public law text: `https://www.govinfo.gov/link/plaw/{congress}/public/{number}`, 104th Congress onward.
 - Statutes at Large: `https://www.govinfo.gov/link/statute/{volume}/{page}`. GovInfo covers every volume from 1789. Volumes with a letter (70A) or hyphenated pages fall back to the volume page.
-- U.S. Code: `https://www.govinfo.gov/link/uscode/{title}/{section}?link-type=html`, from `usc_path` or else the first plain cite in `usc`. A bare title goes to the title's contents.
+- U.S. Code: `https://www.govinfo.gov/link/uscode/{title}/{section}?link-type=html`, from `usc_path` or else the first plain cite in `usc`. A bare title goes to the title's contents. GovInfo's Code runs a year or more behind, so a section from a recent law may not be there (the link service returns 400). Until it is, start `usc` with words instead of a title number, as `coins-2025` does, so that no link is built.
 - Bills on member pages: `bill: {congress: 118, type: hr, number: 6517}` in an initiative builds a Congress.gov link. Types: hr, s, hres, sres, hjres, sjres, hconres, sconres.
 
 - Court opinions: `https://www.govinfo.gov/content/pkg/USREPORTS-{volume}/pdf/USREPORTS-{volume}-{page}.pdf`, built from a `citation` like "343 U.S. 579". Decisions not yet in a bound volume (cited "607 U.S. ___") take the Supreme Court slip opinion URL in `opinion`.
@@ -159,7 +159,7 @@ Rules:
 
 ## Changes by later laws
 
-`data/changes.yml` records what later laws did to each entry; `R/build_pages.R` shows the records on the changed law's page ("Changes by later laws"), on the changing law's page ("Changes it made to other laws"), and, for NDAAs, by act on `ndaa-history.qmd`. Each record has `statute` (the changed entry), `by` (the changing law's wiki id; `ndaa-annual` for a defense authorization), `section`, `stat` (the Statutes at Large page where the section begins, which links to that page), `action` (`enacted`, `amended`, `extended`, `codified`, `restated`, `repealed`, `superseded`, `clarified`), and `what` (one or two sentences; `[[id]]` links work). An NDAA record also has `fy`, a key in `data/ndaa_acts.yml`, and `route` (`house`, `senate`, `both`, `final`) with a `route_note` saying what the explanatory statement records.
+`data/changes.yml` records what later laws did to each entry; `R/build_pages.R` shows the records on the changed law's page ("Changes by later laws"), on the changing law's page ("Changes it made to other laws"), and, for NDAAs, by act on `ndaa-history.qmd`, where each record is a card: what the law is, what changed, how it got in, and (worked out from the records) what has happened to it since. Each record has `statute` (the changed entry), `by` (the changing law's wiki id; `ndaa-annual` for a defense authorization), `section`, `stat` (the Statutes at Large page where the section begins, which links to that page), `action` (`enacted`, `amended`, `extended`, `codified`, `restated`, `repealed`, `superseded`, `clarified`), and `what` (one or two sentences; `[[id]]` links work). An NDAA record also has `fy`, a key in `data/ndaa_acts.yml`, and `route` (`house`, `senate`, `both`, `final`) with a `route_note` saying what the explanatory statement records.
 
 Rules, enforced by the build where they can be:
 
@@ -180,11 +180,11 @@ Each entry in `data/institutions.yml` has `id` (the page anchor), `name`, `short
 
 ## Glossary and term popups
 
-The glossary page and the term popups both read `load_glossary()`: unit key terms first, then `data/glossary.yml`. On statute, case, unit, study overview, NDAA, Title 10/50 and Who's who pages, `_includes/site.html` underlines the first use of each term (whole words, optional plural s, plus `aliases`) and shows its definition on hover, focus, or tap, linking to its anchor on the glossary page (`g-<slug>`). When a term appears twice, the first definition is used. Set `hover: false` on a term whose everyday sense would mislead (Authorization, Transfer, Finding, Obligation, Drawdown, Mark); it stays in the glossary. Links, headings, citation bars and definition lists are never marked.
+The glossary page, the term popups, and the flashcards read `load_glossary()`: unit key terms first, then `data/glossary.yml`. Every term has two texts. `definition` is one short sentence, 30 words at most (the build lists longer ones); the popups and the unit pages show it. `more` is two to four sentences on how the term works, with an example and why it matters; the glossary page and flashcards add it under the definition, and it may use `[[id]]` links. Give a link inside `more` its own text (`[[fms|fills it]]`) where the short name would read badly, such as inside parentheses. A term that two units list keeps its first definition (`merge_glossary()`). On statute, case, unit, study overview, NDAA, Title 10/50 and Who's who pages, `_includes/site.html` underlines the first use of each term (whole words, optional plural s, plus `aliases`) and shows its definition on hover, focus, or tap, linking to its anchor on the glossary page (`g-<slug>`). When a term appears twice, the first definition is used. Set `hover: false` on a term whose everyday sense would mislead (Authorization, Transfer, Finding, Obligation, Drawdown, Mark); it stays in the glossary. Links, headings, citation bars and definition lists are never marked.
 
 ## Study units
 
-Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `overview` (two short paragraphs separated by a blank line: what the unit covers, then how the readings fit together), `objectives`, `core` (the reading path, in order), `notes` (a study note for each core reading, keyed by statute id: what to read in it and how it connects; the build stops if a note names a statute not in `core`), `further`, optional `cases` (case ids), optional `pages` (extra links, `href` relative to `study/units/`), `terms` (`term`, `definition`, optional `aliases` and `hover: false`), `questions` (`q`, `a`), and `issues` (Issues for Congress: `q`, `context`, and `sides`, two or more neutral statements of the main arguments, with no answer key). Overviews, notes, answers, contexts, and sides may use `[[id]]` links to statutes or cases. Notes and answers must be supported by the linked entries. A reading card shows the law's full summary, then its study note. The build lists any statute not in a unit; every statute should be in at least one.
+Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `overview` (two short paragraphs separated by a blank line: what the unit covers, then how the readings fit together), `objectives`, `core` (the reading path, in order), `notes` (a study note for each core reading, keyed by statute id: what to read in it and how it connects; the build stops if a note names a statute not in `core`), `further`, optional `cases` (case ids), optional `pages` (extra links, `href` relative to `study/units/`), `terms` (`term`, `definition`, `more`, optional `aliases` and `hover: false`; see Glossary and term popups), `questions` (`q`, `a`), and `issues` (Issues for Congress: `q`, `context`, and `sides`, two or more neutral statements of the main arguments, with no answer key). Overviews, notes, answers, contexts, and sides may use `[[id]]` links to statutes or cases. Notes and answers must be supported by the linked entries. A reading card shows the law's full summary, then its study note. The build lists any statute not in a unit; every statute should be in at least one.
 
 ## Hosting
 
@@ -266,6 +266,7 @@ The entries whose status notes end with "Check current status." are on the publi
 - `dpa-1950`, `cisa-2015`: extended to December 11, 2026 by Pub. L. 119-103, Division B, Secs. 2004 and 2011 (checked against GovInfo). Both need another extension with the next funding law.
 - `ndaa-annual`: FY2027 compromise text released December 8, 2026, not yet voted on. When it is enacted, add the act to `data/ndaa_acts.yml` and its changes to wiki entries to `data/changes.yml` (with routes from its explanatory statement), update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`, and update `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
 - `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 9. Senators were weighing year-end legislation as a vehicle.
+- `coins-2025` (added December 10, 2026): Treasury's proposed outbound investment rules were published October 26, 2026 (91 Fed. Reg. 67396) and comments closed December 7; no final rule as of December 10. The act calls for rules by about March 13, 2027. When they issue, update the status note and the Venezuela line in the provisions, and check whether GovInfo's Code has 50 U.S.C. 4581 to 4589 yet.
 - `selective-service-1948`: automatic registration under Sec. 535 of Pub. L. 119-60 takes effect December 18, 2026 (checked against GovInfo). Confirm the final implementing rule.
 - `wpr-1973`: H. Con. Res. 86 (Iran) adopted by both chambers June 23, 2026 (enrolled text on GovInfo); later joint resolutions failed in the Senate. Watch for how the executive branch responds and any further votes.
 - `impoundment-1974`: second pocket rescission (about 810 million dollars) sent September 2026; GAO called it unlawful. Watch litigation.
@@ -284,19 +285,20 @@ Resolved December 9, 2026: `iran-sanctions-1996`, extended to December 31, 2031 
 
 ## Candidates not yet included
 
-Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation. Ten were added December 9, 2026 (the Global Magnitsky sunset repeal, the 2016 and 2026 Iran Sanctions Act extensions, the 2007 IEEPA penalties act, the Protect America Act, the 2012 and 2017 Section 702 reauthorizations, the Nuclear Non-Proliferation Act of 1978, and the 1920 and 1933 National Defense Act amendments). Eleven more were added December 10, 2026, each checked against GovInfo: the Non-Detention Act, Title 32 Sec. 502(f), the 1983 State Department authorization (War Powers expedited procedures and the National Endowment for Democracy), the 1985 Foreign Relations Authorization Act (emergencies end by joint resolution), the 1986 arms export joint resolution amendment, the Trade Act of 1974, the Foreign Sovereign Immunities Act, JASTA, CISADA, the CISA Act of 2018, and the Taiwan Enhanced Resilience Act. Still open:
+Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation. Ten were added December 9, 2026 (the Global Magnitsky sunset repeal, the 2016 and 2026 Iran Sanctions Act extensions, the 2007 IEEPA penalties act, the Protect America Act, the 2012 and 2017 Section 702 reauthorizations, the Nuclear Non-Proliferation Act of 1978, and the 1920 and 1933 National Defense Act amendments). Eleven more were added December 10, 2026, each checked against GovInfo: the Non-Detention Act, Title 32 Sec. 502(f), the 1983 State Department authorization (War Powers expedited procedures and the National Endowment for Democracy), the 1985 Foreign Relations Authorization Act (emergencies end by joint resolution), the 1986 arms export joint resolution amendment, the Trade Act of 1974, the Foreign Sovereign Immunities Act, JASTA, CISADA, the CISA Act of 2018, and the Taiwan Enhanced Resilience Act. The COINS Act (`coins-2025`) was added later that day. Still open:
 
 - The 1994 law that moved the Symington and Glenn amendments into the AECA (Nuclear Proliferation Prevention Act of 1994; verify the cite).
 - `aeca-1976` has only its 1986 change record, though it has been amended many times; the Trade Act's 1979 rewrite of Section 301 (Pub. L. 96-39) has no entry.
 - Pub. L. 87-651 (1962), which moved the Defense Department organization provisions from the National Security Act into Title 10, is cited in the `nsa-1947` record that uses the Title 10 page as the changing law. It can stay a citation.
 - The 1982 recodification of Title 31 (Pub. L. 97-258), which restated the Antideficiency Act.
+- FY2026 NDAA sections that bear on `goldwater-nichols-1986`, with no record yet: sec. 911 (removal of members of the Joint Chiefs and combatant commanders) and sec. 916 (limit on consolidating geographic combatant commands). Read both before recording them.
 - Continuing resolutions that extended the DPA and CISA 2015 (Pub. L. 119-103 and earlier); a continuing resolutions series entry may be the right home.
 - Cited for context, not changes: Pub. L. 119-28 (Rescissions Act of 2025), and the appropriations acts Pub. L. 81-434, 87-329, and 97-377.
 
 Court cases: Trump v. Hawaii (2018; needs an Immigration and Nationality Act entry), Trump v. Illinois (2025, emergency docket), Department of the Navy v. Egan (1988), New York Times Co. v. United States (1971), Haig v. Agee (1981), Ex parte Quirin (1942), Korematsu v. United States (1944). Executive instruments as a possible later layer: Executive Order 12333, DoDI 3000.17.
 
 Statutes:
-Electronic Communications Privacy Act; Intelligence Identities Protection Act; 10 U.S.C. 130f (sensitive military operations notice; enacted by the FY2014 NDAA, which needs adding to `ndaa_acts.yml` with its explanatory statement first); the irregular warfare authority that began as Section 1202 of the FY2018 NDAA; BUILD Act (DFC); PEPFAR; Neutrality Acts of the 1930s; Arms Control and Disarmament Act; Titles 6 and 18 overview pages; Sergei Magnitsky Act of 2012; Hong Kong and Uyghur human rights acts; North Korea and Venezuela sanctions statutes; Foreign Assistance Act Sec. 620I (humanitarian aid conditions on security assistance); African Growth and Opportunity Act.
+Electronic Communications Privacy Act; Intelligence Identities Protection Act; 10 U.S.C. 130f (sensitive military operations notice; enacted by the FY2014 NDAA, which needs adding to `ndaa_acts.yml` with its explanatory statement first); the irregular warfare authority that began as Section 1202 of the FY2018 NDAA; BUILD Act (DFC), reauthorized through 2031 by title LXXXVII of the FY2026 NDAA; PEPFAR; Neutrality Acts of the 1930s; Arms Control and Disarmament Act; Titles 6 and 18 overview pages; Sergei Magnitsky Act of 2012; Hong Kong and Uyghur human rights acts; North Korea and Venezuela sanctions statutes; Foreign Assistance Act Sec. 620I (humanitarian aid conditions on security assistance); African Growth and Opportunity Act.
 
 ## Current inventory
 
@@ -472,6 +474,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `ecra-2018` | Export Control Reform Act of 2018 | 2018 | framework | in-force |  | 50 |
 | `firrma-2018` | Foreign Investment Risk Review Modernization Act of 2018 | 2018 | framework | in-force | emergencies | 50 |
 | `tera-2022` | Taiwan Enhanced Resilience Act | 2022 | authorizing | in-force | diplomacy-aid | 22 |
+| `coins-2025` | Comprehensive Outbound Investment National Security Act of 2025 | 2025 | framework | in-force | emergencies | 50 |
 
 ### Civilian harm and protection (`civilian-harm`)
 
@@ -500,4 +503,4 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations, diplomacy-aid | constitution-war-powers |
 | `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies | ieepa-1977 |
 
-Totals: 131 statutes, 264 edges, 12 court cases, 28 Who's who entries, 139 change records (74 from 21 NDAAs, 65 from other laws), 83 study notes.
+Totals: 132 statutes, 269 edges, 12 court cases, 28 Who's who entries, 141 change records (75 from 21 NDAAs, 66 from other laws), 83 study notes.

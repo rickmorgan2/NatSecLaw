@@ -39,7 +39,7 @@ In force as amended; Section 301 was rewritten in 1979 and amended several times
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (further reading).

@@ -94,11 +94,11 @@ cat(
 
 ## Study tools
 
-- **[Flashcards](flashcards.qmd).** Every statute, court case, and key term, filterable by unit or topic, with spaced review that brings back the cards you miss.
+- **[Flashcards](flashcards.qmd).** Every statute, court case, and key term, with what it does, why it matters, and where it stands; filterable by unit or topic, with spaced review that brings back the cards you miss.
 - **[Timeline](timeline.qmd).** The statutes and court decisions in order, grouped by era.
 - **[Court cases](../cases/index.qmd).** The Supreme Court decisions that define how the statutes work, each linked to the official opinion.
 - **[Who's who](../whos-who.qmd).** The committees, agencies, and courts you will meet, and the laws behind each.
-- **[Glossary](glossary.qmd).** Every key term from the units in one alphabetical list.
+- **[Glossary](glossary.qmd).** Every key term from the units and the NDAA page: a short definition, then how it works in practice.
 - **[Knowledge graph](../graph.qmd).** Switch to *Authority layers* to see the stack with its connections; click a topic to isolate it.
 - **[Title 10 and Title 50](../title10-title50.qmd).** The best single page for the military and intelligence divide.
 - **Print.** Any unit or statute page prints as a clean packet, with answers expanded and official links written out.

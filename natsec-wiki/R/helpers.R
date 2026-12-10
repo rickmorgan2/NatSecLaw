@@ -181,6 +181,10 @@ wiki_labels <- function(statutes) {
   c(stats::setNames(statutes$short, statutes$id), stats::setNames(cases$short, cases$id))
 }
 
+# "a", "a and b", "a, b, and c"
+and_join <- function(x) if (length(x) <= 2) paste(x, collapse = " and ") else
+  paste0(paste(x[-length(x)], collapse = ", "), ", and ", x[length(x)])
+
 # strip [[wiki links]] down to their display text
 plain_wiki <- function(text, statutes) {
   lookup <- wiki_labels(statutes)
@@ -264,18 +268,38 @@ load_topics <- function(path = "data/topics.yml") {
 # does each row's topic list include topic k (lead or other)?
 has_topic <- function(topics, k) purrr::map_lgl(topics, \(x) k %in% x)
 
+# a term's id on the glossary page
+gloss_anchor <- function(term) {
+  paste0("g-", stringr::str_remove_all(stringr::str_replace_all(tolower(term), "[^a-z0-9]+", "-"), "^-|-$"))
+}
+
 # every glossary term: unit key terms, then the extra terms in data/glossary.yml.
-# href is relative to the site root; anchor is the term's id on the glossary page
+# `definition` is the short form the popups show; `more` is the fuller explanation on the
+# glossary page and flashcards. href is relative to the site root
 load_glossary <- function(units = load_units(), path = "data/glossary.yml") {
-  row <- \(t, source, href) tibble::tibble(
-    term = t$term, definition = t$definition, aliases = list(as.character(unlist(t$aliases))),
-    hover = !isFALSE(t$hover), source = source, href = href
+  row <- \(t, source, href, unit = NA_character_) tibble::tibble(
+    term = t$term, definition = t$definition, more = t$more %||% NA_character_,
+    aliases = list(as.character(unlist(t$aliases))),
+    hover = !isFALSE(t$hover), source = source, href = href, unit = unit
   )
   from_units <- purrr::map(units, \(u) purrr::map(u$terms, \(t)
-    row(t, paste0("Unit ", u$number, ": ", u$title), paste0("study/units/", u$id, ".qmd"))))
+    row(t, paste0("Unit ", u$number, ": ", u$title), paste0("study/units/", u$id, ".qmd"), u$id)))
   extra <- if (file.exists(path)) purrr::map(yaml::read_yaml(path), \(t) row(t, t$source, t$href)) else list()
   dplyr::bind_rows(purrr::list_flatten(from_units), extra) |>
-    dplyr::mutate(anchor = paste0("g-", stringr::str_remove_all(stringr::str_replace_all(tolower(term), "[^a-z0-9]+", "-"), "^-|-$")))
+    dplyr::mutate(anchor = gloss_anchor(term))
+}
+
+# one row per term, in alphabetical order: a term two units list keeps its first definition
+# and both sources
+merge_glossary <- function(g) {
+  g |>
+    dplyr::summarise(
+      term = dplyr::first(term), definition = dplyr::first(definition),
+      more = dplyr::first(more[!is.na(more)], default = NA_character_),
+      sources = list(source), hrefs = list(href), units = list(unit[!is.na(unit)]),
+      .by = anchor
+    ) |>
+    dplyr::arrange(tolower(term))
 }
 
 # court cases, one row each; `statutes` holds the statutes each case decided
@@ -335,7 +359,8 @@ load_ndaa_acts <- function(path = "data/ndaa_acts.yml") {
     enacted         = chr_field(recs, "enacted"),
     statement_label = purrr::map_chr(recs, \(x) x$statement$label %||% NA_character_),
     statement_url   = purrr::map_chr(recs, \(x) x$statement$url %||% NA_character_),
-    note            = chr_field(recs, "note")
+    note            = chr_field(recs, "note"),
+    highlights      = chr_field(recs, "highlights")
   ) |>
     dplyr::mutate(act_url = dplyr::coalesce(plaw_url(public_law), stat_url(stat))) |>
     dplyr::arrange(fy)

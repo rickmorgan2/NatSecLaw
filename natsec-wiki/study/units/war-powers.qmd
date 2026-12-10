@@ -142,14 +142,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**AUMF**
-:   An authorization for use of military force, a joint resolution that gives the President statutory authority to use force for a stated purpose. Modern AUMFs declare themselves the specific authorization the War Powers Resolution requires.
+Each term links to a fuller explanation in the glossary.
 
-**Hostilities**
-:   The War Powers Resolution's trigger term, which it never defines. Most disputes over the resolution turn on whether an operation amounts to hostilities.
+[AUMF](../glossary.qmd#g-aumf)
+:   An authorization for use of military force: a law letting the President use force for a stated purpose, short of declaring war.
 
-**60-day clock**
-:   Under WPR Sec. 5(b), forces must be withdrawn within 60 days of a required report, plus 30 days for safe withdrawal, unless Congress authorizes the operation.
+[Hostilities](../glossary.qmd#g-hostilities)
+:   The situation that triggers the War Powers Resolution's report to Congress and 60-day clock. The resolution does not define it.
+
+[60-day clock](../glossary.qmd#g-60-day-clock)
+:   The War Powers Resolution's deadline to withdraw forces from hostilities unless Congress authorizes the operation.
 
 ## Issues for Congress
 

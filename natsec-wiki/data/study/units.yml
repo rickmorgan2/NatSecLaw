@@ -7,6 +7,8 @@
 # cases: court cases to read, from data/cases.yml. issues: Issues for Congress, each with
 # q, context, and sides (the main arguments, stated neutrally); no answer key.
 # Answers, contexts, and sides may use [[id]] wiki links to statutes or cases.
+# terms: key terms. definition is one short sentence, shown in the popups and on the unit page;
+# more is the fuller explanation on the glossary page and flashcards, and may use [[id]] links.
 
 - id: foundations
   number: 1
@@ -64,11 +66,34 @@
   cases: [curtiss-wright-1936, youngstown-1952, chadha-1983, zivotofsky-2015]
   terms:
     - term: Positive law title
-      definition: A U.S. Code title Congress has itself enacted, so the Code text is the law. Titles 10 and 32 are positive law; Titles 22 and 50 are not, so for them the Statutes at Large control.
+      definition: >-
+        A U.S. Code title that Congress has itself enacted, so the text in the Code is the
+        law.
+      more: >-
+        Titles 10 and 32 are positive law. Titles 22 and 50 are not: for them the Code is only
+        evidence of the law, and the enacted statutes in the Statutes at Large control if the
+        two differ (1 U.S.C. 204(a)). The difference shows up in drafting. A bill amends a
+        positive law title by its Code section, as in 'section 127e of title 10', but amends a
+        law filed in Title 50 by the original act, as in 'section 503 of the [[nsa-1947]]'.
     - term: Statutes at Large
-      definition: The official chronological publication of every law as enacted, cited by volume and page, for example 87 Stat. 555.
+      definition: >-
+        The official record of every law Congress enacts, in the order passed, cited by volume
+        and page, such as 87 Stat. 555.
+      more: >-
+        It is legal evidence of the law in every court (1 U.S.C. 112). A new law first appears
+        under a public law number, such as Pub. L. 93-148, and is then bound into the Statutes
+        at Large. Use it to see exactly what Congress passed, and the U.S. Code to see the law
+        with later amendments worked in. GovInfo has every volume back to 1789.
     - term: Declaration of war
-      definition: A joint resolution or act under Article I declaring that a state of war exists. Congress has passed eleven, in five wars, the last in 1942.
+      definition: >-
+        An act of Congress declaring that the country is at war. Congress has passed eleven,
+        the last in 1942.
+      more: >-
+        A declaration does more than authorize force. It switches on standby statutes written
+        for wartime, such as the [[alien-enemies-1798]] and the [[twea-1917]]. The eleven
+        cover five wars, from 1812 to the Second World War ([[declarations-of-war]]). Since
+        then Congress has passed narrower authorizations for use of military force, which do
+        not trigger most of those statutes.
   questions:
     - q: Which branch holds the power to declare war, and which commands the forces once committed?
       a: Congress declares war, raises and supports armies, provides a navy, and makes rules for the forces under Article I, Section 8; the President is commander in chief under Article II. The [[constitution-war-powers]] page lays out the clauses and the undefined ground between them.
@@ -147,11 +172,36 @@
   further: [smith-mundt-1948, lend-lease-1941, mdaa-1949, mutual-security-1951, msa-1954, aea-1954]
   terms:
     - term: Framework statute
-      definition: A standing law that creates an institution or a general procedure that later laws and executive actions depend on.
+      definition: >-
+        A standing law that creates an institution or a procedure that later laws and
+        executive actions depend on.
+      more: >-
+        The [[nsa-1947]] created institutions; the [[wpr-1973]], the [[nea-1976]], and
+        [[ieepa-1977|IEEPA]] set procedures. One framework statute can serve hundreds of later
+        actions: every sanctions program under IEEPA, for example, starts with an emergency
+        declared under the National Emergencies Act. In this wiki 'framework statute' is also
+        a layer, between the Constitution and laws aimed at a particular problem.
     - term: Operational chain of command
-      definition: The line of authority for military operations, which since 1958 runs from the President through the Secretary of Defense to the unified commands, not through the service departments.
+      definition: >-
+        The line of authority for military operations: from the President to the Secretary of
+        Defense to the combatant commander.
+      more: >-
+        The [[dod-reorg-1958]] set it and the [[goldwater-nichols-1986]] confirmed it; the
+        text is now 10 U.S.C. 162(b). It skips the service chiefs, whose job is to organize,
+        train, and equip forces. It also skips the Chairman of the Joint Chiefs: the President
+        may send orders through the Chairman, but the Chairman has no command authority (10
+        U.S.C. 163).
     - term: Unified combatant command
-      definition: A command with forces from more than one service under a single commander, organized by region or function.
+      definition: >-
+        A command with a broad, continuing mission and forces from two or more military
+        departments, organized by region or function.
+      more: >-
+        The President sets them up through the Secretary of Defense, and the Chairman of the
+        Joint Chiefs must review their missions and boundaries at least every two years (10
+        U.S.C. 161). Regional commands, such as Central Command, cover a part of the world;
+        functional ones, such as Transportation Command, serve all of them. Congress requires
+        two by statute: Special Operations Command, created by the [[nunn-cohen-1986]], and
+        Cyber Command.
   questions:
     - q: Name three things the National Security Act of 1947 created.
       a: The National Security Council, the Central Intelligence Agency, and a separate Air Force, with the military departments placed under a single Secretary of Defense. See [[nsa-1947]].
@@ -229,11 +279,37 @@
   cases: [hamdi-2004, hamdan-2006, boumediene-2008]
   terms:
     - term: AUMF
-      definition: An authorization for use of military force, a joint resolution that gives the President statutory authority to use force for a stated purpose. Modern AUMFs declare themselves the specific authorization the War Powers Resolution requires.
+      definition: >-
+        An authorization for use of military force: a law letting the President use force for
+        a stated purpose, short of declaring war.
+      more: >-
+        An AUMF can limit the enemy, the place, the purpose, and the time, or leave them open.
+        The [[aumf-2001]] names no enemy and has no end date. The [[aumf-gulf-1991|1991]] and
+        [[aumf-iraq-2002|2002]] authorizations were tied to Iraq, and both were repealed in
+        December 2025. Modern AUMFs say they are the specific authorization the [[wpr-1973]]
+        calls for, which keeps the 60-day clock from running out on the operation.
     - term: Hostilities
-      definition: The War Powers Resolution's trigger term, which it never defines. Most disputes over the resolution turn on whether an operation amounts to hostilities.
+      definition: >-
+        The situation that triggers the War Powers Resolution's report to Congress and 60-day
+        clock. The resolution does not define it.
+      more: >-
+        Sec. 4(a)(1) covers forces sent 'into hostilities or into situations where imminent
+        involvement in hostilities is clearly indicated by the circumstances', and only a
+        report under that paragraph starts the clock. Administrations have argued that some
+        operations fall short of it, as over Libya in 2011; critics answer that the reading
+        lets an operation continue without Congress. Most disputes over the [[wpr-1973]] turn
+        on this word.
     - term: 60-day clock
-      definition: Under WPR Sec. 5(b), forces must be withdrawn within 60 days of a required report, plus 30 days for safe withdrawal, unless Congress authorizes the operation.
+      definition: >-
+        The War Powers Resolution's deadline to withdraw forces from hostilities unless
+        Congress authorizes the operation.
+      more: >-
+        The clock starts when a report under Sec. 4(a)(1) is submitted or was due, 48 hours
+        after forces go in. The President gets up to 30 more days by certifying that the
+        safety of the forces requires it. Congress can stop the clock by declaring war,
+        passing a specific authorization, or extending the period by law (Sec. 5(b)).
+        Presidents usually report 'consistent with' the [[wpr-1973]] without naming Sec.
+        4(a)(1), which leaves it disputed whether the clock is running.
   questions:
     - q: What starts the War Powers Resolution's 60-day clock?
       a: A report under Sec. 4(a)(1), due within 48 hours of introducing forces into hostilities or imminent hostilities. Presidents often file reports 'consistent with' the resolution instead, which is why the clock rarely binds. See [[wpr-1973]].
@@ -324,25 +400,95 @@
   terms:
     - term: Authorization
       hover: false        # also an everyday word here; no popup
-      definition: "A law that establishes or continues an agency or program and may recommend funding levels, but does not itself provide money."
+      definition: >-
+        A law that creates or continues a program or agency and may recommend funding for it.
+        It does not provide money.
+      more: >-
+        The annual [[ndaa-annual|NDAA]] is the main example here. By law, most defense money
+        may not be appropriated without one (10 U.S.C. 114), and House rules allow a point of
+        order against an unauthorized appropriation. The two can still part ways: an
+        authorized program that gets no appropriation spends nothing, and Congress often funds
+        programs whose authorizations have lapsed.
     - term: Appropriation
-      definition: "Budget authority provided by law to incur obligations and make payments for specified purposes. No money may be drawn from the Treasury without one."
+      definition: >-
+        A law that provides money: the authority to commit funds and make payments for stated
+        purposes.
+      more: >-
+        The Constitution bars drawing money from the Treasury without one (Article I, Section
+        9). Each sets three limits: the purpose (31 U.S.C. 1301(a)), the amount, and how long
+        the money is available, often one year for operating costs and longer for weapons and
+        construction. The [[antideficiency]] enforces them. Most national security money comes
+        through two annual acts, for [[defense-approps-annual|defense]] and for the
+        [[sfops-approps-annual|State Department and foreign operations]].
     - term: Obligation
       hover: false        # also an everyday word here; no popup
-      definition: "A binding commitment, such as a contract or grant, that will require a payment. The Antideficiency Act bars obligations beyond, or in advance of, an appropriation."
+      definition: >-
+        A binding commitment to pay, such as a signed contract or an awarded grant.
+      more: >-
+        Money moves in steps: Congress appropriates it, the Office of Management and Budget
+        apportions it, the agency obligates it, and the Treasury pays it out, which is called
+        an outlay. Funds must be obligated before the appropriation expires; the account then
+        closes for good five years later (31 U.S.C. 1552). Obligating more than Congress
+        provided, or before it did, violates the [[antideficiency]].
     - term: Apportionment
-      definition: "The Office of Management and Budget's division of an appropriation by time period or project, which agencies need before they may obligate funds."
+      definition: >-
+        The Office of Management and Budget's release of an appropriation to an agency in
+        portions, by time period or project.
+      more: >-
+        Congress requires it so that agencies do not run out of money before the year ends (31
+        U.S.C. 1512 and 1513). Spending more than an apportionment allows violates the
+        [[antideficiency]]. A reserve may be held back only for contingencies, for savings, or
+        as a law provides. Because apportionment controls when money moves, it is also where
+        many disputes under the [[impoundment-1974]] begin.
     - term: Transfer
       hover: false        # also an everyday word here; no popup
-      definition: "Moving budget authority from one appropriation account to another. Allowed only when a statute authorizes it, as Sec. 8005 does for the Defense Department."
+      definition: >-
+        Moving money from one appropriation account to another. It needs authority in law.
+      more: >-
+        The rule is 31 U.S.C. 1532. The Defense Department's general authority is
+        [[sec8005-transfer|Sec. 8005]] of each year's appropriations act: capped, limited to
+        higher-priority needs arising from unforeseen military requirements, and never for an
+        item Congress denied. The NDAA carries a matching provision, usually section 1001.
+        Compare a reprogramming, which moves money within an account.
     - term: Reprogramming
-      definition: "Shifting funds within an account from one purpose to another, governed mainly by notification to the Appropriations Committees rather than by statute."
+      definition: >-
+        Shifting money from one purpose to another within the same appropriation account.
+      more: >-
+        No statute is needed, because the money stays in its account; the check is notice to
+        Congress. For larger shifts the Defense Department asks the armed services and
+        appropriations committees to approve first, a practice the committees set rather than
+        a rule in the Code. Moving money between accounts is a transfer, which needs authority
+        such as [[sec8005-transfer|Sec. 8005]] of the defense appropriations act.
     - term: Rescission
-      definition: "A law cancelling budget authority before it is obligated. The President may propose one under the Impoundment Control Act."
+      definition: >-
+        A law that cancels money Congress has already provided, before it is obligated.
+      more: >-
+        The President may propose one in a special message under the [[impoundment-1974]] and
+        hold the funds for 45 days of continuous session; if Congress does not pass it, the
+        money must be released. Congress enacted one in July 2025 (Pub. L. 119-28). A *pocket
+        rescission* is proposed so late in the fiscal year that the funds expire first. GAO
+        says the act does not permit that; in 2025 the Supreme Court let funds be withheld
+        while the question is litigated.
     - term: Deferral
-      definition: "A temporary withholding of funds, allowed under the Impoundment Control Act only for limited reasons and not past the end of the fiscal year."
+      definition: >-
+        A temporary hold on spending, allowed only for limited reasons and not past the end of
+        the fiscal year.
+      more: >-
+        The [[impoundment-1974]] allows one only to provide for contingencies, to achieve
+        savings from greater efficiency or changed requirements, or as another law
+        specifically provides (2 U.S.C. 684). Disagreeing with the program is not on the list.
+        The President must report each deferral to Congress. A deferral delays spending; a
+        rescission cancels it.
     - term: Continuing resolution
-      definition: "A joint resolution that funds agencies, usually at the prior year's rate, when regular appropriations are not enacted. It generally bars new programs and production increases."
+      definition: >-
+        A stopgap law that funds agencies, usually at the prior year's rate, when regular
+        appropriations are late.
+      more: >-
+        It generally bars new programs and higher production rates, so the Defense Department
+        cannot start what the new budget planned. Exceptions written into it, called
+        *anomalies*, can raise funding or extend an expiring law; the fall 2026 resolution
+        extended the [[dpa-1950]] this way. If one runs out with nothing to replace it, the
+        [[antideficiency]] requires agencies to stop all but excepted work.
   questions:
     - q: What is the difference between the NDAA and the Defense appropriations act?
       a: The [[ndaa-annual]] authorizes programs, sets policy, and recommends funding levels. The [[defense-approps-annual]] provides the budget authority the Defense Department can actually obligate. An authorized program with no appropriation spends nothing.
@@ -429,11 +575,37 @@
   cases: [dames-moore-1981, learning-resources-2026, hlp-2010]
   terms:
     - term: National emergency
-      definition: A presidential declaration under the National Emergencies Act that unlocks standby statutory powers. The President must specify which powers are being used, and emergencies lapse unless renewed each year.
+      definition: >-
+        A presidential declaration that unlocks emergency powers Congress has already written
+        into other laws.
+      more: >-
+        Under the [[nea-1976]] the President must name the powers being used and renew the
+        declaration every year, or it lapses. Congress can end one by joint resolution, which
+        the President can veto. Dozens are in effect, most of them sanctions programs under
+        [[ieepa-1977|IEEPA]]. A declaration can also open military powers, such as emergency
+        construction under [[sec2808-milcon-1982|Section 2808]] and a partial call-up of the
+        reserves.
     - term: Blocking
-      definition: Freezing property and interests in property within U.S. jurisdiction and prohibiting transactions in them, the core tool of IEEPA sanctions.
+      definition: >-
+        Freezing property within U.S. reach and barring any dealing in it. It is the core tool
+        of U.S. sanctions.
+      more: >-
+        The owner keeps title but can do nothing with the property without a license from the
+        Treasury Department's Office of Foreign Assets Control (OFAC). The power comes from
+        Sec. 203 of [[ieepa-1977|IEEPA]]. OFAC names blocked persons on its Specially
+        Designated Nationals list, and treats a company that blocked persons own by half or
+        more as blocked too. *Confiscation*, which takes title, is allowed only when the
+        United States is in armed hostilities or has been attacked.
     - term: Secondary sanctions
-      definition: Penalties on foreign persons, not just U.S. persons, for dealing with a sanctioned country or sector. The Iran Sanctions Act pioneered them.
+      definition: >-
+        Penalties on foreign companies or people for dealing with a sanctioned target, even
+        outside U.S. jurisdiction.
+      more: >-
+        Primary sanctions bind U.S. persons. Secondary sanctions make foreigners choose
+        between the target and the United States, usually by threatening their access to U.S.
+        banks, contracts, or visas. The [[iran-sanctions-1996]] pioneered them. Sec. 231 of
+        [[caatsa-2017|CAATSA]] applies them to major purchases from Russia's defense sector,
+        as with Turkey's S-400 missiles.
   questions:
     - q: What must a President do before using IEEPA's powers?
       a: Declare a national emergency under the [[nea-1976]] over an unusual and extraordinary threat that originates largely outside the United States. See [[ieepa-1977]].
@@ -518,13 +690,40 @@
   pages: [{label: "Title 10 and Title 50", href: "../../title10-title50.qmd"}]
   terms:
     - term: Covert action
-      definition: Activity to influence conditions abroad where the U.S. role is intended not to be apparent or acknowledged. It requires a written presidential finding and notice to the intelligence committees. Defined at 50 U.S.C. 3093(e).
+      definition: >-
+        Activity to influence conditions abroad in which the U.S. role is not meant to be
+        apparent or acknowledged.
+      more: >-
+        It requires a written presidential finding and notice to the intelligence committees
+        (50 U.S.C. 3093). The definition leaves out intelligence collection, traditional
+        diplomatic and military activities, and law enforcement, so an operation can be secret
+        without being covert action. *Clandestine* means the operation is hidden; *covert*
+        means the sponsor is. Today's rules come from the [[iaa-1991]], enacted after
+        Iran-Contra.
     - term: Finding
       hover: false        # also an everyday word here; no popup
-      definition: A written presidential determination that a covert action is necessary to support identifiable foreign policy objectives.
+      definition: >-
+        The President's written decision that a covert action is necessary to support
+        identifiable foreign policy objectives and is important to national security.
+      more: >-
+        It must come before the action, name the agencies taking part, and may not authorize
+        anything that violates the Constitution or a statute; in an emergency it may be
+        written up within 48 hours. It goes to the two intelligence committees before the
+        action begins. In extraordinary circumstances the President may tell only the 'Gang of
+        Eight': the leaders of both parties in each chamber and on each intelligence
+        committee. The requirement began with the [[hughes-ryan-1974]].
     - term: Traditional military activities
       aliases: [traditional military activity]
-      definition: The exception that keeps military operations out of the covert action definition, and with it outside the finding process.
+      definition: >-
+        Military operations that Congress left out of the definition of covert action, so they
+        need no presidential finding.
+      more: >-
+        The statute does not define the phrase. The 1991 conference report on the [[iaa-1991]]
+        described activities under a U.S. military commander, before or during expected or
+        ongoing hostilities, where the U.S. role in the overall operation is apparent or will
+        be acknowledged. [[sec394-cyber-2018|Section 394 of Title 10]] settles one case:
+        clandestine military cyber operations count. The armed services committees oversee
+        these operations, not the intelligence committees.
   questions:
     - q: What did the Hughes-Ryan Amendment require?
       a: That no funds be spent on CIA operations abroad other than intelligence collection unless the President found the operation important to national security and reported it to Congress. The Intelligence Authorization Act for Fiscal Year 1991 repealed and replaced it. See [[hughes-ryan-1974]] and [[iaa-1991]].
@@ -596,11 +795,36 @@
   cases: [clapper-2013]
   terms:
     - term: Section 702
-      definition: The FISA authority, added in 2008, to target non-U.S. persons reasonably believed to be abroad with compelled help from U.S. providers, under annual court-approved certifications instead of individual orders.
+      definition: >-
+        The part of FISA that lets the government collect foreigners' communications from U.S.
+        companies without individual court orders.
+      more: >-
+        It may target only non-U.S. persons reasonably believed to be abroad. Once a year the
+        Foreign Intelligence Surveillance Court approves the program's certifications and its
+        rules for targeting, minimizing, and searching, rather than each target. Americans'
+        messages with targets are collected along the way, which is the source of most of the
+        debate. Added by the [[fisa-amendments-2008|FISA Amendments Act]] in 2008, it lapsed
+        in June 2026; check its current status.
     - term: U.S. person query
-      definition: A search of lawfully collected data using a term associated with an American. RISAA's changes concentrated on how the FBI may run them.
+      definition: >-
+        A search of data already collected under Section 702, using a term tied to an
+        American.
+      more: >-
+        Critics call it a backdoor search, because the government could not have targeted the
+        American this way; defenders answer that the data was lawfully collected.
+        [[risaa-2024|RISAA]], the 2024 reauthorization, requires FBI personnel to get a
+        supervisor's or attorney's approval first, with an exception for threats to life, and
+        bars searches meant only to find evidence of a crime. A House amendment to require a
+        warrant failed on a tie vote.
     - term: Sunset
-      definition: A date on which an authority expires unless Congress extends it.
+      definition: >-
+        A date on which a law or authority expires unless Congress extends it.
+      more: >-
+        Sunsets make Congress revisit a power, and give members a chance to change it; they
+        also leave agencies and companies unsure what the rules will be. Three examples from
+        this wiki, as last checked: the [[dpa-1950]]'s main authorities (December 11, 2026),
+        the [[usai-2016]] (December 31, 2029), and the [[coins-2025|COINS Act]] (December 18,
+        2032). Section 702 of FISA shows what happens otherwise: it lapsed in June 2026.
   questions:
     - q: What must the government show the FISA court for a traditional surveillance order?
       a: That the target is a foreign power or an agent of a foreign power. See [[fisa-1978]].
@@ -678,12 +902,29 @@
   pages: [{label: "Title 10 and Title 50", href: "../../title10-title50.qmd"}]
   terms:
     - term: Combatant commander
-      definition: The commander of a unified combatant command, who receives operational orders from the President through the Secretary of Defense.
+      definition: >-
+        The general or admiral who leads a combatant command and takes operational orders from
+        the President through the Secretary of Defense.
+      more: >-
+        Under 10 U.S.C. 164 the commander directs operations, joint training, and logistics
+        for the forces assigned, and answers to the President and the Secretary for the
+        mission. The [[goldwater-nichols-1986]] gave commanders this authority. Each must also
+        send Congress a list of unfunded priorities every year (10 U.S.C. 222a).
     - term: Surrogate force
-      definition: A foreign force supporting U.S. special operations toward U.S. objectives, funded under 10 U.S.C. 127e, as distinct from a partner force built up for its own missions.
-    - term: Traditional military activity
-      hover: false        # same term as Traditional military activities, which has it as an alias
-      definition: A military operation outside the covert action definition. Section 394 classifies clandestine military cyber activity this way.
+      definition: >-
+        A foreign force that U.S. special operations forces support so that it helps carry out
+        U.S. counterterrorism missions.
+      more: >-
+        The authority is [[sec127e-2004]]: a yearly cap, the agreement of the chief of mission
+        (normally the U.S. ambassador), and notice to the defense committees. A *partner
+        force*, by contrast, is trained and equipped for its own country's missions, usually
+        under [[seccoop-2016|10 U.S.C. 333]]. Which one a group is decides who pays, who must
+        agree, and who in Congress is told.
+    - term: Traditional military activities
+      hover: false        # defined in full under the intelligence oversight unit
+      definition: >-
+        Military operations outside the covert action definition. Section 394 counts
+        clandestine military cyber operations among them.
   questions:
     - q: Under Goldwater-Nichols, who is the principal military adviser to the President?
       a: The Chairman of the Joint Chiefs of Staff. The act also ran the chain of command from the President through the Secretary of Defense to the combatant commanders. See [[goldwater-nichols-1986]].
@@ -760,9 +1001,26 @@
   further: [militia-acts-1792, militia-act-1795, nda-amendments-1920, nda-amendments-1933, title32-usc, hsa-2002, alien-enemies-1798]
   terms:
     - term: Title 32 status
-      definition: National Guard duty under the command of a state governor, often with federal funding. Posse Comitatus does not apply.
+      definition: >-
+        National Guard duty under a governor's command, usually paid for by the federal
+        government.
+      more: >-
+        It sits between state active duty, which the state commands and pays for, and federal
+        service under Title 10, which the President commands. Because the governor commands,
+        the [[posse-comitatus-1878]] does not apply, and the Guard may help enforce the law
+        where state law allows. Under [[sec502f-guard]] Guard members may take on missions the
+        President or the Secretary of Defense requests without leaving this status.
     - term: Federalization
-      definition: Ordering Guard members into federal service under Title 10, which places them under the President and within Posse Comitatus limits unless an exception applies.
+      definition: >-
+        Ordering National Guard members into federal service, which moves them from their
+        governor's command to the President's.
+      more: >-
+        The routes are the [[reserve-mobilization|mobilization statutes]] in Title 10, among
+        them Section 12406 for invasion, rebellion, or inability to execute the laws, and the
+        [[insurrection-1807]]. Federalized Guard members come under the
+        [[posse-comitatus-1878]], so they may not enforce civilian law unless an exception
+        applies. In December 2025 the Supreme Court left in place an order blocking one
+        federalization under Section 12406, without settling the question.
   questions:
     - q: What does the Posse Comitatus Act prohibit?
       a: Using federal military forces to execute the laws unless the Constitution or an act of Congress expressly authorizes it. See [[posse-comitatus-1878]].
@@ -847,11 +1105,38 @@
   pages: [{label: "Title 10 and Title 50: neighboring titles", href: "../../title10-title50.qmd#neighboring-titles"}]
   terms:
     - term: Security cooperation
-      definition: "Defense Department activities with foreign security forces, such as training, equipping, and advising, under Title 10. Most of the authorities were gathered into Chapter 16 in 2016, and the armed services committees oversee them."
+      definition: >-
+        Defense Department work with foreign militaries, such as training, equipping,
+        exercises, and advising, under Title 10.
+      more: >-
+        Its purposes are to build partners' capabilities, gain access, and strengthen
+        relationships (10 U.S.C. 301). Most of the authorities were gathered into
+        [[seccoop-2016|Chapter 16 of Title 10]] in 2016. The main one, Section 333, needs the
+        State Department's agreement. Defense appropriations pay for it, and the armed
+        services committees oversee it.
     - term: Security assistance
-      definition: "Programs authorized mainly in Title 22, funded in the State-foreign operations act, and run under State Department policy direction, that provide defense articles, training, and services to foreign governments, such as FMF, IMET, and Peacekeeping Operations."
+      definition: >-
+        Programs that give or sell weapons, training, and services to foreign governments
+        under State Department direction.
+      more: >-
+        The authorities are in Title 22, chiefly the [[faa-1961]] and the [[aeca-1976]]. The
+        main programs are [[fmf|Foreign Military Financing]], [[imet|IMET]] training, and
+        [[pko-551|Peacekeeping Operations]], paid for in the
+        [[sfops-approps-annual|State-foreign operations act]]. The Defense Department carries
+        out much of the work, but the State Department sets the policy, and the foreign
+        affairs committees oversee it. Security cooperation is the Defense Department's own
+        counterpart.
     - term: Leahy vetting
-      definition: Screening foreign security force units for credible information of gross violations of human rights before they receive U.S. assistance.
+      definition: >-
+        Checking a foreign security unit for credible information of gross human rights
+        violations before it gets U.S. help.
+      more: >-
+        The [[leahy-laws]] bar aid to a unit, not to a country, so the United States can keep
+        working with other units. The State Department's version covers aid under the
+        [[faa-1961]] and the [[aeca-1976]]; the Defense Department's covers its own training
+        and equipment. Aid can resume when the government takes effective steps to bring those
+        responsible to justice. A common criticism is that the laws are applied unevenly from
+        country to country.
   questions:
     - q: What do the Leahy Laws bar?
       a: U.S. assistance to any unit of a foreign security force when there is credible information that the unit committed a gross violation of human rights. There are two parallel provisions, one for State and one for Defense. See [[leahy-laws]].
@@ -887,12 +1172,14 @@
     through CFIUS as expanded by FIRRMA. Nonproliferation conditions and the Taiwan
     Relations Act show how Congress attaches policy to transfers.
 
-    Separate three regimes. Arms exports fall under the AECA, with State Department
+    Separate four regimes. Arms exports fall under the AECA, with State Department
     licenses for commercial sales and congressional review of major sales. Dual-use
     exports fall under ECRA and are run by the Commerce Department. Foreign investment
     in U.S. businesses is reviewed by CFIUS under Section 721 of the
-    [[dpa-1950|Defense Production Act]]. Within the first regime, FMF pays and FMS
-    delivers, which is how most U.S. weapons reach partners.
+    [[dpa-1950|Defense Production Act]]. U.S. investment in sensitive technology in China
+    and other countries of concern has been limited since December 2025 by the
+    [[coins-2025|COINS Act]], which the Treasury Department runs. Within the first regime,
+    FMF pays and FMS delivers, which is how most U.S. weapons reach partners.
   objectives:
     - Explain the congressional review process for major arms sales.
     - Distinguish arms export controls from dual-use export controls.
@@ -933,19 +1220,69 @@
       future, the commitment to make defensive arms available, and the requirement to
       maintain U.S. capacity to resist coercion. Arms sales to Taiwan go through the
       AECA like other sales.
-  further: [pda-506, usai-2016, tera-2022, eda-516, aeca-amendments-1986, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978]
+  further: [coins-2025, pda-506, usai-2016, tera-2022, eda-516, aeca-amendments-1986, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978]
   terms:
     - term: Congressional notification
-      definition: Advance notice to Congress of a proposed major arms sale, which opens a period in which Congress may pass a joint resolution of disapproval.
+      definition: >-
+        Formal advance notice to Congress of a major arms sale, which opens a period in which
+        Congress can try to block it.
+      more: >-
+        Under Sec. 36 of the [[aeca-1976]] Congress has 30 days, or 15 for NATO members and a
+        few close partners, to pass a joint resolution of disapproval. The President can veto
+        it, and can skip the wait by declaring an emergency; no resolution has ever survived a
+        veto. Much of the real influence comes earlier, in an informal review in which the
+        leaders of the two foreign affairs committees can hold a sale.
     - term: Dual-use item
-      definition: Goods, software, or technology with both civilian and military uses, controlled by the Commerce Department under ECRA.
+      definition: >-
+        Goods, software, or technology with both civilian and military uses, such as advanced
+        computer chips.
+      more: >-
+        The Commerce Department licenses their export under the [[ecra-2018]], through the
+        Commerce Control List and rules about particular buyers, such as the Entity List.
+        Weapons and other items on the U.S. Munitions List are licensed separately, by the
+        State Department under the [[aeca-1976]]. Which list an item is on decides which
+        agency licenses it and which committees oversee it.
     - term: CFIUS
-      definition: The Committee on Foreign Investment in the United States, which reviews foreign acquisitions and investments for national security risk.
+      definition: >-
+        The Committee on Foreign Investment in the United States, which reviews foreign
+        investments for national security risk.
+      more: >-
+        The Treasury Secretary chairs it. A review takes up to 45 days and an investigation up
+        to 45 more; the committee can require changes to a deal, but only the President can
+        block one, within 15 days (50 U.S.C. 4565). [[firrma-2018|FIRRMA]] extended its reach
+        from takeovers to some smaller investments and real estate. It covers money coming in;
+        the [[coins-2025|COINS Act]] covers U.S. money going out.
+    - term: Outbound investment
+      definition: >-
+        Money that U.S. people and companies invest in other countries, including in foreign
+        technology companies.
+      more: >-
+        The [[coins-2025|COINS Act]] of 2025 lets the Treasury Department prohibit, or require
+        notice of, U.S. investment in five kinds of sensitive technology in China and other
+        countries of concern. The worry is that U.S. investors bring know-how and contacts as
+        well as money. The program began with a 2023 executive order; [[firrma-2018|CFIUS]]
+        does the reverse job, screening foreign investment in the United States.
     - term: Foreign Military Sales
-      definition: "Government-to-government sales administered by the Defense Department, in contrast to direct commercial sales, which companies make under State Department export licenses."
+      definition: >-
+        Government-to-government sales of U.S. weapons, services, and training, run by the
+        Defense Department.
+      more: >-
+        The State Department approves each sale; the Defense Department [[fms|fills it]] from
+        its own stocks or by contracting with industry, and the buyer pays, normally in
+        advance. Some buyers pay with U.S. grants ([[fmf]]). The alternative is a *direct
+        commercial sale*, in which a company sells under a State Department export license.
+        Above set dollar amounts, both kinds need notice to Congress.
     - term: Drawdown
       hover: false        # also an everyday word here; no popup
-      definition: "Transfer of defense articles and services from existing U.S. stocks under Sec. 506 of the Foreign Assistance Act, replaced later with new appropriations."
+      definition: >-
+        Sending weapons, equipment, or training to a partner from existing U.S. stocks,
+        without a new appropriation.
+      more: >-
+        The authority is [[pda-506|Sec. 506 of the Foreign Assistance Act]], with yearly caps:
+        100 million dollars for an unforeseen emergency, 200 million for listed purposes, and
+        up to 1 billion for Taiwan. It is the fastest way to arm a partner, because the
+        equipment already exists, but replacing it takes a separate appropriation. The
+        [[usai-2016]] takes the slower route, buying new equipment.
   questions:
     - q: What role does the AECA give Congress in major arms sales?
       a: Advance notice and a procedure to block a sale by joint resolution. The act also sets the purposes for which U.S. weapons may be sold and requires licenses for commercial sales. See [[aeca-1976]].
@@ -1023,13 +1360,46 @@
   further: [mil-commissions-2006, ucmj-1950, aumf-2001, wps-2017, wiesel-2018, aeca-1976]
   terms:
     - term: Civilian harm mitigation and response
-      definition: The Defense Department's term, abbreviated CHMR, for preventing, mitigating, and responding to civilian casualties and other harm from military operations.
+      definition: >-
+        The Defense Department's term, shortened to CHMR, for preventing civilian casualties
+        and responding when they happen.
+      more: >-
+        Congress has written four parts of it into law: a public [[civcas-report-2017|yearly
+        report]], a [[civcas-policy-2018|policy]] with a senior official in charge,
+        [[ex-gratia-2019|payments]] to those harmed, and a [[cp-coe-2022|center]] to run the
+        work. The Department's own program came from a 2022 action plan and a 2023
+        instruction. Its staff was cut sharply in 2025 and 2026 while the statutes stayed in
+        force.
     - term: Ex gratia payment
-      definition: A voluntary payment to a harmed civilian or family that does not admit legal liability. Since 2019, Sec. 1213 of the FY2020 NDAA is the sole authority for such payments for harm from the use of force.
+      definition: >-
+        A voluntary payment to a civilian harmed by U.S. operations, made without admitting
+        legal liability.
+      more: >-
+        Since 2019, [[ex-gratia-2019|Sec. 1213 of the FY2020 NDAA]] has been the only
+        authority for such payments for harm from the use of force, with a cap of 3 million
+        dollars a year and an end date of December 31, 2033. It exists because the
+        [[foreign-claims-1942]] does not cover combat. The payment is discretionary: the law
+        requires a way for civilians to report harm, not that they be paid.
     - term: Combat exclusion
-      definition: The Foreign Claims Act's bar on claims arising from combat, which is why combat harm needs a separate ex gratia authority.
+      definition: >-
+        The rule that the Foreign Claims Act does not pay for harm caused by combat.
+      more: >-
+        The [[foreign-claims-1942]] covers harm from noncombat activities, but not claims that
+        arise from enemy action or result directly or indirectly from U.S. combat, apart from
+        some aircraft accidents (10 U.S.C. 2734(b)(3)). Someone hurt abroad in a traffic
+        accident with a U.S. military truck can file a claim; someone hurt in an airstrike
+        cannot. That gap is why Congress created a separate authority for [[ex-gratia-2019|ex
+        gratia payments]].
     - term: Center of Excellence
-      definition: The Civilian Protection Center of Excellence at 10 U.S.C. 184, the Department's statutory focal point for civilian harm data, guidance, and lessons learned.
+      definition: >-
+        The Civilian Protection Center of Excellence, the Defense Department's office for
+        civilian harm, required by 10 U.S.C. 184.
+      more: >-
+        Its duties in law include standard reporting of civilian harm, a database of casualty
+        information, lessons learned that feed into training and tactics, and a public yearly
+        report ([[cp-coe-2022]]). Because Congress put it in the Code, the Department cannot
+        abolish it on its own. The dispute since 2025 is whether a center cut to a handful of
+        staff still does what the law requires.
   questions:
     - q: Why can't someone harmed in a U.S. airstrike claim under the Foreign Claims Act?
       a: The act excludes claims arising from enemy action or resulting directly or indirectly from U.S. combat, apart from some aircraft accidents. Combat harm is addressed through [[ex-gratia-2019|ex gratia payments]] instead. See [[foreign-claims-1942]].

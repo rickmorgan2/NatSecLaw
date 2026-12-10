@@ -16,34 +16,72 @@ unit_of <- function(id) {
   paste(purrr::map_chr(hits, "id"), collapse = " ")
 }
 
+# card text: links flattened, HTML escaped, *emphasis* kept
+txt   <- \(x) gsub("\\*([^*]+)\\*", "<em>\\1</em>", htmltools::htmlEscape(plain_wiki(x, statutes)))
+para  <- \(x) paste0("<p>", x, "</p>")
+part  <- \(label, x) paste0("<p class=\"fc-label\">", label, "</p>", x)
+items <- \(x) paste0("<ul>", paste0("<li>", txt(x), "</li>", collapse = ""), "</ul>")
+unit_title <- \(ids) {
+  u <- purrr::keep(units, \(x) x$id %in% strsplit(ids, " ")[[1]])
+  if (length(u)) paste0("Unit ", paste(purrr::map_int(u, "number"), collapse = ", "))
+}
+
+# statutes: what it does, its first provisions, why it matters, and where it stands
+statute_back <- function(s) {
+  flux <- grepl("Check current status", s$status_note)
+  paste0(
+    para(txt(s$summary)),
+    part("Key provisions", items(utils::head(s$provisions[[1]], 3))),
+    part("Why it matters", para(txt(first_sentence(s$significance)))),
+    part("Where it stands", para(paste0(txt(first_sentence(s$status_note, 60)), if (flux) " Check current status.")))
+  )
+}
 statute_cards <- statutes |>
   dplyr::left_join(dplyr::select(links, id, enact_link, code_link), by = "id") |>
+  dplyr::mutate(units = purrr::map_chr(id, unit_of)) |>
   dplyr::transmute(
     kind = "statute", id, front = short, hint = paste(year, "·", topic_name),
-    back = plain_wiki(summary, statutes),
-    meta = paste(status_label, "·", layer_label, dplyr::if_else(is.na(usc), "", paste("·", usc))),
+    prompt = "What does it do, and why does it matter?",
+    back = purrr::map_chr(seq_len(dplyr::n()), \(i) statute_back(dplyr::pick(dplyr::everything())[i, ])),
+    meta = purrr::pmap_chr(list(status_label, layer_label, usc, units), \(st, l, u, un)
+      paste(c(st, l, if (!is.na(u)) u, unit_title(un)), collapse = " · ")),
     topic, topics = purrr::map_chr(topics, paste, collapse = " "), historic, url = paste0("../statutes/", id, ".html"),
-    official = dplyr::coalesce(enact_link, code_link),
-    units = purrr::map_chr(id, unit_of)
+    official = dplyr::coalesce(enact_link, code_link), units
   )
 
+# cases: the holding and vote, why it matters, the laws it decided, and whether it still holds
+case_back <- function(cs) {
+  laws <- statutes$short[match(purrr::map_chr(cs$statutes[[1]], "id"), statutes$id)]
+  paste0(
+    para(paste0("<strong>Holding, ", txt(cs$vote), ".</strong> ", txt(cs$holding))),
+    part("Why it matters", para(txt(first_sentence(cs$significance, 160)))),
+    part("Laws at issue", para(txt(and_join(laws)))),
+    if (!is.na(cs$standing)) part("Where it stands", para(txt(first_sentence(cs$standing))))
+  )
+}
 case_cards <- cases |>
+  dplyr::mutate(units = purrr::map_chr(id, unit_of)) |>
   dplyr::transmute(
-    kind = "case", id, front = short, hint = paste0(year, " · Supreme Court. ", question),
-    back = paste("<strong>Held:</strong>", plain_wiki(holding, statutes)),
-    meta = paste0(name, ", ", citation, " (", year, ")"),
+    kind = "case", id, front = short, hint = paste0(year, " · Supreme Court"), prompt = question,
+    back = purrr::map_chr(seq_len(dplyr::n()), \(i) case_back(dplyr::pick(dplyr::everything())[i, ])),
+    meta = purrr::map2_chr(paste0(name, ", ", citation, " (", year, ")"), units, \(m, un) paste(c(m, unit_title(un)), collapse = " · ")),
     topic, topics = purrr::map_chr(topics, paste, collapse = " "), historic = FALSE, url = paste0("../cases/", id, ".html"),
-    official = opinion_url,
-    units = purrr::map_chr(id, unit_of)
+    official = opinion_url, units
   )
 
-term_cards <- purrr::map(units, \(u) purrr::map(u$terms, \(t) tibble::tibble(
-  kind = "term", id = paste0(u$id, "-", tolower(gsub("[^A-Za-z]+", "-", t$term))),
-  front = t$term, hint = paste0("Key term, Unit ", u$number), back = t$definition,
-  meta = u$title, topic = "", topics = "", historic = FALSE, url = paste0("units/", u$id, ".html"),
-  official = NA_character_, units = u$id
-)) |> purrr::list_rbind()) |>
-  purrr::list_rbind()
+# terms: the short definition, then how it works; the id keeps saved progress from before
+# the NDAA terms joined the deck
+term_cards <- merge_glossary(load_glossary(units)) |>
+  dplyr::transmute(
+    kind = "term",
+    id = paste0(purrr::map_chr(units, \(u) if (length(u)) u[[1]] else "ndaa"), "-", tolower(gsub("[^A-Za-z]+", "-", term))),
+    front = term, hint = paste0("Key term · ", purrr::map_chr(sources, \(s) sub(":.*", "", s[[1]]))),
+    prompt = "What does it mean, and how does it work?",
+    back = paste0(para(paste0("<strong>", txt(definition), "</strong>")), dplyr::if_else(is.na(more), "", para(txt(more)))),
+    meta = purrr::map_chr(sources, paste, collapse = " · "),
+    topic = "", topics = "", historic = FALSE, url = paste0("glossary.html#", anchor),
+    official = NA_character_, units = purrr::map_chr(units, paste, collapse = " ")
+  )
 
 cards <- dplyr::bind_rows(statute_cards, case_cards, term_cards)
 ```
@@ -73,7 +111,7 @@ cat(
   "</div>",
   "<p id=\"fc-status\" class=\"fc-status\"></p>",
   "</div>",
-  "<script>window.FLASHCARDS = ", jsonlite::toJSON(cards, na = "null"), ";</script>",
+  "<script>window.FLASHCARDS = ", gsub("</", "<\\/", jsonlite::toJSON(cards, na = "null"), fixed = TRUE), ";</script>",
   sep = "\n"
 )
 ```
@@ -140,9 +178,9 @@ cat(
     card.classList.toggle("is-known", mastered(c.id));
     card.setAttribute("data-topic", c.topic || "");
     card.innerHTML = flipped
-      ? '<div class="fc-back"><p>' + c.back + '</p><p class="fc-meta">' + c.meta + '</p><p class="fc-links"><a href="' + c.url + '">Open the page</a>' +
+      ? '<div class="fc-back">' + c.back + '<p class="fc-meta">' + c.meta + '</p><p class="fc-links"><a href="' + c.url + '">' + (c.kind === "term" ? "Open the glossary" : "Open the page") + '</a>' +
         (c.official ? ' · <a href="' + c.official + '" target="_blank" rel="noopener">' + (c.kind === "case" ? "Opinion" : "Official text") + '</a>' : '') + '</p></div>'
-      : '<div class="fc-front"><div class="fc-title">' + c.front + '</div><div class="fc-hint">' + c.hint + '</div><div class="fc-tap">Tap or click to flip</div></div>';
+      : '<div class="fc-front"><div class="fc-title">' + c.front + '</div><div class="fc-hint">' + c.hint + '</div><div class="fc-prompt">' + c.prompt + '</div><div class="fc-tap">Tap or click to flip</div></div>';
     status.textContent = "Card " + (i + 1) + " of " + deck.length + " · " + dueCount + " due for review · " + doneCount + " well learned";
   }
 

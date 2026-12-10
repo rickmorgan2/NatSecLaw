@@ -12,7 +12,7 @@ toc: true
 
 The Arms Export Control Act governs weapons sales and gives Congress notice of major sales and a way to block them. Most major sales go through Foreign Military Sales, often paid for with Foreign Military Financing grants, while drawdown and the Ukraine Security Assistance Initiative are the fast and slow paths for arming a partner at war. Export controls on dual-use technology now rest on the Export Control Reform Act, and foreign investment review runs through CFIUS as expanded by FIRRMA. Nonproliferation conditions and the Taiwan Relations Act show how Congress attaches policy to transfers.
 
-Separate three regimes. Arms exports fall under the AECA, with State Department licenses for commercial sales and congressional review of major sales. Dual-use exports fall under ECRA and are run by the Commerce Department. Foreign investment in U.S. businesses is reviewed by CFIUS under Section 721 of the [Defense Production Act](../../statutes/dpa-1950.qmd). Within the first regime, FMF pays and FMS delivers, which is how most U.S. weapons reach partners.
+Separate four regimes. Arms exports fall under the AECA, with State Department licenses for commercial sales and congressional review of major sales. Dual-use exports fall under ECRA and are run by the Commerce Department. Foreign investment in U.S. businesses is reviewed by CFIUS under Section 721 of the [Defense Production Act](../../statutes/dpa-1950.qmd). U.S. investment in sensitive technology in China and other countries of concern has been limited since December 2025 by the [COINS Act](../../statutes/coins-2025.qmd), which the Treasury Department runs. Within the first regime, FMF pays and FMS delivers, which is how most U.S. weapons reach partners.
 
 ## What you should be able to do
 
@@ -110,7 +110,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978")
+unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "coins-2025", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -121,6 +121,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Further reading
 
+- [COINS Act (outbound investment)](../../statutes/coins-2025.qmd){.subj}: Limits U.S. investment in sensitive technology in China and other countries of concern. The Treasury Department may prohibit U.S. persons from investing in advanced semiconductors, artificial intelligence, quantum information, high-performance computing, and hypersonics there, and must require notice of other investments in those fields.
 - [Presidential drawdown (Sec. 506)](../../statutes/pda-506.qmd){.subj}: Lets the President send weapons, equipment, services, and training from existing Defense Department stocks to a foreign country in an emergency or for listed purposes, without a new appropriation.
 - [Ukraine Security Assistance Initiative](../../statutes/usai-2016.qmd){.subj}: The Defense Department's authority to provide security assistance and intelligence support, including training, equipment, and logistics, to Ukraine's military and other security forces.
 - [Taiwan Enhanced Resilience Act](../../statutes/tera-2022.qmd){.subj}: Subtitle A of Title LV of the FY2023 defense authorization. It built a U.S.-financed security assistance program for Taiwan: Foreign Military Financing grants authorized at up to 2 billion dollars a year for fiscal 2023 through 2027, a regional contingency stockpile, presidential drawdown of up to 1 billion dollars a year, military education and training, and steps to speed arms sales.
@@ -134,20 +135,25 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Congressional notification**
-:   Advance notice to Congress of a proposed major arms sale, which opens a period in which Congress may pass a joint resolution of disapproval.
+Each term links to a fuller explanation in the glossary.
 
-**Dual-use item**
-:   Goods, software, or technology with both civilian and military uses, controlled by the Commerce Department under ECRA.
+[Congressional notification](../glossary.qmd#g-congressional-notification)
+:   Formal advance notice to Congress of a major arms sale, which opens a period in which Congress can try to block it.
 
-**CFIUS**
-:   The Committee on Foreign Investment in the United States, which reviews foreign acquisitions and investments for national security risk.
+[Dual-use item](../glossary.qmd#g-dual-use-item)
+:   Goods, software, or technology with both civilian and military uses, such as advanced computer chips.
 
-**Foreign Military Sales**
-:   Government-to-government sales administered by the Defense Department, in contrast to direct commercial sales, which companies make under State Department export licenses.
+[CFIUS](../glossary.qmd#g-cfius)
+:   The Committee on Foreign Investment in the United States, which reviews foreign investments for national security risk.
 
-**Drawdown**
-:   Transfer of defense articles and services from existing U.S. stocks under Sec. 506 of the Foreign Assistance Act, replaced later with new appropriations.
+[Outbound investment](../glossary.qmd#g-outbound-investment)
+:   Money that U.S. people and companies invest in other countries, including in foreign technology companies.
+
+[Foreign Military Sales](../glossary.qmd#g-foreign-military-sales)
+:   Government-to-government sales of U.S. weapons, services, and training, run by the Defense Department.
+
+[Drawdown](../glossary.qmd#g-drawdown)
+:   Sending weapons, equipment, or training to a partner from existing U.S. stocks, without a new appropriation.
 
 ## Issues for Congress
 

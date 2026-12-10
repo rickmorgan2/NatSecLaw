@@ -111,14 +111,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Combatant commander**
-:   The commander of a unified combatant command, who receives operational orders from the President through the Secretary of Defense.
+Each term links to a fuller explanation in the glossary.
 
-**Surrogate force**
-:   A foreign force supporting U.S. special operations toward U.S. objectives, funded under 10 U.S.C. 127e, as distinct from a partner force built up for its own missions.
+[Combatant commander](../glossary.qmd#g-combatant-commander)
+:   The general or admiral who leads a combatant command and takes operational orders from the President through the Secretary of Defense.
 
-**Traditional military activity**
-:   A military operation outside the covert action definition. Section 394 classifies clandestine military cyber activity this way.
+[Surrogate force](../glossary.qmd#g-surrogate-force)
+:   A foreign force that U.S. special operations forces support so that it helps carry out U.S. counterterrorism missions.
+
+[Traditional military activities](../glossary.qmd#g-traditional-military-activities)
+:   Military operations outside the covert action definition. Section 394 counts clandestine military cyber operations among them.
 
 ## Issues for Congress
 

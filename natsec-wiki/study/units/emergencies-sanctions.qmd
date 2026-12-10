@@ -160,14 +160,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**National emergency**
-:   A presidential declaration under the National Emergencies Act that unlocks standby statutory powers. The President must specify which powers are being used, and emergencies lapse unless renewed each year.
+Each term links to a fuller explanation in the glossary.
 
-**Blocking**
-:   Freezing property and interests in property within U.S. jurisdiction and prohibiting transactions in them, the core tool of IEEPA sanctions.
+[National emergency](../glossary.qmd#g-national-emergency)
+:   A presidential declaration that unlocks emergency powers Congress has already written into other laws.
 
-**Secondary sanctions**
-:   Penalties on foreign persons, not just U.S. persons, for dealing with a sanctioned country or sector. The Iran Sanctions Act pioneered them.
+[Blocking](../glossary.qmd#g-blocking)
+:   Freezing property within U.S. reach and barring any dealing in it. It is the core tool of U.S. sanctions.
+
+[Secondary sanctions](../glossary.qmd#g-secondary-sanctions)
+:   Penalties on foreign companies or people for dealing with a sanctioned target, even outside U.S. jurisdiction.
 
 ## Issues for Congress
 

@@ -43,7 +43,7 @@ In force. Enacted as Division F of the FY2026 defense authorization; its funding
 ::: {.change}
 [2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 6001-6806 ([139 Stat. 1606](https://www.govinfo.gov/link/statute/139/1606 "Enacted text on GovInfo, at the page where the section begins"))
 
-Enacted the Intelligence Authorization Act for Fiscal Year 2026 as Division F.
+Enacted the Intelligence Authorization Act for Fiscal Year 2026 as Division F. It ended the National Counterproliferation and Biosecurity Center and the Office of Engagement, both under the Director of National Intelligence, and set rules on artificial intelligence, the terrorist watchlist, and FBI investigations of candidates and officeholders.
 
 [How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). The Senate bill carried it as Division F; the House bill had no similar division. The agreement includes it with various modifications. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
 

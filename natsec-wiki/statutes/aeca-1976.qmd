@@ -53,7 +53,7 @@ Replaced the concurrent resolutions by which Congress could block third-country 
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 25 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Symington-Glenn Amendments](symington-glenn.qmd), [Taiwan Relations Act](tra-1979.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd), [Foreign Military Sales](fms.qmd), [Foreign Military Financing](fmf.qmd), [AECA joint resolutions (1986)](aeca-amendments-1986.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

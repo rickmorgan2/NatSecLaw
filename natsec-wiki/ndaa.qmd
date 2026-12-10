@@ -163,31 +163,108 @@ To find where a provision came from, or what later acts did to it:
 
 ## Anatomy of the act
 
-The title structure is stable from year to year, and section numbers follow the title: title X starts at section 1001, title XII at 1201, and so on. That is why an NDAA provision is usually cited as a year and a four-digit section, such as section 1250 of the fiscal 2016 act, which created the [Ukraine Security Assistance Initiative](statutes/usai-2016.qmd). The table shows the fiscal 2026 act (Pub. L. 119-60), checked against the GovInfo text.
+The act has three levels: **divisions** hold **titles**, and titles hold numbered **sections**. A section's number gives its title, and so its subject: drop the last two digits. Section 525 is in title V, military personnel policy; section 1250 is in title XII, foreign nations; section 2801 is in title XXVIII, military construction. That is why staff cite a provision by year and section, such as section 1250 of the fiscal 2016 act, which created the [Ukraine Security Assistance Initiative](statutes/usai-2016.qmd).
 
-| Division | Contents | First section |
-|---|---|---|
-| A, Department of Defense authorizations | I Procurement; II Research, development, test, and evaluation; III Operation and maintenance; IV Military personnel authorizations (end strength); V Military personnel policy; VI Compensation and benefits; VII Health care; VIII Acquisition policy; IX Department organization and management; X General provisions; XI Civilian personnel; XII Matters relating to foreign nations; XIV Other authorizations; XV Cyberspace; XVI Space, strategic programs, and intelligence; XVII Other defense matters; XVIII Acquisition reform | 101 |
-| B, Military construction authorizations | XXI to XXVIII, by service, defense agencies, international programs, Guard and Reserve, base closure, and general provisions | 2001 |
-| C, Department of Energy national security authorizations and other authorizations | XXXI Energy Department national security programs (the NNSA); XXXII Defense Nuclear Facilities Safety Board; XXXIV Naval Petroleum Reserves; XXXV Maritime Administration | 3101 |
-| D, Funding tables | XLI to XLVII: the authorized amount for each budget line | 4001 |
-| E to H, other measures | E State Department Authorization Act; F Intelligence Authorization Act; G Coast Guard Authorization Act of 2025; H Other matters | 5001, 6001, 7001, 8101 |
+The outline below is the fiscal 2026 act (Pub. L. 119-60), checked against the GovInfo text. Titles I to XII have kept the same subjects in every act since fiscal 2015; later titles, and the divisions after D, change from year to year. *In this wiki* names laws here that a title created or changed, in that year's act or an earlier one.
 
-Titles from XIII onward change most from year to year. Where to look for common subjects:
+::: {.division}
+### Division A: Defense Department authorizations
+[From section 101; written by the Armed Services committees]{.stage-when}
 
-- **Security cooperation and foreign partners:** title XII.
-- **Reports and general policy:** title X.
-- **Organization:** title IX.
-- **Programs to train and equip partners:** title XII, or Chapter 16 of Title 10 when made permanent; see [Security Cooperation Reform](statutes/seccoop-2016.qmd).
+The core of every act. Titles I to IV and XIV authorize money and people; the rest set policy.
+
+| Title | Starts at | What is in it |
+|:-----------|:---:|:-----------------------------|
+| **I. Procurement** | 101 | Weapons and equipment, service by service: multiyear contracts, minimum inventories, and limits on retiring aircraft and ships. The dollar amounts are in Division D. |
+| **II. Research and development** | 201 | Laboratories, testing, and new technology, with rules and limits for particular programs. |
+| **III. Operation and maintenance** | 301 | Readiness and upkeep: logistics and depots, munitions, energy, and environmental cleanup. |
+| **IV. Military personnel authorizations** | 401 | End strength, the number of people each service may have on active duty and in the reserves. |
+| **V. Military personnel policy** | 501 | Officers, the Guard and reserves, recruiting, training, military justice, and family programs. *In this wiki:* special trial counsel under the [UCMJ](statutes/ucmj-1950.qmd) (fiscal 2022, secs. 531-539C), two [reserve call-ups](statutes/reserve-mobilization.qmd) (fiscal 2012, secs. 515 and 516), and [automatic draft registration](statutes/selective-service-1948.qmd) (fiscal 2026, sec. 535). |
+| **VI. Compensation and benefits** | 601 | Pay, bonuses, allowances, leave, survivor benefits, and commissaries. |
+| **VII. Health care** | 701 | TRICARE and the military health system. |
+| **VIII. Acquisition policy** | 801 | How the Department buys: contracting rules, supply chains, the industrial base, and bans on buying from certain countries and companies. |
+| **IX. Organization and management** | 901 | The Secretary's office, the Joint Chiefs, and the combatant commands. *In this wiki:* changes to [Goldwater-Nichols](statutes/goldwater-nichols-1986.qmd) (fiscal 2017, secs. 921 and 924) and the [civilian casualty policy](statutes/civcas-policy-2018.qmd) (fiscal 2019, sec. 936). |
+| **X. General provisions** | 1001 | What has no other home: transfer authority, ships, counterdrug support, counterterrorism and Guantanamo, and many reports. *In this wiki:* the [Insurrection Act](statutes/insurrection-1807.qmd) broadened and restored (fiscal 2007, sec. 1076; fiscal 2008, sec. 1068), detention under the [2001 AUMF](statutes/aumf-2001.qmd) (fiscal 2012, sec. 1021), the [civilian casualty report](statutes/civcas-report-2017.qmd) (fiscal 2018, sec. 1057), and [Posse Comitatus](statutes/posse-comitatus-1878.qmd) (fiscal 2022, sec. 1045). |
+| **XI. Civilian personnel** | 1101 | Hiring, pay, and benefits for the Department's civilian employees. |
+| **XII. Foreign nations** | 1201 | Training and arming partners, arms sales, and policy by region. *In this wiki:* the [Ukraine Security Assistance Initiative](statutes/usai-2016.qmd) (fiscal 2016, sec. 1250), [security cooperation reform](statutes/seccoop-2016.qmd) (fiscal 2017, secs. 1241-1253), the [Global Magnitsky Act](statutes/glomag-2016.qmd) (fiscal 2017, secs. 1261-1265), and [ex gratia payments](statutes/ex-gratia-2019.qmd) (fiscal 2020, sec. 1213). |
+| **XIV. Other authorizations** | 1401 | Working capital funds, the Defense Health Program, chemical weapons destruction, and the National Defense Stockpile. |
+| **XV. Cyberspace** | 1501 | Cyber operations, cybersecurity, information technology, and artificial intelligence. *In this wiki:* [Section 394](statutes/sec394-cyber-2018.qmd) on military cyber operations (fiscal 2019, sec. 1632), from when cyber was in title XVI. |
+| **XVI. Space, strategic programs, and intelligence** | 1601 | Space, nuclear forces, missile defense, and defense intelligence. |
+| **XVII. Other defense matters** | 1701 | Different every year. *In this wiki:* [FIRRMA](statutes/firrma-2018.qmd) and the [Export Control Reform Act](statutes/ecra-2018.qmd), which were title XVII of the fiscal 2019 act. |
+| **XVIII. Acquisition reform** | 1801 | In this act, an overhaul of the acquisition system, the requirements process, and commercial buying. |
+
+There is no title XIII in the fiscal 2026 act. Through fiscal 2021 that title held Cooperative Threat Reduction, the [Nunn-Lugar](statutes/nunn-lugar-1991.qmd) program.
+:::
+
+::: {.division}
+### Division B: Military construction
+[From section 2001; written by the Armed Services committees]{.stage-when}
+
+| Title | Starts at | What is in it |
+|:-----------|:---:|:-----------------------------|
+| **XXI to XXIV. Projects by service** | 2101 | Construction projects, listed by place: Army (XXI), Navy (XXII), Air Force (XXIII), and defense agencies (XXIV). |
+| **XXV to XXVII. Other projects** | 2501 | NATO and host-country projects (XXV), Guard and reserve facilities (XXVI), and base closure (XXVII). |
+| **XXVIII. General provisions** | 2801 | Rules for all military construction: small projects, housing, real property, and land transfers. *In this wiki:* the cost cap on emergency construction under [Section 2808](statutes/sec2808-milcon-1982.qmd) (fiscal 2021, sec. 2801). |
+:::
+
+::: {.division}
+### Division C: Nuclear weapons programs and other authorizations
+[From section 3101; written by the Armed Services committees]{.stage-when}
+
+| Title | Starts at | What is in it |
+|:-----------|:---:|:-----------------------------|
+| **XXXI. Energy Department programs** | 3101 | Nuclear warheads, which the Energy Department's National Nuclear Security Administration builds and maintains, and environmental cleanup of weapons sites. |
+| **XXXII to XXXV. Other authorizations** | 3201 | The Defense Nuclear Facilities Safety Board (XXXII), the Naval Petroleum Reserves (XXXIV), and the Maritime Administration (XXXV). |
+:::
+
+::: {.division}
+### Division D: Funding tables
+[From section 4001; written by the Armed Services committees]{.stage-when}
+
+| Title | Starts at | What is in it |
+|:-----------|:---:|:-----------------------------|
+| **XLI to XLVII. Tables by account** | 4101 | For each budget line, the amount the President requested and the amount authorized: procurement, research, operation and maintenance, personnel, other authorizations, military construction, and Energy Department programs. Section 4001 sets the rules for all of them. |
+:::
+
+::: {.division}
+### Divisions E and after: other committees' bills
+[From section 5001; different every year]{.stage-when}
+
+Whole bills from other committees, usually added in the final negotiation. In fiscal 2026 they were State (E), Intelligence (F), Coast Guard (G), and other matters (H); the next section lists them. Laws in this wiki that arrived this way in earlier acts include the [Caesar Act](statutes/caesar-2019.qmd) (fiscal 2020, sec. 7401), the [Taiwan Enhanced Resilience Act](statutes/tera-2022.qmd) (fiscal 2023, sec. 5501), and an extension of [Section 702](statutes/fisa-amendments-2008.qmd) surveillance (fiscal 2024, sec. 7902).
+:::
+
+### Where to look
+
+| If you are looking for | Start in |
+|:------------------|:-----------------------|
+| A weapon program, or a limit on retiring aircraft or ships | Title I, then the funding tables in Division D |
+| Troop levels | Title IV |
+| Promotions, recruiting, the Guard and reserves, or military justice | Title V |
+| Pay, allowances, or commissaries | Title VI; health care is title VII |
+| Contracting rules, or a ban on buying from a country or company | Title VIII |
+| Counterterrorism, counterdrug support, ships, or a report to Congress | Title X |
+| Aid to foreign forces; Ukraine, Israel, or Taiwan | Title XII; permanent authorities are codified in [Chapter 16 of Title 10](statutes/seccoop-2016.qmd) |
+| Cyber operations or artificial intelligence | Title XV, or title XVI in acts before fiscal 2021 |
+| Nuclear weapons | Title XVI for missiles and bombers; title XXXI for the warheads |
+| A construction project or a base | Division B |
+| Sanctions, foreign policy, or another committee's subject | Title XII, then the divisions after D |
 
 ## Bills that ride along
 
 Because the NDAA is expected to pass, committees attach their own bills to it, usually as separate divisions added in the final negotiation. The fiscal 2026 act carried:
 
-- the [Department of State Authorization Act for Fiscal Year 2026](statutes/state-auth-2026.qmd) (Division E);
-- the [Intelligence Authorization Act for Fiscal Year 2026](statutes/iaa-2026.qmd) (Division F);
-- the [Coast Guard Authorization Act of 2025](statutes/cg-auth-2025.qmd) (Division G);
-- a division of other matters (Division H), with titles on financial services, judiciary, foreign affairs, and the National Oceanic and Atmospheric Administration, and the Comprehensive Outbound Investment National Security Act. Section 8101 extended the [Defense Production Act](statutes/dpa-1950.qmd) for a year, to September 30, 2026; the fall 2026 continuing resolution then moved the date to December 11, 2026.
+- **Division E (sec. 5001):** the [Department of State Authorization Act for Fiscal Year 2026](statutes/state-auth-2026.qmd), from House Foreign Affairs and Senate Foreign Relations. It writes the Department's senior structure into law.
+- **Division F (sec. 6001):** the [Intelligence Authorization Act for Fiscal Year 2026](statutes/iaa-2026.qmd), from the two intelligence committees. Among other things, it trims the office of the Director of National Intelligence.
+- **Division G (sec. 7001):** the [Coast Guard Authorization Act of 2025](statutes/cg-auth-2025.qmd), from House Transportation and Infrastructure and Senate Commerce.
+- **Division H (sec. 8101):** other matters, in eight titles:
+  - *Financial services (LXXXI).* Section 8101 extended the [Defense Production Act](statutes/dpa-1950.qmd) for a year, to September 30, 2026; the fall 2026 continuing resolution then moved the date to December 11, 2026.
+  - *Judiciary (LXXXII).* The Supreme Court's police, the PROTECT Our Children Act, and benefits for public safety officers.
+  - *Foreign affairs (LXXXIII).* Repealed the [Caesar Act](statutes/caesar-2019.qmd) (sec. 8369) and the [1991](statutes/aumf-gulf-1991.qmd) and [2002](statutes/aumf-iraq-2002.qmd) authorizations of force against Iraq (sec. 8370), with measures on Taiwan, fentanyl, the Western Balkans, and wrongful detention.
+  - *National Oceanic and Atmospheric Administration (LXXXIV).* Its officer corps, and a Pacific fisheries treaty.
+  - *Outbound investment (LXXXV).* The [COINS Act](statutes/coins-2025.qmd), which limits U.S. investment in sensitive technology in China and other countries of concern.
+  - *Drones (LXXXVI).* The SAFER SKIES Act, which lets trained state and local police, along with federal agencies, act against drones that threaten protected sites.
+  - *Development finance (LXXXVII).* Reauthorized the U.S. International Development Finance Corporation through 2031.
+  - *Other matters (LXXXVIII).* Among them the Lumbee Fairness Act, which extends federal recognition to the Lumbee Tribe of North Carolina.
 
 Supporters argue that this gets bipartisan work enacted that could not get floor time on its own. Critics argue that it narrows debate, adds provisions few members have read, and makes the final bill harder to oppose.
 

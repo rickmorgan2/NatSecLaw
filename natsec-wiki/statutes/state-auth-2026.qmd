@@ -43,7 +43,7 @@ In force. Enacted as Division E of the FY2026 defense authorization.
 ::: {.change}
 [2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 5001-5608 ([139 Stat. 1560](https://www.govinfo.gov/link/statute/139/1560 "Enacted text on GovInfo, at the page where the section begins"))
 
-Enacted the Department of State Authorization Act for Fiscal Year 2026 as Division E.
+Enacted the Department of State Authorization Act for Fiscal Year 2026 as Division E. It wrote the Department's senior officers and bureaus into law, and it requires notice to Congress before a bureau's jurisdiction changes or staff at certain posts are cut deeply.
 
 [How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). The Senate bill carried it as Division J; the House bill had no similar division, though the statement says the agreement also draws on three House Foreign Affairs Committee bills (H.R. 5245, 5246, and 5251). The agreement includes the Senate text with technical and clarifying amendments. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
 

@@ -73,11 +73,12 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 | [Export Control Reform Act](ecra-2018.qmd){.subj} | 2018 | 50 U.S.C. 4801-4852 | In force |
 | [FIRRMA (CFIUS)](firrma-2018.qmd){.subj} | 2018 | 50 U.S.C. 4565 | In force |
 | [RISAA](risaa-2024.qmd){.subj} | 2024 | NA | Lapsed |
+| [COINS Act (outbound investment)](coins-2025.qmd){.subj} | 2025 | DPA Title VIII, 50 U.S.C. 4581-4589 | In force |
 | [Intelligence Authorization (FY2026)](iaa-2026.qmd){.subj} | 2025 | 50 U.S.C. 3024, 3057 | In force |
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

@@ -24,6 +24,7 @@ answer_txt <- unlist(purrr::map(units, \(u) purrr::map_chr(u$questions, "a")))
 prov_txt   <- unlist(statutes$provisions)
 issue_txt  <- unlist(purrr::map(units, \(u) purrr::map(u$issues, \(i) c(i$context, unlist(i$sides)))))
 unit_txt   <- unlist(purrr::map(units, \(u) c(u$overview, unlist(u$notes))))
+gloss      <- load_glossary(units)
 # study notes belong to readings on the unit's path
 notes_ok   <- purrr::map_lgl(units, \(u) all(names(u$notes) %in% u$core))
 case_stat  <- unlist(purrr::map(cases$statutes, \(x) purrr::map_chr(x, "id")))
@@ -61,6 +62,7 @@ stopifnot(
   "[[wiki link]] to unknown id"   = all(wiki_ids(c(statutes$summary, statutes$significance, prov_txt, answer_txt, issue_txt,
                                                    unit_txt, cases$holding, cases$significance, cases$response,
                                                    cases$standing)) %in% c(statutes$id, cases$id)),
+  "[[wiki link]] in a glossary term to unknown id" = all(wiki_ids(c(gloss$definition, gloss$more)) %in% c(statutes$id, cases$id)),
   "study note for a statute not on the unit's reading path" = all(notes_ok),
   "case id clashes with a statute" = !any(cases$id %in% statutes$id) && !anyDuplicated(cases$id),
   "case without topics, or an unknown or repeated topic" =
@@ -91,6 +93,12 @@ stopifnot(
   "superseded or repealed law without a record naming what did it" = all(gone %in% gone_named),
   "change without an edge between the two laws" = all(pair_ok)
 )
+
+# popups need short definitions, and the glossary page a fuller explanation of each term
+wordy <- gloss$term[stringr::str_count(gloss$definition, "\\S+") > 30]
+if (length(wordy)) message("Glossary definitions too long for a popup: ", paste(wordy, collapse = ", "))
+bare <- merge_glossary(gloss) |> dplyr::filter(is.na(more)) |> dplyr::pull(term)
+if (length(bare)) message("Glossary terms with no fuller explanation: ", paste(bare, collapse = ", "))
 
 # statutes no unit covers are allowed, but worth knowing about
 uncovered <- setdiff(statutes$id, unit_ids)
@@ -305,9 +313,6 @@ courts_md <- function(id) {
 }
 
 # changes by later laws -------------------------------------------------------------
-
-and_join <- function(x) if (length(x) <= 2) paste(x, collapse = " and ") else
-  paste0(paste(x[-length(x)], collapse = ", "), ", and ", x[length(x)])
 
 # "sec. 1045", "secs. 101-103"; a cite that names its own unit ("Titles I to V") takes none
 sec_word <- function(x) {
@@ -781,7 +786,10 @@ for (k in seq_along(units)) {
     ),
     "## Key terms",
     "",
-    unlist(purrr::map(u$terms, \(t) c(paste0("**", t$term, "**"), paste0(":   ", t$definition), ""))),
+    "Each term links to a fuller explanation in the glossary.",
+    "",
+    unlist(purrr::map(u$terms, \(t) c(paste0("[", t$term, "](../glossary.qmd#", gloss_anchor(t$term), ")"),
+                                      paste0(":   ", t$definition), ""))),
     issues_md(u),
     "## Check yourself",
     "",
@@ -894,7 +902,7 @@ wiki_map <- purrr::set_names(
   statutes$id
 )
 # glossary terms for the popups: first definition of each term, popups allowed
-gloss_terms <- load_glossary(units) |>
+gloss_terms <- gloss |>
   dplyr::filter(!duplicated(anchor), hover) |>
   dplyr::transmute(t = term, a = aliases, d = plain_wiki(definition, statutes), g = anchor)
 

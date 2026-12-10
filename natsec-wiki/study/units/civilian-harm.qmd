@@ -120,17 +120,19 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Civilian harm mitigation and response**
-:   The Defense Department's term, abbreviated CHMR, for preventing, mitigating, and responding to civilian casualties and other harm from military operations.
+Each term links to a fuller explanation in the glossary.
 
-**Ex gratia payment**
-:   A voluntary payment to a harmed civilian or family that does not admit legal liability. Since 2019, Sec. 1213 of the FY2020 NDAA is the sole authority for such payments for harm from the use of force.
+[Civilian harm mitigation and response](../glossary.qmd#g-civilian-harm-mitigation-and-response)
+:   The Defense Department's term, shortened to CHMR, for preventing civilian casualties and responding when they happen.
 
-**Combat exclusion**
-:   The Foreign Claims Act's bar on claims arising from combat, which is why combat harm needs a separate ex gratia authority.
+[Ex gratia payment](../glossary.qmd#g-ex-gratia-payment)
+:   A voluntary payment to a civilian harmed by U.S. operations, made without admitting legal liability.
 
-**Center of Excellence**
-:   The Civilian Protection Center of Excellence at 10 U.S.C. 184, the Department's statutory focal point for civilian harm data, guidance, and lessons learned.
+[Combat exclusion](../glossary.qmd#g-combat-exclusion)
+:   The rule that the Foreign Claims Act does not pay for harm caused by combat.
+
+[Center of Excellence](../glossary.qmd#g-center-of-excellence)
+:   The Civilian Protection Center of Excellence, the Defense Department's office for civilian harm, required by 10 U.S.C. 184.
 
 ## Issues for Congress
 

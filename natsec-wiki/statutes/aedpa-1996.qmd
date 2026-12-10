@@ -68,7 +68,7 @@ Added the first terrorism exception, 28 U.S.C. 1605(a)(7): a foreign state desig
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FSIA](fsia-1976.qmd).
 - **Built upon by.** [USA PATRIOT Act](patriot-2001.qmd), [IRTPA](irtpa-2004.qmd), [JASTA](jasta-2016.qmd).

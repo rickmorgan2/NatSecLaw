@@ -2,15 +2,43 @@
 title: "What each NDAA changed"
 subtitle: "The changes each National Defense Authorization Act made to the laws in this wiki: the section, what it did, and how it got into the act."
 toc: true
-toc-depth: 2
+toc-depth: 3
 ---
 
 ```{r}
 source("R/helpers.R")
 statutes <- load_statutes()
+acts <- load_ndaa_acts()
+changes <- load_changes(statutes = statutes, acts = acts)
+ndaa_changes <- changes |> dplyr::filter(by == "ndaa-annual")
+short_of <- stats::setNames(statutes$short, statutes$id)
+sec_txt <- \(x) paste0(ifelse(grepl("[,-]| and |following", x), "secs. ", "sec. "), x)
+
+status_now <- c("in-force" = "in force", "partly-expired" = "partly expired", lapsed = "lapsed",
+                repealed = "repealed", superseded = "superseded")
+
+# the later laws that changed the same entry, each linked once; an acronym takes no "the"
+later_laws <- function(r) {
+  later <- changes |> dplyr::filter(statute == r$statute, date > r$date)
+  unique(ifelse(later$by == "ndaa-annual", paste0("the [fiscal ", later$fy, " act](#fy", later$fy, ")"),
+                paste0(ifelse(grepl(" ", short_of[later$by]), "the ", ""),
+                       "[", short_of[later$by], "](statutes/", later$by, ".qmd)")))
+}
+
+# "Changed again by the fiscal 2018 act. The law is in force."
+since_txt <- function(r) {
+  laws <- later_laws(r)
+  n <- length(laws)
+  paste0(
+    if (n == 0) "No later change is recorded here. "
+    else if (n <= 3) paste0("Changed again by ", and_join(laws), ". ")
+    else paste0("Changed again by ", n, " later laws, first ", laws[1], " and most recently ", laws[n], ". "),
+    "The law is ", status_now[[statutes$status[statutes$id == r$statute]]], "."
+  )
+}
 ```
 
-Each act below lists the entries in this wiki that it created or changed: the section, the Statutes at Large page where the section begins, what it did, and the route it took into the act (House bill, Senate bill, both bills, or the final agreement; see [Routes](ndaa.qmd#routes)). The same records appear on each statute's page under "Changes by later laws." How the NDAA is made, and how to trace a provision yourself, is on [How the NDAA works](ndaa.qmd). Every act, section, and route was checked against the GovInfo text of the act and its explanatory statement.
+Each act below lists the entries in this wiki that it created or changed. Every entry says what the law is, what the act did to it, which chamber's bill the provision came from, and what has happened to it since. The same records appear on each statute's page under "Changes by later laws." How the NDAA is made, and how to trace a provision yourself, is on [How the NDAA works](ndaa.qmd). Every act, section, and route was checked against the GovInfo text of the act and its explanatory statement.
 
 ## Fiscal 2027
 
@@ -18,15 +46,19 @@ The House passed H.R. 8800 on July 22, 2026. The Senate had not passed its bill 
 
 ## Entries in this wiki that began in an NDAA
 
+These laws are often cited by their own names, but each was enacted as part of a defense authorization.
+
 ```{r}
 #| output: asis
-acts <- load_ndaa_acts()
-ndaa_changes <- load_changes(statutes = statutes, acts = acts) |> dplyr::filter(by == "ndaa-annual")
-short_of <- stats::setNames(statutes$short, statutes$id)
-sec_txt <- \(x) paste0(ifelse(grepl("[,-]| and |following", x), "secs. ", "sec. "), x)
-born <- ndaa_changes |> dplyr::filter(action == "enacted")
-cat(paste0("- [", short_of[born$statute], "](statutes/", born$statute, ".qmd){.subj}: ",
-           sec_txt(born$section), " of the [fiscal ", born$fy, " act](#fy", born$fy, ")"), sep = "\n")
+born <- ndaa_changes |> dplyr::filter(action == "enacted") |> dplyr::arrange(dplyr::desc(fy))
+cat(purrr::map_chr(seq_len(nrow(born)), \(i) {
+  r <- born[i, ]
+  s <- statutes[statutes$id == r$statute, ]
+  n <- length(later_laws(r))
+  paste0("- [", s$short, "](statutes/", s$id, ".qmd){.subj} ([fiscal ", r$fy, "](#fy", r$fy, "), ", sec_txt(r$section), "). ",
+         plain_wiki(first_sentence(s$summary), statutes), " *Now ", status_now[[s$status]],
+         if (n == 1) ", with one later change" else if (n > 1) paste0(", with ", n, " later changes"), ".*")
+}), sep = "\n")
 ```
 
 ## The acts
@@ -39,28 +71,46 @@ n_by <- table(ndaa_changes$fy)
 cat("| Fiscal year | Act | Bill | Public law | Became law | Changes |", "|---|---|---|---|---|---|", sep = "\n")
 cat(paste0("| [", listed$fy, "](#fy", listed$fy, ") | ", listed$title, " | ", listed$bill, " | ", listed$public_law,
            " | ", long_date(listed$enacted), " | ", as.integer(n_by[as.character(listed$fy)]), " |"), sep = "\n")
+
+# one change as a card: the law, what the act did to it, the route, and what came after
+change_card <- function(r, first) {
+  s <- statutes[statutes$id == r$statute, ]
+  # link a page once; a second change in the same section gets the cite as text
+  pg <- if (is.na(r$stat_link)) "" else if (r$stat_link %in% seen_urls) paste0(" (", r$stat, ")") else {
+    seen_urls <<- c(seen_urls, r$stat_link)
+    paste0(" ([", r$stat, "](", r$stat_link, "))")
+  }
+  label <- \(x) paste0("[", x, "]{.change-label} ")
+  parts <- c(
+    paste0("[", change_actions[[r$action]], "]{.change-action .action-", r$action, "} [", s$short, "](statutes/", s$id,
+           ".qmd){.subj}, ", sec_txt(r$section), pg),
+    # say what the law is the first time it comes up in an act, unless the act created it
+    # and nothing has changed it since, when the next line says the same thing
+    if (first && !(r$action == "enacted" && !length(later_laws(r))))
+      paste0("[", label("The law:"), plain_wiki(first_sentence(s$summary), statutes), "]{.change-law}"),
+    paste0(label(if (r$action == "enacted") "What the act did:" else "What changed:"),
+           link_wiki(r$what, statutes, prefix = "statutes/")),
+    if (!is.na(r$route)) paste0(label("How it got in:"), route_labels[[r$route]], ". ",
+                                link_wiki(dplyr::coalesce(r$route_note, ""), statutes, prefix = "statutes/")),
+    if (!r$action %in% c("repealed", "superseded")) paste0(label("Since then:"), since_txt(r))
+  )
+  c(paste0("::: {.change data-statute=\"", s$id, "\"}"), paste(parts, collapse = "\n\n"), ":::", "")
+}
+
 for (i in seq_len(nrow(listed))) {
   a <- listed[i, ]
-  rows <- ndaa_changes |> dplyr::filter(fy == a$fy)
+  # the laws the act created come first, then the rest in section order
+  rows <- ndaa_changes |> dplyr::filter(fy == a$fy) |>
+    dplyr::arrange(action != "enacted", as.integer(stringr::str_extract(section, "\\d+")))
   cat("\n\n### Fiscal ", a$fy, " {#fy", a$fy, "}\n\n", sep = "")
-  cat("**", a$title, ".** ", a$bill, ", [Pub. L. ", a$public_law, "](", a$act_url, "), ", a$stat, ", signed ",
-      long_date(a$enacted), ".", if (!is.na(a$note)) paste0(" ", a$note),
-      if (!is.na(a$statement_url)) paste0(" Explanatory statement: [", a$statement_label, "](", a$statement_url, ").")
+  cat("**", a$title, ".** ", a$highlights, "\n\n", sep = "")
+  cat("[", a$bill, ", [Pub. L. ", a$public_law, "](", a$act_url, "), ", a$stat, "; became law ", long_date(a$enacted), ".",
+      if (!is.na(a$note)) paste0(" ", a$note),
+      if (!is.na(a$statement_url)) paste0(if (grepl("^Joint", a$statement_label)) " [" else " Explanatory statement: [", a$statement_label, "](", a$statement_url, ").")
       else " Its conference report predates GovInfo's collection, so no explanatory statement is linked.",
-      "\n\n", sep = "")
-  items <- purrr::map_chr(seq_len(nrow(rows)), \(j) {
-    r <- rows[j, ]
-    verb <- if (r$action == "enacted") "enacted as " else paste0(tolower(change_actions[[r$action]]), " by ")
-    # link a page once; a second change in the same section gets the cite as text
-    pg <- if (is.na(r$stat_link)) "" else if (r$stat_link %in% seen_urls) paste0(" (", r$stat, ")") else {
-      seen_urls <<- c(seen_urls, r$stat_link)
-      paste0(" ([", r$stat, "](", r$stat_link, "))")
-    }
-    paste0("- [", short_of[[r$statute]], "](statutes/", r$statute, ".qmd){.subj}: ", verb, sec_txt(r$section), pg, ". ",
-           link_wiki(r$what, statutes, prefix = "statutes/"),
-           if (!is.na(r$route)) paste0(" *Route: ", route_labels[[r$route]], ".*") else "")
-  })
-  cat(items, sep = "\n")
+      "]{.act-cite}\n\n", sep = "")
+  first <- !duplicated(rows$statute)
+  cat(unlist(purrr::map(seq_len(nrow(rows)), \(j) change_card(rows[j, ], first[j]))), sep = "\n")
 }
 ```
 

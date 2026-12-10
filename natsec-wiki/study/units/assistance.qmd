@@ -137,14 +137,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Security cooperation**
-:   Defense Department activities with foreign security forces, such as training, equipping, and advising, under Title 10. Most of the authorities were gathered into Chapter 16 in 2016, and the armed services committees oversee them.
+Each term links to a fuller explanation in the glossary.
 
-**Security assistance**
-:   Programs authorized mainly in Title 22, funded in the State-foreign operations act, and run under State Department policy direction, that provide defense articles, training, and services to foreign governments, such as FMF, IMET, and Peacekeeping Operations.
+[Security cooperation](../glossary.qmd#g-security-cooperation)
+:   Defense Department work with foreign militaries, such as training, equipping, exercises, and advising, under Title 10.
 
-**Leahy vetting**
-:   Screening foreign security force units for credible information of gross violations of human rights before they receive U.S. assistance.
+[Security assistance](../glossary.qmd#g-security-assistance)
+:   Programs that give or sell weapons, training, and services to foreign governments under State Department direction.
+
+[Leahy vetting](../glossary.qmd#g-leahy-vetting)
+:   Checking a foreign security unit for credible information of gross human rights violations before it gets U.S. help.
 
 ## Issues for Congress
 

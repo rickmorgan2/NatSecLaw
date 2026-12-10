@@ -1,6 +1,9 @@
 # Glossary terms that do not belong to a study unit. Unit key terms stay in
-# data/study/units.yml. Both feed the glossary page and the term popups.
-#   term, definition: required
+# data/study/units.yml. Both feed the glossary page, the term popups, and the flashcards.
+#   term:              required
+#   definition:        required; one short sentence, shown in the popups
+#   more:              the fuller explanation on the glossary page and flashcards: how it works,
+#                      an example, why it matters; [[id]] links allowed
 #   source, href:      where the term is explained (href relative to the site root)
 #   aliases:           other forms to match in page text (plurals ending in s are matched already)
 #   hover: false       list in the glossary, but never show a popup (for everyday words)
@@ -9,100 +12,222 @@
   hover: false
   source: The NDAA
   href: ndaa.qmd
-  definition: A committee's or subcommittee's draft of its part of a bill, the text it will amend at markup.
+  definition: >-
+    A draft of a bill, or part of one, that a committee or subcommittee will debate and amend.
+  more: >-
+    Each House Armed Services subcommittee writes a mark for its portfolio, such as personnel
+    or strategic forces; the chairman's mark pulls them together. Text in the mark stays in
+    the bill unless someone has the votes to take it out, which is why offices make their
+    requests before the marks are written.
 
 - term: Chairman's mark
   source: The NDAA
   href: ndaa.qmd
-  definition: The base text a full committee amends at markup, assembled by the chair and committee staff, for the NDAA from the subcommittee marks.
+  definition: >-
+    The version of a bill the committee chair puts before the full committee to amend.
+  more: >-
+    For the NDAA it combines the subcommittees' marks with full-committee items, much of it
+    negotiated with the ranking member's staff beforehand. It is only a starting point: House
+    Armed Services may take up hundreds of amendments to it in one sitting.
 
 - term: Markup
   source: The NDAA
   href: ndaa.qmd
-  definition: The committee meeting at which members amend a bill and vote on whether to report it to the full chamber.
+  definition: >-
+    The meeting where a committee debates and amends a bill, then votes on sending it to the
+    full chamber.
+  more: >-
+    House Armed Services marks up the NDAA in public, often past midnight; Senate Armed
+    Services usually closes its doors. Amendments both sides accept go through together, en
+    bloc, and contested ones get a recorded vote. What comes out is the reported bill and a
+    committee report explaining it.
 
 - term: En bloc
   source: The NDAA
   href: ndaa.qmd
-  definition: Considered together. An en bloc amendment is a package of amendments adopted or rejected by a single vote.
+  definition: >-
+    Together, in one vote. An en bloc package adopts many amendments at once.
+  more: >-
+    The chair and the ranking member agree on what goes in, so an amendment in the package is
+    all but certain to pass. Committees use it at markup, and the House adopts most NDAA floor
+    amendments this way. Passing en bloc is not the end: the final negotiation can still drop
+    the provision.
 
 - term: Structured rule
   source: The NDAA
   href: ndaa.qmd
-  definition: A House special rule that allows only the amendments it lists, in the order and with the debate time it sets.
+  definition: >-
+    A House rule for debating a bill that allows only the amendments it lists.
+  more: >-
+    The Rules Committee writes it, and the House votes on it before taking up the bill.
+    Members often file more than a thousand NDAA amendments, and the rule makes only some of
+    them in order. One that is left out cannot be offered on the floor, so its sponsor must
+    look to the Senate bill or the final negotiation.
 
 - term: Managers' package
   aliases: [manager's package, manager's amendment, managers' amendment]
   source: The NDAA
   href: ndaa.qmd
-  definition: A group of amendments the floor managers of a bill have cleared with both sides, offered and adopted together.
+  definition: >-
+    A bundle of agreed amendments that the bill's floor managers offer together.
+  more: >-
+    In the Senate, where floor time is short and one senator's objection can block an
+    amendment, this is how many NDAA amendments are adopted. Getting into it means 'clearing'
+    the amendment: neither party's manager objects, and neither does any other committee with
+    a claim on the subject.
 
 - term: Big Four
   source: The NDAA
   href: ndaa.qmd
-  definition: The chairs and ranking members of the House and Senate Armed Services Committees, who negotiate the final text of the NDAA.
+  definition: >-
+    The chairs and ranking members of the House and Senate Armed Services committees, who
+    negotiate the final NDAA.
+  more: >-
+    They and their staffs settle the differences between the two bills title by title, and
+    decide which other committees' bills may ride along, with those committees' agreement. A
+    provision both chambers passed usually stays in some form; one in only one bill is open to
+    trade.
 
 - term: Conference report
   source: The NDAA
   href: ndaa.qmd
-  definition: The compromise text agreed by a House-Senate conference committee. Each chamber must adopt it or reject it as a whole.
+  definition: >-
+    The final text agreed by a House-Senate conference committee, which each chamber must
+    accept or reject whole.
+  more: >-
+    It comes with a joint explanatory statement saying how each difference was settled. The
+    Armed Services committees now often skip the formal conference and pass the agreed text as
+    an amendment to another bill; the act then gives their statement the same effect, as
+    section 5 of the fiscal 2026 [[ndaa-annual|NDAA]] did. Neither kind can be amended without
+    starting another exchange between the chambers.
 
 - term: Joint explanatory statement
   source: The NDAA
   href: ndaa.qmd
-  definition: The section-by-section explanation of the final House-Senate text of a bill. It accompanies a conference report, or stands in for one when the chambers negotiate informally.
+  definition: >-
+    The negotiators' section-by-section account of how the final bill settled the differences
+    between the House and Senate.
+  more: >-
+    For each provision it says which bill had it and which side gave way, as in 'The House
+    recedes with an amendment.' The routes recorded in this wiki's NDAA pages come from it. It
+    is not law, but the Department follows its directions, and it is the first place to look
+    for what a provision was meant to do.
 
 - term: Directive report language
   source: The NDAA
   href: ndaa.qmd
-  definition: Instructions in a committee report, such as a request for a briefing or a report. It is not law, but agencies generally comply.
+  definition: >-
+    An instruction to an agency in a committee report, such as a request for a briefing or a
+    study.
+  more: >-
+    It is not law, but agencies generally comply, because the same committee writes next
+    year's bill. It is easier to get adopted than bill text, so it is often how an office
+    first raises an issue. Look for it in the House and Senate committee reports on the bill
+    and in the joint explanatory statement.
 
 - term: Unfunded priorities list
   aliases: [unfunded priorities]
   source: The NDAA
   href: ndaa.qmd
-  definition: The annual list each service chief and combatant commander sends the defense committees of items left out of the budget request (10 U.S.C. 222a).
+  definition: >-
+    A yearly list from each service chief and combatant commander of needs left out of the
+    President's budget.
+  more: >-
+    The law requires one within 10 days of the budget, with items ranked by how much risk they
+    would reduce and tied to budget lines (10 U.S.C. 222a). The committees often use the lists
+    in deciding what to add. Supporters say the lists give Congress military advice it would
+    not otherwise hear; critics say they undercut choices the administration made in the
+    budget.
 
 - term: End strength
   source: The NDAA
   href: ndaa.qmd
-  definition: The number of personnel a military service may have at the end of the fiscal year. Congress must authorize it each year (10 U.S.C. 115).
+  definition: >-
+    The number of people a military service may have at the end of the fiscal year.
+  more: >-
+    Congress must authorize it every year for each service's active force and each reserve
+    component (10 U.S.C. 115); it is title IV of the [[ndaa-annual|NDAA]]. It is where
+    Congress decides whether the force grows or shrinks, and it drives cost, since every
+    person adds pay, housing, and health care.
 
 - term: Funding tables
   aliases: [funding table]
   source: The NDAA
   href: ndaa.qmd
-  definition: The tables in Division D of the NDAA that set the authorized amount for each budget line.
+  definition: >-
+    The tables in Division D of the NDAA that list the amount authorized for each budget line.
+  more: >-
+    Each line shows what the President asked for and what Congress authorized. The amounts are
+    'subject to the availability of appropriations', so the appropriations act decides what is
+    spent. Section 4001 of the act adds a rule for increases meant for one company or lab: the
+    award must still be made on merit.
 
 - term: Legislative proposal
   source: The NDAA
   href: ndaa.qmd
-  definition: Draft bill text an agency sends Congress, after clearance by the Office of Management and Budget, asking for an authority to be created, changed, or extended.
+  definition: >-
+    Draft bill text an agency sends Congress, asking for an authority to be created, changed,
+    or extended.
+  more: >-
+    The Office of Management and Budget clears them first, so they reflect the
+    administration's position. The Defense Department's arrive with or after the budget, and
+    the Armed Services committees adopt some, change some, and ignore others.
 
 - term: Germaneness
   aliases: [germane, non-germane]
   source: The NDAA
   href: ndaa.qmd
-  definition: The requirement that an amendment relate to the subject of the measure it would amend. House rules require it; in the Senate it applies mainly after cloture and to amendments to appropriations bills.
+  definition: >-
+    The rule that an amendment must be on the same subject as the bill it would amend.
+  more: >-
+    House rules require it, though the Rules Committee can waive it. The Senate requires it
+    mainly after cloture and on appropriations bills. The NDAA covers so much that a wide
+    range of amendments are germane to it, one reason so many ride on it.
 
 - term: Cloture
   source: The NDAA
   href: ndaa.qmd
-  definition: The Senate procedure for ending debate. On most measures it takes three-fifths of the senators duly chosen and sworn, 60 when there are no vacancies.
+  definition: >-
+    The Senate vote to end debate. On most measures it takes 60 senators when no seat is
+    vacant.
+  more: >-
+    The rule is three-fifths of all senators; nominations need only a majority. Once cloture
+    is invoked, up to 30 hours of debate remain and amendments must be germane. The NDAA can
+    need it twice, once to take up the bill and once to pass it, which is why Senate floor
+    time is so scarce.
 
 - term: Point of order
   source: The NDAA
   href: ndaa.qmd
-  definition: An objection that a pending measure or amendment violates the chamber's rules. If the chair sustains it, the measure or amendment falls unless the rule has been waived.
+  definition: >-
+    An objection that a bill or amendment breaks the chamber's rules. If the chair agrees, it
+    falls unless the rule is waived.
+  more: >-
+    One that matters here is the House rule against appropriating money no law has authorized,
+    which is part of why the [[ndaa-annual|NDAA]] has to pass. The House Rules Committee can
+    waive a point of order before debate starts. In the Senate, most budget points of order
+    take 60 votes to waive.
 
 - term: Recede
   aliases: [recedes, receded]
   source: The NDAA
   href: ndaa.qmd#routes
-  definition: In final House-Senate negotiations, to drop one chamber's version of a provision in favor of the other's. "The House recedes" means the final text follows the Senate's version; "with an amendment" means it was changed on the way.
+  definition: >-
+    To give up one chamber's version of a provision for the other's in final negotiations.
+  more: >-
+    'The House recedes' means the Senate's version stays; 'the House recedes with an
+    amendment' means it stays but was changed. If only one chamber had a provision and that
+    chamber recedes, the provision is dropped. These phrases in the explanatory statement are
+    how to tell whose idea a provision was.
 
 - term: Freestanding provision
   aliases: [freestanding]
   source: The NDAA
   href: ndaa.qmd
-  definition: A section of an act that does not amend the U.S. Code. It is law, but the Code shows it, if at all, only as a note under a related section, and it often expires on a set date.
+  definition: >-
+    A section of a law that does not amend the U.S. Code or an earlier act.
+  more: >-
+    It is law all the same. The Code prints it, if at all, as a note under a related section,
+    which is why citations such as '10 U.S.C. 113 note' appear here; the
+    [[civcas-report-2017]] is one. Many expire on a set date. To find changes, search later
+    acts for the original act's name and section number.

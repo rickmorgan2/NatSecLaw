@@ -49,7 +49,7 @@ Added export licensing procedures and criteria (Secs. 126 to 130), including ful
 
 ## Where it sits
 
-- **Topic.** [Arms transfers and technology](index.html?topic=arms-technology) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Arms transfers and technology](index.html?topic=arms-technology) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Atomic Energy Act](aea-1954.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

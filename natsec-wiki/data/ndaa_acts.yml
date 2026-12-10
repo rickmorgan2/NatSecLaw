@@ -9,6 +9,8 @@
 #   public_law, stat, enacted   citation and date; stat is the act's first page
 #   statement  the explanatory statement: label and GovInfo URL (none online before 1995)
 #   note       optional one sentence
+#   highlights one sentence on what the act did to the laws in this wiki, for ndaa-history.qmd;
+#              write it only from the act's records in changes.yml
 
 - fy: 1987
   title: National Defense Authorization Act for Fiscal Year 1987
@@ -16,6 +18,9 @@
   public_law: "99-661"
   stat: "100 Stat. 3816"
   enacted: "1986-11-14"
+  highlights: >-
+    Created U.S. Special Operations Command, weeks after the Goldwater-Nichols Act
+    rebuilt the rest of the military command structure.
 
 - fy: 1991
   title: National Defense Authorization Act for Fiscal Year 1991
@@ -23,6 +28,9 @@
   public_law: "101-510"
   stat: "104 Stat. 1485"
   enacted: "1990-11-05"
+  highlights: >-
+    Began the Defense Department's support for other agencies' counterdrug work, now
+    permanent as 10 U.S.C. 284.
 
 - fy: 2005
   title: Ronald W. Reagan National Defense Authorization Act for Fiscal Year 2005
@@ -33,6 +41,9 @@
   statement:
     label: "H. Rept. 108-767, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-108hrpt767"
+  highlights: >-
+    Began the program, then called Section 1208 and now 10 U.S.C. 127e, that funds
+    foreign forces supporting U.S. special operations against terrorism.
 
 - fy: 2006
   title: National Defense Authorization Act for Fiscal Year 2006
@@ -43,6 +54,9 @@
   statement:
     label: "H. Rept. 109-360, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-109hrpt360"
+  highlights: >-
+    Carried the Detainee Treatment Act, which set interrogation standards and banned
+    cruel, inhuman, or degrading treatment of detainees.
 
 - fy: 2007
   title: John Warner National Defense Authorization Act for Fiscal Year 2007
@@ -53,6 +67,10 @@
   statement:
     label: "H. Rept. 109-702, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-109hrpt702"
+  highlights: >-
+    Broadened the President's power to use troops at home under the Insurrection Act, a
+    change repealed a little over a year later, and let Guard members under their
+    governors take on missions the President or the Secretary of Defense requests.
 
 - fy: 2008
   title: National Defense Authorization Act for Fiscal Year 2008
@@ -64,6 +82,9 @@
     label: "H. Rept. 110-477, conference report on H.R. 1585, which the act adopts as its statement"
     url: "https://www.govinfo.gov/app/details/CRPT-110hrpt477"
   note: "The President vetoed the first version, H.R. 1585; this revised bill replaced it."
+  highlights: >-
+    Undid the fiscal 2007 change to the Insurrection Act and rewrote the law that lets
+    victims of terrorism sue the states that sponsor it.
 
 - fy: 2010
   title: National Defense Authorization Act for Fiscal Year 2010
@@ -74,6 +95,8 @@
   statement:
     label: "H. Rept. 111-288, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-111hrpt288"
+  highlights: >-
+    Rewrote the rules for military commissions as the Military Commissions Act of 2009.
 
 - fy: 2012
   title: National Defense Authorization Act for Fiscal Year 2012
@@ -84,6 +107,10 @@
   statement:
     label: "H. Rept. 112-329, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-112hrpt329"
+  highlights: >-
+    Affirmed the military's authority to detain members and supporters of al-Qaeda, the
+    Taliban, and associated forces, and gave the Department two new ways to call up
+    reservists.
 
 - fy: 2013
   title: National Defense Authorization Act for Fiscal Year 2013
@@ -94,6 +121,10 @@
   statement:
     label: "H. Rept. 112-705, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-112hrpt705"
+  highlights: >-
+    Let the State Department and U.S. international broadcasters make their
+    foreign-audience material available inside the United States, ending a ban in the
+    Smith-Mundt Act.
 
 - fy: 2015
   title: "Carl Levin and Howard P. 'Buck' McKeon National Defense Authorization Act for Fiscal Year 2015"
@@ -104,6 +135,9 @@
   statement:
     label: "Joint explanatory statement, Congressional Record, December 4, 2014, H8671 (Book II)"
     url: "https://www.govinfo.gov/app/details/CREC-2014-12-04/CREC-2014-12-04-pt2-PgH8671"
+  highlights: >-
+    Made two programs permanent: the Defense Department's Leahy law, on human rights
+    vetting of foreign units, and Cooperative Threat Reduction, the Nunn-Lugar program.
 
 - fy: 2016
   title: National Defense Authorization Act for Fiscal Year 2016
@@ -115,6 +149,10 @@
     label: "Joint explanatory statement, Congressional Record, November 5, 2015, H7747 to H8129, with the bill text"
     url: "https://www.govinfo.gov/app/details/CREC-2015-11-05/CREC-2015-11-05-pt1-PgH7747-5"
   note: "The President vetoed the first version, H.R. 1735; this revised bill replaced it."
+  highlights: >-
+    Created the Ukraine Security Assistance Initiative, applied the Army Field Manual's
+    interrogation limits to every agency, and wrote a military cyber operations
+    authority into Title 10.
 
 - fy: 2017
   title: National Defense Authorization Act for Fiscal Year 2017
@@ -125,6 +163,11 @@
   statement:
     label: "H. Rept. 114-840, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-114hrpt840"
+  highlights: >-
+    Gathered the Defense Department's security cooperation authorities into Chapter 16
+    of Title 10, enacted the Global Magnitsky Act and the Military Justice Act of 2016,
+    revised Goldwater-Nichols, and made the counterterrorism surrogate and counterdrug
+    programs permanent.
 
 - fy: 2018
   title: National Defense Authorization Act for Fiscal Year 2018
@@ -135,6 +178,9 @@
   statement:
     label: "H. Rept. 115-404, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-115hrpt404"
+  highlights: >-
+    Required a yearly report on civilian casualties and prompt notice to Congress of
+    sensitive military cyber operations.
 
 - fy: 2019
   title: John S. McCain National Defense Authorization Act for Fiscal Year 2019
@@ -145,6 +191,10 @@
   statement:
     label: "H. Rept. 115-874, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-115hrpt874"
+  highlights: >-
+    Overhauled foreign investment review (FIRRMA) and export controls, broadened the
+    military's cyber authority, and required a Defense Department policy on civilian
+    casualties.
 
 - fy: 2020
   title: National Defense Authorization Act for Fiscal Year 2020
@@ -155,6 +205,9 @@
   statement:
     label: "H. Rept. 116-333, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-116hrpt333"
+  highlights: >-
+    Enacted the Caesar Act's sanctions on Syria and a lasting authority for ex gratia
+    payments to civilians harmed by U.S. operations.
 
 - fy: 2021
   title: William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021
@@ -166,6 +219,9 @@
     label: "H. Rept. 116-617, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-116hrpt617"
   note: "Enacted over the President's veto."
+  highlights: >-
+    Capped spending on emergency military construction under Section 2808 and set
+    procedures for the counterterrorism surrogate program.
 
 - fy: 2022
   title: National Defense Authorization Act for Fiscal Year 2022
@@ -176,6 +232,10 @@
   statement:
     label: "Joint explanatory statement, Congressional Record, December 7, 2021, H7265 (Book II)"
     url: "https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265"
+  highlights: >-
+    Moved the decision to prosecute sexual assault and other serious offenses from
+    commanders to special trial counsel, and extended the Posse Comitatus Act by name to
+    the Navy, Marine Corps, and Space Force.
 
 - fy: 2023
   title: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
@@ -186,6 +246,10 @@
   statement:
     label: "Joint explanatory statement, Congressional Record, December 8, 2022, H9425"
     url: "https://www.govinfo.gov/app/details/CREC-2022-12-08/CREC-2022-12-08-pt3-PgH9425-2"
+  highlights: >-
+    Enacted the Taiwan Enhanced Resilience Act, created the Civilian Protection Center
+    of Excellence, extended the ex gratia authority ten years, and tightened the rules
+    for reporting international agreements to Congress.
 
 - fy: 2024
   title: National Defense Authorization Act for Fiscal Year 2024
@@ -196,6 +260,9 @@
   statement:
     label: "H. Rept. 118-301, conference report"
     url: "https://www.govinfo.gov/app/details/CRPT-118hrpt301"
+  highlights: >-
+    Extended Section 702 surveillance for four months, to April 2024, and the Ukraine
+    Security Assistance Initiative through 2026.
 
 - fy: 2025
   title: Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025
@@ -206,6 +273,9 @@
   statement:
     label: "Joint explanatory statement, Congressional Record, December 10, 2024, H6596"
     url: "https://www.govinfo.gov/app/details/CREC-2024-12-10/CREC-2024-12-10-pt1-PgH6596"
+  highlights: >-
+    Extended the Caesar Act's sanctions on Syria to 2029 and the civilian casualty
+    report to 2030.
 
 - fy: 2026
   title: National Defense Authorization Act for Fiscal Year 2026
@@ -216,3 +286,7 @@
   statement:
     label: "Joint explanatory statement, Congressional Record, December 10, 2025, H5571"
     url: "https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2"
+  highlights: >-
+    Repealed the two Iraq war authorizations and the Caesar Act, made draft registration
+    automatic, limited U.S. investment in sensitive technology in China (the COINS Act),
+    and carried the State Department, intelligence, and Coast Guard authorization bills.

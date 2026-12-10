@@ -120,14 +120,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Framework statute**
-:   A standing law that creates an institution or a general procedure that later laws and executive actions depend on.
+Each term links to a fuller explanation in the glossary.
 
-**Operational chain of command**
-:   The line of authority for military operations, which since 1958 runs from the President through the Secretary of Defense to the unified commands, not through the service departments.
+[Framework statute](../glossary.qmd#g-framework-statute)
+:   A standing law that creates an institution or a procedure that later laws and executive actions depend on.
 
-**Unified combatant command**
-:   A command with forces from more than one service under a single commander, organized by region or function.
+[Operational chain of command](../glossary.qmd#g-operational-chain-of-command)
+:   The line of authority for military operations: from the President to the Secretary of Defense to the combatant commander.
+
+[Unified combatant command](../glossary.qmd#g-unified-combatant-command)
+:   A command with a broad, continuing mission and forces from two or more military departments, organized by region or function.
 
 ## Issues for Congress
 

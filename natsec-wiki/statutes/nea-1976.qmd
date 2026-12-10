@@ -53,7 +53,7 @@ Replaced the concurrent resolution by which Congress could end a national emerge
 
 ## Where it sits
 
-- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 27 statutes) and [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 28 statutes) and [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [IEEPA](ieepa-1977.qmd), [Reserve & Guard Mobilization](reserve-mobilization.qmd), [Section 2808 (construction)](sec2808-milcon-1982.qmd), [Foreign Relations Auth. (1985)](fraa-1985.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

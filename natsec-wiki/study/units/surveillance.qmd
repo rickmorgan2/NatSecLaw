@@ -113,14 +113,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Key terms
 
-**Section 702**
-:   The FISA authority, added in 2008, to target non-U.S. persons reasonably believed to be abroad with compelled help from U.S. providers, under annual court-approved certifications instead of individual orders.
+Each term links to a fuller explanation in the glossary.
 
-**U.S. person query**
-:   A search of lawfully collected data using a term associated with an American. RISAA's changes concentrated on how the FBI may run them.
+[Section 702](../glossary.qmd#g-section-702)
+:   The part of FISA that lets the government collect foreigners' communications from U.S. companies without individual court orders.
 
-**Sunset**
-:   A date on which an authority expires unless Congress extends it.
+[U.S. person query](../glossary.qmd#g-u-s-person-query)
+:   A search of data already collected under Section 702, using a term tied to an American.
+
+[Sunset](../glossary.qmd#g-sunset)
+:   A date on which a law or authority expires unless Congress extends it.
 
 ## Issues for Congress
 
