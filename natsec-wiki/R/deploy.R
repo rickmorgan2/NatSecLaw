@@ -132,14 +132,20 @@ switch(mode,
     src <- c(list.files(file.path(root, c("data", "R", "assets", "_includes")), recursive = TRUE, full.names = TRUE),
              list.files(root, pattern = "\\.(qmd|yml|scss)$", full.names = TRUE),
              list.files(file.path(root, "study"), pattern = "\\.qmd$", full.names = TRUE))
-    src <- src[!grepl("data/(manifest_|all_sources)|_includes/wiki-data", src)]
+    src <- src[!grepl("data/(manifest_|all_sources)|_includes/wiki-data|R/(deploy|publish|check_site)\\.R$", src)]
     if (!file.exists(built) || max(file.mtime(src)) > file.mtime(built)) {
       message("Building the site first (a few minutes)...")
       run_quarto("render")
     }
+    # serve a copy in R's temporary folder: the server holds the folder it serves, and on
+    # Windows that would stop a later render or publish from replacing docs/
+    view <- file.path(tempdir(), "natsec-wiki")
+    dir.create(view)
+    file.copy(list.files(file.path(root, "docs"), all.files = TRUE, no.. = TRUE, full.names = TRUE),
+              view, recursive = TRUE, copy.date = TRUE)
     p <- servr::random_port(as.integer(port))
     message("The wiki is open at http://localhost:", p, ". Close this window to stop it.")
-    servr::httd(file.path(root, "docs"), port = p, browser = !nzchar(Sys.getenv("WIKI_NO_BROWSER")), daemon = FALSE)
+    servr::httd(view, port = p, browser = !nzchar(Sys.getenv("WIKI_NO_BROWSER")), daemon = FALSE)
   },
   publish = {
     args <- commandArgs(trailingOnly = TRUE)[-1]
