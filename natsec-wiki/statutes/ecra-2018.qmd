@@ -40,7 +40,7 @@ In force with no sunset.
 ## Changes by later laws
 
 ::: {.change}
-[2018]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2019 NDAA](../ndaa.qmd#fy2019), secs. 1741-1781 ([132 Stat. 2208](https://www.govinfo.gov/link/statute/132/2208 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2019 NDAA](../ndaa-history.qmd#fy2019), secs. 1741-1781 ([132 Stat. 2208](https://www.govinfo.gov/link/statute/132/2208 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Export Control Reform Act as Subtitle B of Title XVII: permanent authority for dual-use export controls, replacing the lapsed Export Administration Act, with a process to identify emerging and foundational technologies.
 

@@ -40,7 +40,7 @@ The program continues as the Defense Department's Cooperative Threat Reduction p
 ## Changes by later laws
 
 ::: {.change}
-[2014]{.change-year} [Restated]{.change-action .action-restated} by the [FY2015 NDAA](../ndaa.qmd#fy2015), secs. 1311 and following ([128 Stat. 3595](https://www.govinfo.gov/link/statute/128/3595 "Enacted text on GovInfo, at the page where the section begins"))
+[2014]{.change-year} [Restated]{.change-action .action-restated} by the [FY2015 NDAA](../ndaa-history.qmd#fy2015), secs. 1311 and following ([128 Stat. 3595](https://www.govinfo.gov/link/statute/128/3595 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Department of Defense Cooperative Threat Reduction Act (50 U.S.C. 3701 and following), which gathered the program's authorities in one permanent statute, and repealed sections 212, 221, 222, and 231 of the 1991 act (sec. 1351).
 

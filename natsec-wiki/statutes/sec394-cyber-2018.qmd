@@ -40,7 +40,7 @@ In force. First enacted as 10 U.S.C. 130g by Sec. 1642 of the FY2016 defense aut
 ## Changes by later laws
 
 ::: {.change}
-[2015]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2016 NDAA](../ndaa.qmd#fy2016), sec. 1642 ([129 Stat. 1116](https://www.govinfo.gov/link/statute/129/1116 "Enacted text on GovInfo, at the page where the section begins"))
+[2015]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1642 ([129 Stat. 1116](https://www.govinfo.gov/link/statute/129/1116 "Enacted text on GovInfo, at the page where the section begins"))
 
 Added 10 U.S.C. 130g, authorizing the Secretary of Defense to prepare and, when authorized, conduct military cyber operations in response to malicious cyber activity by a foreign power.
 
@@ -49,29 +49,29 @@ Added 10 U.S.C. 130g, authorizing the Secretary of Defense to prepare and, when 
 :::
 
 ::: {.change}
-[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa.qmd#fy2018), sec. 1631 ([131 Stat. 1736](https://www.govinfo.gov/link/statute/131/1736 "Enacted text on GovInfo, at the page where the section begins"))
+[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1631 ([131 Stat. 1736](https://www.govinfo.gov/link/statute/131/1736 "Enacted text on GovInfo, at the page where the section begins"))
 
 Added written notice to the defense committees of sensitive military cyber operations and of reviews of cyber weapons (then 10 U.S.C. 130j and 130k).
 
-[How it got in:]{.change-label} [House bill](../ndaa.qmd#routes). The House bill had it (sec. 1651); the Senate amendment did not. The Senate receded with an amendment putting weapon reviews on a quarterly schedule. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt404))
+[How it got in:]{.change-label} House bill. The House bill had it (sec. 1651); the Senate amendment did not. The Senate receded with an amendment putting weapon reviews on a quarterly schedule. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt404))
 
 :::
 
 ::: {.change}
-[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa.qmd#fy2019), sec. 1631 ([132 Stat. 2123](https://www.govinfo.gov/link/statute/132/2123 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1631 ([132 Stat. 2123](https://www.govinfo.gov/link/statute/132/2123 "Enacted text on GovInfo, at the page where the section begins"))
 
 Moved 10 U.S.C. 130g, 130j, and 130k into chapter 19 as sections 394, 395, and 396.
 
-[How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). The Senate amendment had it (sec. 1624). The House receded. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt874))
+[How it got in:]{.change-label} Senate bill. The Senate amendment had it (sec. 1624). The House receded. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt874))
 
 :::
 
 ::: {.change}
-[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa.qmd#fy2019), sec. 1632 (132 Stat. 2123)
+[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1632 (132 Stat. 2123)
 
 Broadened section 394 to military cyber activities and operations, including clandestine ones, to defend the United States and its allies, and provided that a clandestine military cyber operation is a traditional military activity under the covert action statute.
 
-[How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). The Senate amendment had it (sec. 1622); the House bill did not. The House receded with an amendment stating that the provision is not an authorization for the use of military force. (explanatory statement, linked above)
+[How it got in:]{.change-label} Senate bill. The Senate amendment had it (sec. 1622); the House bill did not. The House receded with an amendment stating that the provision is not an authorization for the use of military force. (explanatory statement, linked above)
 
 :::
 

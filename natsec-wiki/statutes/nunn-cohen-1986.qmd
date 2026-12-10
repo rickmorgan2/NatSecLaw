@@ -40,7 +40,7 @@ In force as amended.
 ## Changes by later laws
 
 ::: {.change}
-[1986]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY1987 NDAA](../ndaa.qmd#fy1987), sec. 1311 ([100 Stat. 3983](https://www.govinfo.gov/link/statute/100/3983 "Enacted text on GovInfo, at the page where the section begins"))
+[1986]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY1987 NDAA](../ndaa-history.qmd#fy1987), sec. 1311 ([100 Stat. 3983](https://www.govinfo.gov/link/statute/100/3983 "Enacted text on GovInfo, at the page where the section begins"))
 
 Created U.S. Special Operations Command as a unified combatant command (10 U.S.C. 167).
 

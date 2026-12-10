@@ -1,0 +1,71 @@
+---
+title: "What each NDAA changed"
+subtitle: "The changes each National Defense Authorization Act made to the laws in this wiki: the section, what it did, and how it got into the act."
+toc: true
+toc-depth: 2
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+```
+
+Each act below lists the entries in this wiki that it created or changed: the section, the Statutes at Large page where the section begins, what it did, and the route it took into the act (House bill, Senate bill, both bills, or the final agreement; see [Routes](ndaa.qmd#routes)). The same records appear on each statute's page under "Changes by later laws." How the NDAA is made, and how to trace a provision yourself, is on [How the NDAA works](ndaa.qmd). Every act, section, and route was checked against the GovInfo text of the act and its explanatory statement.
+
+## Fiscal 2027
+
+The House passed H.R. 8800 on July 22, 2026. The Senate had not passed its bill (S. 4784). Press reports say the Armed Services committees released a compromise text on December 8, 2026; it had not been voted on in either chamber as of December 9. Check current status.
+
+## Entries in this wiki that began in an NDAA
+
+```{r}
+#| output: asis
+acts <- load_ndaa_acts()
+ndaa_changes <- load_changes(statutes = statutes, acts = acts) |> dplyr::filter(by == "ndaa-annual")
+short_of <- stats::setNames(statutes$short, statutes$id)
+sec_txt <- \(x) paste0(ifelse(grepl("[,-]| and |following", x), "secs. ", "sec. "), x)
+born <- ndaa_changes |> dplyr::filter(action == "enacted")
+cat(paste0("- [", short_of[born$statute], "](statutes/", born$statute, ".qmd){.subj}: ",
+           sec_txt(born$section), " of the [fiscal ", born$fy, " act](#fy", born$fy, ")"), sep = "\n")
+```
+
+## The acts
+
+```{r}
+#| output: asis
+listed <- acts |> dplyr::filter(fy %in% ndaa_changes$fy) |> dplyr::arrange(dplyr::desc(fy))
+seen_urls <- character(0)
+n_by <- table(ndaa_changes$fy)
+cat("| Fiscal year | Act | Bill | Public law | Became law | Changes |", "|---|---|---|---|---|---|", sep = "\n")
+cat(paste0("| [", listed$fy, "](#fy", listed$fy, ") | ", listed$title, " | ", listed$bill, " | ", listed$public_law,
+           " | ", long_date(listed$enacted), " | ", as.integer(n_by[as.character(listed$fy)]), " |"), sep = "\n")
+for (i in seq_len(nrow(listed))) {
+  a <- listed[i, ]
+  rows <- ndaa_changes |> dplyr::filter(fy == a$fy)
+  cat("\n\n### Fiscal ", a$fy, " {#fy", a$fy, "}\n\n", sep = "")
+  cat("**", a$title, ".** ", a$bill, ", [Pub. L. ", a$public_law, "](", a$act_url, "), ", a$stat, ", signed ",
+      long_date(a$enacted), ".", if (!is.na(a$note)) paste0(" ", a$note),
+      if (!is.na(a$statement_url)) paste0(" Explanatory statement: [", a$statement_label, "](", a$statement_url, ").")
+      else " Its conference report predates GovInfo's collection, so no explanatory statement is linked.",
+      "\n\n", sep = "")
+  items <- purrr::map_chr(seq_len(nrow(rows)), \(j) {
+    r <- rows[j, ]
+    verb <- if (r$action == "enacted") "enacted as " else paste0(tolower(change_actions[[r$action]]), " by ")
+    # link a page once; a second change in the same section gets the cite as text
+    pg <- if (is.na(r$stat_link)) "" else if (r$stat_link %in% seen_urls) paste0(" (", r$stat, ")") else {
+      seen_urls <<- c(seen_urls, r$stat_link)
+      paste0(" ([", r$stat, "](", r$stat_link, "))")
+    }
+    paste0("- [", short_of[[r$statute]], "](statutes/", r$statute, ".qmd){.subj}: ", verb, sec_txt(r$section), pg, ". ",
+           link_wiki(r$what, statutes, prefix = "statutes/"),
+           if (!is.na(r$route)) paste0(" *Route: ", route_labels[[r$route]], ".*") else "")
+  })
+  cat(items, sep = "\n")
+}
+```
+
+## Sources
+
+- GovInfo: each act and its explanatory statement, linked in the act's section above.
+- Congress.gov, [H.R. 8800](https://www.congress.gov/bill/119th-congress/house-bill/8800), the House FY2027 bill.
+- SpacePolicyOnline, ["HASC Releases Final FY2027 NDAA"](https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/), on the December 2026 compromise text (secondary source).

@@ -40,7 +40,7 @@ In force. It began as the temporary Section 1208 of the FY2005 defense authoriza
 ## Changes by later laws
 
 ::: {.change}
-[2004]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2005 NDAA](../ndaa.qmd#fy2005), sec. 1208 ([118 Stat. 2086](https://www.govinfo.gov/link/statute/118/2086 "Enacted text on GovInfo, at the page where the section begins"))
+[2004]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2005 NDAA](../ndaa-history.qmd#fy2005), sec. 1208 ([118 Stat. 2086](https://www.govinfo.gov/link/statute/118/2086 "Enacted text on GovInfo, at the page where the section begins"))
 
 Let the Secretary of Defense spend up to 25 million dollars a year to support foreign forces, irregular forces, groups, or individuals who support U.S. special operations to combat terrorism, with procedures and notice to the defense committees.
 
@@ -49,47 +49,47 @@ Let the Secretary of Defense spend up to 25 million dollars a year to support fo
 :::
 
 ::: {.change}
-[2015]{.change-year} [Amended]{.change-action .action-amended} by the [FY2016 NDAA](../ndaa.qmd#fy2016), sec. 1274 ([129 Stat. 1076](https://www.govinfo.gov/link/statute/129/1076 "Enacted text on GovInfo, at the page where the section begins"))
+[2015]{.change-year} [Amended]{.change-action .action-amended} by the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1274 ([129 Stat. 1076](https://www.govinfo.gov/link/statute/129/1076 "Enacted text on GovInfo, at the page where the section begins"))
 
 Raised the annual cap from 75 million to 85 million dollars and required notice to the defense committees before the authority is used.
 
-[How it got in:]{.change-label} [House bill](../ndaa.qmd#routes). The House bill amended the authority; the Senate amendment did not. The Senate receded with an amendment raising the cap and adding a 15-day notice. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2015-11-05/CREC-2015-11-05-pt1-PgH7747-5))
+[How it got in:]{.change-label} House bill. The House bill amended the authority; the Senate amendment did not. The Senate receded with an amendment raising the cap and adding a 15-day notice. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2015-11-05/CREC-2015-11-05-pt1-PgH7747-5))
 
 :::
 
 ::: {.change}
-[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa.qmd#fy2017), sec. 1203 ([130 Stat. 2474](https://www.govinfo.gov/link/statute/130/2474 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1203 ([130 Stat. 2474](https://www.govinfo.gov/link/statute/130/2474 "Enacted text on GovInfo, at the page where the section begins"))
 
 Made the authority permanent as 10 U.S.C. 127e, raised the annual cap to 100 million dollars, and revised notice and reporting.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The Senate bill had it (sec. 1203); the House amendment would instead have extended the authority for three years. The House receded with an amendment that dropped a per-operation limit. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-114hrpt840))
+[How it got in:]{.change-label} Both bills. The Senate bill had it (sec. 1203); the House amendment would instead have extended the authority for three years. The House receded with an amendment that dropped a per-operation limit. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-114hrpt840))
 
 :::
 
 ::: {.change}
-[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa.qmd#fy2018), sec. 1031 ([131 Stat. 1550](https://www.govinfo.gov/link/statute/131/1550 "Enacted text on GovInfo, at the page where the section begins"))
+[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1031 ([131 Stat. 1550](https://www.govinfo.gov/link/statute/131/1550 "Enacted text on GovInfo, at the page where the section begins"))
 
 Revised the oversight and reporting requirements of 10 U.S.C. 127e.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1025) and the Senate amendment (sec. 1202) both revised its reporting. The House receded with a clarifying amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt404))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1025) and the Senate amendment (sec. 1202) both revised its reporting. The House receded with a clarifying amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt404))
 
 :::
 
 ::: {.change}
-[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa.qmd#fy2020), sec. 1041 ([133 Stat. 1585](https://www.govinfo.gov/link/statute/133/1585 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1041 ([133 Stat. 1585](https://www.govinfo.gov/link/statute/133/1585 "Enacted text on GovInfo, at the page where the section begins"))
 
 Changed the notice required when the authority is used.
 
-[How it got in:]{.change-label} [House bill](../ndaa.qmd#routes). The House amendment had it (sec. 1037); the Senate bill did not. The Senate receded with a technical amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
+[How it got in:]{.change-label} House bill. The House amendment had it (sec. 1037); the Senate bill did not. The Senate receded with a technical amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
 
 :::
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa.qmd#fy2021), sec. 1051 ([134 Stat. 3847](https://www.govinfo.gov/link/statute/134/3847 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 1051 ([134 Stat. 3847](https://www.govinfo.gov/link/statute/134/3847 "Enacted text on GovInfo, at the page where the section begins"))
 
 Set procedures for planning, starting, and ending activities under the authority and revised notice when an activity changes or ends.
 
-[How it got in:]{.change-label} [House bill](../ndaa.qmd#routes). The House bill had it (sec. 1041); the Senate amendment did not. The Senate receded with an amendment to the notice rules. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt617))
+[How it got in:]{.change-label} House bill. The House bill had it (sec. 1041); the Senate amendment did not. The Senate receded with an amendment to the notice rules. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt617))
 
 :::
 

@@ -40,7 +40,7 @@ In force. The FY2021 defense authorization capped its use at 500 million dollars
 ## Changes by later laws
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa.qmd#fy2021), sec. 2801 ([134 Stat. 4317](https://www.govinfo.gov/link/statute/134/4317 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 2801 ([134 Stat. 4317](https://www.govinfo.gov/link/statute/134/4317 "Enacted text on GovInfo, at the page where the section begins"))
 
 Capped the total cost of construction under the authority during a national emergency, generally at 500 million dollars, and barred the use of military family housing funds.
 

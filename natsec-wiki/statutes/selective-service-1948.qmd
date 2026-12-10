@@ -41,7 +41,7 @@ The registration requirement is in force. Authority to induct expired on July 1,
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa.qmd#fy2026), sec. 535 ([139 Stat. 871](https://www.govinfo.gov/link/statute/139/871 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 535 ([139 Stat. 871](https://www.govinfo.gov/link/statute/139/871 "Enacted text on GovInfo, at the page where the section begins"))
 
 Rewrote Sec. 3 so that men aged 18 to 26 are registered automatically by the Selective Service System, using information from federal agencies, effective one year after enactment.
 

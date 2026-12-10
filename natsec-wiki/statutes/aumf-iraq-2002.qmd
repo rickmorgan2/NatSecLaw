@@ -19,7 +19,7 @@ cite: Pub. L. 107-243; 116 Stat. 1498; 50 U.S.C. 1541 note
 ::::
 
 ::: {.callout-warning .historic-banner}
-This law was **repealed** by sec. 8370 of the [FY2026 NDAA](../ndaa.qmd#fy2026) (2025). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
+This law was **repealed** by sec. 8370 of the [FY2026 NDAA](../ndaa-history.qmd#fy2026) (2025). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
 :::
 
 Authorized the President to use the armed forces to defend U.S. national security against the continuing threat posed by Iraq and to enforce relevant U.N. Security Council resolutions. It was the domestic legal basis for the 2003 invasion.
@@ -43,7 +43,7 @@ Repealed, together with the 1991 Gulf War authorization, by Sec. 8370 of the Nat
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa.qmd#fy2026), sec. 8370 ([139 Stat. 1906](https://www.govinfo.gov/link/statute/139/1906 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8370 ([139 Stat. 1906](https://www.govinfo.gov/link/statute/139/1906 "Enacted text on GovInfo, at the page where the section begins"))
 
 Repealed the 2002 authorization, together with the 1991 Gulf War authorization.
 

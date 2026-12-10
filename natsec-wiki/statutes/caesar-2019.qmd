@@ -19,7 +19,7 @@ cite: Pub. L. 116-92; 133 Stat. 1198; 22 U.S.C. 8791 note
 ::::
 
 ::: {.callout-warning .historic-banner}
-This law was **repealed** by sec. 8369 of the [FY2026 NDAA](../ndaa.qmd#fy2026) (2025). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
+This law was **repealed** by sec. 8369 of the [FY2026 NDAA](../ndaa-history.qmd#fy2026) (2025). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
 :::
 
 Imposed secondary sanctions on foreign persons doing business with the Assad government's military, energy, aviation, and reconstruction sectors. It was named for the military photographer who documented deaths in Syrian detention and was enacted as Title LXXIV of the FY2020 defense authorization.
@@ -43,7 +43,7 @@ Repealed by the National Defense Authorization Act for Fiscal Year 2026 (Pub. L.
 ## Changes by later laws
 
 ::: {.change}
-[2019]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2020 NDAA](../ndaa.qmd#fy2020), secs. 7401-7438 ([133 Stat. 2291](https://www.govinfo.gov/link/statute/133/2291 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2020 NDAA](../ndaa-history.qmd#fy2020), secs. 7401-7438 ([133 Stat. 2291](https://www.govinfo.gov/link/statute/133/2291 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Caesar Act as Title LXXIV of Division F: sanctions on foreign persons who give significant support to, or deal significantly with, the Syrian government, set to expire five years after enactment.
 
@@ -52,20 +52,20 @@ Enacted the Caesar Act as Title LXXIV of Division F: sanctions on foreign person
 :::
 
 ::: {.change}
-[2024]{.change-year} [Extended]{.change-action .action-extended} by the [FY2025 NDAA](../ndaa.qmd#fy2025), sec. 5123 ([138 Stat. 2436](https://www.govinfo.gov/link/statute/138/2436 "Enacted text on GovInfo, at the page where the section begins"))
+[2024]{.change-year} [Extended]{.change-action .action-extended} by the [FY2025 NDAA](../ndaa-history.qmd#fy2025), sec. 5123 ([138 Stat. 2436](https://www.govinfo.gov/link/statute/138/2436 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the act's sunset (Sec. 7438) to December 31, 2029.
 
-[How it got in:]{.change-label} [Final agreement](../ndaa.qmd#routes). The explanatory statement says only that the agreement contains it. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2024-12-10/CREC-2024-12-10-pt1-PgH6596))
+[How it got in:]{.change-label} Final agreement. The explanatory statement says only that the agreement contains it. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2024-12-10/CREC-2024-12-10-pt1-PgH6596))
 
 :::
 
 ::: {.change}
-[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa.qmd#fy2026), sec. 8369 ([139 Stat. 1905](https://www.govinfo.gov/link/statute/139/1905 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8369 ([139 Stat. 1905](https://www.govinfo.gov/link/statute/139/1905 "Enacted text on GovInfo, at the page where the section begins"))
 
 Repealed the act. The President must report to Congress within 90 days, and every 180 days for four years after that, certifying whether the Syrian government meets conditions the section lists.
 
-[How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). The Senate bill had it (sec. 6211); the House bill did not. The agreement includes the Senate provision with a clarifying amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
+[How it got in:]{.change-label} Senate bill. The Senate bill had it (sec. 6211); the House bill did not. The agreement includes the Senate provision with a clarifying amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
 
 :::
 

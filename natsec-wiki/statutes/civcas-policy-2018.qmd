@@ -41,7 +41,7 @@ In force. A June 2026 analysis of a Defense Department Inspector General evaluat
 ## Changes by later laws
 
 ::: {.change}
-[2018]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2019 NDAA](../ndaa.qmd#fy2019), sec. 936 ([132 Stat. 1939](https://www.govinfo.gov/link/statute/132/1939 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 936 ([132 Stat. 1939](https://www.govinfo.gov/link/statute/132/1939 "Enacted text on GovInfo, at the page where the section begins"))
 
 Required the Under Secretary of Defense for Policy to designate a senior civilian official, at the assistant secretary level or above, to develop and oversee Department policy on civilian casualties.
 
@@ -50,11 +50,11 @@ Required the Under Secretary of Defense for Policy to designate a senior civilia
 :::
 
 ::: {.change}
-[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa.qmd#fy2020), sec. 1282 ([133 Stat. 1706](https://www.govinfo.gov/link/statute/133/1706 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1282 ([133 Stat. 1706](https://www.govinfo.gov/link/statute/133/1706 "Enacted text on GovInfo, at the page where the section begins"))
 
 Added to the policy's required elements, among them acknowledging individuals misidentified as combatants and offering ex gratia payments or other assistance that is reasonable and culturally appropriate.
 
-[How it got in:]{.change-label} [House bill](../ndaa.qmd#routes). The House amendment had it (sec. 1268); the Senate bill did not. The Senate receded with an amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
+[How it got in:]{.change-label} House bill. The House amendment had it (sec. 1268); the Senate bill did not. The Senate receded with an amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
 
 :::
 

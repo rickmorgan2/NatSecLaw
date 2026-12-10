@@ -39,7 +39,7 @@ In force. Extended by name to the Navy, Marine Corps, and Space Force by the FY2
 ## Changes by later laws
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa.qmd#fy2022), sec. 1045 ([135 Stat. 1904](https://www.govinfo.gov/link/statute/135/1904 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), sec. 1045 ([135 Stat. 1904](https://www.govinfo.gov/link/statute/135/1904 "Enacted text on GovInfo, at the page where the section begins"))
 
 Amended 18 U.S.C. 1385 to name the Navy, Marine Corps, and Space Force alongside the Army and Air Force.
 

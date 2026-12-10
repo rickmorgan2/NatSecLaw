@@ -39,7 +39,7 @@ The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed Dece
 
 ## Changes it made to other laws
 
-This wiki records 61 changes that defense authorization acts made to its entries, each with the section, what it did, and how it got into the act. They are listed by act on [the NDAA page](../ndaa.qmd#what-ndaas-changed) and on each entry's page.
+This wiki records 61 changes that defense authorization acts made to its entries, each with the section, what it did, and how it got into the act. They are listed by act on [What each NDAA changed](../ndaa-history.qmd) and on each entry's page.
 
 ## Where it sits
 

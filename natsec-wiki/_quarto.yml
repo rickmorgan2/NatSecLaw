@@ -34,7 +34,11 @@ website:
       - text: "Court cases"
         href: cases/index.qmd
       - text: "NDAA"
-        href: ndaa.qmd
+        menu:
+          - text: "How the NDAA works"
+            href: ndaa.qmd
+          - text: "What each act changed"
+            href: ndaa-history.qmd
       - text: "Study guide"
         menu:
           - text: "Overview and the authority stack"

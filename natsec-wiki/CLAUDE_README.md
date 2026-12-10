@@ -61,9 +61,9 @@ statutes/*.qmd              GENERATED, never edit; statutes/index.qmd is the fil
 study/units/*.qmd           GENERATED from units.yml
 cases/*.qmd                 GENERATED from cases.yml, including cases/index.qmd
 data/manifest_*.csv, data/all_sources.csv   GENERATED (manifest_cases.csv lists the cases)
-index.qmd (home: section cards and what each domain covers) graph.qmd ndaa.qmd in-flux.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
+index.qmd (home: section cards and what each domain covers) graph.qmd ndaa.qmd ndaa-history.qmd in-flux.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
 study/index.qmd flashcards.qmd timeline.qmd glossary.qmd                     study pages
-docs/                       GENERATED site; committed, because GitHub Pages serves it
+docs/                       GENERATED site; ignored by git, published to the gh-pages branch by `deploy.R publish`
 styles.scss                 theme; domain colors must match R/helpers.R
 _quarto.yml                 project config; execute-dir is the project root, so every page can source R/helpers.R
 ```
@@ -156,7 +156,7 @@ Rules:
 
 ## Changes by later laws
 
-`data/changes.yml` records what later laws did to each entry; `R/build_pages.R` shows the records on the changed law's page ("Changes by later laws"), on the changing law's page ("Changes it made to other laws"), and, for NDAAs, by act on `ndaa.qmd`. Each record has `statute` (the changed entry), `by` (the changing law's wiki id; `ndaa-annual` for a defense authorization), `section`, `stat` (the Statutes at Large page where the section begins, which links to that page), `action` (`enacted`, `amended`, `extended`, `codified`, `restated`, `repealed`, `superseded`, `clarified`), and `what` (one or two sentences; `[[id]]` links work). An NDAA record also has `fy`, a key in `data/ndaa_acts.yml`, and `route` (`house`, `senate`, `both`, `final`) with a `route_note` saying what the explanatory statement records.
+`data/changes.yml` records what later laws did to each entry; `R/build_pages.R` shows the records on the changed law's page ("Changes by later laws"), on the changing law's page ("Changes it made to other laws"), and, for NDAAs, by act on `ndaa-history.qmd`. Each record has `statute` (the changed entry), `by` (the changing law's wiki id; `ndaa-annual` for a defense authorization), `section`, `stat` (the Statutes at Large page where the section begins, which links to that page), `action` (`enacted`, `amended`, `extended`, `codified`, `restated`, `repealed`, `superseded`, `clarified`), and `what` (one or two sentences; `[[id]]` links work). An NDAA record also has `fy`, a key in `data/ndaa_acts.yml`, and `route` (`house`, `senate`, `both`, `final`) with a `route_note` saying what the explanatory statement records.
 
 Rules, enforced by the build where they can be:
 
@@ -183,7 +183,7 @@ Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `ov
 
 ## Hosting
 
-`_quarto.yml` renders to `docs/`. The repo-root workflow `.github/workflows/pages.yml` publishes `natsec-wiki/docs` (Source: GitHub Actions). The update cycle is: edit data, `Rscript R/deploy.R check` (renders, then checks every internal link and, with chromote, key pages at phone width), commit including `docs/`, push. A Pages site is public.
+`_quarto.yml` renders to `docs/`, which git ignores. The update cycle is: edit data, look at it with `Rscript R/deploy.R open`, then `Rscript R/deploy.R publish "what changed"` from main. Publish runs `check` (render, every internal link, key pages at phone width), commits the sources, copies the build to the `gh-pages` branch, pushes, and rewrites `natsec-wiki/.published`; that change on main starts `.github/workflows/pages.yml`, which deploys `gh-pages` (Source: GitHub Actions) and retries the deploy step once. A Pages site is public.
 
 ## Controlled vocabularies
 
@@ -259,7 +259,7 @@ The entries whose status notes end with "Check current status." are on the publi
 
 - `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`: fiscal year 2027 runs under the continuing resolution in Pub. L. 119-103 through December 11, 2026. No further funding law had been enacted as of December 9; a House stopgap into March 2027 was under discussion. Update the cites when a new continuing resolution or full-year acts pass.
 - `dpa-1950`, `cisa-2015`: extended to December 11, 2026 by Pub. L. 119-103, Division B, Secs. 2004 and 2011 (checked against GovInfo). Both need another extension with the next funding law.
-- `ndaa-annual`: FY2027 compromise text released December 8, 2026, not yet voted on. When it is enacted, add the act to `data/ndaa_acts.yml` and its changes to wiki entries to `data/changes.yml` (with routes from its explanatory statement), update `ndaa-annual` and the fiscal 2027 paragraph on `ndaa.qmd`, and update `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
+- `ndaa-annual`: FY2027 compromise text released December 8, 2026, not yet voted on. When it is enacted, add the act to `data/ndaa_acts.yml` and its changes to wiki entries to `data/changes.yml` (with routes from its explanatory statement), update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`, and update `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
 - `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 9. Senators were weighing year-end legislation as a vehicle.
 - `selective-service-1948`: automatic registration under Sec. 535 of Pub. L. 119-60 takes effect December 18, 2026 (checked against GovInfo). Confirm the final implementing rule.
 - `wpr-1973`: H. Con. Res. 86 (Iran) adopted by both chambers June 23, 2026 (enrolled text on GovInfo); later joint resolutions failed in the Senate. Watch for how the executive branch responds and any further votes.

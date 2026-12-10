@@ -40,7 +40,7 @@ In force as amended. Its limits on habeas review were narrowed by the Supreme Co
 ## Changes by later laws
 
 ::: {.change}
-[2006]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2006 NDAA](../ndaa.qmd#fy2006), secs. 1401-1406 ([119 Stat. 3474](https://www.govinfo.gov/link/statute/119/3474 "Enacted text on GovInfo, at the page where the section begins"))
+[2006]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2006 NDAA](../ndaa-history.qmd#fy2006), secs. 1401-1406 ([119 Stat. 3474](https://www.govinfo.gov/link/statute/119/3474 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Detainee Treatment Act as Title XIV: uniform interrogation standards for Defense Department detainees, a ban on cruel, inhuman, or degrading treatment by any U.S. agency, a defense for personnel who relied on legal advice, and review procedures for Guantanamo detainees. The same text was enacted in the fiscal 2006 defense appropriations act.
 

@@ -1,13 +1,15 @@
-# Publish the prebuilt natsec wiki (natsec-wiki/docs) to GitHub Pages.
-# No R or Quarto runs here: render locally with `Rscript R/deploy.R render`, commit docs/, push.
-# docs/v1 holds the archived first version, copied in by R/post_render.R.
+# Publish the natsec wiki to GitHub Pages from the gh-pages branch.
+# No R or Quarto runs here. `Rscript R/deploy.R publish` (in natsec-wiki/) renders and
+# checks the site locally, commits the build to the gh-pages branch, and records it in
+# natsec-wiki/.published on main. That change starts this workflow, which deploys the
+# tip of gh-pages. Running from main keeps the github-pages environment's branch rule.
 # One-time setup: repo Settings > Pages > Source: GitHub Actions.
 name: Publish wiki
 
 on:
   push:
     branches: [main]
-    paths: ["natsec-wiki/docs/**"]
+    paths: ["natsec-wiki/.published"]
   workflow_dispatch:
 
 permissions:
@@ -15,21 +17,31 @@ permissions:
   pages: write
   id-token: write
 
+# one deployment at a time; let a running deployment finish
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v7
         with:
-          path: natsec-wiki/docs
+          ref: gh-pages
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # the deploy step sometimes fails with "No artifacts named github-pages"; wait, try once more
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5

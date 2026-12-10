@@ -40,7 +40,7 @@ In force. Its original six-year sunset was removed in 2022 by Sec. 6 of the Susp
 ## Changes by later laws
 
 ::: {.change}
-[2016]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2017 NDAA](../ndaa.qmd#fy2017), secs. 1261-1265 ([130 Stat. 2533](https://www.govinfo.gov/link/statute/130/2533 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2017 NDAA](../ndaa-history.qmd#fy2017), secs. 1261-1265 ([130 Stat. 2533](https://www.govinfo.gov/link/statute/130/2533 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Global Magnitsky Act as Subtitle F of Title XII: authority to sanction foreign persons responsible for gross human rights violations or significant corruption, with a six-year sunset.
 

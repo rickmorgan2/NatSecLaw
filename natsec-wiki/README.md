@@ -11,10 +11,12 @@ Requirements: R 4.1 or later and [Quarto](https://quarto.org) 1.4 or later. The 
 From this folder:
 
 ```bash
+Rscript R/deploy.R open     # open in a browser, rebuilding first if a source changed
 Rscript R/deploy.R          # render, then serve at http://localhost:4321 with live reload
 Rscript R/deploy.R render   # build the static site into docs/
 Rscript R/deploy.R serve    # serve the existing docs/ as static files, no rebuild
 Rscript R/deploy.R zip      # render, then write natsec-wiki-site.zip for offline sharing
+Rscript R/deploy.R publish "what changed"   # check, commit, publish, wait until live
 ```
 
 From RStudio or Positron, `source("R/deploy.R")` runs the preview; set `options(deploy.mode = "render")` first for another mode. Set `QUARTO_PATH` to force a specific Quarto binary, or `WIKI_PORT` to change the port.
@@ -25,11 +27,13 @@ Full-text search needs a server, so it does not work when `docs/index.html` is o
 
 ## Host it on GitHub Pages
 
-The workflow `.github/workflows/pages.yml` at the repo root publishes `natsec-wiki/docs`. No R runs on GitHub; it publishes the `docs/` you built locally, including `docs/v1`.
+On Windows you can also double-click `Open wiki.cmd` at the repo root, which runs the `open` mode.
+
+The built site is not kept on main. `Rscript R/deploy.R publish` copies the `docs/` you built locally, including `docs/v1`, to the `gh-pages` branch, and the workflow `.github/workflows/pages.yml` at the repo root deploys that branch. No R runs on GitHub.
 
 One-time setup: on github.com open the repository's Settings, then Pages, and under "Build and deployment" set Source to "GitHub Actions". The site is then live at `https://rickmorgan2.github.io/NatSecLaw/`. Pages on a private repository needs a paid GitHub plan; on a free account the repository must be public.
 
-To update the site: edit files in `data/`, run `Rscript R/deploy.R render`, then commit (including `docs/`) and push. The workflow runs on any push to `main` that changes `docs/`, and can also be started by hand from the Actions tab.
+To update the site: edit files in `data/`, look at the result with `Rscript R/deploy.R open`, then run `Rscript R/deploy.R publish "what changed"` from main. It checks the build, commits your changes, publishes, and waits until the site is live. `--dry-run` shows what would change without committing or pushing. The workflow can also be started by hand from the Actions tab.
 
 A GitHub Pages site is public even when it is built from a private repository, unless the account is on an Enterprise plan with private Pages. Keep the "independent reference" notices in place.
 
@@ -44,14 +48,15 @@ A GitHub Pages site is public even when it is built from a private repository, u
 | `R/helpers.R` | Data loading, vocabularies, layers, eras, colors, official link builders. |
 | `R/build_pages.R` | Validates the data, writes the statute, member, and unit pages, the site data, and the manifests. Quarto runs it before every render. |
 | `R/post_render.R` | Copies the archived version 1 into `docs/v1` after a full render. |
-| `R/deploy.R` | Local runner: finds Quarto, installs packages, then previews, renders, serves, or zips the site. |
+| `R/deploy.R` | Local runner: finds Quarto, installs packages, then opens, previews, renders, serves, checks, zips, or publishes the site. |
+| `R/publish.R` | The `publish` mode: check, commit, copy the build to `gh-pages`, push, and wait for the deploy. |
 | `assets/graph.js` | The knowledge graph's controls (domain focus, layered view, linked table). |
 | `_includes/site.html` | Site-wide script: the "Current law only" switch, historic link marks, study progress. |
 | `statutes/*.qmd`, `cases/*.qmd`, `study/units/*.qmd` | Generated pages. Do not edit by hand. |
 | `parked/members/` | The Crow and Jacobs member lenses, off the site for now (D-017); see its README to restore them. |
 | `study/index.qmd`, `study/flashcards.qmd`, `study/timeline.qmd`, `study/glossary.qmd` | Study guide pages. |
 | `index.qmd`, `graph.qmd`, `title10-title50.qmd`, `sources.qmd`, `manifest.qmd`, `about.qmd` | Top-level pages. |
-| `docs/` | Generated site. Commit it; GitHub Pages serves it. |
+| `docs/` | Generated site, ignored by git. `publish` copies it to the `gh-pages` branch, which GitHub Pages serves. |
 | `styles.scss` | Theme. Domain colors here must match `R/helpers.R`. |
 | `CLAUDE_README.md` | Context file for working on the project in a Claude session. |
 
@@ -63,6 +68,7 @@ All content lives in `data/`. The pages in `statutes/`, `cases/`, and `study/uni
 2. Add rows to `data/edges.csv` for a statute's connections. A program with a `funding` field needs a matching `funded_by` row.
 3. Add the entry to a unit in `data/study/units.yml`.
 4. Run `Rscript R/deploy.R check`. The build stops with a named error if an ID, domain, layer, status, relationship, or `[[wiki link]]` is not recognized, and the check then tests every internal link.
+5. Look at the result with `Rscript R/deploy.R open`, then publish from main with `Rscript R/deploy.R publish "what changed"`.
 
 A statute whose `status_note` ends with "Check current status." appears on the Laws in flux page.
 

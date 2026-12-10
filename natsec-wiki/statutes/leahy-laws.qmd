@@ -40,7 +40,7 @@ In force. The State Department version is Section 620M of the Foreign Assistance
 ## Changes by later laws
 
 ::: {.change}
-[2014]{.change-year} [Codified]{.change-action .action-codified} by the [FY2015 NDAA](../ndaa.qmd#fy2015), sec. 1204 ([128 Stat. 3531](https://www.govinfo.gov/link/statute/128/3531 "Enacted text on GovInfo, at the page where the section begins"))
+[2014]{.change-year} [Codified]{.change-action .action-codified} by the [FY2015 NDAA](../ndaa-history.qmd#fy2015), sec. 1204 ([128 Stat. 3531](https://www.govinfo.gov/link/statute/128/3531 "Enacted text on GovInfo, at the page where the section begins"))
 
 Made the Defense Department Leahy law permanent as 10 U.S.C. 2249e: no Defense training, equipment, or other assistance to a foreign security unit if the Secretary has credible information that it committed a gross violation of human rights.
 
@@ -49,11 +49,11 @@ Made the Defense Department Leahy law permanent as 10 U.S.C. 2249e: no Defense t
 :::
 
 ::: {.change}
-[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa.qmd#fy2017), sec. 1241(l) ([130 Stat. 2509](https://www.govinfo.gov/link/statute/130/2509 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1241(l) ([130 Stat. 2509](https://www.govinfo.gov/link/statute/130/2509 "Enacted text on GovInfo, at the page where the section begins"))
 
 Moved the Defense Department Leahy law into the new security cooperation chapter as 10 U.S.C. 362 and amended it.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). Part of the security cooperation reform in Sec. 1241, which both chambers' bills carried; the House receded to the Senate text with amendments. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-114hrpt840))
+[How it got in:]{.change-label} Both bills. Part of the security cooperation reform in Sec. 1241, which both chambers' bills carried; the House receded to the Senate text with amendments. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-114hrpt840))
 
 :::
 

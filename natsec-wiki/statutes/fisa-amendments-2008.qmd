@@ -54,7 +54,7 @@ Extended Title VII to December 31, 2023 (sec. 201), required querying procedures
 :::
 
 ::: {.change}
-[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa.qmd#fy2024), sec. 7902 ([137 Stat. 1108](https://www.govinfo.gov/link/statute/137/1108 "Enacted text on GovInfo, at the page where the section begins"))
+[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa-history.qmd#fy2024), sec. 7902 ([137 Stat. 1108](https://www.govinfo.gov/link/statute/137/1108 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended Title VII, including Section 702, from December 31, 2023 to April 19, 2024, in Division G, the Intelligence Authorization Act for Fiscal Year 2024.
 

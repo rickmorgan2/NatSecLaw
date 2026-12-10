@@ -40,7 +40,7 @@ In force as amended by the Smith-Mundt Modernization Act of 2012 (FY2013 Nationa
 ## Changes by later laws
 
 ::: {.change}
-[2013]{.change-year} [Amended]{.change-action .action-amended} by the [FY2013 NDAA](../ndaa.qmd#fy2013), sec. 1078 ([126 Stat. 1957](https://www.govinfo.gov/link/statute/126/1957 "Enacted text on GovInfo, at the page where the section begins"))
+[2013]{.change-year} [Amended]{.change-action .action-amended} by the [FY2013 NDAA](../ndaa-history.qmd#fy2013), sec. 1078 ([126 Stat. 1957](https://www.govinfo.gov/link/statute/126/1957 "Enacted text on GovInfo, at the page where the section begins"))
 
 Rewrote Sec. 501 so the State Department and the Broadcasting Board of Governors may make materials prepared for foreign audiences available in the United States, ending the ban on domestic dissemination.
 

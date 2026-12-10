@@ -215,7 +215,7 @@ sec_word <- function(x) if (grepl("[,-]| and |following", x)) "secs. " else "sec
 # the changing law, linked from a statute page; an NDAA links to its act on the NDAA page
 law_link <- function(r, article = FALSE) {
   the <- if (article) "the " else ""
-  if (r$by == "ndaa-annual") return(paste0(the, "[FY", r$fy, " NDAA](../ndaa.qmd#fy", r$fy, ")"))
+  if (r$by == "ndaa-annual") return(paste0(the, "[FY", r$fy, " NDAA](../ndaa-history.qmd#fy", r$fy, ")"))
   if (identical(r$by_layer, "code")) return(paste0(the, r$by_year, " enactment of [", r$by_short, "](", r$by, ".qmd)"))
   paste0(the, "[", r$by_short, "](", r$by, ".qmd)")
 }
@@ -252,7 +252,7 @@ change_md <- function(r, seen, side = "target") {
     paste0(" (", if (s_link == "explanatory statement") "explanatory statement, linked above" else s_link, ")")
   }
   route <- if (!is.na(r$route)) paste0(
-    "[How it got in:]{.change-label} [", route_labels[[r$route]], "](../ndaa.qmd#routes). ",
+    "[How it got in:]{.change-label} ", link_once(route_labels[[r$route]], "../ndaa.qmd#routes", seen), ". ",
     link_wiki(dplyr::coalesce(r$route_note, ""), statutes), statement)
   open <- if (side == "source") paste0("::: {.change data-statute=\"", r$statute, "\"}") else "::: {.change}"
   c(open, head, "", link_wiki(r$what, statutes), "", if (length(route)) c(route, ""), ":::", "")
@@ -272,7 +272,7 @@ changes_made_md <- function(s, seen) {
     return(c("## Changes it made to other laws", "",
              paste0("This wiki records ", n, " changes that defense authorization acts made to its entries, ",
                     "each with the section, what it did, and how it got into the act. They are listed by act on ",
-                    "[the NDAA page](../ndaa.qmd#what-ndaas-changed) and on each entry's page."), ""))
+                    "[What each NDAA changed](../ndaa-history.qmd) and on each entry's page."), ""))
   }
   rows <- changes |> dplyr::filter(by == s$id)
   if (!nrow(rows)) return(character(0))

@@ -40,7 +40,7 @@ In force. The sections were renumbered from 10 U.S.C. 331-335 in 2016.
 ## Changes by later laws
 
 ::: {.change}
-[2006]{.change-year} [Amended]{.change-action .action-amended} by the [FY2007 NDAA](../ndaa.qmd#fy2007), sec. 1076 ([120 Stat. 2404](https://www.govinfo.gov/link/statute/120/2404 "Enacted text on GovInfo, at the page where the section begins"))
+[2006]{.change-year} [Amended]{.change-action .action-amended} by the [FY2007 NDAA](../ndaa-history.qmd#fy2007), sec. 1076 ([120 Stat. 2404](https://www.govinfo.gov/link/statute/120/2404 "Enacted text on GovInfo, at the page where the section begins"))
 
 Rewrote 10 U.S.C. 333 to let the President use the armed forces, including the National Guard in federal service, to restore order after a natural disaster, epidemic, terrorist attack, or other condition that left state authorities unable to maintain it.
 
@@ -49,11 +49,11 @@ Rewrote 10 U.S.C. 333 to let the President use the armed forces, including the N
 :::
 
 ::: {.change}
-[2008]{.change-year} [Amended]{.change-action .action-amended} by the [FY2008 NDAA](../ndaa.qmd#fy2008), sec. 1068 ([122 Stat. 325](https://www.govinfo.gov/link/statute/122/325 "Enacted text on GovInfo, at the page where the section begins"))
+[2008]{.change-year} [Amended]{.change-action .action-amended} by the [FY2008 NDAA](../ndaa-history.qmd#fy2008), sec. 1068 ([122 Stat. 325](https://www.govinfo.gov/link/statute/122/325 "Enacted text on GovInfo, at the page where the section begins"))
 
 Repealed the 2006 changes and restored the earlier text of 10 U.S.C. 333 and of the related Selected Reserve call-up provision.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1054) and the Senate amendment (sec. 1022) both repealed the 2006 changes. The Senate receded to the House text. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-110hrpt477))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1054) and the Senate amendment (sec. 1022) both repealed the 2006 changes. The Senate receded to the House text. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-110hrpt477))
 
 :::
 

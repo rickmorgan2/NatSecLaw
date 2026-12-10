@@ -41,7 +41,7 @@ In force. Heavily revised by the Military Justice Act of 2016 (FY2017 defense au
 ## Changes by later laws
 
 ::: {.change}
-[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa.qmd#fy2017), secs. 5001 and following (Division E) ([130 Stat. 2894](https://www.govinfo.gov/link/statute/130/2894 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), secs. 5001 and following (Division E) ([130 Stat. 2894](https://www.govinfo.gov/link/statute/130/2894 "Enacted text on GovInfo, at the page where the section begins"))
 
 The Military Justice Act of 2016, a broad revision of the UCMJ: it reorganized the punitive articles and changed court-martial procedure and sentencing.
 
@@ -50,11 +50,11 @@ The Military Justice Act of 2016, a broad revision of the UCMJ: it reorganized t
 :::
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa.qmd#fy2022), secs. 531-539C ([135 Stat. 1692](https://www.govinfo.gov/link/statute/135/1692 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), secs. 531-539C ([135 Stat. 1692](https://www.govinfo.gov/link/statute/135/1692 "Enacted text on GovInfo, at the page where the section begins"))
 
 Created offices of special trial counsel, outside the chain of command, with authority to decide whether to refer charges of sexual assault, murder, and other covered offenses, effective two years after enactment.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 532) and the Senate amendment (sec. 531 and related provisions) both proposed changes. The agreement took the Senate's section with amendments that made the special trial counsel's referral decision binding. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 532) and the Senate amendment (sec. 531 and related provisions) both proposed changes. The agreement took the Senate's section with amendments that made the special trial counsel's referral decision binding. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265))
 
 :::
 

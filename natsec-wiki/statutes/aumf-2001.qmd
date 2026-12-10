@@ -39,7 +39,7 @@ In force with no sunset. It survived the December 2025 repeal of the two Iraq au
 ## Changes by later laws
 
 ::: {.change}
-[2011]{.change-year} [Clarified]{.change-action .action-clarified} by the [FY2012 NDAA](../ndaa.qmd#fy2012), sec. 1021 ([125 Stat. 1562](https://www.govinfo.gov/link/statute/125/1562 "Enacted text on GovInfo, at the page where the section begins"))
+[2011]{.change-year} [Clarified]{.change-action .action-clarified} by the [FY2012 NDAA](../ndaa-history.qmd#fy2012), sec. 1021 ([125 Stat. 1562](https://www.govinfo.gov/link/statute/125/1562 "Enacted text on GovInfo, at the page where the section begins"))
 
 Affirmed, without amending the AUMF, that it includes authority to detain covered persons, defined to include members and substantial supporters of al-Qaeda, the Taliban, and associated forces.
 

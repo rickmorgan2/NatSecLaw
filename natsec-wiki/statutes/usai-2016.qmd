@@ -47,7 +47,7 @@ In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 
 ## Changes by later laws
 
 ::: {.change}
-[2015]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2016 NDAA](../ndaa.qmd#fy2016), sec. 1250 ([129 Stat. 1068](https://www.govinfo.gov/link/statute/129/1068 "Enacted text on GovInfo, at the page where the section begins"))
+[2015]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1250 ([129 Stat. 1068](https://www.govinfo.gov/link/statute/129/1068 "Enacted text on GovInfo, at the page where the section begins"))
 
 Created the Ukraine Security Assistance Initiative: 300 million dollars of fiscal 2016 funds for the Defense Department, with the State Department, to train, equip, and give intelligence support to Ukraine's forces, 50 million of it for defensive lethal aid, through December 31, 2017.
 
@@ -56,83 +56,83 @@ Created the Ukraine Security Assistance Initiative: 300 million dollars of fisca
 :::
 
 ::: {.change}
-[2016]{.change-year} [Extended]{.change-action .action-extended} by the [FY2017 NDAA](../ndaa.qmd#fy2017), sec. 1237 ([130 Stat. 2494](https://www.govinfo.gov/link/statute/130/2494 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Extended]{.change-action .action-extended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1237 ([130 Stat. 2494](https://www.govinfo.gov/link/statute/130/2494 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2018 and authorized 350 million dollars for fiscal 2017.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The Senate bill (sec. 1231) and the House amendment (sec. 1235) both amended it. The House receded with an amendment setting the end date and amount. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-114hrpt840))
+[How it got in:]{.change-label} Both bills. The Senate bill (sec. 1231) and the House amendment (sec. 1235) both amended it. The House receded with an amendment setting the end date and amount. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-114hrpt840))
 
 :::
 
 ::: {.change}
-[2017]{.change-year} [Extended]{.change-action .action-extended} by the [FY2018 NDAA](../ndaa.qmd#fy2018), sec. 1234 ([131 Stat. 1659](https://www.govinfo.gov/link/statute/131/1659 "Enacted text on GovInfo, at the page where the section begins"))
+[2017]{.change-year} [Extended]{.change-action .action-extended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1234 ([131 Stat. 1659](https://www.govinfo.gov/link/statute/131/1659 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2020, authorized 350 million dollars for fiscal 2018, and added kinds of aid such as air and coastal defense radars and treatment of wounded soldiers.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The Senate amendment and the House bill (sec. 1234) both extended it. The House receded with an amendment adding categories of aid. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt404))
+[How it got in:]{.change-label} Both bills. The Senate amendment and the House bill (sec. 1234) both extended it. The House receded with an amendment adding categories of aid. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt404))
 
 :::
 
 ::: {.change}
-[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa.qmd#fy2019), sec. 1246 ([132 Stat. 2049](https://www.govinfo.gov/link/statute/132/2049 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1246 ([132 Stat. 2049](https://www.govinfo.gov/link/statute/132/2049 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2021, authorized 250 million dollars for fiscal 2019 with 50 million for lethal aid, and added training to maintain and use the systems provided.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1234) and the Senate amendment (sec. 1233) both extended it. The Senate receded with an amendment adding training. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt874))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1234) and the Senate amendment (sec. 1233) both extended it. The Senate receded with an amendment adding training. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt874))
 
 :::
 
 ::: {.change}
-[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa.qmd#fy2020), sec. 1244 ([133 Stat. 1658](https://www.govinfo.gov/link/statute/133/1658 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1244 ([133 Stat. 1658](https://www.govinfo.gov/link/statute/133/1658 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2022, authorized 300 million dollars for fiscal 2020, required the State Department's concurrence instead of coordination, and added coastal defense and anti-ship missile systems.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The Senate bill (sec. 1234) and the House amendment both extended it. The Senate receded with an amendment setting the amount. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
+[How it got in:]{.change-label} Both bills. The Senate bill (sec. 1234) and the House amendment both extended it. The Senate receded with an amendment setting the amount. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
 
 :::
 
 ::: {.change}
-[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2021 NDAA](../ndaa.qmd#fy2021), sec. 1235 ([134 Stat. 3938](https://www.govinfo.gov/link/statute/134/3938 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 1235 ([134 Stat. 3938](https://www.govinfo.gov/link/statute/134/3938 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2023 and authorized 250 million dollars for fiscal 2021, with 75 million for lethal aid.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1233) and the Senate amendment (sec. 1233) both extended it. The Senate receded with an amendment that reserved the lethal aid amount. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt617))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1233) and the Senate amendment (sec. 1233) both extended it. The Senate receded with an amendment that reserved the lethal aid amount. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt617))
 
 :::
 
 ::: {.change}
-[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2022 NDAA](../ndaa.qmd#fy2022), sec. 1232 ([135 Stat. 1974](https://www.govinfo.gov/link/statute/135/1974 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), sec. 1232 ([135 Stat. 1974](https://www.govinfo.gov/link/statute/135/1974 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2024 and authorized 300 million dollars for fiscal 2022.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1233) and the Senate amendment (sec. 1233) both extended it. The agreement includes the Senate provision. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1233) and the Senate amendment (sec. 1233) both extended it. The agreement includes the Senate provision. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265))
 
 :::
 
 ::: {.change}
-[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa.qmd#fy2023), sec. 1241 ([136 Stat. 2841](https://www.govinfo.gov/link/statute/136/2841 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1241 ([136 Stat. 2841](https://www.govinfo.gov/link/statute/136/2841 "Enacted text on GovInfo, at the page where the section begins"))
 
 Authorized 800 million dollars for fiscal 2023, allowed equipment to replenish stocks that allies and partners gave Ukraine, and kept the end date at December 31, 2024.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1232) and the Senate amendment (sec. 1233) both amended it. The agreement includes the House provision with an amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2022-12-08/CREC-2022-12-08-pt3-PgH9425-2))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1232) and the Senate amendment (sec. 1233) both amended it. The agreement includes the House provision with an amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2022-12-08/CREC-2022-12-08-pt3-PgH9425-2))
 
 :::
 
 ::: {.change}
-[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa.qmd#fy2024), sec. 1241 ([137 Stat. 458](https://www.govinfo.gov/link/statute/137/458 "Enacted text on GovInfo, at the page where the section begins"))
+[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa-history.qmd#fy2024), sec. 1241 ([137 Stat. 458](https://www.govinfo.gov/link/statute/137/458 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2026 and authorized 300 million dollars for each of fiscal 2024 and 2025.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1223) and the Senate amendment (sec. 1331) both extended it. The Senate receded with an amendment setting the end date and amounts. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-118hrpt301))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1223) and the Senate amendment (sec. 1331) both extended it. The Senate receded with an amendment setting the end date and amounts. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-118hrpt301))
 
 :::
 
 ::: {.change}
-[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa.qmd#fy2026), sec. 1243 ([139 Stat. 1102](https://www.govinfo.gov/link/statute/139/1102 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 1243 ([139 Stat. 1102](https://www.govinfo.gov/link/statute/139/1102 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the initiative to December 31, 2029 and authorized 400 million dollars for each of fiscal 2026 and 2027.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The Senate bill (secs. 1223, 1226, and 1227) and the House bill (sec. 1302) both extended it to 2028. The agreement includes the Senate provision, amended to run to 2029. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
+[How it got in:]{.change-label} Both bills. The Senate bill (secs. 1223, 1226, and 1227) and the House bill (sec. 1302) both extended it to 2028. The agreement includes the Senate provision, amended to run to 2029. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
 
 :::
 

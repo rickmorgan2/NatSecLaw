@@ -41,7 +41,7 @@ In force. The center was established under the statute and published its annual 
 ## Changes by later laws
 
 ::: {.change}
-[2022]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2023 NDAA](../ndaa.qmd#fy2023), sec. 1082 ([136 Stat. 2798](https://www.govinfo.gov/link/statute/136/2798 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1082 ([136 Stat. 2798](https://www.govinfo.gov/link/statute/136/2798 "Enacted text on GovInfo, at the page where the section begins"))
 
 Established the Civilian Protection Center of Excellence (10 U.S.C. 184) to advance practices for preventing, mitigating, and responding to civilian harm.
 

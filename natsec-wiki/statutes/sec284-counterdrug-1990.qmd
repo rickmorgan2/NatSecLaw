@@ -40,14 +40,14 @@ In force. It began as Section 1004 of the FY1991 defense authorization and was m
 ## Changes by later laws
 
 ::: {.change}
-[1990]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY1991 NDAA](../ndaa.qmd#fy1991), sec. 1004 ([104 Stat. 1629](https://www.govinfo.gov/link/statute/104/1629 "Enacted text on GovInfo, at the page where the section begins"))
+[1990]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY1991 NDAA](../ndaa-history.qmd#fy1991), sec. 1004 ([104 Stat. 1629](https://www.govinfo.gov/link/statute/104/1629 "Enacted text on GovInfo, at the page where the section begins"))
 
 Authorized the Defense Department to support the counterdrug activities of other federal agencies and of state, local, and foreign law enforcement.
 
 :::
 
 ::: {.change}
-[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa.qmd#fy2017), sec. 1011 ([130 Stat. 2381](https://www.govinfo.gov/link/statute/130/2381 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1011 ([130 Stat. 2381](https://www.govinfo.gov/link/statute/130/2381 "Enacted text on GovInfo, at the page where the section begins"))
 
 Made the authority permanent as 10 U.S.C. 284 (first numbered 384) and extended it to support for countering transnational organized crime.
 
@@ -56,11 +56,11 @@ Made the authority permanent as 10 U.S.C. 284 (first numbered 384) and extended 
 :::
 
 ::: {.change}
-[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa.qmd#fy2026), sec. 1010 ([139 Stat. 1030](https://www.govinfo.gov/link/statute/139/1030 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 1010 ([139 Stat. 1030](https://www.govinfo.gov/link/statute/139/1030 "Enacted text on GovInfo, at the page where the section begins"))
 
 Added to the annual report on support provided under 10 U.S.C. 284: objectives, plans to sustain what the support built, and the support given to each agency.
 
-[How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). The Senate bill had it (secs. 1033 and 6011); the House bill did not. The agreement includes the Senate provision with clarifying amendments. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
+[How it got in:]{.change-label} Senate bill. The Senate bill had it (secs. 1033 and 6011); the House bill did not. The agreement includes the Senate provision with clarifying amendments. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
 
 :::
 

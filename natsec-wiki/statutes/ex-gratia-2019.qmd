@@ -42,7 +42,7 @@ In force through December 31, 2033 under the current text, with up to $3 million
 ## Changes by later laws
 
 ::: {.change}
-[2019]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2020 NDAA](../ndaa.qmd#fy2020), sec. 1213 ([133 Stat. 1629](https://www.govinfo.gov/link/statute/133/1629 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1213 ([133 Stat. 1629](https://www.govinfo.gov/link/statute/133/1629 "Enacted text on GovInfo, at the page where the section begins"))
 
 Authorized up to 3 million dollars a year, through December 31, 2022, for ex gratia payments for damage, injury, or death incident to the use of force by U.S. forces.
 
@@ -51,11 +51,11 @@ Authorized up to 3 million dollars a year, through December 31, 2022, for ex gra
 :::
 
 ::: {.change}
-[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2022 NDAA](../ndaa.qmd#fy2022), sec. 1331 ([135 Stat. 2006](https://www.govinfo.gov/link/statute/135/2006 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), sec. 1331 ([135 Stat. 2006](https://www.govinfo.gov/link/statute/135/2006 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the authority to December 31, 2023 and changed the conditions on payments.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (secs. 1311 and 1314) and the Senate amendment (sec. 1274) both extended it. The agreement includes the House provision with a technical amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265))
+[How it got in:]{.change-label} Both bills. The House bill (secs. 1311 and 1314) and the Senate amendment (sec. 1274) both extended it. The agreement includes the House provision with a technical amendment. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2021-12-07/CREC-2021-12-07-pt2-PgH7265))
 
 :::
 

@@ -41,7 +41,7 @@ In force and adjusted in most later defense authorizations.
 ## Changes by later laws
 
 ::: {.change}
-[2016]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2017 NDAA](../ndaa.qmd#fy2017), secs. 1241-1253 ([130 Stat. 2497](https://www.govinfo.gov/link/statute/130/2497 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2017 NDAA](../ndaa-history.qmd#fy2017), secs. 1241-1253 ([130 Stat. 2497](https://www.govinfo.gov/link/statute/130/2497 "Enacted text on GovInfo, at the page where the section begins"))
 
 Created chapter 16 of title 10, gathering the Defense Department's security cooperation authorities in one place, with a general authority to build partner capacity (10 U.S.C. 333), assessment requirements, and workforce reforms.
 

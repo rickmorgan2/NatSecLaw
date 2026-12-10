@@ -41,7 +41,7 @@ In force. Amended by the defense authorizations for FY2019, FY2020, FY2023, and 
 ## Changes by later laws
 
 ::: {.change}
-[2017]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2018 NDAA](../ndaa.qmd#fy2018), sec. 1057 ([131 Stat. 1572](https://www.govinfo.gov/link/statute/131/1572 "Enacted text on GovInfo, at the page where the section begins"))
+[2017]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1057 ([131 Stat. 1572](https://www.govinfo.gov/link/statute/131/1572 "Enacted text on GovInfo, at the page where the section begins"))
 
 Required an annual Defense Department report on civilian casualties caused by U.S. military operations.
 
@@ -50,20 +50,20 @@ Required an annual Defense Department report on civilian casualties caused by U.
 :::
 
 ::: {.change}
-[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa.qmd#fy2019), sec. 1062 ([132 Stat. 1970](https://www.govinfo.gov/link/statute/132/1970 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1062 ([132 Stat. 1970](https://www.govinfo.gov/link/statute/132/1970 "Enacted text on GovInfo, at the page where the section begins"))
 
 Revised the annual report's requirements.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1051) and the Senate amendment (sec. 1046) both amended it. The House receded. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt874))
+[How it got in:]{.change-label} Both bills. The House bill (sec. 1051) and the Senate amendment (sec. 1046) both amended it. The House receded. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt874))
 
 :::
 
 ::: {.change}
-[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa.qmd#fy2020), sec. 1703 ([133 Stat. 1797](https://www.govinfo.gov/link/statute/133/1797 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1703 ([133 Stat. 1797](https://www.govinfo.gov/link/statute/133/1797 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the report for seven years and added a description of how the Department investigates allegations of civilian casualties.
 
-[How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The Senate bill (sec. 1053) and the House amendment (sec. 1063) both extended it. The Senate receded with an amendment setting a seven-year extension. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
+[How it got in:]{.change-label} Both bills. The Senate bill (sec. 1053) and the House amendment (sec. 1063) both extended it. The Senate receded with an amendment setting a seven-year extension. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-116hrpt333))
 
 :::
 

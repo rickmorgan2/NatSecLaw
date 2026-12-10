@@ -1,12 +1,18 @@
-# Build and run the wiki locally.
+# Build, open, and publish the wiki.
 #
-# From a terminal, anywhere inside the repo:
+# From a terminal, anywhere inside the repo (or double-click "Open wiki.cmd" at the repo root):
+#   Rscript R/deploy.R open       open the wiki in a browser, rebuilding first if any source
+#                                 changed since the last build
 #   Rscript R/deploy.R            install missing packages, render, preview with live reload
 #   Rscript R/deploy.R render     render the site into docs/ and stop
 #   Rscript R/deploy.R serve      serve the existing docs/ as static files, no rebuild
 #   Rscript R/deploy.R zip        render, then write natsec-wiki-site.zip for offline sharing
 #   Rscript R/deploy.R check      render, then test every internal link and, with chromote,
 #                                 key pages on a phone-sized screen (see R/check_site.R)
+#   Rscript R/deploy.R publish ["what changed"] [--dry-run]
+#                                 check, commit any source changes with the message, put the
+#                                 build on the gh-pages branch, push, and wait until the site
+#                                 is live (see R/publish.R). --dry-run builds and stops.
 #
 # From RStudio or Positron: source the file (runs preview), or set the mode first,
 #   options(deploy.mode = "render"); source("R/deploy.R")
@@ -15,7 +21,7 @@
 # or env var WIKI_PORT sets the preview port (default 4321).
 
 mode <- c(commandArgs(trailingOnly = TRUE), getOption("deploy.mode", "preview"))[1]
-modes <- c("preview", "render", "serve", "zip", "check")
+modes <- c("preview", "render", "serve", "zip", "check", "open", "publish")
 if (!mode %in% modes) stop("Unknown mode '", mode, "'. Use one of: ", paste(modes, collapse = ", "), call. = FALSE)
 
 port <- getOption("deploy.port", Sys.getenv("WIKI_PORT", "4321"))
@@ -84,11 +90,13 @@ run_quarto <- function(...) {
 }
 
 # render modes need the packages that build_pages.R and the pages use; serve only needs servr
+build_pkgs <- c("yaml", "dplyr", "purrr", "readr", "stringr", "tibble", "knitr", "rmarkdown", "DT", "visNetwork")
 pkgs <- switch(mode,
-  serve = "servr",
-  zip   = c("yaml", "dplyr", "purrr", "readr", "stringr", "tibble", "knitr", "rmarkdown", "DT", "visNetwork", "zip"),
-  check = c("yaml", "dplyr", "purrr", "readr", "stringr", "tibble", "knitr", "rmarkdown", "DT", "visNetwork"),
-  c("yaml", "dplyr", "purrr", "readr", "stringr", "tibble", "knitr", "rmarkdown", "DT", "visNetwork")
+  serve   = "servr",
+  zip     = c(build_pkgs, "zip"),
+  open    = c(build_pkgs, "servr"),
+  publish = c(build_pkgs, "jsonlite"),
+  build_pkgs
 )
 missing <- setdiff(pkgs, rownames(utils::installed.packages()))
 if (length(missing)) {
@@ -117,6 +125,28 @@ switch(mode,
     run_quarto("render")
     source(file.path(root, "R", "check_site.R"))
     check_site(root)
+  },
+  open = {
+    # rebuild when a source is newer than the last build; generated files don't count
+    built <- file.path(root, "docs", "index.html")
+    src <- c(list.files(file.path(root, c("data", "R", "assets", "_includes")), recursive = TRUE, full.names = TRUE),
+             list.files(root, pattern = "\\.(qmd|yml|scss)$", full.names = TRUE),
+             list.files(file.path(root, "study"), pattern = "\\.qmd$", full.names = TRUE))
+    src <- src[!grepl("data/(manifest_|all_sources)|_includes/wiki-data", src)]
+    if (!file.exists(built) || max(file.mtime(src)) > file.mtime(built)) {
+      message("Building the site first (a few minutes)...")
+      run_quarto("render")
+    }
+    p <- servr::random_port(as.integer(port))
+    message("The wiki is open at http://localhost:", p, ". Close this window to stop it.")
+    servr::httd(file.path(root, "docs"), port = p, browser = !nzchar(Sys.getenv("WIKI_NO_BROWSER")), daemon = FALSE)
+  },
+  publish = {
+    args <- commandArgs(trailingOnly = TRUE)[-1]
+    msg <- setdiff(args, "--dry-run")
+    source(file.path(root, "R", "publish.R"))
+    publish_site(root, msg = if (length(msg)) paste(msg, collapse = " ") else NA_character_,
+                 dry_run = "--dry-run" %in% args, render = function() run_quarto("render"))
   },
   zip = {
     run_quarto("render")

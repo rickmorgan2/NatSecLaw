@@ -40,7 +40,7 @@ In force.
 ## Changes by later laws
 
 ::: {.change}
-[2018]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2019 NDAA](../ndaa.qmd#fy2019), secs. 1701-1728 ([132 Stat. 2174](https://www.govinfo.gov/link/statute/132/2174 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2019 NDAA](../ndaa-history.qmd#fy2019), secs. 1701-1728 ([132 Stat. 2174](https://www.govinfo.gov/link/statute/132/2174 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted FIRRMA as Subtitle A of Title XVII: CFIUS review of certain non-controlling investments and real estate transactions, and mandatory filings for some deals.
 

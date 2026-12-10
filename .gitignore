@@ -49,3 +49,7 @@ rsconnect/
 CO-06/
 archive/
 natsec-wiki/R/local_deploy.R
+
+# The built site lives on the gh-pages branch, not here (published by `Rscript R/deploy.R publish`)
+natsec-wiki/docs/
+/.site/

@@ -39,7 +39,7 @@ In force, substantially rewritten by section 5947 of the FY2023 National Defense
 ## Changes by later laws
 
 ::: {.change}
-[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa.qmd#fy2023), sec. 5947 ([136 Stat. 3476](https://www.govinfo.gov/link/statute/136/3476 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 5947 ([136 Stat. 3476](https://www.govinfo.gov/link/statute/136/3476 "Enacted text on GovInfo, at the page where the section begins"))
 
 Rewrote 1 U.S.C. 112b: the State Department must send Congress the text of international agreements, and of certain non-binding instruments, with supporting documents, and publish the agreements.
 

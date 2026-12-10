@@ -40,7 +40,7 @@ Most authorities carry a sunset. They were extended from September 30, 2025 to J
 ## Changes by later laws
 
 ::: {.change}
-[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa.qmd#fy2019), sec. 1791 ([132 Stat. 2238](https://www.govinfo.gov/link/statute/132/2238 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1791 ([132 Stat. 2238](https://www.govinfo.gov/link/statute/132/2238 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the act's expiring authorities (Sec. 717(a)) from September 30, 2019 to September 30, 2025.
 
@@ -56,11 +56,11 @@ Rewrote Sec. 721, which governs reviews by the Committee on Foreign Investment i
 :::
 
 ::: {.change}
-[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa.qmd#fy2026), sec. 8101 ([139 Stat. 1837](https://www.govinfo.gov/link/statute/139/1837 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8101 ([139 Stat. 1837](https://www.govinfo.gov/link/statute/139/1837 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the act's expiring authorities by a year, to September 30, 2026.
 
-[How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). The Senate bill had it (sec. 6027); the House bill did not. The agreement includes the Senate provision. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
+[How it got in:]{.change-label} Senate bill. The Senate bill had it (sec. 6027); the House bill did not. The agreement includes the Senate provision. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt2-PgH5571-2))
 
 :::
 
