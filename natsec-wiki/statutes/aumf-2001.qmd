@@ -53,7 +53,7 @@ Affirmed, without amending the AUMF, that it includes authority to detain covere
 
 ## Where it sits
 
-- **Topic.** [Use of force](index.html?topic=use-of-force) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [War Powers Resolution](wpr-1973.qmd), [Declarations of War](declarations-of-war.qmd).
 - **Built upon by.** [Military Commissions Act](mil-commissions-2006.qmd).
@@ -74,6 +74,7 @@ Affirmed, without amending the AUMF, that it includes authority to detain covere
 | related to | [FISA Amendments Act (702)](fisa-amendments-2008.qmd){.subj} | Gave statutory footing to collection first justified in part by the 2001 AUMF. |
 | related to | [Section 127e](sec127e-2004.qmd){.subj} | Supports counterterrorism operations generally conducted under the 2001 authorization. |
 | related to | [Civilian Casualty Report](civcas-report-2017.qmd){.subj} | Each reported operation must state its legal authority; counterterrorism strikes have rested largely on the 2001 AUMF. |
+| related to | [Non-Detention Act](non-detention-1971.qmd){.subj} | A Hamdi plurality held the AUMF is the Act of Congress Sec. 4001(a) requires for detaining a citizen as an enemy combatant. |
 
 [See this statute in the knowledge graph](../graph.html?focus=aumf-2001)
 

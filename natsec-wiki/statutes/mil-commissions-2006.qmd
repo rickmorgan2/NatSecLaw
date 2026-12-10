@@ -63,7 +63,7 @@ Rewrote the habeas bar that the DTA had added to 28 U.S.C. 2241(e), extending it
 
 ## Where it sits
 
-- **Topic.** [Use of force](index.html?topic=use-of-force) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [2001 AUMF](aumf-2001.qmd), [Detainee Treatment Act](dta-2005.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

@@ -38,7 +38,7 @@ In force. There have been two indictments, in 1803 and 1852, and no convictions.
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 32 statutes) and [Constitution and the Code](index.html?topic=foundations) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 37 statutes) and [Constitution and the Code](index.html?topic=foundations) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Founding and the early republic ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 1: Where the power comes from](../study/units/foundations.qmd) (core reading).

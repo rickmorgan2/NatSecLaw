@@ -47,7 +47,7 @@ In force. Its allocation of war and foreign affairs powers is settled more by pr
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Use of force](index.html?topic=use-of-force) (19 statutes), [The military at home](index.html?topic=military-at-home) (13 statutes), and [The power of the purse](index.html?topic=purse) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Use of force](index.html?topic=use-of-force) (21 statutes), [The military at home](index.html?topic=military-at-home) (14 statutes), and [The power of the purse](index.html?topic=purse) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Constitution. The grants and limits every statute below draws on: Congress's war, money, and military powers in Article I and the President's command and foreign affairs powers in Article II. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [War Powers Resolution](wpr-1973.qmd), [Militia Acts of 1792](militia-acts-1792.qmd), [UCMJ](ucmj-1950.qmd), [Declarations of War](declarations-of-war.qmd), [Title 10 U.S.C.](title10-usc.qmd), [Defense appropriations (annual)](defense-approps-annual.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd), [Antideficiency Act](antideficiency.qmd).
 - **Era.** Founding and the early republic ([timeline](../study/timeline.qmd)).

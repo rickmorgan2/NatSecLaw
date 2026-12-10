@@ -39,16 +39,25 @@ In force. Every administration since Nixon has questioned the constitutionality 
 
 [Last checked December 9, 2026.]{.checked}
 
+## Changes by later laws
+
+::: {.change}
+[1983]{.change-year} [Amended]{.change-action .action-amended} by the [State Dept. Authorization (1983)](state-auth-1983.qmd), sec. 1013 ([97 Stat. 1062](https://www.govinfo.gov/link/statute/97/1062 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added expedited procedures, now 50 U.S.C. 1546a, for a joint resolution or bill requiring removal of U.S. forces engaged in hostilities abroad without a declaration of war or specific authorization: it follows the arms-sale procedures of the 1976 arms export law and may be amended, and a veto message gets at most 20 hours of Senate debate. Enacted after [INS v. Chadha](../cases/chadha-1983.qmd) put the concurrent resolution in Sec. 5(c) in doubt; a joint resolution goes to the President.
+
+:::
+
 ## In the courts
 
 - [INS v. Chadha](../cases/chadha-1983.qmd) (1983). Undercut Sec. 5(c), which provides for withdrawal of forces by concurrent resolution.
 
 ## Where it sits
 
-- **Topic.** [Use of force](index.html?topic=use-of-force) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
-- **Built upon by.** [2001 AUMF](aumf-2001.qmd), [2002 Iraq AUMF](aumf-iraq-2002.qmd), [1991 Gulf War AUMF](aumf-gulf-1991.qmd).
+- **Built upon by.** [2001 AUMF](aumf-2001.qmd), [2002 Iraq AUMF](aumf-iraq-2002.qmd), [1991 Gulf War AUMF](aumf-gulf-1991.qmd), [State Dept. Authorization (1983)](state-auth-1983.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 3: Deciding to use force](../study/units/war-powers.qmd) (core reading).
@@ -69,6 +78,7 @@ In force. Every administration since Nixon has questioned the constitutionality 
 | related to | [UN Participation Act](unpa-1945.qmd){.subj} | Both bear on whether a Security Council mandate can substitute for congressional authorization. |
 | related to | [Section 394 (cyber)](sec394-cyber-2018.qmd){.subj} | Affirms cyber operations short of hostilities as that term is used in the War Powers Resolution. |
 | related to | [Case-Church Amendment](case-church-1973.qmd){.subj} | The funding cutoff that ended U.S. combat in Indochina, enacted four months before the War Powers Resolution. |
+| amended by | [State Dept. Authorization (1983)](state-auth-1983.qmd){.subj} | Sec. 1013 gave joint resolutions requiring withdrawal of forces expedited procedures (50 U.S.C. 1546a). |
 
 [See this statute in the knowledge graph](../graph.html?focus=wpr-1973)
 

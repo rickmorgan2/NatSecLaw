@@ -117,7 +117,7 @@ Restated in Titles 10 and 32 when those titles were enacted in 1956.
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Defense organization](index.html?topic=organization) (16 statutes), [Use of force](index.html?topic=use-of-force) (19 statutes), and [The military at home](index.html?topic=military-at-home) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Defense organization](index.html?topic=organization) (17 statutes), [Use of force](index.html?topic=use-of-force) (21 statutes), and [The military at home](index.html?topic=military-at-home) (14 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [Goldwater-Nichols Act](goldwater-nichols-1986.qmd).

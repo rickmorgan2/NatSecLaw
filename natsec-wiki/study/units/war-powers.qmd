@@ -122,7 +122,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("wpr-1973", "tonkin-1964", "aumf-gulf-1991", "aumf-2001", "aumf-iraq-2002", "unpa-1945", "case-zablocki-1972", "fms-amendments-1971", "declarations-of-war", "constitution-war-powers")
+unit_ids <- c("wpr-1973", "tonkin-1964", "aumf-gulf-1991", "aumf-2001", "aumf-iraq-2002", "unpa-1945", "case-zablocki-1972", "fms-amendments-1971", "declarations-of-war", "constitution-war-powers", "non-detention-1971", "state-auth-1983")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -137,6 +137,8 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [1971 FMS Act amendments](../../statutes/fms-amendments-1971.qmd){.subj}: Ended the Gulf of Tonkin Resolution and required that money appropriated for foreign assistance first be authorized by law.
 - [Declarations of War](../../statutes/declarations-of-war.qmd){.subj}: Congress has declared war eleven times, in five conflicts: the War of 1812, the Mexican-American War, the Spanish-American War, and the two world wars.
 - [Constitution (war powers)](../../statutes/constitution-war-powers.qmd){.subj}: The Constitution divides national security powers between Congress and the President and leaves the boundary largely undefined.
+- [Non-Detention Act](../../statutes/non-detention-1971.qmd){.subj}: One sentence of law: no citizen may be imprisoned or otherwise detained by the United States except under an Act of Congress.
+- [State Dept. Authorization (1983)](../../statutes/state-auth-1983.qmd){.subj}: The authorization act for the State Department and related agencies for fiscal 1984 and 1985.
 
 ## Key terms
 

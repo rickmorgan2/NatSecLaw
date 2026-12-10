@@ -282,10 +282,10 @@ Resolved December 9, 2026: `iran-sanctions-1996`, extended to December 31, 2031 
 
 ## Candidates not yet included
 
-Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation. Ten were added December 9, 2026 (the Global Magnitsky sunset repeal, the 2016 and 2026 Iran Sanctions Act extensions, the 2007 IEEPA penalties act, the Protect America Act, the 2012 and 2017 Section 702 reauthorizations, the Nuclear Non-Proliferation Act of 1978, and the 1920 and 1933 National Defense Act amendments). Still open:
+Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation. Ten were added December 9, 2026 (the Global Magnitsky sunset repeal, the 2016 and 2026 Iran Sanctions Act extensions, the 2007 IEEPA penalties act, the Protect America Act, the 2012 and 2017 Section 702 reauthorizations, the Nuclear Non-Proliferation Act of 1978, and the 1920 and 1933 National Defense Act amendments). Eleven more were added December 10, 2026, each checked against GovInfo: the Non-Detention Act, Title 32 Sec. 502(f), the 1983 State Department authorization (War Powers expedited procedures and the National Endowment for Democracy), the 1985 Foreign Relations Authorization Act (emergencies end by joint resolution), the 1986 arms export joint resolution amendment, the Trade Act of 1974, the Foreign Sovereign Immunities Act, JASTA, CISADA, the CISA Act of 2018, and the Taiwan Enhanced Resilience Act. Still open:
 
 - The 1994 law that moved the Symington and Glenn amendments into the AECA (Nuclear Proliferation Prevention Act of 1994; verify the cite).
-- Changes that entries mention but no record covers yet (rule 3), found December 10, 2026: the 1983 expedited procedures for War Powers joint resolutions (Pub. L. 98-164, sec. 1013, per the `wpr-1973` provisions; verify); the 1985 switch from concurrent to joint resolutions for ending national emergencies (Pub. L. 99-93, per the `nea-1976` provisions; verify the section); the 2018 act that created CISA, which amended `hsa-2002` (also listed under statutes below). `aeca-1976` has no change records at all, though it has been amended many times.
+- `aeca-1976` has only its 1986 change record, though it has been amended many times; the Trade Act's 1979 rewrite of Section 301 (Pub. L. 96-39) has no entry.
 - Pub. L. 87-651 (1962), which moved the Defense Department organization provisions from the National Security Act into Title 10, is cited in the `nsa-1947` record that uses the Title 10 page as the changing law. It can stay a citation.
 - The 1982 recodification of Title 31 (Pub. L. 97-258), which restated the Antideficiency Act.
 - Continuing resolutions that extended the DPA and CISA 2015 (Pub. L. 119-103 and earlier); a continuing resolutions series entry may be the right home.
@@ -294,7 +294,7 @@ Laws that changed an entry but are not yet entries (rule 2 under "Changes by lat
 Court cases: Trump v. Hawaii (2018; needs an Immigration and Nationality Act entry), Trump v. Illinois (2025, emergency docket), Department of the Navy v. Egan (1988), New York Times Co. v. United States (1971), Haig v. Agee (1981), Ex parte Quirin (1942), Korematsu v. United States (1944). Executive instruments as a possible later layer: Executive Order 12333, DoDI 3000.17.
 
 Statutes:
-Electronic Communications Privacy Act; Intelligence Identities Protection Act; 10 U.S.C. 130f (sensitive military operations notice); the irregular warfare authority that began as Section 1202 of the FY2018 NDAA; Title 32 Section 502(f); BUILD Act (DFC); PEPFAR; Foreign Sovereign Immunities Act and JASTA; Neutrality Acts of the 1930s; Non-Detention Act; Arms Control and Disarmament Act; Titles 6 and 18 overview pages; Trade Act of 1974; CISADA; Sergei Magnitsky Act of 2012; Hong Kong and Uyghur human rights acts; Taiwan Enhanced Resilience Act; CISA Act of 2018; North Korea and Venezuela sanctions statutes; Foreign Assistance Act Sec. 620I (humanitarian aid conditions on security assistance); African Growth and Opportunity Act.
+Electronic Communications Privacy Act; Intelligence Identities Protection Act; 10 U.S.C. 130f (sensitive military operations notice; enacted by the FY2014 NDAA, which needs adding to `ndaa_acts.yml` with its explanatory statement first); the irregular warfare authority that began as Section 1202 of the FY2018 NDAA; BUILD Act (DFC); PEPFAR; Neutrality Acts of the 1930s; Arms Control and Disarmament Act; Titles 6 and 18 overview pages; Sergei Magnitsky Act of 2012; Hong Kong and Uyghur human rights acts; North Korea and Venezuela sanctions statutes; Foreign Assistance Act Sec. 620I (humanitarian aid conditions on security assistance); African Growth and Opportunity Act.
 
 ## Current inventory
 
@@ -331,6 +331,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `unpa-1945` | United Nations Participation Act of 1945 | 1945 | framework | in-force | diplomacy-aid, emergencies | 22 |
 | `tonkin-1964` | Gulf of Tonkin Resolution | 1964 | authorizing | repealed |  |  |
 | `fms-amendments-1971` | An Act to Amend the Foreign Military Sales Act (1971) | 1971 | provision | in-force | arms-technology, purse | 22 |
+| `non-detention-1971` | Non-Detention Act | 1971 | provision | in-force | emergencies | 18 |
 | `wpr-1973` | War Powers Resolution | 1973 | framework | in-force |  | 50 |
 | `aumf-gulf-1991` | Authorization for Use of Military Force Against Iraq Resolution (1991) | 1991 | authorizing | repealed |  | 50 |
 | `aumf-2001` | Authorization for Use of Military Force (2001) | 2001 | authorizing | in-force |  | 50 |
@@ -361,6 +362,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `twea-1917` | Trading with the Enemy Act of 1917 | 1917 | framework | in-force |  | 50 |
 | `dpa-1950` | Defense Production Act of 1950 | 1950 | framework | partly-expired | organization, arms-technology | 50 |
 | `sec232-1962` | Trade Expansion Act of 1962, Section 232 | 1962 | provision | in-force |  | 19 |
+| `trade-act-1974` | Trade Act of 1974 | 1975 | framework | in-force |  | 19 |
 | `nea-1976` | National Emergencies Act | 1976 | framework | in-force | use-of-force | 50 |
 | `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force |  | 50 |
 | `sec2808-milcon-1982` | Emergency Military Construction Authority (10 U.S.C. 2808) | 1982 | provision | in-force | purse, organization | 10 |
@@ -368,6 +370,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `helms-burton-1996` | Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996 | 1996 | authorizing | in-force |  | 22 |
 | `iran-sanctions-1996` | Iran Sanctions Act of 1996 | 1996 | authorizing | in-force |  | 50 |
 | `ieepa-enhancement-2007` | International Emergency Economic Powers Enhancement Act | 2007 | provision | in-force |  | 50 |
+| `cisada-2010` | Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010 | 2010 | authorizing | in-force |  | 22 |
 | `inara-2015` | Iran Nuclear Agreement Review Act of 2015 | 2015 | authorizing | in-force | arms-technology | 42 |
 | `glomag-2016` | Global Magnitsky Human Rights Accountability Act | 2016 | authorizing | in-force |  | 22 |
 | `isa-extension-2016` | Iran Sanctions Extension Act | 2016 | provision | superseded |  | 50 |
@@ -396,6 +399,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `fisa-reauth-2012` | FISA Amendments Act Reauthorization Act of 2012 | 2012 | provision | superseded |  |  |
 | `cisa-2015` | Cybersecurity Information Sharing Act of 2015 | 2015 | authorizing | partly-expired |  | 6 |
 | `usa-freedom-2015` | USA FREEDOM Act of 2015 | 2015 | authorizing | partly-expired |  | 50 |
+| `cisa-act-2018` | Cybersecurity and Infrastructure Security Agency Act of 2018 | 2018 | authorizing | in-force |  | 6 |
 | `fisa-reauth-2017` | FISA Amendments Reauthorization Act of 2017 | 2018 | authorizing | partly-expired |  |  |
 | `risaa-2024` | Reforming Intelligence and Securing America Act | 2024 | authorizing | lapsed |  | 50 |
 
@@ -412,6 +416,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `nda-amendments-1920` | National Defense Act Amendments of 1920 | 1920 | framework | superseded | organization |  |
 | `nda-amendments-1933` | National Defense Act Amendments of 1933 | 1933 | framework | superseded | organization |  |
 | `reserve-mobilization` | Reserve and National Guard Mobilization Authorities | 1952 | framework | in-force | organization, use-of-force | 10 |
+| `sec502f-guard` | National Guard Duty at Federal Request (32 U.S.C. 502(f)) | 1956 | provision | in-force | organization | 32 |
 | `sec284-counterdrug-1990` | Defense Support for Counterdrug Activities (10 U.S.C. 284) | 1990 | provision | in-force |  | 10 |
 
 ### Diplomacy and foreign assistance (`diplomacy-aid`)
@@ -426,12 +431,16 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `state-basic-1956` | State Department Basic Authorities Act of 1956 | 1956 | framework | in-force |  | 22 |
 | `faa-1961` | Foreign Assistance Act of 1961 | 1961 | framework | in-force | arms-technology | 22 |
 | `case-zablocki-1972` | Case-Zablocki Act | 1972 | provision | in-force | use-of-force | 1 |
+| `fsia-1976` | Foreign Sovereign Immunities Act of 1976 | 1976 | framework | in-force | emergencies | 28 |
 | `imet` | International Military Education and Training (Foreign Assistance Act, Sec. 541) | 1976 | provision | in-force |  | 22 |
 | `pko-551` | Peacekeeping Operations (Foreign Assistance Act, Sec. 551) | 1978 | provision | in-force |  | 22 |
 | `fsa-1980` | Foreign Service Act of 1980 | 1980 | framework | in-force |  | 22 |
+| `state-auth-1983` | Department of State Authorization Act, Fiscal Years 1984 and 1985 | 1983 | authorizing | in-force | use-of-force | 22, 50 |
+| `fraa-1985` | Foreign Relations Authorization Act, Fiscal Years 1986 and 1987 | 1985 | authorizing | in-force | emergencies | 50 |
 | `leahy-laws` | Leahy Laws | 1997 | provision | in-force | civilian-harm, arms-technology | 10, 22 |
 | `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force |  | 22 |
 | `millennium-challenge-2003` | Millennium Challenge Act of 2003 | 2004 | authorizing | in-force |  | 22 |
+| `jasta-2016` | Justice Against Sponsors of Terrorism Act | 2016 | provision | in-force |  | 18, 28 |
 | `seccoop-2016` | Security Cooperation Reform (FY2017 NDAA, Title 10 Chapter 16) | 2016 | framework | in-force | arms-technology | 10 |
 | `wps-2017` | Women, Peace, and Security Act of 2017 | 2017 | authorizing | in-force | civilian-harm | 22 |
 | `wiesel-2018` | Elie Wiesel Genocide and Atrocities Prevention Act of 2018 | 2019 | authorizing | in-force | civilian-harm | 22 |
@@ -451,11 +460,13 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `symington-glenn` | Symington and Glenn Amendments | 1976 | provision | in-force | diplomacy-aid | 22 |
 | `nnpa-1978` | Nuclear Non-Proliferation Act of 1978 | 1978 | framework | in-force |  | 22, 42 |
 | `tra-1979` | Taiwan Relations Act | 1979 | authorizing | in-force | diplomacy-aid | 22 |
+| `aeca-amendments-1986` | An Act to Amend the Arms Export Control Act (1986) | 1986 | provision | in-force |  | 22 |
 | `eda-516` | Excess Defense Articles (Foreign Assistance Act, Sec. 516) | 1986 | provision | in-force | diplomacy-aid | 22 |
 | `nunn-lugar-1991` | Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar) | 1991 | authorizing | in-force | diplomacy-aid | 22, 50 |
 | `usai-2016` | Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250) | 2015 | provision | in-force | diplomacy-aid | 10 |
 | `ecra-2018` | Export Control Reform Act of 2018 | 2018 | framework | in-force |  | 50 |
 | `firrma-2018` | Foreign Investment Risk Review Modernization Act of 2018 | 2018 | framework | in-force | emergencies | 50 |
+| `tera-2022` | Taiwan Enhanced Resilience Act | 2022 | authorizing | in-force | diplomacy-aid | 22 |
 
 ### Civilian harm and protection (`civilian-harm`)
 
@@ -476,7 +487,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `train-v-ny-1975` | Train v. City of New York | 420 U.S. 35 | 1975 | purse | impoundment-1974 |
 | `dames-moore-1981` | Dames & Moore v. Regan | 453 U.S. 654 | 1981 | emergencies | ieepa-1977 |
 | `chadha-1983` | Immigration and Naturalization Service v. Chadha | 462 U.S. 919 | 1983 | foundations, use-of-force, emergencies, arms-technology | wpr-1973, nea-1976, aeca-1976 |
-| `hamdi-2004` | Hamdi v. Rumsfeld | 542 U.S. 507 | 2004 | use-of-force | aumf-2001 |
+| `hamdi-2004` | Hamdi v. Rumsfeld | 542 U.S. 507 | 2004 | use-of-force | aumf-2001, non-detention-1971 |
 | `hamdan-2006` | Hamdan v. Rumsfeld | 548 U.S. 557 | 2006 | use-of-force | ucmj-1950, dta-2005 |
 | `boumediene-2008` | Boumediene v. Bush | 553 U.S. 723 | 2008 | use-of-force | mil-commissions-2006, dta-2005 |
 | `hlp-2010` | Holder v. Humanitarian Law Project | 561 U.S. 1 | 2010 | emergencies | aedpa-1996 |
@@ -484,4 +495,4 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations, diplomacy-aid | constitution-war-powers |
 | `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies | ieepa-1977 |
 
-Totals: 117 statutes, 237 edges, 12 court cases, 28 Who's who entries, 123 change records (68 from 21 NDAAs, 55 from other laws), 82 study notes.
+Totals: 128 statutes, 257 edges, 12 court cases, 28 Who's who entries, 134 change records (71 from 21 NDAAs, 63 from other laws), 83 study notes.

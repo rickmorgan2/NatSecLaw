@@ -422,3 +422,68 @@
     sanctions on countries that pursue enrichment, reprocessing, or nuclear tests.
   tags: [nonproliferation, nuclear exports, Atomic Energy Act, 123 agreements]
   checked: "2026-12-09"
+
+- id: aeca-amendments-1986
+  title: An Act to Amend the Arms Export Control Act (1986)
+  short: AECA joint resolutions (1986)
+  year: 1986
+  enacted: "1986-02-12"
+  topics: [arms-technology]
+  layer: provision
+  public_law: "99-247"
+  stat: "100 Stat. 9"
+  usc: "22 U.S.C. 2753, 2776, 2796b"
+  usc_path: "22/2776"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force.
+  summary: >-
+    Changed how Congress blocks an arms sale or transfer from a concurrent resolution to
+    a joint resolution or law, which the President can veto. Its title states the purpose:
+    to require that congressional vetoes of certain arms export proposals be enacted into
+    law, after INS v. Chadha struck down legislative vetoes.
+  provisions:
+    - "Sec. 1(a): third-country transfers under Sec. 3(d) of the Arms Export Control Act may be blocked by enacting a law prohibiting them."
+    - "Sec. 1(b) and (c): government sales under Sec. 36(b) and commercial export licenses under Sec. 36(c) may be blocked by enacting a joint resolution prohibiting them, with the expedited procedures changed to match."
+    - "Sec. 1(d): leases under Sec. 63 were changed the same way."
+  significance: >-
+    It is why a resolution disapproving an arms sale must survive a veto: the 2019
+    resolutions on sales to Saudi Arabia and the United Arab Emirates passed both chambers
+    and were vetoed. It is one of three post-[[chadha-1983]] changes in this wiki, with the
+    [[state-auth-1983]] for war powers and the [[fraa-1985]] for national emergencies.
+  tags: [arms sales, congressional review, joint resolution, Chadha]
+
+- id: tera-2022
+  title: Taiwan Enhanced Resilience Act
+  short: Taiwan Enhanced Resilience Act
+  year: 2022
+  enacted: "2022-12-23"
+  topics: [arms-technology, diplomacy-aid]
+  layer: authorizing
+  public_law: "117-263"
+  stat: "136 Stat. 3292"
+  usc: "22 U.S.C. 3351 et seq."
+  usc_path: "22/3351"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force. Its authorization of grant financing runs through fiscal 2027; the amounts
+    actually provided depend on annual appropriations.
+  summary: >-
+    Subtitle A of Title LV of the FY2023 defense authorization. It built a U.S.-financed
+    security assistance program for Taiwan: Foreign Military Financing grants authorized
+    at up to 2 billion dollars a year for fiscal 2023 through 2027, a regional contingency
+    stockpile, presidential drawdown of up to 1 billion dollars a year, military education
+    and training, and steps to speed arms sales.
+  provisions:
+    - "Sec. 5502 (22 U.S.C. 3351): Foreign Military Financing for Taiwan, up to 2 billion dollars a year for fiscal 2023 through 2027; some funds become available only after the Secretary of State certifies that Taiwan increased its own defense spending, a requirement the Secretary may waive."
+    - "Sec. 5503: authority to establish a regional contingency stockpile for Taiwan of munitions and other defense articles."
+    - "Sec. 5504: international military education and training for Taiwan."
+    - "Sec. 5505: drawdown from Defense Department stocks for Taiwan of up to 1 billion dollars a year, added to Sec. 506 of the Foreign Assistance Act."
+    - "Sec. 5507: fast-tracking arms sales to Taiwan."
+  significance: >-
+    It added U.S.-financed assistance, through [[fmf]] grants and
+    [[pda-506|presidential drawdown]], to the arms sales that had carried out the
+    [[tra-1979]]. Like the [[usai-2016]] for Ukraine, its dollar figures are ceilings that
+    take effect only as appropriations provide.
+  tags: [Taiwan, security assistance, Foreign Military Financing, drawdown, arms sales]

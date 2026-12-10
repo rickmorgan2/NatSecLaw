@@ -59,23 +59,27 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 | [Peacekeeping Operations](pko-551.qmd){.subj} | 1978 | 22 U.S.C. 2348 | In force |
 | [Taiwan Relations Act](tra-1979.qmd){.subj} | 1979 | 22 U.S.C. 3301 et seq. | In force |
 | [Foreign Service Act](fsa-1980.qmd){.subj} | 1980 | 22 U.S.C. 3901 et seq. | In force |
+| [State Dept. Authorization (1983)](state-auth-1983.qmd){.subj} | 1983 | 50 U.S.C. 1546a; 22 U.S.C. 4411-4416 | In force |
+| [AECA joint resolutions (1986)](aeca-amendments-1986.qmd){.subj} | 1986 | 22 U.S.C. 2753, 2776, 2796b | In force |
 | [Excess Defense Articles](eda-516.qmd){.subj} | 1986 | 22 U.S.C. 2321j | In force |
 | [Nunn-Lugar Act](nunn-lugar-1991.qmd){.subj} | 1991 | 22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq. | In force |
 | [Helms-Burton Act](helms-burton-1996.qmd){.subj} | 1996 | 22 U.S.C. 6021 et seq. | In force |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1997 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | 1998 | 22 U.S.C. 6501 et seq. | In force |
 | [Millennium Challenge Act](millennium-challenge-2003.qmd){.subj} | 2004 | 22 U.S.C. 7701 et seq. | In force |
+| [CISADA](cisada-2010.qmd){.subj} | 2010 | 22 U.S.C. 8501 et seq. | In force |
 | [Global Magnitsky Act](glomag-2016.qmd){.subj} | 2016 | 22 U.S.C. 10101 et seq. | In force |
 | [CAATSA](caatsa-2017.qmd){.subj} | 2017 | 22 U.S.C. 9401 et seq. | In force |
 | [Women, Peace & Security Act](wps-2017.qmd){.subj} | 2017 | 22 U.S.C. 2152j et seq. | In force |
 | [Caesar Act](caesar-2019.qmd){.subj} | 2019 | 22 U.S.C. 8791 note | Repealed |
 | [Elie Wiesel Act](wiesel-2018.qmd){.subj} | 2019 | 22 U.S.C. 2656 note | In force |
 | [Global Fragility Act](gfa-2019.qmd){.subj} | 2019 | 22 U.S.C. 9801 et seq. | Partly expired |
+| [Taiwan Enhanced Resilience Act](tera-2022.qmd){.subj} | 2022 | 22 U.S.C. 3351 et seq. | In force |
 | [Coup restriction (Sec. 7008)](sec7008-coup.qmd){.subj} | 2026 | NA | In force |
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (32 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (37 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

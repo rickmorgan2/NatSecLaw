@@ -225,7 +225,7 @@
       Sec. 6, which requires Congress to approve any agreement placing U.S. forces at the
       Council's disposal; none has been concluded. Compare the 1991 authorization, in
       which Congress itself authorized force to carry out a Council resolution.
-  further: [case-zablocki-1972, fms-amendments-1971, declarations-of-war, constitution-war-powers]
+  further: [case-zablocki-1972, fms-amendments-1971, declarations-of-war, constitution-war-powers, non-detention-1971, state-auth-1983]
   cases: [hamdi-2004, hamdan-2006, boumediene-2008]
   terms:
     - term: AUMF
@@ -425,7 +425,7 @@
       Read for the review mechanism: the agreement goes to Congress within five days,
       statutory sanctions relief is barred during the review period, and compliance is
       certified every 90 days. Compare CAATSA's review procedure for Russia.
-  further: [helms-burton-1996, caesar-2019, sec232-1962, aedpa-1996, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026]
+  further: [helms-burton-1996, caesar-2019, sec232-1962, trade-act-1974, aedpa-1996, fsia-1976, jasta-2016, cisada-2010, fraa-1985, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026]
   cases: [dames-moore-1981, learning-resources-2026, hlp-2010]
   terms:
     - term: National emergency
@@ -592,7 +592,7 @@
       Read the FBI query rules and the broadened definition of electronic communication
       service provider, its most contested change. Its two-year extension ran to April
       2026.
-  further: [cisa-2015, hsa-2002, nsa-1947, paa-2007, fisa-reauth-2012, fisa-reauth-2017]
+  further: [cisa-2015, cisa-act-2018, hsa-2002, nsa-1947, paa-2007, fisa-reauth-2012, fisa-reauth-2017]
   cases: [clapper-2013]
   terms:
     - term: Section 702
@@ -726,7 +726,7 @@
     - State the Posse Comitatus rule and its main statutory exception.
     - Explain how Guard duty status determines which rules apply.
     - Describe the tiers of reserve and Guard mobilization authority.
-  core: [posse-comitatus-1878, insurrection-1807, reserve-mobilization, dick-act-1903, national-defense-act-1916, sec284-counterdrug-1990]
+  core: [posse-comitatus-1878, insurrection-1807, reserve-mobilization, sec502f-guard, dick-act-1903, national-defense-act-1916, sec284-counterdrug-1990]
   notes:
     posse-comitatus-1878: >-
       Read the single sentence and its limits: it covers federal forces, not the
@@ -737,6 +737,11 @@
       Read 10 U.S.C. 251 to 254, numbered 331 to 334 until 2016: the grounds for using
       troops at home and the proclamation to disperse. It is the main statutory exception
       to Posse Comitatus. Its page shows the 2006 expansion and its 2008 repeal.
+    sec502f-guard: >-
+      Read Sec. 502(f)(2)(A): Guard members may be ordered to duty supporting operations or
+      missions requested by the President or the Secretary of Defense while they stay in
+      Title 32 status under their governors, so the Posse Comitatus Act does not reach them.
+      Compare federalizing them under Sec. 12406, the previous reading.
     reserve-mobilization: >-
       Sort the tiers by trigger, size, and length, from the 365-day presidential call-up
       to full mobilization, and read Sec. 12406, the federal call-up of the Guard for
@@ -838,7 +843,7 @@
       Read for the policy that preventing atrocities is a national security interest,
       and for the annual report to Congress on atrocity risks and the government's
       response.
-  further: [sec7008-coup, pda-506, millennium-challenge-2003, farra-1998, state-basic-1956, fsa-1980, nunn-lugar-1991, mutual-security-1951, smith-mundt-1948]
+  further: [sec7008-coup, pda-506, millennium-challenge-2003, farra-1998, state-basic-1956, fsa-1980, state-auth-1983, nunn-lugar-1991, mutual-security-1951, smith-mundt-1948]
   pages: [{label: "Title 10 and Title 50: neighboring titles", href: "../../title10-title50.qmd#neighboring-titles"}]
   terms:
     - term: Security cooperation
@@ -928,7 +933,7 @@
       future, the commitment to make defensive arms available, and the requirement to
       maintain U.S. capacity to resist coercion. Arms sales to Taiwan go through the
       AECA like other sales.
-  further: [pda-506, usai-2016, eda-516, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978]
+  further: [pda-506, usai-2016, tera-2022, eda-516, aeca-amendments-1986, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978]
   terms:
     - term: Congressional notification
       definition: Advance notice to Congress of a proposed major arms sale, which opens a period in which Congress may pass a joint resolution of disapproval.

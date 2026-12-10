@@ -55,6 +55,8 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 | [FISA](fisa-1978.qmd){.subj} | 1978 | 50 U.S.C. 1801 et seq. | Partly expired |
 | [Intel Oversight Act](intel-oversight-1980.qmd){.subj} | 1980 | 50 U.S.C. 3091-3093 | In force |
 | [Boland Amendments](boland-1982.qmd){.subj} | 1982 | NA | Lapsed |
+| [State Dept. Authorization (1983)](state-auth-1983.qmd){.subj} | 1983 | 50 U.S.C. 1546a; 22 U.S.C. 4411-4416 | In force |
+| [Foreign Relations Auth. (1985)](fraa-1985.qmd){.subj} | 1985 | 50 U.S.C. 1622 | In force |
 | [1991 Gulf War AUMF](aumf-gulf-1991.qmd){.subj} | 1991 | 50 U.S.C. 1541 note | Repealed |
 | [Intelligence Authorization Act, FY1991](iaa-1991.qmd){.subj} | 1991 | 50 U.S.C. 3091-3093 | In force |
 | [Nunn-Lugar Act](nunn-lugar-1991.qmd){.subj} | 1991 | 22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq. | In force |
@@ -74,7 +76,7 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (23 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (22 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (24 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

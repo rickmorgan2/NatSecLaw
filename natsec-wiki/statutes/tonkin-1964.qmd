@@ -51,7 +51,7 @@ Terminated the resolution, effective on the day the second session of the 91st C
 
 ## Where it sits
 
-- **Topic.** [Use of force](index.html?topic=use-of-force) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 3: Deciding to use force](../study/units/war-powers.qmd) (core reading).

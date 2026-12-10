@@ -49,7 +49,7 @@ Amended 18 U.S.C. 1385 to name the Navy, Marine Corps, and Space Force alongside
 
 ## Where it sits
 
-- **Topic.** [The military at home](index.html?topic=military-at-home) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The military at home](index.html?topic=military-at-home) (14 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).
@@ -64,6 +64,7 @@ Amended 18 U.S.C. 1385 to name the Navy, Marine Corps, and Space Force alongside
 | constrains | [Section 284 (counterdrug)](sec284-counterdrug-1990.qmd){.subj} | Support must stop short of direct participation in searches, seizures, and arrests. |
 | related to | [Insurrection Act](insurrection-1807.qmd){.subj} | The Insurrection Act is the principal statutory exception to the Posse Comitatus Act. |
 | amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | FY2022 NDAA extended the prohibition by name to the Navy, Marine Corps, and Space Force. |
+| related to | [Title 32 Sec. 502(f)](sec502f-guard.qmd){.subj} | Guard members on Title 32 duty stay in state status, outside the act. |
 
 [See this statute in the knowledge graph](../graph.html?focus=posse-comitatus-1878)
 

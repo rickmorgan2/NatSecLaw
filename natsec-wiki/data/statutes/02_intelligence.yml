@@ -593,3 +593,33 @@
     end of 2023 to April 19, 2024.
   tags: [FISA, Section 702, reauthorization, querying, oversight]
   checked: "2026-12-09"
+
+- id: cisa-act-2018
+  title: Cybersecurity and Infrastructure Security Agency Act of 2018
+  short: CISA Act (2018)
+  year: 2018
+  enacted: "2018-11-16"
+  topics: [intelligence]
+  layer: authorizing
+  public_law: "115-278"
+  stat: "132 Stat. 4168"
+  usc: "6 U.S.C. 651 et seq."
+  usc_path: "6/652"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force as amended, including by the FY2021, FY2022, and FY2023 defense authorizations.
+  summary: >-
+    Renamed the Department of Homeland Security's National Protection and Programs
+    Directorate the Cybersecurity and Infrastructure Security Agency, headed by a
+    Director, and gathered its cybersecurity and infrastructure security authorities in a
+    new title of the Homeland Security Act.
+  provisions:
+    - "Sec. 2 (6 U.S.C. 652): redesignated the directorate as the Cybersecurity and Infrastructure Security Agency, effective on enactment."
+    - "Sec. 2 also added Title XXII to the Homeland Security Act, setting out the agency's leadership and its cybersecurity and infrastructure security functions."
+    - "Sec. 3: transferred other entities to or within the department."
+  significance: >-
+    It made the department's cyber role an agency in statute, the civilian hub for the
+    threat information sharing set up by the [[cisa-2015]] (a different law that shares the
+    acronym). It amended the [[hsa-2002]], and later defense authorizations have used it
+    as the base for new cyber duties.
+  tags: [cybersecurity, critical infrastructure, Department of Homeland Security]

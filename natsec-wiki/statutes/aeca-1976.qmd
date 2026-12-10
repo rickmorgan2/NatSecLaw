@@ -38,15 +38,24 @@ In force. It began as the Foreign Military Sales Act of 1968 (Pub. L. 90-629) an
 
 [Last checked November 10, 2026.]{.checked}
 
+## Changes by later laws
+
+::: {.change}
+[1986]{.change-year} [Amended]{.change-action .action-amended} by the [AECA joint resolutions (1986)](aeca-amendments-1986.qmd), sec. 1 ([100 Stat. 9](https://www.govinfo.gov/link/statute/100/9 "Enacted text on GovInfo, at the page where the section begins"))
+
+Replaced the concurrent resolutions by which Congress could block third-country transfers (Sec. 3(d)), government sales (Sec. 36(b)), commercial licenses (Sec. 36(c)), and leases (Sec. 63) with a joint resolution or law prohibiting them, which the President can veto, after [INS v. Chadha](../cases/chadha-1983.qmd).
+
+:::
+
 ## In the courts
 
 - [INS v. Chadha](../cases/chadha-1983.qmd) (1983). Undercut the concurrent resolution of disapproval for arms sales; Congress substituted a joint resolution in 1986.
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 23 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 25 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [Symington-Glenn Amendments](symington-glenn.qmd), [Taiwan Relations Act](tra-1979.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd), [Foreign Military Sales](fms.qmd), [Foreign Military Financing](fmf.qmd).
+- **Built upon by.** [Symington-Glenn Amendments](symington-glenn.qmd), [Taiwan Relations Act](tra-1979.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd), [Foreign Military Sales](fms.qmd), [Foreign Military Financing](fmf.qmd), [AECA joint resolutions (1986)](aeca-amendments-1986.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (core reading); [Unit 12: Civilian harm and the conduct of operations](../study/units/civilian-harm.qmd) (further reading).
@@ -70,6 +79,7 @@ In force. It began as the Foreign Military Sales Act of 1968 (Pub. L. 90-629) an
 | includes | [Foreign Military Sales](fms.qmd){.subj} | Secs. 21 and 22 of the Arms Export Control Act. |
 | includes | [Foreign Military Financing](fmf.qmd){.subj} | Sec. 23 of the Arms Export Control Act. |
 | related to | [1971 FMS Act amendments](fms-amendments-1971.qmd){.subj} | Amended the Foreign Military Sales Act of 1968, which the 1976 act renamed the Arms Export Control Act. |
+| amended by | [AECA joint resolutions (1986)](aeca-amendments-1986.qmd){.subj} | Replaced the concurrent resolutions for blocking arms sales and transfers with joint resolutions. |
 
 [See this statute in the knowledge graph](../graph.html?focus=aeca-1976)
 

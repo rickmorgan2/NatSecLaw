@@ -43,10 +43,11 @@ In force as positive law, enacted together with Title 10 in 1956.
 |---|---|---|---|
 | [Militia Act of 1903](dick-act-1903.qmd){.subj} | 1903 | 32 U.S.C. 101 et seq. | Superseded |
 | [National Defense Act (1916)](national-defense-act-1916.qmd){.subj} | 1916 | 10 U.S.C. 10101 et seq. | Superseded |
+| [Title 32 Sec. 502(f)](sec502f-guard.qmd){.subj} | 1956 | 32 U.S.C. 502(f) | In force |
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes) and [The military at home](index.html?topic=military-at-home) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes) and [The military at home](index.html?topic=military-at-home) (14 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 32 U.S.C.](title32-usc.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).

@@ -207,6 +207,8 @@
   statutes:
     - id: aumf-2001
       effect: "Held that the AUMF's authorization of necessary and appropriate force includes detention of enemy combatants captured in Afghanistan for the duration of hostilities."
+    - id: non-detention-1971
+      effect: "The plurality held that the AUMF is the Act of Congress that 18 U.S.C. 4001(a) requires before a citizen may be detained."
   tags: [detention, AUMF, due process, enemy combatants, war on terror]
 
 - id: hamdan-2006

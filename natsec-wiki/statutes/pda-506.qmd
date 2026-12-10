@@ -42,11 +42,21 @@ In force. The annual caps can be raised by statute, as supplemental appropriatio
 - **Run by.** The Defense Department, which executes drawdowns, with the State Department coordinating policy.
 - **Committees.** Authorizing, House Foreign Affairs and Senate Foreign Relations; replacement funds, the House and Senate Defense appropriations subcommittees.
 
+## Changes by later laws
+
+::: {.change}
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [Taiwan Enhanced Resilience Act](tera-2022.qmd), sec. 5505(a) ([136 Stat. 3298](https://www.govinfo.gov/link/statute/136/3298 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense articles, services, and military education and training for Taiwan, up to 1 billion dollars a year, on top of the section's other amounts.
+
+:::
+
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 23 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (32 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 25 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (37 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [Defense appropriations (annual)](defense-approps-annual.qmd).
+- **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 10: Foreign assistance, fragility, and partners](../study/units/assistance.qmd) (further reading); [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (further reading).
@@ -58,6 +68,7 @@ In force. The annual caps can be raised by statute, as supplemental appropriatio
 | part of | [Foreign Assistance Act](faa-1961.qmd){.subj} | Sec. 506 of the Foreign Assistance Act. |
 | funded through | [Defense appropriations (annual)](defense-approps-annual.qmd){.subj} | Stocks drawn down are replaced with Defense appropriations, often in supplementals. |
 | related to | [Ukraine Security Assistance Initiative](usai-2016.qmd){.subj} | The two main channels of U.S. military aid to Ukraine: drawdown from stocks and new procurement. |
+| amended by | [Taiwan Enhanced Resilience Act](tera-2022.qmd){.subj} | Sec. 5505 added drawdown authority for Taiwan of up to 1 billion dollars a year. |
 
 [See this statute in the knowledge graph](../graph.html?focus=pda-506)
 

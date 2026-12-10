@@ -92,7 +92,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("fisa-1978", "patriot-2001", "fisa-amendments-2008", "usa-freedom-2015", "risaa-2024", "cisa-2015", "hsa-2002", "nsa-1947", "paa-2007", "fisa-reauth-2012", "fisa-reauth-2017")
+unit_ids <- c("fisa-1978", "patriot-2001", "fisa-amendments-2008", "usa-freedom-2015", "risaa-2024", "cisa-2015", "cisa-act-2018", "hsa-2002", "nsa-1947", "paa-2007", "fisa-reauth-2012", "fisa-reauth-2017")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -104,6 +104,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 ## Further reading
 
 - [Cyber Info Sharing Act](../../statutes/cisa-2015.qmd){.subj}: Enacted as Division N of the Consolidated Appropriations Act, 2016. It set up a voluntary system for companies and the federal government to share cyber threat indicators and defensive measures, with legal protection for companies that take part.
+- [CISA Act (2018)](../../statutes/cisa-act-2018.qmd){.subj}: Renamed the Department of Homeland Security's National Protection and Programs Directorate the Cybersecurity and Infrastructure Security Agency, headed by a Director, and gathered its cybersecurity and infrastructure security authorities in a new title of the Homeland Security Act.
 - [Homeland Security Act](../../statutes/hsa-2002.qmd){.subj}: Created the Department of Homeland Security by merging 22 agencies, the largest federal reorganization since 1947.
 - [National Security Act](../../statutes/nsa-1947.qmd){.subj}: The founding charter of the modern national security system. It created the National Security Council and the Central Intelligence Agency, established a separate Air Force, and placed the military departments under a single Secretary of Defense.
 - [Protect America Act](../../statutes/paa-2007.qmd){.subj}: A temporary law that let the Director of National Intelligence and the Attorney General authorize, for up to a year, collection of foreign intelligence about people reasonably believed to be outside the United States, with the help of communications providers and without individual court orders.

@@ -54,6 +54,16 @@ The set of Title 10 provisions, descended from the Armed Forces Reserve Act of 1
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/66/481), [current code](https://www.govinfo.gov/link/uscode/10/12301?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="reserve-mobilization"> I have read this</label>
 :::
 
+::: {.reading-card .topic-military-at-home data-statute="sec502f-guard"}
+[Title 32 Sec. 502(f)](../../statutes/sec502f-guard.qmd) [1956]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
+
+Lets the Army and Air Force order National Guard members to training or other duty beyond their regular drills and annual training, with federal pay, while they stay in Title 32 status under their governors. Since 2006 that duty may include operations or missions the unit undertakes at the request of the President or the Secretary of Defense.
+
+[Study note.]{.reading-note-label} Read Sec. 502(f)(2)(A): Guard members may be ordered to duty supporting operations or missions requested by the President or the Secretary of Defense while they stay in Title 32 status under their governors, so the Posse Comitatus Act does not reach them. Compare federalizing them under Sec. 12406, the previous reading.
+
+[Read it: [enacted text](https://www.govinfo.gov/app/details/STATUTE-70A), [current code](https://www.govinfo.gov/link/uscode/32/502?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec502f-guard"> I have read this</label>
+:::
+
 ::: {.reading-card .topic-military-at-home data-statute="dick-act-1903"}
 [Militia Act of 1903](../../statutes/dick-act-1903.qmd) [1903]{.reading-year} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 
@@ -90,7 +100,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("posse-comitatus-1878", "insurrection-1807", "reserve-mobilization", "dick-act-1903", "national-defense-act-1916", "sec284-counterdrug-1990", "militia-acts-1792", "militia-act-1795", "nda-amendments-1920", "nda-amendments-1933", "title32-usc", "hsa-2002", "alien-enemies-1798")
+unit_ids <- c("posse-comitatus-1878", "insurrection-1807", "reserve-mobilization", "sec502f-guard", "dick-act-1903", "national-defense-act-1916", "sec284-counterdrug-1990", "militia-acts-1792", "militia-act-1795", "nda-amendments-1920", "nda-amendments-1933", "title32-usc", "hsa-2002", "alien-enemies-1798")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 

@@ -1580,3 +1580,141 @@
   action: superseded
   what: >-
     Restated in Titles 10 and 32 when those titles were enacted in 1956.
+
+# Laws added as entries December 10, 2026, and NDAA records for them ---------------
+
+- statute: wpr-1973
+  by: state-auth-1983
+  section: "1013"
+  stat: "97 Stat. 1062"
+  action: amended
+  what: >-
+    Added expedited procedures, now 50 U.S.C. 1546a, for a joint resolution or bill
+    requiring removal of U.S. forces engaged in hostilities abroad without a declaration
+    of war or specific authorization: it follows the arms-sale procedures of the 1976
+    arms export law and may be amended, and a veto message gets at most 20 hours of
+    Senate debate. Enacted after [[chadha-1983]] put the concurrent resolution in Sec.
+    5(c) in doubt; a joint resolution goes to the President.
+
+- statute: nea-1976
+  by: fraa-1985
+  section: "801"
+  stat: "99 Stat. 448"
+  action: amended
+  what: >-
+    Replaced the concurrent resolution by which Congress could end a national emergency
+    with a joint resolution, which the President can veto, after [[chadha-1983]]. An
+    emergency now ends when such a joint resolution is enacted or the President
+    proclaims its end (50 U.S.C. 1622(a)).
+
+- statute: aeca-1976
+  by: aeca-amendments-1986
+  section: "1"
+  stat: "100 Stat. 9"
+  action: amended
+  what: >-
+    Replaced the concurrent resolutions by which Congress could block third-country
+    transfers (Sec. 3(d)), government sales (Sec. 36(b)), commercial licenses (Sec.
+    36(c)), and leases (Sec. 63) with a joint resolution or law prohibiting them, which
+    the President can veto, after [[chadha-1983]].
+
+- statute: iran-sanctions-1996
+  by: cisada-2010
+  section: "102"
+  stat: "124 Stat. 1317"
+  action: amended
+  what: >-
+    Rewrote Sec. 5(a) so that sanctions reach not only investment in Iran's petroleum
+    sector but also helping Iran produce refined petroleum products and selling them to
+    Iran, and required the President to impose at least three of the act's sanctions on
+    a violator.
+
+- statute: hsa-2002
+  by: cisa-act-2018
+  section: "2"
+  stat: "132 Stat. 4168"
+  action: amended
+  what: >-
+    Added Title XXII, which renamed the National Protection and Programs Directorate the
+    Cybersecurity and Infrastructure Security Agency and set out its leadership and
+    functions (6 U.S.C. 652).
+
+- statute: fsia-1976
+  by: aedpa-1996
+  section: "221"
+  stat: "110 Stat. 1241"
+  action: amended
+  what: >-
+    Added the first terrorism exception, 28 U.S.C. 1605(a)(7): a foreign state
+    designated as a state sponsor of terrorism is not immune from suits for personal
+    injury or death caused by torture, extrajudicial killing, aircraft sabotage, hostage
+    taking, or material support for those acts by its officials or agents.
+
+- statute: fsia-1976
+  by: ndaa-annual
+  fy: 2008
+  section: "1083"
+  stat: "122 Stat. 338"
+  action: amended
+  what: >-
+    Replaced the 1996 exception with 28 U.S.C. 1605A, which gives victims a federal cause
+    of action against state sponsors of terrorism, allows punitive damages, and makes it
+    easier to reach the state's property to pay judgments. The President may waive the
+    section for Iraq (sec. 1083(d)).
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 1087); the House bill did not. The House receded
+    with an amendment that sets out the private cause of action and limits claims to
+    states designated as state sponsors of terrorism.
+
+- statute: fsia-1976
+  by: jasta-2016
+  section: "3"
+  stat: "130 Stat. 853"
+  action: amended
+  what: >-
+    Added 28 U.S.C. 1605B: a foreign state is not immune from suits for physical injury
+    or death in the United States caused by international terrorism here and by the
+    state's own tortious acts, whether or not it is designated a state sponsor of
+    terrorism. Acts of war are excluded.
+
+- statute: pda-506
+  by: tera-2022
+  section: "5505(a)"
+  stat: "136 Stat. 3298"
+  action: amended
+  what: >-
+    Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense articles,
+    services, and military education and training for Taiwan, up to 1 billion dollars a
+    year, on top of the section's other amounts.
+
+- statute: tera-2022
+  by: ndaa-annual
+  fy: 2023
+  section: "5501-5540"
+  stat: "136 Stat. 3292"
+  action: enacted
+  what: >-
+    Enacted the Taiwan Enhanced Resilience Act as Subtitle A of Title LV of Division E:
+    Foreign Military Financing grants for Taiwan, a regional contingency stockpile,
+    drawdown authority, military education and training, and faster arms sales.
+  route: both
+  route_note: >-
+    The House bill had several Taiwan provisions (among them secs. 1303, 1314, 1342, and
+    5902), and the Senate amendment carried the Taiwan Policy Act of 2022 as Division H.
+    The agreement includes them with clarifying and conforming amendments.
+
+- statute: sec502f-guard
+  by: ndaa-annual
+  fy: 2007
+  section: "525(c)"
+  stat: "120 Stat. 2195"
+  action: amended
+  what: >-
+    Added Sec. 502(f)(2): Title 32 duty may include support of operations or missions
+    undertaken by the member's unit at the request of the President or the Secretary of
+    Defense, and support of certain training missions in the United States.
+  route: both
+  route_note: >-
+    The House bill had it (sec. 542) and the Senate amendment a similar provision (sec.
+    531). The Senate receded with a clarifying amendment.

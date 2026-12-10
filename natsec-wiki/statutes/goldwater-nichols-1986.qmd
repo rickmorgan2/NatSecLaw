@@ -83,7 +83,7 @@ Rewrote the defense organization chapters of Title 10: the Department and the Se
 
 ## Where it sits
 
-- **Topic.** [Defense organization](index.html?topic=organization) (16 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Defense organization](index.html?topic=organization) (17 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Security Act](nsa-1947.qmd), [DoD Reorganization Act (1958)](dod-reorg-1958.qmd), [Title 10 U.S.C.](title10-usc.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

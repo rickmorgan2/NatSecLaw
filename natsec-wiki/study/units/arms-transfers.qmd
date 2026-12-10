@@ -110,7 +110,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "pda-506", "usai-2016", "eda-516", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978")
+unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -123,7 +123,9 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 - [Presidential drawdown (Sec. 506)](../../statutes/pda-506.qmd){.subj}: Lets the President send weapons, equipment, services, and training from existing Defense Department stocks to a foreign country in an emergency or for listed purposes, without a new appropriation.
 - [Ukraine Security Assistance Initiative](../../statutes/usai-2016.qmd){.subj}: The Defense Department's authority to provide security assistance and intelligence support, including training, equipment, and logistics, to Ukraine's military and other security forces.
+- [Taiwan Enhanced Resilience Act](../../statutes/tera-2022.qmd){.subj}: Subtitle A of Title LV of the FY2023 defense authorization. It built a U.S.-financed security assistance program for Taiwan: Foreign Military Financing grants authorized at up to 2 billion dollars a year for fiscal 2023 through 2027, a regional contingency stockpile, presidential drawdown of up to 1 billion dollars a year, military education and training, and steps to speed arms sales.
 - [Excess Defense Articles](../../statutes/eda-516.qmd){.subj}: Allows the President to transfer surplus U.S. military equipment to eligible countries, by grant or sale, from existing Defense Department stocks.
+- [AECA joint resolutions (1986)](../../statutes/aeca-amendments-1986.qmd){.subj}: Changed how Congress blocks an arms sale or transfer from a concurrent resolution to a joint resolution or law, which the President can veto.
 - [Leahy Laws](../../statutes/leahy-laws.qmd){.subj}: Two parallel provisions that bar U.S. assistance to any unit of a foreign security force when there is credible information that the unit committed a gross violation of human rights.
 - [Defense Production Act](../../statutes/dpa-1950.qmd){.subj}: A Korean War statute that lets the President direct private industry in the interest of national defense: by putting government orders first in line, by financing new production capacity, and by organizing industry cooperation.
 - [Nunn-Lugar Act](../../statutes/nunn-lugar-1991.qmd){.subj}: Authorized the Defense Department to spend its own funds helping the former Soviet republics secure, transport, and dismantle nuclear, chemical, and other weapons after the Soviet collapse.

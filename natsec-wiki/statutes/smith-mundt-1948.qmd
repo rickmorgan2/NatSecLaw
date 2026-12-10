@@ -50,7 +50,7 @@ Rewrote Sec. 501 so the State Department and the Broadcasting Board of Governors
 
 ## Where it sits
 
-- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (32 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (37 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

@@ -431,3 +431,67 @@
     the act that became the [[aeca-1976]].
   tags: [war powers, repeal, foreign assistance, authorization, arms sales]
   checked: "2026-12-09"
+
+- id: non-detention-1971
+  title: Non-Detention Act
+  short: Non-Detention Act
+  year: 1971
+  enacted: "1971-09-25"
+  topics: [use-of-force, emergencies]
+  layer: provision
+  public_law: "92-128"
+  stat: "85 Stat. 347"
+  usc: "18 U.S.C. 4001(a)"
+  usc_path: "18/4001"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force.
+  summary: >-
+    One sentence of law: no citizen may be imprisoned or otherwise detained by the
+    United States except under an Act of Congress. The same 1971 act repealed the
+    Emergency Detention Act of 1950, which had authorized detaining people likely to
+    engage in espionage or sabotage during a declared internal security emergency.
+  provisions:
+    - "Sec. 1 (18 U.S.C. 4001(a)): no citizen shall be imprisoned or otherwise detained by the United States except pursuant to an Act of Congress."
+    - "Sec. 2: repealed Title II of the Internal Security Act of 1950, the Emergency Detention Act (formerly 50 U.S.C. 811-826)."
+  significance: >-
+    Its title states its aim, to prohibit the establishment of detention camps. In
+    [[hamdi-2004]] a plurality of the Supreme Court held that the [[aumf-2001]] is the
+    Act of Congress the statute requires for detaining a citizen captured as an enemy
+    combatant, so the statute frames every debate over detaining Americans under a force
+    authorization, and over whether detention powers should be written into law
+    expressly.
+  tags: [detention, civil liberties, citizens, enemy combatants]
+
+- id: sec502f-guard
+  title: "National Guard Duty at Federal Request (32 U.S.C. 502(f))"
+  short: Title 32 Sec. 502(f)
+  year: 1956
+  enacted: "1956-08-10"
+  topics: [military-at-home, organization]
+  layer: provision
+  public_law: "84-1028"
+  stat: "70A Stat. 610"
+  usc: "32 U.S.C. 502(f)"
+  usc_path: "32/502"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force as amended by the FY2007 defense authorization.
+  summary: >-
+    Lets the Army and Air Force order National Guard members to training or other duty
+    beyond their regular drills and annual training, with federal pay, while they stay in
+    Title 32 status under their governors. Since 2006 that duty may include operations or
+    missions the unit undertakes at the request of the President or the Secretary of
+    Defense.
+  provisions:
+    - "Sec. 502(f)(1): under Army or Air Force regulations, a member may be ordered to training or other duty in addition to regular drills, without consent if paid, or with consent with or without pay."
+    - "Sec. 502(f)(2)(A), added in 2006: the duty may include support of operations or missions undertaken by the member's unit at the request of the President or the Secretary of Defense."
+    - "Sec. 502(f)(2)(B): support of training missions for active duty, foreign military, and Defense Department personnel, only in the United States, Puerto Rico, and U.S. possessions."
+  significance: >-
+    It is the usual authority for federally funded Guard missions at home that stay under
+    state command, the alternative to federalizing members under the
+    [[reserve-mobilization|Title 10 mobilization authorities]]. Because members stay in
+    state status, the [[posse-comitatus-1878]] does not apply to them, which is why the
+    choice between Title 32 and Title 10 status recurs in debates over domestic
+    deployments. It sits in [[title32-usc|Title 32]], enacted as positive law in 1956.
+  tags: [National Guard, Title 32, domestic deployment, federal funding]

@@ -40,6 +40,13 @@ In force through December 31, 2031. Sec. 201 of the Lindsey O. Graham Sanctionin
 ## Changes by later laws
 
 ::: {.change}
+[2010]{.change-year} [Amended]{.change-action .action-amended} by the [CISADA](cisada-2010.qmd), sec. 102 ([124 Stat. 1317](https://www.govinfo.gov/link/statute/124/1317 "Enacted text on GovInfo, at the page where the section begins"))
+
+Rewrote Sec. 5(a) so that sanctions reach not only investment in Iran's petroleum sector but also helping Iran produce refined petroleum products and selling them to Iran, and required the President to impose at least three of the act's sanctions on a violator.
+
+:::
+
+::: {.change}
 [2016]{.change-year} [Extended]{.change-action .action-extended} by the [Iran Sanctions Extension Act](isa-extension-2016.qmd), sec. 2 ([130 Stat. 1409](https://www.govinfo.gov/link/statute/130/1409 "Enacted text on GovInfo, at the page where the section begins"))
 
 Extended the act from December 31, 2016 to December 31, 2026.
@@ -55,9 +62,9 @@ Extended the act from December 31, 2026 to December 31, 2031.
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (22 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [Iran Sanctions Extension Act](isa-extension-2016.qmd), [Graham sanctions act (2026)](graham-sanctions-2026.qmd).
+- **Built upon by.** [Iran Sanctions Extension Act](isa-extension-2016.qmd), [Graham sanctions act (2026)](graham-sanctions-2026.qmd), [CISADA](cisada-2010.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (core reading).
@@ -71,6 +78,7 @@ Extended the act from December 31, 2026 to December 31, 2031.
 | related to | [Iran Nuclear Review Act](inara-2015.qmd){.subj} | Governs when statutory Iran sanctions may be waived under an agreement. |
 | amended by | [Iran Sanctions Extension Act](isa-extension-2016.qmd){.subj} | Extended the act to December 31, 2026. |
 | amended by | [Graham sanctions act (2026)](graham-sanctions-2026.qmd){.subj} | Sec. 201 extended the act to December 31, 2031. |
+| amended by | [CISADA](cisada-2010.qmd){.subj} | Sec. 102 extended the act to refined petroleum and required at least three sanctions per violation. |
 
 [See this statute in the knowledge graph](../graph.html?focus=iran-sanctions-1996)
 

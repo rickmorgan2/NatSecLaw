@@ -62,7 +62,7 @@ Repealed the calling-forth act of May 2, 1792 and replaced it. The new act let t
 
 ## Where it sits
 
-- **Topic.** [The military at home](index.html?topic=military-at-home) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The military at home](index.html?topic=military-at-home) (14 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Militia Acts of 1792](militia-acts-1792.qmd).
 - **Built upon by.** [Insurrection Act](insurrection-1807.qmd).

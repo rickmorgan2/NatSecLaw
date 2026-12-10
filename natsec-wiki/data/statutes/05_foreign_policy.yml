@@ -169,7 +169,7 @@
   provisions:
     - "Sec. 302 (8 U.S.C. 1189): designation of foreign terrorist organizations by the Secretary of State."
     - "Sec. 303 (18 U.S.C. 2339B): criminal ban on knowingly providing material support or resources to a designated organization."
-    - "Removed sovereign immunity for state sponsors of terrorism in certain suits by victims."
+    - "Sec. 221: removed sovereign immunity for state sponsors of terrorism in certain suits by victims, the first terrorism exception in the [[fsia-1976]]."
     - "Also restricted federal habeas corpus review, a domestic matter outside this wiki's scope."
   significance: >-
     Designation is a foreign policy decision with criminal law consequences
@@ -177,3 +177,139 @@
     Humanitarian Law Project (2010). It was broadened by the [[patriot-2001]] and
     works in parallel with terrorism sanctions under [[ieepa-1977]].
   tags: [counterterrorism, terrorist designations, material support, criminal law]
+
+- id: state-auth-1983
+  title: Department of State Authorization Act, Fiscal Years 1984 and 1985
+  short: State Dept. Authorization (1983)
+  year: 1983
+  enacted: "1983-11-22"
+  topics: [diplomacy-aid, use-of-force]
+  layer: authorizing
+  public_law: "98-164"
+  stat: "97 Stat. 1017"
+  usc: "50 U.S.C. 1546a; 22 U.S.C. 4411-4416"
+  usc_path: "50/1546a"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; Sec. 1013 and the National
+    Endowment for Democracy Act remain in force.
+  summary: >-
+    The authorization act for the State Department and related agencies for fiscal 1984
+    and 1985. Two of its provisions outlasted it: Sec. 1013, which gave joint resolutions
+    to withdraw U.S. forces from hostilities expedited procedures after INS v. Chadha,
+    and Title V, the National Endowment for Democracy Act, which provides annual federal
+    grants to the endowment, a private nonprofit corporation that supports democracy
+    abroad.
+  provisions:
+    - "Sec. 1013 (50 U.S.C. 1546a): a joint resolution or bill requiring removal of forces engaged in hostilities abroad without a declaration of war or specific statutory authorization follows the expedited procedures of the 1976 arms export law, may be amended, and a veto message gets at most 20 hours of Senate debate."
+    - "Title V, the National Endowment for Democracy Act (22 U.S.C. 4411-4416): findings on the endowment and an annual grant to it, then made by the U.S. Information Agency."
+    - "Titles I to IV and X: authorizations for the State Department, the U.S. Information Agency, the Board for International Broadcasting, and the Asia Foundation."
+  significance: >-
+    Sec. 1013 is the procedural answer to [[chadha-1983]] for the [[wpr-1973]]: Congress
+    can still force a vote on withdrawing forces, but by joint resolution, which goes to
+    the President and can be vetoed. It is one of three post-Chadha changes in this
+    wiki, with the [[fraa-1985]] for national emergencies and the
+    [[aeca-amendments-1986]] for arms sales.
+  tags: [war powers, expedited procedures, democracy assistance, State Department]
+
+- id: fraa-1985
+  title: Foreign Relations Authorization Act, Fiscal Years 1986 and 1987
+  short: Foreign Relations Auth. (1985)
+  year: 1985
+  enacted: "1985-08-16"
+  topics: [diplomacy-aid, emergencies]
+  layer: authorizing
+  public_law: "99-93"
+  stat: "99 Stat. 405"
+  usc: "50 U.S.C. 1622"
+  usc_path: "50/1622"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent; Sec. 801's change to the
+    National Emergencies Act remains in force.
+  summary: >-
+    The authorization act for the State Department, the U.S. Information Agency, and the
+    Board for International Broadcasting for fiscal 1986 and 1987. Its lasting national
+    security provision is Sec. 801, which changed how Congress ends a national
+    emergency: by a joint resolution, which the President can veto, instead of the
+    concurrent resolution that INS v. Chadha had put in doubt.
+  provisions:
+    - "Sec. 801 (50 U.S.C. 1622(a)): a national emergency ends when a joint resolution terminating it is enacted or when the President proclaims its end."
+    - "Title VIII also carried policy provisions on, among others, the U.S. Institute of Peace, democracy on Taiwan, and refugees in Thailand."
+  significance: >-
+    Since 1985, ending an emergency over the President's objection takes a two-thirds
+    vote of each chamber, one reason emergencies declared under the [[nea-1976]] have
+    lasted for decades and reform proposals would make them lapse unless Congress
+    approves them. It is one of three post-[[chadha-1983]] changes in this wiki, with
+    the [[state-auth-1983]] for war powers and the [[aeca-amendments-1986]] for arms
+    sales.
+  tags: [national emergencies, joint resolution, Chadha, State Department]
+
+- id: fsia-1976
+  title: Foreign Sovereign Immunities Act of 1976
+  short: FSIA
+  year: 1976
+  enacted: "1976-10-21"
+  topics: [diplomacy-aid, emergencies]
+  layer: framework
+  public_law: "94-583"
+  stat: "90 Stat. 2891"
+  usc: "28 U.S.C. 1330, 1602-1611"
+  usc_path: "28/1604"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force as amended, most significantly by the terrorism exceptions added in 1996, 2008, and 2016.
+  summary: >-
+    Sets the rules for suing a foreign state in U.S. courts. A foreign state is immune
+    unless one of the act's exceptions applies, such as waiver, commercial activity, or
+    certain wrongful acts in the United States, and its property is protected from
+    attachment and execution with limited exceptions. Since 1996 the exceptions include
+    suits against state sponsors of terrorism.
+  provisions:
+    - "28 U.S.C. 1604: a foreign state is immune from the jurisdiction of federal and state courts except as the act provides."
+    - "28 U.S.C. 1605: general exceptions, including waiver, commercial activity, expropriation, and noncommercial torts in the United States."
+    - "28 U.S.C. 1605A (2008): suits against designated state sponsors of terrorism for torture, extrajudicial killing, aircraft sabotage, hostage taking, or material support for them, with a federal cause of action and punitive damages."
+    - "28 U.S.C. 1605B (2016): suits for injury or death in the United States caused by international terrorism here and a foreign state's tortious acts, with no designation required."
+    - "28 U.S.C. 1609-1611: immunity of a foreign state's property from attachment and execution, and its exceptions."
+  significance: >-
+    The terrorism exceptions, added by the [[aedpa-1996]], the FY2008
+    [[ndaa-annual|defense authorization]], and the [[jasta-2016]], made the act part of
+    counterterrorism policy: victims can sue designated state sponsors of terrorism and,
+    since 2016, any foreign state for terrorism on U.S. soil. The 2008 changes also made
+    it easier to attach a terrorist state's property to pay judgments.
+  tags: [sovereign immunity, terrorism, litigation, foreign states]
+
+- id: jasta-2016
+  title: Justice Against Sponsors of Terrorism Act
+  short: JASTA
+  year: 2016
+  enacted: "2016-09-28"
+  topics: [diplomacy-aid]
+  layer: provision
+  public_law: "114-222"
+  stat: "130 Stat. 852"
+  usc: "28 U.S.C. 1605B; 18 U.S.C. 2333(d)"
+  usc_path: "28/1605B"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force. It became law over President Obama's veto: the Senate voted 97 to 1 and the
+    House 348 to 77 to override.
+  summary: >-
+    Lets U.S. victims sue a foreign state for injury or death in the United States caused
+    by an act of international terrorism here and by the state's own tortious acts,
+    whether or not the state is designated a sponsor of terrorism. It also allows suits
+    against those who aid and abet terrorism by a designated foreign terrorist
+    organization, and lets courts stay a suit while the United States negotiates with the
+    foreign state.
+  provisions:
+    - "Sec. 3 (28 U.S.C. 1605B): no immunity for a foreign state in suits for physical injury or death in the United States caused by international terrorism here and a tortious act of the state or its officials, employees, or agents; acts of war are excluded."
+    - "Sec. 4 (18 U.S.C. 2333(d)): civil liability for those who aid and abet, or conspire with, a person who committed an act of international terrorism by a designated foreign terrorist organization."
+    - "Sec. 5: exclusive federal jurisdiction, and a stay of suits against a foreign state while the United States engages in good-faith discussions with it to resolve the claims."
+  significance: >-
+    It is the only exception in the [[fsia-1976]] that reaches a foreign state for
+    terrorism without a state sponsor designation. Its aiding-and-abetting liability
+    builds on the terrorist organization designations of the [[aedpa-1996]].
+  tags: [sovereign immunity, terrorism, civil liability, veto override]

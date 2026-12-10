@@ -46,9 +46,10 @@ In force. Funded each year in Title IV of the State-foreign operations appropria
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 23 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (32 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 25 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (37 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Arms Export Control Act](aeca-1976.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd).
+- **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (core reading).
@@ -61,6 +62,7 @@ In force. Funded each year in Title IV of the State-foreign operations appropria
 | part of | [Arms Export Control Act](aeca-1976.qmd){.subj} | Sec. 23 of the Arms Export Control Act. |
 | funded through | [State-foreign ops appropriations](sfops-approps-annual.qmd){.subj} | Funded by the Foreign Military Financing Program account in Title IV. |
 | related to | [Foreign Military Sales](fms.qmd){.subj} | FMF grants are usually spent through Foreign Military Sales cases. |
+| relied on by | [Taiwan Enhanced Resilience Act](tera-2022.qmd){.subj} | Finances Taiwan's purchases through Foreign Military Financing grants. |
 
 [See this statute in the knowledge graph](../graph.html?focus=fmf)
 

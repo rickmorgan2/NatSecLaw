@@ -47,7 +47,7 @@ Title I of the same 1977 law limited TWEA Sec. 5(b) to time of war and moved pea
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (22 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Declarations of War](declarations-of-war.qmd).
 - **Built upon by.** [IEEPA](ieepa-1977.qmd), [Helms-Burton Act](helms-burton-1996.qmd).

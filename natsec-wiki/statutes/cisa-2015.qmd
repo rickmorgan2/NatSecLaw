@@ -39,7 +39,7 @@ Running on short extensions. The original ten-year term ended September 30, 2025
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (23 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (24 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Homeland Security Act](hsa-2002.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).
@@ -52,6 +52,7 @@ Running on short extensions. The original ten-year term ended September 30, 2025
 |---|---|---|
 | relies on | [Homeland Security Act](hsa-2002.qmd){.subj} | Uses the Department of Homeland Security as the civilian hub for threat sharing. |
 | related to | [NDAA (annual)](ndaa-annual.qmd){.subj} | A long-term renewal was proposed for the FY2027 NDAA. |
+| related to | [CISA Act (2018)](cisa-act-2018.qmd){.subj} | The agency it named runs the information sharing the 2015 act set up; the two laws share an acronym. |
 
 [See this statute in the knowledge graph](../graph.html?focus=cisa-2015)
 

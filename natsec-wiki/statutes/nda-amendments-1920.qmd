@@ -68,7 +68,7 @@ Rewrote the organization of the Army: the Army of the United States became the R
 
 ## Where it sits
 
-- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 13 statutes) and [Defense organization](index.html?topic=organization) (16 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 14 statutes) and [Defense organization](index.html?topic=organization) (17 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Defense Act (1916)](national-defense-act-1916.qmd).
 - **Built upon by.** [UCMJ](ucmj-1950.qmd).

@@ -59,7 +59,7 @@ Repealed the 2006 changes and restored the earlier text of 10 U.S.C. 333 (now 25
 
 ## Where it sits
 
-- **Topic.** [The military at home](index.html?topic=military-at-home) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The military at home](index.html?topic=military-at-home) (14 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Militia Acts of 1792](militia-acts-1792.qmd), [Militia Act of 1795](militia-act-1795.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

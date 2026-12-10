@@ -40,7 +40,7 @@ The most recent full-year act is for fiscal year 2026, enacted as Division F of 
 
 ## Where it sits
 
-- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 13 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (32 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 13 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (37 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd), [Foreign Assistance Act](faa-1961.qmd), [Arms Export Control Act](aeca-1976.qmd).
 - **Built upon by.** [Coup restriction (Sec. 7008)](sec7008-coup.qmd), [Foreign Military Financing](fmf.qmd), [IMET](imet.qmd), [Peacekeeping Operations](pko-551.qmd).

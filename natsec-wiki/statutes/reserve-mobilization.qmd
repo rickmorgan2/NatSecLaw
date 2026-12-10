@@ -61,7 +61,7 @@ Added 10 U.S.C. 12304b: a service secretary may order Selected Reserve units to 
 
 ## Where it sits
 
-- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 13 statutes), [Defense organization](index.html?topic=organization) (16 statutes), and [Use of force](index.html?topic=use-of-force) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 14 statutes), [Defense organization](index.html?topic=organization) (17 statutes), and [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Emergencies Act](nea-1976.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
@@ -81,6 +81,7 @@ Added 10 U.S.C. 12304b: a service secretary may order Selected Reserve units to 
 | constrained by | [Posse Comitatus Act](posse-comitatus-1878.qmd){.subj} | Guard members federalized under Title 10 are subject to the act; those in state or Title 32 status are not. |
 | related to | [Selective Service Act](selective-service-1948.qmd){.subj} | Conscription and reserve call-up are the two statutory sources of wartime manpower. |
 | amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | The FY2012 NDAA added the call-up authorities in 10 U.S.C. 12304a and 12304b. |
+| related to | [Title 32 Sec. 502(f)](sec502f-guard.qmd){.subj} | The state-status alternative to federalizing Guard members under Title 10. |
 
 [See this statute in the knowledge graph](../graph.html?focus=reserve-mobilization)
 

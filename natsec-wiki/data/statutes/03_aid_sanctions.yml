@@ -624,3 +624,70 @@
     [[russia-belarus-ntr-2022]].
   tags: [Russia, Iran, sanctions, tariffs, secondary sanctions, Ukraine]
   checked: "2026-12-09"
+
+- id: trade-act-1974
+  title: Trade Act of 1974
+  short: Trade Act of 1974
+  year: 1975
+  enacted: "1975-01-03"
+  topics: [emergencies]
+  layer: framework
+  public_law: "93-618"
+  stat: "88 Stat. 1978"
+  usc: "19 U.S.C. 2101 et seq."
+  usc_path: "19/2132"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force as amended; Section 301 was rewritten in 1979 and amended several times since.
+  summary: >-
+    The framework law for U.S. trade agreements and for several presidential powers to
+    restrict imports. Section 122 allows an import surcharge of up to 15 percent, quotas,
+    or both for up to 150 days to deal with serious balance-of-payments problems;
+    Section 201 provides relief when rising imports seriously injure a domestic industry;
+    and Section 301 lets the Trade Representative act against foreign practices that
+    violate trade agreements or unjustifiably burden U.S. commerce.
+  provisions:
+    - "Sec. 122 (19 U.S.C. 2132): balance-of-payments authority: an import surcharge of up to 15 percent ad valorem, quotas, or both, for up to 150 days unless extended by Act of Congress."
+    - "Sec. 201 (19 U.S.C. 2251): safeguard action after the International Trade Commission finds imports a substantial cause of serious injury to a domestic industry."
+    - "Sec. 301 (19 U.S.C. 2411): action by the U.S. Trade Representative against foreign acts, policies, or practices that deny U.S. rights under trade agreements or are unjustifiable and burden U.S. commerce."
+    - "Sec. 402 (19 U.S.C. 2432), the Jackson-Vanik amendment: nonmarket economy countries that deny their citizens the right to emigrate are ineligible for normal trade relations."
+  significance: >-
+    With [[sec232-1962|Section 232]], it holds the main delegations of Congress's tariff
+    power to the President. After [[learning-resources-2026]] held that
+    [[ieepa-1977|IEEPA]] does not authorize tariffs, those delegations, each with its own
+    findings, limits, and procedures, are the principal routes for presidential tariffs.
+    Title IV tied trade status to emigration during the Cold War.
+  tags: [trade, tariffs, Section 301, Section 122, Jackson-Vanik]
+
+- id: cisada-2010
+  title: Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010
+  short: CISADA
+  year: 2010
+  enacted: "2010-07-01"
+  topics: [emergencies]
+  layer: authorizing
+  public_law: "111-195"
+  stat: "124 Stat. 1312"
+  usc: "22 U.S.C. 8501 et seq."
+  usc_path: "22/8511"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: In force as amended.
+  summary: >-
+    Broadened the Iran Sanctions Act to refined petroleum: selling it to Iran, or helping
+    Iran produce it, now triggers sanctions, and the President must impose at least three
+    on a violator. It also tightened the U.S. trade embargo on Iran, required sanctions on
+    foreign financial institutions engaged in certain transactions, targeted Iranian human
+    rights abusers, and barred federal contracts with companies that export sensitive
+    technology to Iran.
+  provisions:
+    - "Sec. 102: rewrote Sec. 5(a) of the Iran Sanctions Act to cover investment in Iran's petroleum sector and the production and export of refined petroleum products to Iran, with at least three sanctions per violation."
+    - "Sec. 103 (22 U.S.C. 8512): economic sanctions relating to Iran, tightening the U.S. embargo."
+    - "Sec. 104 (22 U.S.C. 8513): mandatory sanctions with respect to financial institutions that engage in certain transactions."
+    - "Sec. 105 (22 U.S.C. 8514): sanctions on persons responsible for or complicit in human rights abuses against citizens of Iran after the June 2009 election."
+    - "Sec. 106 (22 U.S.C. 8515): no federal procurement contracts with persons that export sensitive technology to Iran."
+  significance: >-
+    It extended the [[iran-sanctions-1996]] to Iran's fuel imports and added financial
+    sanctions. It is part of the body of statutory Iran sanctions that includes
+    [[caatsa-2017|CAATSA]] and the review procedure of the [[inara-2015]].
+  tags: [Iran, secondary sanctions, refined petroleum, financial sanctions]

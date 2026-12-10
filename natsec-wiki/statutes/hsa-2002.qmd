@@ -37,11 +37,20 @@ In force as amended.
 
 [Last checked November 10, 2026.]{.checked}
 
+## Changes by later laws
+
+::: {.change}
+[2018]{.change-year} [Amended]{.change-action .action-amended} by the [CISA Act (2018)](cisa-act-2018.qmd), sec. 2 ([132 Stat. 4168](https://www.govinfo.gov/link/statute/132/4168 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added Title XXII, which renamed the National Protection and Programs Directorate the Cybersecurity and Infrastructure Security Agency and set out its leadership and functions (6 U.S.C. 652).
+
+:::
+
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (23 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (24 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [Cyber Info Sharing Act](cisa-2015.qmd).
+- **Built upon by.** [Cyber Info Sharing Act](cisa-2015.qmd), [CISA Act (2018)](cisa-act-2018.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 7: Surveillance law](../study/units/surveillance.qmd) (further reading); [Unit 9: The military at home](../study/units/military-at-home.qmd) (further reading).
 - **Who's involved.** [DHS](../whos-who.qmd#dhs).
@@ -53,6 +62,7 @@ In force as amended.
 | related to | [IRTPA](irtpa-2004.qmd){.subj} | The two structural reforms that followed September 11: a new department, then a new intelligence chief. |
 | related to | [USA PATRIOT Act](patriot-2001.qmd){.subj} | Organizational counterpart to the PATRIOT Act's new authorities. |
 | relied on by | [Cyber Info Sharing Act](cisa-2015.qmd){.subj} | Uses the Department of Homeland Security as the civilian hub for threat sharing. |
+| amended by | [CISA Act (2018)](cisa-act-2018.qmd){.subj} | Added Title XXII and renamed the directorate the Cybersecurity and Infrastructure Security Agency. |
 
 [See this statute in the knowledge graph](../graph.html?focus=hsa-2002)
 

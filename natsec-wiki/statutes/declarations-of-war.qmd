@@ -40,7 +40,7 @@ No declaration has been enacted since June 1942. Statutes triggered by a declare
 
 ## Where it sits
 
-- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 19 statutes) and [Constitution and the Code](index.html?topic=foundations) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Constitution and the Code](index.html?topic=foundations) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [2001 AUMF](aumf-2001.qmd), [Trading with the Enemy Act](twea-1917.qmd), [Alien Enemies Act](alien-enemies-1798.qmd).

@@ -90,7 +90,7 @@ Created the Director of National Intelligence to head the intelligence community
 
 ## Where it sits
 
-- **Topics.** [Defense organization](index.html?topic=organization) (lead topic, 16 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (23 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Defense organization](index.html?topic=organization) (lead topic, 17 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (24 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [CIA Act](cia-act-1949.qmd), [Intel Oversight Act](intel-oversight-1980.qmd), [IRTPA](irtpa-2004.qmd), [Goldwater-Nichols Act](goldwater-nichols-1986.qmd), [DoD Reorganization Act (1958)](dod-reorg-1958.qmd), [NSA Amendments (1949)](nsa-amendments-1949.qmd), [Intelligence Authorization Act, FY1991](iaa-1991.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

@@ -32,6 +32,7 @@ Good law.
 ## Statutes at issue
 
 - [2001 AUMF](../statutes/aumf-2001.qmd){.subj}. Held that the AUMF's authorization of necessary and appropriate force includes detention of enemy combatants captured in Afghanistan for the duration of hostilities.
+- [Non-Detention Act](../statutes/non-detention-1971.qmd){.subj}. The plurality held that the AUMF is the Act of Congress that 18 U.S.C. 4001(a) requires before a citizen may be detained.
 
 Studied in [Unit 3: Deciding to use force](../study/units/war-powers.qmd).
 

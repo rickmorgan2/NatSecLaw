@@ -24,7 +24,7 @@ Passed after the Oklahoma City bombing. Its national security significance lies 
 
 - Sec. 302 (8 U.S.C. 1189): designation of foreign terrorist organizations by the Secretary of State.
 - Sec. 303 (18 U.S.C. 2339B): criminal ban on knowingly providing material support or resources to a designated organization.
-- Removed sovereign immunity for state sponsors of terrorism in certain suits by victims.
+- Sec. 221: removed sovereign immunity for state sponsors of terrorism in certain suits by victims, the first terrorism exception in the [FSIA](fsia-1976.qmd).
 - Also restricted federal habeas corpus review, a domestic matter outside this wiki's scope.
 
 ## Why it matters
@@ -53,15 +53,25 @@ Rewrote the material support definition to cover any property or service and def
 
 :::
 
+## Changes it made to other laws
+
+::: {.change data-statute="fsia-1976"}
+[1996]{.change-year} [Amended]{.change-action .action-amended} [FSIA](fsia-1976.qmd), by sec. 221 ([110 Stat. 1241](https://www.govinfo.gov/link/statute/110/1241 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added the first terrorism exception, 28 U.S.C. 1605(a)(7): a foreign state designated as a state sponsor of terrorism is not immune from suits for personal injury or death caused by torture, extrajudicial killing, aircraft sabotage, hostage taking, or material support for those acts by its officials or agents.
+
+:::
+
 ## In the courts
 
 - [Humanitarian Law Project](../cases/hlp-2010.qmd) (2010). Upheld the material-support ban in 18 U.S.C. 2339B, enacted by the act, against vagueness and First Amendment challenges as applied.
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (22 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [USA PATRIOT Act](patriot-2001.qmd), [IRTPA](irtpa-2004.qmd).
+- **Builds on.** [FSIA](fsia-1976.qmd).
+- **Built upon by.** [USA PATRIOT Act](patriot-2001.qmd), [IRTPA](irtpa-2004.qmd), [JASTA](jasta-2016.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (further reading).
 
@@ -70,8 +80,10 @@ Rewrote the material support definition to cover any property or service and def
 | This statute | Other statute | Note |
 |---|---|---|
 | related to | [IEEPA](ieepa-1977.qmd){.subj} | Terrorist organization designations run in parallel with IEEPA terrorism sanctions. |
+| amends | [FSIA](fsia-1976.qmd){.subj} | Sec. 221 added the first exception for state sponsors of terrorism. |
 | amended by | [USA PATRIOT Act](patriot-2001.qmd){.subj} | Expanded the definition of material support. |
 | amended by | [IRTPA](irtpa-2004.qmd){.subj} | Sec. 6603 redefined material support and required knowledge of a group's designation or terrorism, the version upheld in Holder v. Humanitarian Law Project. |
+| relied on by | [JASTA](jasta-2016.qmd){.subj} | Its aiding-and-abetting liability turns on foreign terrorist organization designations. |
 
 [See this statute in the knowledge graph](../graph.html?focus=aedpa-1996)
 

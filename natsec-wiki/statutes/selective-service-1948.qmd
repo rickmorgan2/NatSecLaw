@@ -55,7 +55,7 @@ Rewrote Sec. 3 so that men aged 18 to 26 are registered automatically by the Sel
 
 ## Where it sits
 
-- **Topic.** [Defense organization](index.html?topic=organization) (16 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Defense organization](index.html?topic=organization) (17 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

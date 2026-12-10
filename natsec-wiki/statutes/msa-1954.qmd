@@ -69,7 +69,7 @@ Repealed it, with the 1952 and 1953 mutual security acts and the other postwar a
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 32 statutes) and [Arms transfers and technology](index.html?topic=arms-technology) (23 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 37 statutes) and [Arms transfers and technology](index.html?topic=arms-technology) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Mutual Defense Assistance Act](mdaa-1949.qmd), [Mutual Security Act](mutual-security-1951.qmd).
 - **Built upon by.** [Foreign Assistance Act](faa-1961.qmd).
