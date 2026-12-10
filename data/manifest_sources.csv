@@ -3,6 +3,8 @@ aea-1954,"Current U.S. Code (GovInfo, official)",42 U.S.C. 2011 et seq.,https://
 aea-1954,"Enacted text (GovInfo, official)",68 Stat. 919,https://www.govinfo.gov/link/statute/68/919,TRUE
 aeca-1976,"Current U.S. Code (GovInfo, official)",22 U.S.C. 2751 et seq.,https://www.govinfo.gov/link/uscode/22/2751?link-type=html,TRUE
 aeca-1976,"Enacted text (GovInfo, official)",90 Stat. 729,https://www.govinfo.gov/link/statute/90/729,TRUE
+aeca-amendments-1986,"Current U.S. Code (GovInfo, official)","22 U.S.C. 2753, 2776, 2796b",https://www.govinfo.gov/link/uscode/22/2776?link-type=html,TRUE
+aeca-amendments-1986,"Enacted text (GovInfo, official)",100 Stat. 9,https://www.govinfo.gov/link/statute/100/9,TRUE
 aedpa-1996,"Current U.S. Code (GovInfo, official)",8 U.S.C. 1189; 18 U.S.C. 2339B,https://www.govinfo.gov/link/uscode/8/1189?link-type=html,TRUE
 aedpa-1996,"Enacted text (GovInfo, official)",Pub. L. 104-132,https://www.govinfo.gov/link/plaw/104/public/132,TRUE
 alien-enemies-1798,"Current U.S. Code (GovInfo, official)",50 U.S.C. 21-24,https://www.govinfo.gov/link/uscode/50/21?link-type=html,TRUE
@@ -43,6 +45,10 @@ cisa-2015,Official government source,"GovInfo, Pub. L. 119-103, Division B, Sec.
 cisa-2015,Secondary or status source,"Davis Wright Tremaine, 'Congress Extends CISA 2015 Through September 2026' (Feb. 2026)",https://www.dwt.com/blogs/privacy--security-law-blog/2026/02/congress-extends-cisa-2015-thru-september,FALSE
 cisa-2015,Secondary or status source,"Federal News Network, 'Dems point to CISA staffing, AI security and other cyber priorities' (Nov. 2026)",https://federalnewsnetwork.com/cybersecurity/2026/11/dems-point-to-cisa-staffing-ai-security-and-other-cyber-priorities,FALSE
 cisa-2015,Secondary or status source,"CyberScoop, Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers (December 2026)",https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/,FALSE
+cisa-act-2018,"Current U.S. Code (GovInfo, official)",6 U.S.C. 651 et seq.,https://www.govinfo.gov/link/uscode/6/652?link-type=html,TRUE
+cisa-act-2018,"Enacted text (GovInfo, official)",Pub. L. 115-278,https://www.govinfo.gov/link/plaw/115/public/278,TRUE
+cisada-2010,"Current U.S. Code (GovInfo, official)",22 U.S.C. 8501 et seq.,https://www.govinfo.gov/link/uscode/22/8511?link-type=html,TRUE
+cisada-2010,"Enacted text (GovInfo, official)",Pub. L. 111-195,https://www.govinfo.gov/link/plaw/111/public/195,TRUE
 civcas-policy-2018,"Current U.S. Code (GovInfo, official)",10 U.S.C. 134 note,https://www.govinfo.gov/link/uscode/10/134?link-type=html,TRUE
 civcas-policy-2018,"Enacted text (GovInfo, official)",Pub. L. 115-232,https://www.govinfo.gov/link/plaw/115/public/232,TRUE
 civcas-policy-2018,Official government source,"Department of Defense Inspector General, Report No. DOWIG-2026-084 (May 2026)",https://media.defense.gov/2026/May/14/2003930527/-1/-1/1/DOWIG-2026-084_REDACTED%20SECURE.PDF,TRUE
@@ -128,8 +134,12 @@ fms-amendments-1971,"Current U.S. Code (GovInfo, official)",22 U.S.C. 2412,https
 fms-amendments-1971,"Enacted text (GovInfo, official)",84 Stat. 2053,https://www.govinfo.gov/link/statute/84/2053,TRUE
 foreign-claims-1942,"Current U.S. Code (GovInfo, official)",10 U.S.C. 2734,https://www.govinfo.gov/link/uscode/10/2734?link-type=html,TRUE
 foreign-claims-1942,"Enacted text (GovInfo, official)",55 Stat. 880,https://www.govinfo.gov/link/statute/55/880,TRUE
+fraa-1985,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1622,https://www.govinfo.gov/link/uscode/50/1622?link-type=html,TRUE
+fraa-1985,"Enacted text (GovInfo, official)",99 Stat. 405,https://www.govinfo.gov/link/statute/99/405,TRUE
 fsa-1980,"Current U.S. Code (GovInfo, official)",22 U.S.C. 3901 et seq.,https://www.govinfo.gov/link/uscode/22/3901?link-type=html,TRUE
 fsa-1980,"Enacted text (GovInfo, official)",94 Stat. 2071,https://www.govinfo.gov/link/statute/94/2071,TRUE
+fsia-1976,"Current U.S. Code (GovInfo, official)","28 U.S.C. 1330, 1602-1611",https://www.govinfo.gov/link/uscode/28/1604?link-type=html,TRUE
+fsia-1976,"Enacted text (GovInfo, official)",90 Stat. 2891,https://www.govinfo.gov/link/statute/90/2891,TRUE
 gfa-2019,"Current U.S. Code (GovInfo, official)",22 U.S.C. 9801 et seq.,https://www.govinfo.gov/link/uscode/22/9801?link-type=html,TRUE
 gfa-2019,"Enacted text (GovInfo, official)",Pub. L. 116-94,https://www.govinfo.gov/link/plaw/116/public/94,TRUE
 gfa-2019,Official government source,"Congress.gov, S. 2678 Global Fragility Reauthorization Act (119th Congress)",https://www.congress.gov/bill/119th-congress/senate-bill/2678/all-info,TRUE
@@ -178,6 +188,8 @@ irtpa-2004,"Current U.S. Code (GovInfo, official)",50 U.S.C. 3023 et seq.,https:
 irtpa-2004,"Enacted text (GovInfo, official)",Pub. L. 108-458,https://www.govinfo.gov/link/plaw/108/public/458,TRUE
 isa-extension-2016,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1701 note,https://www.govinfo.gov/link/uscode/50/1701?link-type=html,TRUE
 isa-extension-2016,"Enacted text (GovInfo, official)",Pub. L. 114-277,https://www.govinfo.gov/link/plaw/114/public/277,TRUE
+jasta-2016,"Current U.S. Code (GovInfo, official)",28 U.S.C. 1605B; 18 U.S.C. 2333(d),https://www.govinfo.gov/link/uscode/28/1605B?link-type=html,TRUE
+jasta-2016,"Enacted text (GovInfo, official)",Pub. L. 114-222,https://www.govinfo.gov/link/plaw/114/public/222,TRUE
 leahy-laws,"Current U.S. Code (GovInfo, official)",22 U.S.C. 2378d; 10 U.S.C. 362,https://www.govinfo.gov/link/uscode/22/2378d?link-type=html,TRUE
 lend-lease-1941,"Enacted text (GovInfo, official)",55 Stat. 31,https://www.govinfo.gov/link/statute/55/31,TRUE
 lend-lease-1941,Official government source,"National Archives, Milestone Documents: Lend-Lease Act (1941)",https://www.archives.gov/milestone-documents/lend-lease-act,TRUE
@@ -212,6 +224,8 @@ neutrality-1794,"Current U.S. Code (GovInfo, official)",18 U.S.C. 958-962,https:
 neutrality-1794,"Enacted text (GovInfo, official)",1 Stat. 381,https://www.govinfo.gov/link/statute/1/381,TRUE
 nnpa-1978,"Current U.S. Code (GovInfo, official)",22 U.S.C. 3201 et seq.,https://www.govinfo.gov/link/uscode/22/3201?link-type=html,TRUE
 nnpa-1978,"Enacted text (GovInfo, official)",92 Stat. 120,https://www.govinfo.gov/link/statute/92/120,TRUE
+non-detention-1971,"Current U.S. Code (GovInfo, official)",18 U.S.C. 4001(a),https://www.govinfo.gov/link/uscode/18/4001?link-type=html,TRUE
+non-detention-1971,"Enacted text (GovInfo, official)",85 Stat. 347,https://www.govinfo.gov/link/statute/85/347,TRUE
 nsa-1947,"Current U.S. Code (GovInfo, official)",50 U.S.C. 3001 et seq.,https://www.govinfo.gov/link/uscode/50/3002?link-type=html,TRUE
 nsa-1947,"Enacted text (GovInfo, official)",61 Stat. 495,https://www.govinfo.gov/link/statute/61/495,TRUE
 nsa-amendments-1949,"Current U.S. Code (GovInfo, official)","10 U.S.C. 111, 151",https://www.govinfo.gov/link/uscode/10/111?link-type=html,TRUE
@@ -253,6 +267,8 @@ sec284-counterdrug-1990,"Current U.S. Code (GovInfo, official)",10 U.S.C. 284; 1
 sec284-counterdrug-1990,"Enacted text (GovInfo, official)",104 Stat. 1485,https://www.govinfo.gov/link/statute/104/1485,TRUE
 sec394-cyber-2018,"Current U.S. Code (GovInfo, official)",10 U.S.C. 394-395,https://www.govinfo.gov/link/uscode/10/394?link-type=html,TRUE
 sec394-cyber-2018,"Enacted text (GovInfo, official)",Pub. L. 115-232,https://www.govinfo.gov/link/plaw/115/public/232,TRUE
+sec502f-guard,"Current U.S. Code (GovInfo, official)",32 U.S.C. 502(f),https://www.govinfo.gov/link/uscode/32/502?link-type=html,TRUE
+sec502f-guard,"Enacted text (GovInfo, official)",70A Stat. 610,https://www.govinfo.gov/app/details/STATUTE-70A,TRUE
 sec7008-coup,"Enacted text (GovInfo, official)",Pub. L. 119-75,https://www.govinfo.gov/link/plaw/119/public/75,TRUE
 sec7008-coup,Official government source,"GovInfo, Pub. L. 119-75, Division F, Sec. 7008 (140 Stat. 539)",https://www.govinfo.gov/link/statute/140/539,TRUE
 sec7008-coup,Official government source,"Voice of America editorial, 'U.S. Officially Recognizes a Coup in Niger' (October 2023)",https://editorials.voa.gov/a/u-s-officially-recognizes-a-coup-in-niger/7307902.html,TRUE
@@ -273,9 +289,13 @@ sfops-approps-annual,Official government source,"CRS R48624, Department of State
 sfops-approps-annual,Secondary or status source,"The Hill, FISA 702 looms large over shutdown talks (December 2026)",https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/,FALSE
 smith-mundt-1948,"Current U.S. Code (GovInfo, official)",22 U.S.C. 1431 et seq.,https://www.govinfo.gov/link/uscode/22/1431?link-type=html,TRUE
 smith-mundt-1948,"Enacted text (GovInfo, official)",62 Stat. 6,https://www.govinfo.gov/link/statute/62/6,TRUE
+state-auth-1983,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1546a; 22 U.S.C. 4411-4416,https://www.govinfo.gov/link/uscode/50/1546a?link-type=html,TRUE
+state-auth-1983,"Enacted text (GovInfo, official)",97 Stat. 1017,https://www.govinfo.gov/link/statute/97/1017,TRUE
 state-basic-1956,"Current U.S. Code (GovInfo, official)",22 U.S.C. 2651a et seq.,https://www.govinfo.gov/link/uscode/22/2651a?link-type=html,TRUE
 state-basic-1956,"Enacted text (GovInfo, official)",70 Stat. 890,https://www.govinfo.gov/link/statute/70/890,TRUE
 symington-glenn,"Current U.S. Code (GovInfo, official)","22 U.S.C. 2799aa, 2799aa-1",https://www.govinfo.gov/link/uscode/22/2799aa?link-type=html,TRUE
+tera-2022,"Current U.S. Code (GovInfo, official)",22 U.S.C. 3351 et seq.,https://www.govinfo.gov/link/uscode/22/3351?link-type=html,TRUE
+tera-2022,"Enacted text (GovInfo, official)",Pub. L. 117-263,https://www.govinfo.gov/link/plaw/117/public/263,TRUE
 title10-usc,"Current U.S. Code (GovInfo, official)",10 U.S.C. 101 et seq.,https://www.govinfo.gov/app/collection/uscode/2024/title10,TRUE
 title10-usc,"Enacted text (GovInfo, official)",70A Stat. 1,https://www.govinfo.gov/app/details/STATUTE-70A,TRUE
 title22-usc,"Current U.S. Code (GovInfo, official)",22 U.S.C. 1 et seq.,https://www.govinfo.gov/app/collection/uscode/2024/title22,TRUE
@@ -285,6 +305,8 @@ title50-usc,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1 et seq.,https://
 tonkin-1964,"Enacted text (GovInfo, official)",78 Stat. 384,https://www.govinfo.gov/link/statute/78/384,TRUE
 tra-1979,"Current U.S. Code (GovInfo, official)",22 U.S.C. 3301 et seq.,https://www.govinfo.gov/link/uscode/22/3301?link-type=html,TRUE
 tra-1979,"Enacted text (GovInfo, official)",93 Stat. 14,https://www.govinfo.gov/link/statute/93/14,TRUE
+trade-act-1974,"Current U.S. Code (GovInfo, official)",19 U.S.C. 2101 et seq.,https://www.govinfo.gov/link/uscode/19/2132?link-type=html,TRUE
+trade-act-1974,"Enacted text (GovInfo, official)",88 Stat. 1978,https://www.govinfo.gov/link/statute/88/1978,TRUE
 twea-1917,"Current U.S. Code (GovInfo, official)",50 U.S.C. 4301-4341,https://www.govinfo.gov/link/uscode/50/4305?link-type=html,TRUE
 twea-1917,"Enacted text (GovInfo, official)",40 Stat. 411,https://www.govinfo.gov/link/statute/40/411,TRUE
 ucmj-1950,"Current U.S. Code (GovInfo, official)",10 U.S.C. 801-946a,https://www.govinfo.gov/link/uscode/10/801?link-type=html,TRUE
