@@ -26,7 +26,8 @@ github_repo <- function(repo) {
 site_worktree <- function(repo) {
   dir <- file.path(repo, ".site")
   remote <- length(git_in(repo, "ls-remote", "--heads", "origin", "gh-pages")) > 0
-  if (dir.exists(file.path(dir, ".git"))) {
+  # in a worktree, .git is a file pointing back to the main repository, not a folder
+  if (file.exists(file.path(dir, ".git"))) {
     if (remote) git_in(dir, "pull", "--ff-only", "origin", "gh-pages")
     return(dir)
   }
