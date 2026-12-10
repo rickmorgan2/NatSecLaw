@@ -229,7 +229,7 @@
     - Explain what changed when IEEPA replaced the peacetime use of TWEA.
     - Identify statutes that limit a President's ability to lift sanctions.
   core: [nea-1976, ieepa-1977, twea-1917, caatsa-2017, glomag-2016, iran-sanctions-1996, inara-2015]
-  further: [helms-burton-1996, caesar-2019, sec232-1962, aedpa-1996, sec2808-milcon-1982]
+  further: [helms-burton-1996, caesar-2019, sec232-1962, aedpa-1996, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026]
   cases: [dames-moore-1981, learning-resources-2026, hlp-2010]
   terms:
     - term: National emergency
@@ -324,7 +324,7 @@
     - Describe how Section 702 differs from an individual FISA order.
     - Track the sunset and reauthorization history of Section 702.
   core: [fisa-1978, patriot-2001, fisa-amendments-2008, usa-freedom-2015, risaa-2024]
-  further: [cisa-2015, hsa-2002, nsa-1947]
+  further: [cisa-2015, hsa-2002, nsa-1947, paa-2007, fisa-reauth-2012, fisa-reauth-2017]
   cases: [clapper-2013]
   terms:
     - term: Section 702
@@ -415,7 +415,7 @@
     - Explain how Guard duty status determines which rules apply.
     - Describe the tiers of reserve and Guard mobilization authority.
   core: [posse-comitatus-1878, insurrection-1807, reserve-mobilization, dick-act-1903, national-defense-act-1916, sec284-counterdrug-1990]
-  further: [militia-acts-1792, militia-act-1795, title32-usc, hsa-2002, alien-enemies-1798]
+  further: [militia-acts-1792, militia-act-1795, nda-amendments-1920, nda-amendments-1933, title32-usc, hsa-2002, alien-enemies-1798]
   terms:
     - term: Title 32 status
       definition: National Guard duty under the command of a state governor, often with federal funding. Posse Comitatus does not apply.
@@ -512,7 +512,7 @@
     - Distinguish arms export controls from dual-use export controls.
     - Describe what FIRRMA added to foreign investment review.
   core: [aeca-1976, fms, fmf, symington-glenn, ecra-2018, firrma-2018, aea-1954, tra-1979]
-  further: [pda-506, usai-2016, eda-516, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962]
+  further: [pda-506, usai-2016, eda-516, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978]
   terms:
     - term: Congressional notification
       definition: Advance notice to Congress of a proposed major arms sale, which opens a period in which Congress may pass a joint resolution of disapproval.

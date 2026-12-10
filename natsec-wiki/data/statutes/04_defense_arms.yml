@@ -386,3 +386,35 @@
     intervention. Arms sales under it follow the [[aeca-1976]] procedures, and recent
     financing and stockpile authorities came through [[ndaa-annual|the annual NDAA]].
   tags: [Taiwan, arms transfers, China, strategic ambiguity, East Asia]
+
+- id: nnpa-1978
+  title: Nuclear Non-Proliferation Act of 1978
+  short: Nuclear Non-Proliferation Act
+  year: 1978
+  enacted: "1978-03-10"
+  domain: defense-arms
+  layer: framework
+  public_law: "95-242"
+  stat: "92 Stat. 120"
+  usc: "22 U.S.C. 3201 et seq."
+  usc_titles: [42]
+  status: in-force
+  status_note: In force, as amended, at 22 U.S.C. 3201 et seq. and in the export provisions of the Atomic Energy Act.
+  summary: >-
+    Tightened U.S. control of nuclear exports to slow the spread of nuclear weapons. It
+    added export criteria and licensing procedures to the Atomic Energy Act, made
+    safeguards on all of a country's peaceful nuclear activities a condition of
+    continued exports, cut off exports to countries that detonate a nuclear device or
+    break safeguards, and rewrote the rules for agreements for cooperation.
+  provisions:
+    - "Secs. 304-305: new Atomic Energy Act Secs. 126 and 127, export licensing procedures and export criteria."
+    - "Sec. 306: new Sec. 128, International Atomic Energy Agency safeguards on all peaceful nuclear activities of a non-nuclear-weapon state as a condition of continued U.S. exports."
+    - "Sec. 307: new Sec. 129, no nuclear exports to a country that detonates a nuclear explosive device or terminates or materially violates safeguards, among other conduct."
+    - "Sec. 308: new Sec. 130, congressional review procedures."
+    - "Sec. 401: rewrote Sec. 123, the requirements for agreements for cooperation and their review by Congress."
+  significance: >-
+    It is the source of the modern rules for '123 agreements' and nuclear export
+    controls under the [[aea-1954]], and it works alongside the [[symington-glenn]]
+    sanctions on countries that pursue enrichment, reprocessing, or nuclear tests.
+  tags: [nonproliferation, nuclear exports, Atomic Energy Act, 123 agreements]
+  checked: "2026-12-09"

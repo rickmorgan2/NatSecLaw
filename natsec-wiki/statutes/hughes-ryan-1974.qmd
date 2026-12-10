@@ -66,7 +66,7 @@ Added Sec. 662, which barred CIA spending on operations abroad, other than intel
 
 ## Where it sits
 
-- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 15 statutes in it](index.html?domain=intelligence).
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 18 statutes in it](index.html?domain=intelligence).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd).
 - **Built upon by.** [Intel Oversight Act](intel-oversight-1980.qmd), [Intelligence Authorization Act, FY1991](iaa-1991.qmd).

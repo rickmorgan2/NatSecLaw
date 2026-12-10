@@ -26,7 +26,7 @@ The workhorse of U.S. economic sanctions. After declaring a national emergency o
 - Sec. 203: power to investigate, block, regulate, or prohibit transactions and property subject to U.S. jurisdiction.
 - Sec. 203(b): exceptions for personal communications, humanitarian donations, informational materials, and travel.
 - Sec. 204: consultation with and reporting to Congress.
-- Sec. 206: civil and criminal penalties, raised substantially in 2007.
+- Sec. 206: civil and criminal penalties, raised in 2007 by the [IEEPA Enhancement Act (2007)](ieepa-enhancement-2007.qmd).
 
 ## Why it matters
 
@@ -47,6 +47,13 @@ Allowed property to be blocked while an investigation is pending.
 
 :::
 
+::: {.change}
+[2007]{.change-year} [Amended]{.change-action .action-amended} by the [IEEPA Enhancement Act (2007)](ieepa-enhancement-2007.qmd), sec. 2 ([121 Stat. 1011](https://www.govinfo.gov/link/statute/121/1011 "Enacted text on GovInfo, at the page where the section begins"))
+
+Rewrote Sec. 206, the penalties: attempts, conspiracies, and causing a violation are unlawful too; civil penalties of up to the greater of 250,000 dollars or twice the transaction; criminal penalties of up to 1 million dollars and 20 years.
+
+:::
+
 ## Changes it made to other laws
 
 ::: {.change data-statute="twea-1917"}
@@ -63,10 +70,10 @@ The same 1977 law limited TWEA Sec. 5(b) to time of war and moved peacetime emer
 
 ## Where it sits
 
-- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 20 statutes in it](index.html?domain=aid-sanctions).
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 24 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Emergencies Act](nea-1976.qmd), [Trading with the Enemy Act](twea-1917.qmd).
-- **Built upon by.** [USA PATRIOT Act](patriot-2001.qmd), [Global Magnitsky Act](glomag-2016.qmd), [CAATSA](caatsa-2017.qmd), [Export Control Reform Act](ecra-2018.qmd).
+- **Built upon by.** [USA PATRIOT Act](patriot-2001.qmd), [Global Magnitsky Act](glomag-2016.qmd), [CAATSA](caatsa-2017.qmd), [Export Control Reform Act](ecra-2018.qmd), [IEEPA Enhancement Act (2007)](ieepa-enhancement-2007.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (core reading).
@@ -86,6 +93,8 @@ The same 1977 law limited TWEA Sec. 5(b) to time of war and moved peacetime emer
 | related to | [Iran Sanctions Act](iran-sanctions-1996.qmd){.subj} | Statutory sanctions layered on top of the IEEPA Iran emergency. |
 | succeeded by | [Export Control Reform Act](ecra-2018.qmd){.subj} | Ended reliance on IEEPA emergencies to keep export controls in force. |
 | related to | [Section 232 (trade)](sec232-1962.qmd){.subj} | Alternative tariff authority after the 2026 ruling that IEEPA does not authorize tariffs. |
+| related to | [Graham sanctions act (2026)](graham-sanctions-2026.qmd){.subj} | Puts Russia sanctions in statute, alongside emergency orders issued under IEEPA. |
+| amended by | [IEEPA Enhancement Act (2007)](ieepa-enhancement-2007.qmd){.subj} | Rewrote the penalty section, Sec. 206. |
 
 [See this statute in the knowledge graph](../graph.html?focus=ieepa-1977)
 

@@ -38,7 +38,7 @@ In force as recodified. Prosecutions are rare.
 
 ## Where it sits
 
-- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 13 statutes in it](index.html?domain=foundations).
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 15 statutes in it](index.html?domain=foundations).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Founding and the early republic ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 1: Where the power comes from](../study/units/foundations.qmd) (core reading).

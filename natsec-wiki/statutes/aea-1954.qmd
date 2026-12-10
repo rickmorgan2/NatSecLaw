@@ -41,6 +41,13 @@ In force as amended, notably by the Nuclear Non-Proliferation Act of 1978 (Pub. 
 ## Changes by later laws
 
 ::: {.change}
+[1978]{.change-year} [Amended]{.change-action .action-amended} by the [Nuclear Non-Proliferation Act](nnpa-1978.qmd), secs. 304-308, 401
+
+Added export licensing procedures and criteria (Secs. 126 to 130), including full-scope safeguards as a condition of continued exports and an export cutoff for countries that detonate a nuclear device, and rewrote Sec. 123 on agreements for cooperation.
+
+:::
+
+::: {.change}
 [2015]{.change-year} [Amended]{.change-action .action-amended} by the [Iran Nuclear Review Act](inara-2015.qmd)
 
 Added Sec. 135, congressional review of any agreement with Iran on its nuclear program, with a period during which statutory sanctions relief is barred.
@@ -49,9 +56,9 @@ Added Sec. 135, congressional review of any agreement with Iran on its nuclear p
 
 ## Where it sits
 
-- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 23 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [Iran Nuclear Review Act](inara-2015.qmd).
+- **Built upon by.** [Iran Nuclear Review Act](inara-2015.qmd), [Nuclear Non-Proliferation Act](nnpa-1978.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 2: Building the national security state, 1947 to 1958](../study/units/national-security-state.qmd) (further reading); [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (core reading).
 
@@ -62,6 +69,7 @@ Added Sec. 135, congressional review of any agreement with Iran on its nuclear p
 | related to | [Arms Export Control Act](aeca-1976.qmd){.subj} | Nuclear cooperation and conventional arms transfers are reviewed by Congress under parallel procedures. |
 | related to | [Symington-Glenn Amendments](symington-glenn.qmd){.subj} | Aid conditionality that reinforces Atomic Energy Act nonproliferation controls. |
 | amended by | [Iran Nuclear Review Act](inara-2015.qmd){.subj} | Added Sec. 135 to the Atomic Energy Act. |
+| amended by | [Nuclear Non-Proliferation Act](nnpa-1978.qmd){.subj} | Added export criteria and licensing procedures (Secs. 126 to 130) and rewrote Sec. 123. |
 
 [See this statute in the knowledge graph](../graph.html?focus=aea-1954)
 

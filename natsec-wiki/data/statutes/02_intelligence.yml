@@ -331,7 +331,7 @@
     - "Sec. 702: programmatic collection approved by the Foreign Intelligence Surveillance Court through annual certifications, with targeting, minimization, and querying procedures."
     - "Secs. 703-704: individualized court orders required to target U.S. persons abroad."
     - "Title II: retroactive liability protection for telecommunications companies that assisted the post-2001 warrantless program."
-    - "Reauthorized in 2012, in 2018 (FISA Amendments Reauthorization Act of 2017), and in 2024."
+    - "Reauthorized in 2012 by the [[fisa-reauth-2012]], in 2018 by the [[fisa-reauth-2017]], briefly in December 2023 by the FY2024 [[ndaa-annual|NDAA]], and in 2024 by the [[risaa-2024]]."
   significance: >-
     It replaced the temporary Protect America Act of 2007 and gave a statutory
     footing to collection that began under claims of authority from the [[aumf-2001]].
@@ -497,4 +497,95 @@
     line that the [[sec394-cyber-2018|cyber operations authority]] later drew for
     clandestine military cyber operations.
   tags: [covert action, findings, oversight, intelligence committees, Iran-Contra]
+  checked: "2026-12-09"
+
+- id: paa-2007
+  title: Protect America Act of 2007
+  short: Protect America Act
+  year: 2007
+  enacted: "2007-08-05"
+  domain: intelligence
+  layer: authorizing
+  public_law: "110-55"
+  stat: "121 Stat. 552"
+  usc: "formerly 50 U.S.C. 1805a-1805c"
+  status: superseded
+  status_note: >-
+    Its amendments to FISA were set to expire 180 days after enactment (Sec. 6(c)) and
+    lapsed in February 2008. The FISA Amendments Act of 2008 repealed them
+    (Sec. 403(a)) and replaced them with Section 702.
+  summary: >-
+    A temporary law that let the Director of National Intelligence and the Attorney
+    General authorize, for up to a year, collection of foreign intelligence about people
+    reasonably believed to be outside the United States, with the help of
+    communications providers and without individual court orders.
+  provisions:
+    - "New FISA Sec. 105A: surveillance directed at a person reasonably believed to be outside the United States is not 'electronic surveillance' under FISA."
+    - "New FISA Sec. 105B: the DNI and the Attorney General may authorize such acquisitions for up to a year, with providers' assistance, under procedures for confirming that targets are abroad."
+    - "New FISA Sec. 105C: the Foreign Intelligence Surveillance Court reviews those procedures."
+    - "Sec. 6(c)-(d): the amendments expire after 180 days, but authorizations already issued run until they expire."
+  significance: >-
+    It was a stopgap. The [[fisa-amendments-2008]] replaced it with Section 702, under
+    which the court approves annual certifications and the targeting and minimization
+    procedures. It amended the [[fisa-1978]].
+  tags: [FISA, surveillance, Section 702, sunset]
+  checked: "2026-12-09"
+
+- id: fisa-reauth-2012
+  title: FISA Amendments Act Reauthorization Act of 2012
+  short: FISA reauthorization (2012)
+  year: 2012
+  enacted: "2012-12-30"
+  domain: intelligence
+  layer: provision
+  public_law: "112-238"
+  stat: "126 Stat. 1631"
+  status: superseded
+  status_note: >-
+    Its end date for Title VII, December 31, 2017, was replaced with December 31, 2023
+    by Sec. 201 of the FISA Amendments Reauthorization Act of 2017.
+  summary: >-
+    Extended Title VII of FISA, including Section 702, for five years, from
+    December 31, 2012 to December 31, 2017, without other changes.
+  provisions:
+    - "Sec. 2(a): amended Sec. 403(b) of the FISA Amendments Act of 2008 to replace December 31, 2012 with December 31, 2017."
+    - "Sec. 2(b): a conforming change to the transition provision in Sec. 404(b)."
+  significance: >-
+    A clean extension of the [[fisa-amendments-2008]], enacted the day before Title VII
+    would have expired. The next reauthorization, the [[fisa-reauth-2017]], added the
+    first statutory requirement for querying procedures.
+  tags: [FISA, Section 702, reauthorization, sunset]
+  checked: "2026-12-09"
+
+- id: fisa-reauth-2017
+  title: FISA Amendments Reauthorization Act of 2017
+  short: FISA reauthorization (2017)
+  year: 2018
+  enacted: "2018-01-19"
+  domain: intelligence
+  layer: authorizing
+  public_law: "115-118"
+  stat: "132 Stat. 3"
+  status: partly-expired
+  status_note: >-
+    Its extension of Title VII ran to December 31, 2023, and its changes to Section 702
+    lapsed with Title VII in mid-June 2026 (see the FISA Amendments Act page). Its other
+    provisions, such as the higher penalty for unauthorized removal of classified
+    material (Sec. 202), remain in force. Check current status.
+  summary: >-
+    Extended Title VII of FISA, including Section 702, for six years and added rules:
+    querying procedures, a bar on 'abouts' collection without notice to Congress, and
+    more oversight and reporting.
+  provisions:
+    - "Sec. 101: the Attorney General, with the DNI, must adopt querying procedures consistent with the Fourth Amendment and keep a record of each U.S. person query term."
+    - "Sec. 103: no intentional collection of communications that only refer to a target ('abouts' collection), except under a procedure that includes notice to Congress."
+    - "Secs. 107-110: more reporting, changes to the Privacy and Civil Liberties Oversight Board and to privacy officers, and whistleblower protections for intelligence community contractors."
+    - "Sec. 201: extended Title VII from December 31, 2017 to December 31, 2023."
+    - "Sec. 202: a higher penalty for unauthorized removal and retention of classified documents or material."
+  significance: >-
+    It was the first reauthorization of the [[fisa-amendments-2008]] to change how
+    Section 702 data may be searched; the [[risaa-2024]] tightened those rules further.
+    In between, Sec. 7902 of the FY2024 [[ndaa-annual|NDAA]] carried Title VII from the
+    end of 2023 to April 19, 2024.
+  tags: [FISA, Section 702, reauthorization, querying, oversight]
   checked: "2026-12-09"

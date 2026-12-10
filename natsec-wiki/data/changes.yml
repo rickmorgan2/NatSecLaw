@@ -1168,3 +1168,159 @@
   route_note: >-
     The House bill (sec. 1085) and the Senate amendment (sec. 1043) both proposed a
     center. The agreement includes the House provision with an amendment.
+
+# Laws that changed entries above, added as entries December 9, 2026 ---------------
+
+- statute: glomag-2016
+  by: russia-belarus-ntr-2022
+  section: "6"
+  stat: "136 Stat. 1165"
+  action: amended
+  what: >-
+    Repealed Sec. 1265, the act's six-year sunset, making the sanctions program
+    permanent.
+
+- statute: iran-sanctions-1996
+  by: isa-extension-2016
+  section: "2"
+  stat: "130 Stat. 1409"
+  action: extended
+  what: >-
+    Extended the act from December 31, 2016 to December 31, 2026.
+
+- statute: iran-sanctions-1996
+  by: graham-sanctions-2026
+  section: "201"
+  stat: "140 Stat. 1048"
+  action: extended
+  what: >-
+    Extended the act from December 31, 2026 to December 31, 2031.
+
+- statute: isa-extension-2016
+  by: graham-sanctions-2026
+  section: "201"
+  stat: "140 Stat. 1048"
+  action: superseded
+  what: >-
+    Replaced the end date the 2016 act had set, December 31, 2026, with December 31,
+    2031.
+
+- statute: ieepa-1977
+  by: ieepa-enhancement-2007
+  section: "2"
+  stat: "121 Stat. 1011"
+  action: amended
+  what: >-
+    Rewrote Sec. 206, the penalties: attempts, conspiracies, and causing a violation
+    are unlawful too; civil penalties of up to the greater of 250,000 dollars or twice
+    the transaction; criminal penalties of up to 1 million dollars and 20 years.
+
+- statute: fisa-1978
+  by: paa-2007
+  section: "2"
+  stat: "121 Stat. 552"
+  action: amended
+  what: >-
+    Added temporary Secs. 105A to 105C: collection directed at people reasonably
+    believed to be abroad, authorized by the DNI and the Attorney General without
+    individual court orders, with court review of the procedures.
+
+- statute: paa-2007
+  by: fisa-amendments-2008
+  section: "403(a)"
+  stat: "122 Stat. 2473"
+  action: superseded
+  what: >-
+    Repealed the Protect America Act's FISA sections, its reporting section, and its
+    transition rule, subject to transition procedures (Sec. 404), and replaced them with
+    Title VII.
+
+- statute: fisa-amendments-2008
+  by: fisa-reauth-2012
+  section: "2"
+  stat: "126 Stat. 1631"
+  action: extended
+  what: >-
+    Extended Title VII from December 31, 2012 to December 31, 2017.
+
+- statute: fisa-reauth-2012
+  by: fisa-reauth-2017
+  section: "201"
+  stat: "132 Stat. 19"
+  action: superseded
+  what: >-
+    Replaced the end date the 2012 act had set, December 31, 2017, with December 31,
+    2023.
+
+- statute: fisa-amendments-2008
+  by: fisa-reauth-2017
+  section: "101, 103, 201"
+  stat: "132 Stat. 4"
+  action: extended
+  what: >-
+    Extended Title VII to December 31, 2023 (sec. 201), required querying procedures
+    for Section 702 information (sec. 101), and barred 'abouts' collection except under
+    a procedure that includes notice to Congress (sec. 103).
+
+- statute: fisa-amendments-2008
+  by: ndaa-annual
+  fy: 2024
+  section: "7902"
+  stat: "137 Stat. 1108"
+  action: extended
+  what: >-
+    Extended Title VII, including Section 702, from December 31, 2023 to April 19,
+    2024, in Division G, the Intelligence Authorization Act for Fiscal Year 2024.
+  route: final
+  route_note: >-
+    The Senate amendment carried the intelligence authorization as a division; the House
+    bill had none. The House receded with an amendment that added the Title VII
+    extension.
+
+- statute: aea-1954
+  by: nnpa-1978
+  section: "304-308, 401"
+  action: amended
+  what: >-
+    Added export licensing procedures and criteria (Secs. 126 to 130), including
+    full-scope safeguards as a condition of continued exports and an export cutoff for
+    countries that detonate a nuclear device, and rewrote Sec. 123 on agreements for
+    cooperation.
+
+- statute: national-defense-act-1916
+  by: nda-amendments-1920
+  section: "Chapter I"
+  action: amended
+  what: >-
+    Rewrote the organization of the Army: the Army of the United States became the
+    Regular Army, the National Guard while in federal service, and the Organized
+    Reserves.
+
+- statute: national-defense-act-1916
+  by: nda-amendments-1933
+  section: "1"
+  action: amended
+  what: >-
+    Created the National Guard of the United States as a reserve component of the Army,
+    giving Guard members a federal status alongside their state one.
+
+- statute: nda-amendments-1920
+  by: ucmj-1950
+  section: "14(a)"
+  action: superseded
+  what: >-
+    Repealed the Articles of War in Chapter II of the 1920 act, except six articles, and
+    replaced them with the Uniform Code of Military Justice.
+
+- statute: nda-amendments-1920
+  by: title10-usc
+  action: superseded
+  what: >-
+    Its Army organization provisions, by then part of the 1916 act as amended, were
+    restated in Titles 10 and 32 when those titles were enacted in 1956.
+
+- statute: nda-amendments-1933
+  by: title10-usc
+  action: superseded
+  what: >-
+    Restated in Titles 10 and 32 when those titles were enacted in 1956.

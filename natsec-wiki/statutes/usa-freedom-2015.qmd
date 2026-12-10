@@ -55,7 +55,7 @@ Rewrote Section 215 to end bulk collection and extended the expiring provisions 
 
 ## Where it sits
 
-- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 15 statutes in it](index.html?domain=intelligence).
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 18 statutes in it](index.html?domain=intelligence).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [USA PATRIOT Act](patriot-2001.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

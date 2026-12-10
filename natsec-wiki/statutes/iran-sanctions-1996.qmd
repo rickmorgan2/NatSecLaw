@@ -37,10 +37,27 @@ In force through December 31, 2031. Sec. 201 of the Lindsey O. Graham Sanctionin
 
 [Last checked December 9, 2026.]{.checked}
 
+## Changes by later laws
+
+::: {.change}
+[2016]{.change-year} [Extended]{.change-action .action-extended} by the [Iran Sanctions Extension Act](isa-extension-2016.qmd), sec. 2 ([130 Stat. 1409](https://www.govinfo.gov/link/statute/130/1409 "Enacted text on GovInfo, at the page where the section begins"))
+
+Extended the act from December 31, 2016 to December 31, 2026.
+
+:::
+
+::: {.change}
+[2026]{.change-year} [Extended]{.change-action .action-extended} by the [Graham sanctions act (2026)](graham-sanctions-2026.qmd), sec. 201 ([140 Stat. 1048](https://www.govinfo.gov/link/statute/140/1048 "Enacted text on GovInfo, at the page where the section begins"))
+
+Extended the act from December 31, 2026 to December 31, 2031.
+
+:::
+
 ## Where it sits
 
-- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 20 statutes in it](index.html?domain=aid-sanctions).
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 24 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
+- **Built upon by.** [Iran Sanctions Extension Act](isa-extension-2016.qmd), [Graham sanctions act (2026)](graham-sanctions-2026.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (core reading).
@@ -52,6 +69,8 @@ In force through December 31, 2031. Sec. 201 of the Lindsey O. Graham Sanctionin
 | related to | [IEEPA](ieepa-1977.qmd){.subj} | Statutory sanctions layered on top of the IEEPA Iran emergency. |
 | related to | [CAATSA](caatsa-2017.qmd){.subj} | Title I added Iran sanctions alongside the existing act. |
 | related to | [Iran Nuclear Review Act](inara-2015.qmd){.subj} | Governs when statutory Iran sanctions may be waived under an agreement. |
+| amended by | [Iran Sanctions Extension Act](isa-extension-2016.qmd){.subj} | Extended the act to December 31, 2026. |
+| amended by | [Graham sanctions act (2026)](graham-sanctions-2026.qmd){.subj} | Sec. 201 extended the act to December 31, 2031. |
 
 [See this statute in the knowledge graph](../graph.html?focus=iran-sanctions-1996)
 

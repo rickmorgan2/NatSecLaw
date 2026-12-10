@@ -255,11 +255,11 @@ The owner's R skill is high. Use the native pipe, namespace-qualified calls (`dp
 
 ## Watch list as of December 9, 2026
 
-The entries whose status notes end with "Check current status." are on the public Laws in flux page (`in-flux.qmd`); all 23 were rechecked on December 9, 2026. Recheck these first:
+The entries whose status notes end with "Check current status." are on the public Laws in flux page (`in-flux.qmd`); the 23 listed first were rechecked on December 9, 2026, and three entries added that day joined them. Recheck these first:
 
 - `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`: fiscal year 2027 runs under the continuing resolution in Pub. L. 119-103 through December 11, 2026. No further funding law had been enacted as of December 9; a House stopgap into March 2027 was under discussion. Update the cites when a new continuing resolution or full-year acts pass.
 - `dpa-1950`, `cisa-2015`: extended to December 11, 2026 by Pub. L. 119-103, Division B, Secs. 2004 and 2011 (checked against GovInfo). Both need another extension with the next funding law.
-- `ndaa-annual`: FY2027 compromise text released December 8, 2026, not yet voted on. When it is enacted, update `ndaa-annual`, the Recent acts table and fiscal 2027 paragraph on `ndaa.qmd`, and `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
+- `ndaa-annual`: FY2027 compromise text released December 8, 2026, not yet voted on. When it is enacted, add the act to `data/ndaa_acts.yml` and its changes to wiki entries to `data/changes.yml` (with routes from its explanatory statement), update `ndaa-annual` and the fiscal 2027 paragraph on `ndaa.qmd`, and update `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
 - `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 9. Senators were weighing year-end legislation as a vehicle.
 - `selective-service-1948`: automatic registration under Sec. 535 of Pub. L. 119-60 takes effect December 18, 2026 (checked against GovInfo). Confirm the final implementing rule.
 - `wpr-1973`: H. Con. Res. 86 (Iran) adopted by both chambers June 23, 2026 (enrolled text on GovInfo); later joint resolutions failed in the Senate. Watch for how the executive branch responds and any further votes.
@@ -273,18 +273,15 @@ The entries whose status notes end with "Check current status." are on the publi
 - `parked/members/crow.yml` (parked): committee assignments for the 120th Congress; outcome of the July 22, 2026 House vote on the Iran resolution; sponsor role on the Space National Guard bill; bill numbers for the 2026 war powers resolutions.
 - `parked/members/jacobs.yml` (parked): committee assignments for the 120th Congress; bill number for the Security Sector Governance Compacts Act; whether the Upholding Human Rights Abroad Act's Leahy vetting provision was enacted.
 
+- `graham-sanctions-2026`, `russia-belarus-ntr-2022`, `fisa-reauth-2017` (added December 9, 2026): how the Russia sanctions and duties of the Graham act have been carried out; whether normal trade relations were restored for Russia or Belarus under Sec. 4 of the 2022 act; and the 2017 act's Section 702 changes, which lapsed with Title VII.
+
 Resolved December 9, 2026: `iran-sanctions-1996`, extended to December 31, 2031 by Sec. 201 of Pub. L. 119-111 (checked against GovInfo).
 
 ## Candidates not yet included
 
-Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation:
+Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation. Ten were added December 9, 2026 (the Global Magnitsky sunset repeal, the 2016 and 2026 Iran Sanctions Act extensions, the 2007 IEEPA penalties act, the Protect America Act, the 2012 and 2017 Section 702 reauthorizations, the Nuclear Non-Proliferation Act of 1978, and the 1920 and 1933 National Defense Act amendments). Still open:
 
-- Pub. L. 117-110 (2022), which removed the Global Magnitsky sunset.
-- Iran Sanctions Act extensions: Pub. L. 114-277 (2016) and the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 (Pub. L. 119-111, September 18, 2026; Russia sanctions and tariffs too), found during the December 9 recheck and not yet reviewed.
-- Section 702 history: the Protect America Act of 2007, the FISA Amendments Act Reauthorization Act of 2012, and the FISA Amendments Reauthorization Act of 2017.
-- The Nuclear Non-Proliferation Act of 1978 (Pub. L. 95-242), which amended the Atomic Energy Act.
-- The 2007 law that raised IEEPA penalties, and the 1994 law that moved the Symington and Glenn amendments into the AECA.
-- The National Defense Act Amendments of 1920 and the National Guard Act of 1933, which changed the 1916 act.
+- The 1994 law that moved the Symington and Glenn amendments into the AECA (Nuclear Proliferation Prevention Act of 1994; verify the cite).
 - The 1982 recodification of Title 31 (Pub. L. 97-258), which restated the Antideficiency Act.
 - Continuing resolutions that extended the DPA and CISA 2015 (Pub. L. 119-103 and earlier); a continuing resolutions series entry may be the right home.
 - Cited for context, not changes: Pub. L. 119-28 (Rescissions Act of 2025), and the appropriations acts Pub. L. 81-434, 87-329, and 97-377.
@@ -336,9 +333,12 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `patriot-2001` | USA PATRIOT Act | 2001 | authorizing | partly-expired | 18, 31, 50 |
 | `hsa-2002` | Homeland Security Act of 2002 | 2002 | framework | in-force | 6 |
 | `irtpa-2004` | Intelligence Reform and Terrorism Prevention Act of 2004 | 2004 | framework | in-force | 50 |
+| `paa-2007` | Protect America Act of 2007 | 2007 | authorizing | superseded | 50 |
 | `fisa-amendments-2008` | FISA Amendments Act of 2008 | 2008 | authorizing | lapsed | 50 |
+| `fisa-reauth-2012` | FISA Amendments Act Reauthorization Act of 2012 | 2012 | provision | superseded |  |
 | `cisa-2015` | Cybersecurity Information Sharing Act of 2015 | 2015 | authorizing | partly-expired | 6 |
 | `usa-freedom-2015` | USA FREEDOM Act of 2015 | 2015 | authorizing | partly-expired | 50 |
+| `fisa-reauth-2017` | FISA Amendments Reauthorization Act of 2017 | 2018 | authorizing | partly-expired |  |
 | `risaa-2024` | Reforming Intelligence and Securing America Act | 2024 | authorizing | lapsed | 50 |
 
 ### Foreign aid, fragility and sanctions (`aid-sanctions`)
@@ -358,13 +358,17 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `leahy-laws` | Leahy Laws | 1997 | provision | in-force | 10, 22 |
 | `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force | 22 |
 | `millennium-challenge-2003` | Millennium Challenge Act of 2003 | 2004 | authorizing | in-force | 22 |
+| `ieepa-enhancement-2007` | International Emergency Economic Powers Enhancement Act | 2007 | provision | in-force | 50 |
 | `inara-2015` | Iran Nuclear Agreement Review Act of 2015 | 2015 | authorizing | in-force | 42 |
 | `glomag-2016` | Global Magnitsky Human Rights Accountability Act | 2016 | authorizing | in-force | 22 |
+| `isa-extension-2016` | Iran Sanctions Extension Act | 2016 | provision | superseded | 50 |
 | `caatsa-2017` | Countering America's Adversaries Through Sanctions Act | 2017 | authorizing | in-force | 22 |
 | `wps-2017` | Women, Peace, and Security Act of 2017 | 2017 | authorizing | in-force | 22 |
 | `caesar-2019` | Caesar Syria Civilian Protection Act of 2019 | 2019 | authorizing | repealed | 22 |
 | `wiesel-2018` | Elie Wiesel Genocide and Atrocities Prevention Act of 2018 | 2019 | authorizing | in-force | 22 |
 | `gfa-2019` | Global Fragility Act of 2019 | 2019 | authorizing | partly-expired | 22 |
+| `russia-belarus-ntr-2022` | Suspending Normal Trade Relations with Russia and Belarus Act | 2022 | authorizing | in-force |  |
+| `graham-sanctions-2026` | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026 | authorizing | in-force |  |
 
 ### Defense organization and arms transfers (`defense-arms`)
 
@@ -383,6 +387,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `fms` | Foreign Military Sales (Arms Export Control Act, Secs. 21-22) | 1968 | provision | in-force | 22 |
 | `aeca-1976` | Arms Export Control Act | 1976 | framework | in-force | 22 |
 | `symington-glenn` | Symington and Glenn Amendments | 1976 | provision | in-force | 22 |
+| `nnpa-1978` | Nuclear Non-Proliferation Act of 1978 | 1978 | framework | in-force | 22, 42 |
 | `tra-1979` | Taiwan Relations Act | 1979 | authorizing | in-force | 22 |
 | `eda-516` | Excess Defense Articles (Foreign Assistance Act, Sec. 516) | 1986 | provision | in-force | 22 |
 | `goldwater-nichols-1986` | Goldwater-Nichols Department of Defense Reorganization Act of 1986 | 1986 | framework | in-force | 10 |
@@ -440,8 +445,10 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `declarations-of-war` | Declarations of War (1812-1942) | 1812 | authorizing | in-force |  |
 | `dick-act-1903` | Militia Act of 1903 (Dick Act) | 1903 | framework | superseded | 32 |
 | `national-defense-act-1916` | National Defense Act of 1916 | 1916 | framework | superseded | 10, 32 |
+| `nda-amendments-1920` | National Defense Act Amendments of 1920 | 1920 | framework | superseded |  |
 | `title22-usc` | Title 22, U.S. Code: Foreign Relations and Intercourse | 1926 | code | in-force | 22 |
 | `title50-usc` | Title 50, U.S. Code: War and National Defense | 1926 | code | in-force | 50 |
+| `nda-amendments-1933` | National Defense Act Amendments of 1933 | 1933 | framework | superseded |  |
 | `title10-usc` | Title 10, U.S. Code: Armed Forces | 1956 | code | in-force | 10 |
 | `title32-usc` | Title 32, U.S. Code: National Guard | 1956 | code | in-force | 32 |
 
@@ -462,4 +469,4 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations | constitution-war-powers |
 | `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | aid-sanctions | ieepa-1977 |
 
-Totals: 102 statutes, 202 edges, 12 court cases, 28 Who's who entries.
+Totals: 117 statutes, 235 edges, 12 court cases, 28 Who's who entries, 112 change records (61 from 21 NDAAs, 51 from other laws).

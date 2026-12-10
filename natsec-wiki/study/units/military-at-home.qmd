@@ -76,7 +76,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("posse-comitatus-1878", "insurrection-1807", "reserve-mobilization", "dick-act-1903", "national-defense-act-1916", "sec284-counterdrug-1990", "militia-acts-1792", "militia-act-1795", "title32-usc", "hsa-2002", "alien-enemies-1798")
+unit_ids <- c("posse-comitatus-1878", "insurrection-1807", "reserve-mobilization", "dick-act-1903", "national-defense-act-1916", "sec284-counterdrug-1990", "militia-acts-1792", "militia-act-1795", "nda-amendments-1920", "nda-amendments-1933", "title32-usc", "hsa-2002", "alien-enemies-1798")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -89,6 +89,8 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 - [Militia Acts of 1792](../../statutes/militia-acts-1792.qmd){.subj}: Two acts passed a week apart. The first let the President call out state militias to repel invasion, suppress insurrection, and enforce federal law.
 - [Militia Act of 1795](../../statutes/militia-act-1795.qmd){.subj}: Gave the President standing authority to call out the state militias to repel invasion, to suppress an insurrection against a state at its request, and to execute federal law obstructed by combinations too powerful for the courts.
+- [National Defense Act of 1920](../../statutes/nda-amendments-1920.qmd){.subj}: Rewrote the National Defense Act of 1916 after the First World War. It organized the Army of the United States as the Regular Army, the National Guard while in federal service, and the Organized Reserves, and its Chapter II enacted a revised set of Articles of War.
+- [National Guard Act of 1933](../../statutes/nda-amendments-1933.qmd){.subj}: Established the National Guard of the United States as a reserve component of the Army, made up of the states' federally recognized Guard units and members, so that Guard members hold a federal status alongside their state one.
 - [Title 32 U.S.C.](../../statutes/title32-usc.qmd){.subj}: The title of the U.S. Code for the National Guard when it is not in federal service. It governs organization, federal funding, and training of the Guard while it remains under the command of state governors.
 - [Homeland Security Act](../../statutes/hsa-2002.qmd){.subj}: Created the Department of Homeland Security by merging 22 agencies, the largest federal reorganization since 1947.
 - [Alien Enemies Act](../../statutes/alien-enemies-1798.qmd){.subj}: The only one of the Alien and Sedition Acts still in force. During a declared war, or an invasion or predatory incursion by a foreign nation or government, the President may detain, restrict, and remove nationals of the hostile country.

@@ -54,6 +54,13 @@ Added the lone wolf provision, allowing surveillance of non-U.S. persons engaged
 :::
 
 ::: {.change}
+[2007]{.change-year} [Amended]{.change-action .action-amended} by the [Protect America Act](paa-2007.qmd), sec. 2 ([121 Stat. 552](https://www.govinfo.gov/link/statute/121/552 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added temporary Secs. 105A to 105C: collection directed at people reasonably believed to be abroad, authorized by the DNI and the Attorney General without individual court orders, with court review of the procedures.
+
+:::
+
+::: {.change}
 [2008]{.change-year} [Amended]{.change-action .action-amended} by the [FISA Amendments Act (702)](fisa-amendments-2008.qmd)
 
 Added Title VII, including Section 702 programmatic collection and individual court orders to target U.S. persons abroad.
@@ -76,9 +83,9 @@ Tightened FBI query rules, broadened the definition of electronic communication 
 
 ## Where it sits
 
-- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 15 statutes in it](index.html?domain=intelligence).
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 18 statutes in it](index.html?domain=intelligence).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [IRTPA](irtpa-2004.qmd), [USA PATRIOT Act](patriot-2001.qmd), [FISA Amendments Act (702)](fisa-amendments-2008.qmd), [USA FREEDOM Act](usa-freedom-2015.qmd), [RISAA](risaa-2024.qmd).
+- **Built upon by.** [IRTPA](irtpa-2004.qmd), [USA PATRIOT Act](patriot-2001.qmd), [FISA Amendments Act (702)](fisa-amendments-2008.qmd), [USA FREEDOM Act](usa-freedom-2015.qmd), [RISAA](risaa-2024.qmd), [Protect America Act](paa-2007.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 7: Surveillance law](../study/units/surveillance.qmd) (core reading).
@@ -93,6 +100,7 @@ Tightened FBI query rules, broadened the definition of electronic communication 
 | amended by | [FISA Amendments Act (702)](fisa-amendments-2008.qmd){.subj} | Added Title VII, including Section 702. |
 | amended by | [USA FREEDOM Act](usa-freedom-2015.qmd){.subj} | Ended bulk collection and added amicus and transparency provisions. |
 | amended by | [RISAA](risaa-2024.qmd){.subj} | Revised FBI query rules and other FISA procedures. |
+| amended by | [Protect America Act](paa-2007.qmd){.subj} | Added temporary Secs. 105A to 105C. |
 
 [See this statute in the knowledge graph](../graph.html?focus=fisa-1978)
 

@@ -19,7 +19,7 @@ cite: 1 Stat. 424
 ::::
 
 ::: {.callout-warning .historic-banner}
-This law was **superseded** by the 1956 enactment of [Title 10 U.S.C.](title10-usc.qmd) (1956). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
+This law was **superseded** by the 1956 enactment of [Title 10 U.S.C.](title10-usc.qmd). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
 :::
 
 Gave the President standing authority to call out the state militias to repel invasion, to suppress an insurrection against a state at its request, and to execute federal law obstructed by combinations too powerful for the courts. It replaced the 1792 calling-forth act and dropped that act's requirement that a federal judge first certify the need.
@@ -62,7 +62,7 @@ Repealed the calling-forth act of May 2, 1792 and replaced it. The new act let t
 
 ## Where it sits
 
-- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 13 statutes in it](index.html?domain=foundations).
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 15 statutes in it](index.html?domain=foundations).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Militia Acts of 1792](militia-acts-1792.qmd).
 - **Built upon by.** [Insurrection Act](insurrection-1807.qmd).

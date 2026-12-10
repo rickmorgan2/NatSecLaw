@@ -55,6 +55,7 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 | [Arms Export Control Act](aeca-1976.qmd){.subj} | 1976 | 22 U.S.C. 2751 et seq. | In force |
 | [IMET](imet.qmd){.subj} | 1976 | 22 U.S.C. 2347 and following | In force |
 | [Symington-Glenn Amendments](symington-glenn.qmd){.subj} | 1976 | 22 U.S.C. 2799aa, 2799aa-1 | In force |
+| [Nuclear Non-Proliferation Act](nnpa-1978.qmd){.subj} | 1978 | 22 U.S.C. 3201 et seq. | In force |
 | [Peacekeeping Operations](pko-551.qmd){.subj} | 1978 | 22 U.S.C. 2348 | In force |
 | [Taiwan Relations Act](tra-1979.qmd){.subj} | 1979 | 22 U.S.C. 3301 et seq. | In force |
 | [Foreign Service Act](fsa-1980.qmd){.subj} | 1980 | 22 U.S.C. 3901 et seq. | In force |
@@ -74,7 +75,7 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 
 ## Where it sits
 
-- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 13 statutes in it](index.html?domain=foundations).
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 15 statutes in it](index.html?domain=foundations).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

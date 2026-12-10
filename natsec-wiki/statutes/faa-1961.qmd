@@ -65,7 +65,7 @@ Repealed it, except for a list of sections kept in force, and replaced it with t
 
 ## Where it sits
 
-- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 20 statutes in it](index.html?domain=aid-sanctions).
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 24 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Mutual Security Act of 1954](msa-1954.qmd).
 - **Built upon by.** [Hughes-Ryan Amendment](hughes-ryan-1974.qmd), [Leahy Laws](leahy-laws.qmd), [Global Fragility Act](gfa-2019.qmd), [Symington-Glenn Amendments](symington-glenn.qmd), [Helms-Burton Act](helms-burton-1996.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd), [IMET](imet.qmd), [Peacekeeping Operations](pko-551.qmd), [Presidential drawdown (Sec. 506)](pda-506.qmd), [Excess Defense Articles](eda-516.qmd).

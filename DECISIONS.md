@@ -148,7 +148,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-019: A page on the NDAA process
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. `natsec-wiki/ndaa.qmd`, a top-level "NDAA" navbar tab; committed in 6138fa6.
+- **Status:** Accepted. `natsec-wiki/ndaa.qmd`, a top-level "NDAA" navbar tab; committed in 6138fa6. Extended by D-024: the recent-acts table and the list of entries that began in an NDAA are now generated from `data/ndaa_acts.yml` and `data/changes.yml`, and the page gained route definitions, a tracing guide, and an index of what each act changed.
 - **Context:** The owner asked for a tab on the NDAA: how the drafts are made, how and what gets added and through what mechanisms, and how the bill becomes law.
 - **Decision:** One hand-written page, not a new data type. It covers authorization and appropriation, ten stages from the budget request to after enactment, a table of channels for getting provisions in, the anatomy of the act, bills that ride along, and recent acts. Structural facts are checked against the FY2026 act (Pub. L. 119-60) and Title 10 on GovInfo. Practices that vary from year to year (deadlines, request portals, subcommittee names) are described generally rather than named.
 - **Consequences:** The Recent acts table and the fiscal 2027 paragraph must be updated each cycle, with `ndaa-annual`. The page lists the statute entries whose titles name an NDAA automatically.
@@ -156,7 +156,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-020: License the content CC BY 4.0 and the code MIT
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. `LICENSE`, `LICENSE-content.md`, the site footer, an About page section, and the README; not yet committed.
+- **Status:** Accepted. `LICENSE`, `LICENSE-content.md`, the site footer, an About page section, and the README; committed in 0c3db44.
 - **Context:** The public repo had no license, so by default nothing in it could be reused. The owner asked which license to use. The options compared were CC BY, BY-SA, BY-NC, BY-ND and CC0 for the text, and MIT, Apache 2.0 and GPL for the code.
 - **Decision:** CC BY 4.0 for the written content and its arrangement, including the data files; MIT for the R, JavaScript, SCSS, configuration and workflow. The copyright holder is Rick Morgan. U.S. government works are noted as public domain and outside both licenses.
 - **Consequences:** Anyone may reuse or adapt the text, commercially or not, with credit. The About page gives a suggested citation. Bundled libraries in `docs/site_libs/` keep their own licenses.
@@ -164,7 +164,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-021: Home page as a guide to the site; statutes get their own filterable list
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. Not yet committed. Replaces the "How it works" menu and domain dropdown committed in 4e62907.
+- **Status:** Accepted; committed in 04084d0. Replaces the "How it works" menu and domain dropdown committed in 4e62907.
 - **Context:** The home page was the statute table, with domain chips, then a domain dropdown, above it. The owner found the chips clunky, wanted "what the guide covers" to be the home page with its content linked, wanted the NDAA tab back on the top bar, and asked for a more functional site.
 - **Decision:**
   - The home page (`index.qmd`) opens with what the guide covers, then six cards: Statutes, Court cases, The NDAA, Study guide, Who's who, and Laws in flux. Below them, one block per domain from `data/domains.yml` gives a summary with links to its key laws, its filtered statute list, the units that teach it, and its cases.
@@ -173,3 +173,32 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
   - Navbar: Statutes, Court cases, NDAA, Study guide, Reference, About. Reference holds Who's who, Title 10 and Title 50, Laws in flux, Glossary, Knowledge graph, and Sources.
   - Each statute page's "Where it sits" gains a Domain line linking to its domain on the home page and to the filtered list.
 - **Consequences:** The statute list is generated and validated with the rest of the build; a bad id in `domains.yml` stops it. Category badges on statute pages no longer link to a listing. Old links to `index.html#category=...` land on the home page unfiltered.
+
+## D-022: Foreign affairs and assistance get their own wiki
+
+- **Date:** 2026-12-09
+- **Status:** Accepted; not started. The owner said to come back to it later.
+- **Context:** Asked whether to expand this wiki to foreign affairs and assistance, perhaps as chapters, the owner decided they should be their own wiki.
+- **Decision:** Foreign affairs and assistance will be a separate wiki. This one stays focused on national security law. Laws that changed an entry here are still added here (D-024), even when they are sanctions or aid laws.
+- **Consequences:** Proposed, not decided: the new wiki reuses this engine (data layout, header, change records, checks) and adds development and humanitarian aid, the State Department's own laws and annual authorization, USAID's 2025 wind-down, human rights reporting laws, and a process page for foreign aid money. Shared laws (sanctions, arms sales and security assistance, export controls, FARA, terrorism designations, the Foreign Assistance Act, State-foreign operations appropriations) stay here and are linked from there; about eight diplomacy and development entries would move. Whether it gets its own repository is the owner's call; Claude suggested its own repo.
+
+## D-023: Link each document once per page
+
+- **Date:** 2026-12-09
+- **Status:** Accepted. Implemented in `R/build_pages.R` (`header_md()`, `law_md()`, `link_once()`), `ndaa.qmd`, and `styles.scss`; committed in e5385fa.
+- **Context:** On a statute page the enacted text was linked up to four times (the Pub. L. chip, the Statutes at Large chip, the "Read the law" box, and Sources) and the U.S. Code up to three, and a row of category chips repeated the domain, status, and layer shown in the citation bar. Case pages repeated the opinion three times and Wikipedia twice. The owner asked to merge the chips into the bar and consolidate across the wiki.
+- **Decision:** One bar under the title holds the domain, status, and layer badges, then "Enacted" (public law and Statutes at Large cite, one link) and "Codified" (one link); case pages show the opinion there. Pages carry no Quarto `categories`. The Sources section says the official text is linked at the top and lists only other sources. Within a page, a document is linked the first time and cited as text after that, including in change cards; hand-listed sources that duplicate a link elsewhere on the page are dropped.
+- **Consequences:** Pages with a repeated external link fell from 112 (100 statute, 12 case) to 4 study units, where separate readings share one document. The site-wide Sources page still lists every official link.
+
+## D-024: Record what later laws did to each entry, with NDAA routes
+
+- **Date:** 2026-12-09
+- **Status:** Accepted. Implemented in `data/changes.yml`, `data/ndaa_acts.yml`, `R/helpers.R` (`load_changes()`, `load_ndaa_acts()`), `R/build_pages.R`, and `ndaa.qmd`; the first 95 records committed in e5385fa, 17 more with the ten laws added afterward.
+- **Context:** The owner asked that when an NDAA changed a law, the wiki explain what changed and through what pipeline, with links. The owner then set two rules for all laws: a superseded act must say what superseded it, and if an act was changed by later legislation, the wiki must describe the change, name the law, and include that law if it is not already in the wiki.
+- **Decision:**
+  - Each change is a record: the changed entry, the changing law, section, Statutes at Large page, action (enacted, amended, extended, codified, restated, repealed, superseded, clarified), and what changed. Statute pages show "Changes by later laws"; the changing law's page shows "Changes it made to other laws."
+  - NDAA records also carry the fiscal year and the route the provision took into the act (House bill, Senate bill, both bills, or final agreement), taken from the act's explanatory statement, which is linked.
+  - The notice on a superseded or repealed page names and links the law that did it. The build stops if one has no such record, or if a record has no edge between the two laws.
+  - A law that changed an entry becomes an entry. NDAAs are covered by `ndaa-annual` and the acts listed in `ndaa_acts.yml`. The build prints the public laws cited in entry text that are not entries, as a to-do list.
+  - Proposed, not confirmed: short-term extensions (continuing resolutions, stopgap extensions of Section 702) stay as citations in status notes rather than entries.
+- **Consequences:** 112 records cover 57 entries and 21 NDAAs (FY1987 to FY2026). Fifteen laws were added because they superseded, repealed, or changed entries. Every NDAA record's section and page was checked against the act's GovInfo text, and every route against its explanatory statement. A new NDAA means adding it to `ndaa_acts.yml` and its changes to `changes.yml`.

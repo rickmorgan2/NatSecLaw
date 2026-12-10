@@ -25,7 +25,7 @@ Added Title VII to FISA. Section 702 lets the government target non-U.S. persons
 - Sec. 702: programmatic collection approved by the Foreign Intelligence Surveillance Court through annual certifications, with targeting, minimization, and querying procedures.
 - Secs. 703-704: individualized court orders required to target U.S. persons abroad.
 - Title II: retroactive liability protection for telecommunications companies that assisted the post-2001 warrantless program.
-- Reauthorized in 2012, in 2018 (FISA Amendments Reauthorization Act of 2017), and in 2024.
+- Reauthorized in 2012 by the [FISA reauthorization (2012)](fisa-reauth-2012.qmd), in 2018 by the [FISA reauthorization (2017)](fisa-reauth-2017.qmd), briefly in December 2023 by the FY2024 [NDAA](ndaa-annual.qmd), and in 2024 by the [RISAA](risaa-2024.qmd).
 
 ## Why it matters
 
@@ -38,6 +38,29 @@ Title VII, including Section 702, lapsed in mid-June 2026 for the first time sin
 [Last checked December 9, 2026.]{.checked}
 
 ## Changes by later laws
+
+::: {.change}
+[2012]{.change-year} [Extended]{.change-action .action-extended} by the [FISA reauthorization (2012)](fisa-reauth-2012.qmd), sec. 2 ([126 Stat. 1631](https://www.govinfo.gov/link/statute/126/1631 "Enacted text on GovInfo, at the page where the section begins"))
+
+Extended Title VII from December 31, 2012 to December 31, 2017.
+
+:::
+
+::: {.change}
+[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FISA reauthorization (2017)](fisa-reauth-2017.qmd), secs. 101, 103, 201 ([132 Stat. 4](https://www.govinfo.gov/link/statute/132/4 "Enacted text on GovInfo, at the page where the section begins"))
+
+Extended Title VII to December 31, 2023 (sec. 201), required querying procedures for Section 702 information (sec. 101), and barred 'abouts' collection except under a procedure that includes notice to Congress (sec. 103).
+
+:::
+
+::: {.change}
+[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa.qmd#fy2024), sec. 7902 ([137 Stat. 1108](https://www.govinfo.gov/link/statute/137/1108 "Enacted text on GovInfo, at the page where the section begins"))
+
+Extended Title VII, including Section 702, from December 31, 2023 to April 19, 2024, in Division G, the Intelligence Authorization Act for Fiscal Year 2024.
+
+[How it got in:]{.change-label} [Final agreement](../ndaa.qmd#routes). The Senate amendment carried the intelligence authorization as a division; the House bill had none. The House receded with an amendment that added the Title VII extension. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-118hrpt301))
+
+:::
 
 ::: {.change}
 [2024]{.change-year} [Extended]{.change-action .action-extended} by the [RISAA](risaa-2024.qmd)
@@ -55,16 +78,23 @@ Added Title VII, including Section 702 programmatic collection and individual co
 
 :::
 
+::: {.change data-statute="paa-2007"}
+[2008]{.change-year} [Superseded]{.change-action .action-superseded} [Protect America Act](paa-2007.qmd), by sec. 403(a) ([122 Stat. 2473](https://www.govinfo.gov/link/statute/122/2473 "Enacted text on GovInfo, at the page where the section begins"))
+
+Repealed the Protect America Act's FISA sections, its reporting section, and its transition rule, subject to transition procedures (Sec. 404), and replaced them with Title VII.
+
+:::
+
 ## In the courts
 
 - [Clapper v. Amnesty](../cases/clapper-2013.qmd) (2013). Dismissed a facial challenge to Section 702 for lack of standing, without reaching the merits.
 
 ## Where it sits
 
-- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 15 statutes in it](index.html?domain=intelligence).
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 18 statutes in it](index.html?domain=intelligence).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Builds on.** [FISA](fisa-1978.qmd).
-- **Built upon by.** [RISAA](risaa-2024.qmd).
+- **Builds on.** [FISA](fisa-1978.qmd), [Protect America Act](paa-2007.qmd).
+- **Built upon by.** [RISAA](risaa-2024.qmd), [FISA reauthorization (2012)](fisa-reauth-2012.qmd), [FISA reauthorization (2017)](fisa-reauth-2017.qmd), [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 7: Surveillance law](../study/units/surveillance.qmd) (core reading).
@@ -76,7 +106,11 @@ Added Title VII, including Section 702 programmatic collection and individual co
 |---|---|---|
 | amends | [FISA](fisa-1978.qmd){.subj} | Added Title VII, including Section 702. |
 | related to | [2001 AUMF](aumf-2001.qmd){.subj} | Gave statutory footing to collection first justified in part by the 2001 AUMF. |
+| succeeds | [Protect America Act](paa-2007.qmd){.subj} | Repealed the Protect America Act's provisions (Sec. 403(a)) and replaced them with Section 702. |
 | amended by | [RISAA](risaa-2024.qmd){.subj} | Reauthorized Title VII for two years, to April 2026. |
+| amended by | [FISA reauthorization (2012)](fisa-reauth-2012.qmd){.subj} | Extended Title VII to December 31, 2017. |
+| amended by | [FISA reauthorization (2017)](fisa-reauth-2017.qmd){.subj} | Extended Title VII to December 31, 2023 and required querying procedures. |
+| amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | Sec. 7902 of the FY2024 NDAA extended Title VII to April 19, 2024. |
 
 [See this statute in the knowledge graph](../graph.html?focus=fisa-amendments-2008)
 

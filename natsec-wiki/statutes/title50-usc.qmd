@@ -63,15 +63,18 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 | [USA PATRIOT Act](patriot-2001.qmd){.subj} | 2001 | NA | Partly expired |
 | [2002 Iraq AUMF](aumf-iraq-2002.qmd){.subj} | 2002 | 50 U.S.C. 1541 note | Repealed |
 | [IRTPA](irtpa-2004.qmd){.subj} | 2004 | 50 U.S.C. 3023 et seq. | In force |
+| [IEEPA Enhancement Act (2007)](ieepa-enhancement-2007.qmd){.subj} | 2007 | 50 U.S.C. 1705 | In force |
+| [Protect America Act](paa-2007.qmd){.subj} | 2007 | formerly 50 U.S.C. 1805a-1805c | Superseded |
 | [FISA Amendments Act (702)](fisa-amendments-2008.qmd){.subj} | 2008 | 50 U.S.C. 1881-1881g | Lapsed |
 | [USA FREEDOM Act](usa-freedom-2015.qmd){.subj} | 2015 | NA | Partly expired |
+| [Iran Sanctions Extension Act](isa-extension-2016.qmd){.subj} | 2016 | 50 U.S.C. 1701 note | Superseded |
 | [Export Control Reform Act](ecra-2018.qmd){.subj} | 2018 | 50 U.S.C. 4801-4852 | In force |
 | [FIRRMA (CFIUS)](firrma-2018.qmd){.subj} | 2018 | 50 U.S.C. 4565 | In force |
 | [RISAA](risaa-2024.qmd){.subj} | 2024 | NA | Lapsed |
 
 ## Where it sits
 
-- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 13 statutes in it](index.html?domain=foundations).
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 15 statutes in it](index.html?domain=foundations).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

@@ -36,6 +36,8 @@ From `natsec-wiki/`:
 - `R/post_render.R` copies `../archive/natsec-wiki-v1/docs` into `docs/v1` on a full render. On a machine without `archive/` it skips the copy, so `v1/` could drop off the published site. Check `docs/v1/` before committing a render made elsewhere.
 - Congress.gov, uscode.house.gov, gao.gov, loc.gov, and several agency sites refuse scripted requests (403); check those links by hand. GovInfo answers scripts and hosts the U.S. Code, the Statutes at Large, public laws, and the bound U.S. Reports, so verify against it.
 - On Windows, `Rscript -e` breaks when the code contains `|`; put test code in a file.
+- Quarto is not on the Git Bash PATH; `R/deploy.R` finds Positron's copy. To render one page for a quick look, run `"/c/Program Files/Positron/resources/app/quarto/bin/quarto.exe" render <file>` from `natsec-wiki/`.
+- NDAA explanatory statements on GovInfo: a conference report is a `CRPT` package (HTML at `content/pkg/CRPT-<n>hrpt<m>/html/...`); a statement printed in the Congressional Record is a `CREC` granule. To find one, list the day's granules in `govinfo.gov/metadata/pkg/CREC-<date>/mods.xml`; material "published in Book II" is in the `pt2` granules. `govinfo.gov/link/statute/<vol>/<page>` opens a law at the page where a section begins.
 - To test on a phone, use chromote device emulation, as the `check` mode does; desktop Chrome's window can't be made narrower than about 500px.
 - A publish run can fail at `deploy-pages` with "No artifacts named github-pages"; re-run it from the Actions tab.
 - `gh` is not installed. Read Actions run status from the public API: `curl -s "https://api.github.com/repos/rickmorgan2/NatSecLaw/actions/runs?per_page=3"`.

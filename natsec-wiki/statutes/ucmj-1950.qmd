@@ -58,15 +58,24 @@ Created offices of special trial counsel, outside the chain of command, with aut
 
 :::
 
+## Changes it made to other laws
+
+::: {.change data-statute="nda-amendments-1920"}
+[1950]{.change-year} [Superseded]{.change-action .action-superseded} [National Defense Act of 1920](nda-amendments-1920.qmd), by sec. 14(a)
+
+Repealed the Articles of War in Chapter II of the 1920 act, except six articles, and replaced them with the Uniform Code of Military Justice.
+
+:::
+
 ## In the courts
 
 - [Hamdan](../cases/hamdan-2006.qmd) (2006). Held the commissions failed the UCMJ's requirement that their procedures be uniform with courts-martial as far as practicable.
 
 ## Where it sits
 
-- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 23 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
+- **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd), [National Defense Act of 1920](nda-amendments-1920.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
@@ -77,6 +86,7 @@ Created offices of special trial counsel, outside the chain of command, with aut
 | This statute | Other statute | Note |
 |---|---|---|
 | relies on | [Constitution (war powers)](constitution-war-powers.qmd){.subj} | Exercises the power to make rules for the government of the land and naval forces. |
+| succeeds | [National Defense Act of 1920](nda-amendments-1920.qmd){.subj} | Replaced the 1920 Articles of War (Sec. 14(a) of the 1950 act). |
 | related to | [Military Commissions Act](mil-commissions-2006.qmd){.subj} | Hamdan v. Rumsfeld held the first commissions violated the UCMJ; the 2006 act was the response. |
 | amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | Military Justice Act of 2016 (FY2017 NDAA) and special trial counsel reforms (FY2022 NDAA). |
 

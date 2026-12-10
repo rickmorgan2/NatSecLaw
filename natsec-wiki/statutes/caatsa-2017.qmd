@@ -39,7 +39,7 @@ In force.
 
 ## Where it sits
 
-- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 20 statutes in it](index.html?domain=aid-sanctions).
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 24 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [IEEPA](ieepa-1977.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

@@ -47,7 +47,7 @@ Added Secs. 669 and 670, cutting off aid to countries that transfer or receive n
 
 ## Where it sits
 
-- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 23 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [Arms Export Control Act](aeca-1976.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
@@ -62,6 +62,7 @@ Added Secs. 669 and 670, cutting off aid to countries that transfer or receive n
 | amends | [Arms Export Control Act](aeca-1976.qmd){.subj} | Moved into the AECA as Secs. 101 and 102 in 1994. |
 | related to | [Atomic Energy Act](aea-1954.qmd){.subj} | Aid conditionality that reinforces Atomic Energy Act nonproliferation controls. |
 | related to | [Nunn-Lugar Act](nunn-lugar-1991.qmd){.subj} | Cooperative and coercive approaches to the same nonproliferation goal. |
+| related to | [Nuclear Non-Proliferation Act](nnpa-1978.qmd){.subj} | Companion nonproliferation export controls and sanctions. |
 
 [See this statute in the knowledge graph](../graph.html?focus=symington-glenn)
 

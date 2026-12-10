@@ -19,7 +19,7 @@ cite: Pub. L. 64-85; 39 Stat. 166; 10 U.S.C. 10101 et seq.
 ::::
 
 ::: {.callout-warning .historic-banner}
-This law was **superseded** by the 1956 enactment of [Title 10 U.S.C.](title10-usc.qmd) (1956). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
+This law was **superseded** by the 1956 enactment of [Title 10 U.S.C.](title10-usc.qmd). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
 :::
 
 The first comprehensive statute organizing U.S. land forces. It defined the Army as the Regular Army, the National Guard, and a federal reserve, and it let the President draft the Guard into federal service for use overseas.
@@ -37,11 +37,25 @@ It set the three-component structure the Army still has. The 1933 amendments com
 
 ## Current status
 
-Superseded by the 1956 act that enacted Titles 10 and 32 as positive law (Pub. L. 84-1028, 70A Stat. 1), which restated its remaining provisions. It had been amended heavily in 1920 and 1933.
+Superseded by the 1956 act that enacted Titles 10 and 32 as positive law (Pub. L. 84-1028, 70A Stat. 1), which restated its remaining provisions. It had been amended heavily by the National Defense Act Amendments of 1920 and of 1933.
 
 [Last checked November 10, 2026.]{.checked}
 
 ## Changes by later laws
+
+::: {.change}
+[1920]{.change-year} [Amended]{.change-action .action-amended} by the [National Defense Act of 1920](nda-amendments-1920.qmd), sec. Chapter I
+
+Rewrote the organization of the Army: the Army of the United States became the Regular Army, the National Guard while in federal service, and the Organized Reserves.
+
+:::
+
+::: {.change}
+[1933]{.change-year} [Amended]{.change-action .action-amended} by the [National Guard Act of 1933](nda-amendments-1933.qmd), sec. 1
+
+Created the National Guard of the United States as a reserve component of the Army, giving Guard members a federal status alongside their state one.
+
+:::
 
 ::: {.change}
 [1956]{.change-year} [Superseded]{.change-action .action-superseded} by the 1956 enactment of [Title 10 U.S.C.](title10-usc.qmd)
@@ -61,9 +75,10 @@ Carried the Dick Act's system forward and rewrote the Guard's federal status: it
 
 ## Where it sits
 
-- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 13 statutes in it](index.html?domain=foundations).
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 15 statutes in it](index.html?domain=foundations).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Militia Act of 1903](dick-act-1903.qmd).
+- **Built upon by.** [National Defense Act of 1920](nda-amendments-1920.qmd), [National Guard Act of 1933](nda-amendments-1933.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd), [Title 32 U.S.C.](title32-usc.qmd).
 - **Era.** Civil War to the First World War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 9: The military at home](../study/units/military-at-home.qmd) (core reading).
@@ -75,6 +90,8 @@ Carried the Dick Act's system forward and rewrote the Guard's federal status: it
 | amends | [Militia Act of 1903](dick-act-1903.qmd){.subj} | Removed limits on federal use of the Guard and added the dual oath. |
 | related to | [Defense Production Act](dpa-1950.qmd){.subj} | Its industrial mobilization section is an early precedent for defense production powers. |
 | related to | [Reserve & Guard Mobilization](reserve-mobilization.qmd){.subj} | Operates on the dual state and federal status begun in 1916 and completed in 1933. |
+| amended by | [National Defense Act of 1920](nda-amendments-1920.qmd){.subj} | Rewrote the 1916 act's organization of the Army. |
+| amended by | [National Guard Act of 1933](nda-amendments-1933.qmd){.subj} | Created the National Guard of the United States as a reserve component. |
 
 [See this statute in the knowledge graph](../graph.html?focus=national-defense-act-1916)
 

@@ -267,7 +267,7 @@
   status_note: >-
     Superseded by the 1956 act that enacted Titles 10 and 32 as positive law
     (Pub. L. 84-1028, 70A Stat. 1), which restated its remaining provisions. It had
-    been amended heavily in 1920 and 1933.
+    been amended heavily by the National Defense Act Amendments of 1920 and of 1933.
   summary: >-
     The first comprehensive statute organizing U.S. land forces. It defined the
     Army as the Regular Army, the National Guard, and a federal reserve, and it
@@ -641,4 +641,70 @@
     the [[faa-1961]] replaced it and separated economic from military aid. It
     superseded the [[mutual-security-1951]] and the [[mdaa-1949]].
   tags: [foreign aid, military assistance, mutual security]
+  checked: "2026-12-09"
+
+- id: nda-amendments-1920
+  title: National Defense Act Amendments of 1920
+  short: National Defense Act of 1920
+  year: 1920
+  enacted: "1920-06-04"
+  domain: foundations
+  layer: framework
+  public_law: "66-242"
+  stat: "41 Stat. 759"
+  status: superseded
+  status_note: >-
+    Superseded. The Uniform Code of Military Justice repealed its Articles of War in
+    1950, apart from six articles (Sec. 14(a) of the 1950 act), and its Army
+    organization provisions were restated in Titles 10 and 32 when those titles were
+    enacted in 1956.
+  summary: >-
+    Rewrote the National Defense Act of 1916 after the First World War. It organized the
+    Army of the United States as the Regular Army, the National Guard while in federal
+    service, and the Organized Reserves, and its Chapter II enacted a revised set of
+    Articles of War.
+  provisions:
+    - "Chapter I, Sec. 1: the Army of the United States consists of the Regular Army, the National Guard while in the service of the United States, and the Organized Reserves, including the Officers' Reserve Corps and the Enlisted Reserve Corps."
+    - "Chapter I, Sec. 2: the branches of the Regular Army, among them the Air Service and the Chemical Warfare Service."
+    - "Chapter I also reorganized the General Staff Corps and its planning for the Guard and the reserves."
+    - "Chapter II: the Articles of War of 1920, the Army's code of military justice until the UCMJ."
+  significance: >-
+    It set the interwar structure of the Army and its reserve components, which the
+    [[nda-amendments-1933]] changed by making the Guard a federal reserve component. Its
+    Articles of War were the immediate predecessor of the [[ucmj-1950]]. It amended the
+    [[national-defense-act-1916]].
+  tags: [Army, National Guard, reserves, Articles of War, organization]
+  checked: "2026-12-09"
+
+- id: nda-amendments-1933
+  title: National Defense Act Amendments of 1933
+  short: National Guard Act of 1933
+  year: 1933
+  enacted: "1933-06-15"
+  domain: foundations
+  layer: framework
+  public_law: "73-64"
+  stat: "48 Stat. 153"
+  status: superseded
+  status_note: >-
+    Superseded. Its provisions were restated in Titles 10 and 32 when those titles were
+    enacted in 1956; the Army National Guard of the United States remains a reserve
+    component of the Army.
+  summary: >-
+    Established the National Guard of the United States as a reserve component of the
+    Army, made up of the states' federally recognized Guard units and members, so that
+    Guard members hold a federal status alongside their state one. It is often called
+    the National Guard Act of 1933.
+  provisions:
+    - "Sec. 1: the Army of the United States includes the National Guard of the United States and the National Guard while in the service of the United States."
+    - "The National Guard of the United States is established as a reserve component of the Army, made up of federally recognized Guard units and their officers, warrant officers, and enlisted members."
+    - "Sec. 2: Guard policies and regulations are prepared by War Department General Staff committees joined by an equal number of Guard officers."
+    - "Enlistments may be extended by presidential proclamation in an emergency declared by Congress."
+  significance: >-
+    It is the origin of the Guard's dual status, state and federal, which lets Guard
+    units be called to federal service as a reserve component of the Army. That
+    arrangement continues in [[title32-usc|Title 32]] and the
+    [[reserve-mobilization|mobilization authorities]]. It amended the
+    [[national-defense-act-1916]].
+  tags: [National Guard, reserves, dual status, federalism]
   checked: "2026-12-09"

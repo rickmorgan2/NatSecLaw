@@ -33,7 +33,7 @@ It generalized the Russia-specific Sergei Magnitsky Act of 2012 and has been cop
 
 ## Current status
 
-In force. Its original six-year sunset was removed in 2022 by Pub. L. 117-110.
+In force. Its original six-year sunset was removed in 2022 by Sec. 6 of the Suspending Normal Trade Relations with Russia and Belarus Act (Pub. L. 117-110).
 
 [Last checked November 10, 2026.]{.checked}
 
@@ -48,11 +48,19 @@ Enacted the Global Magnitsky Act as Subtitle F of Title XII: authority to sancti
 
 :::
 
+::: {.change}
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [Russia-Belarus trade act (2022)](russia-belarus-ntr-2022.qmd), sec. 6 ([136 Stat. 1165](https://www.govinfo.gov/link/statute/136/1165 "Enacted text on GovInfo, at the page where the section begins"))
+
+Repealed Sec. 1265, the act's six-year sunset, making the sanctions program permanent.
+
+:::
+
 ## Where it sits
 
-- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 20 statutes in it](index.html?domain=aid-sanctions).
+- **Domain.** [Foreign aid, fragility and sanctions](../index.qmd#domain-aid-sanctions); see [all 24 statutes in it](index.html?domain=aid-sanctions).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [IEEPA](ieepa-1977.qmd), [NDAA (annual)](ndaa-annual.qmd).
+- **Built upon by.** [Russia-Belarus trade act (2022)](russia-belarus-ntr-2022.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (core reading).
@@ -64,6 +72,7 @@ Enacted the Global Magnitsky Act as Subtitle F of Title XII: authority to sancti
 |---|---|---|
 | relies on | [IEEPA](ieepa-1977.qmd){.subj} | Implemented through Executive Order 13818 using IEEPA blocking authority. |
 | enacted in | [NDAA (annual)](ndaa-annual.qmd){.subj} | Subtitle F of Title XII of the FY2017 NDAA. |
+| amended by | [Russia-Belarus trade act (2022)](russia-belarus-ntr-2022.qmd){.subj} | Sec. 6 repealed the Global Magnitsky Act's sunset. |
 
 [See this statute in the knowledge graph](../graph.html?focus=glomag-2016)
 

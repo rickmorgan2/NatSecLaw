@@ -39,7 +39,7 @@ Running on short extensions. The original ten-year term ended September 30, 2025
 
 ## Where it sits
 
-- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 15 statutes in it](index.html?domain=intelligence).
+- **Domain.** [Intelligence and surveillance](../index.qmd#domain-intelligence); see [all 18 statutes in it](index.html?domain=intelligence).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Homeland Security Act](hsa-2002.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

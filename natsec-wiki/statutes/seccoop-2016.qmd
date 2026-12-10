@@ -51,7 +51,7 @@ Created chapter 16 of title 10, gathering the Defense Department's security coop
 
 ## Where it sits
 
-- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 23 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

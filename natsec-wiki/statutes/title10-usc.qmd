@@ -53,6 +53,20 @@ The 1956 act that enacted Titles 10 and 32 as positive law (70A Stat. 1) restate
 
 :::
 
+::: {.change data-statute="nda-amendments-1920"}
+[1956]{.change-year} [Superseded]{.change-action .action-superseded} [National Defense Act of 1920](nda-amendments-1920.qmd)
+
+Its Army organization provisions, by then part of the 1916 act as amended, were restated in Titles 10 and 32 when those titles were enacted in 1956.
+
+:::
+
+::: {.change data-statute="nda-amendments-1933"}
+[1956]{.change-year} [Superseded]{.change-action .action-superseded} [National Guard Act of 1933](nda-amendments-1933.qmd)
+
+Restated in Titles 10 and 32 when those titles were enacted in 1956.
+
+:::
+
 ## Statutes in this wiki codified here
 
 | Statute | Year | Citation | Status |
@@ -87,7 +101,7 @@ The 1956 act that enacted Titles 10 and 32 as positive law (70A Stat. 1) restate
 
 ## Where it sits
 
-- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 13 statutes in it](index.html?domain=foundations).
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 15 statutes in it](index.html?domain=foundations).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [Goldwater-Nichols Act](goldwater-nichols-1986.qmd).

@@ -138,7 +138,7 @@ Extended the initiative to December 31, 2029 and authorized 400 million dollars 
 
 ## Where it sits
 
-- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 22 statutes in it](index.html?domain=defense-arms).
+- **Domain.** [Defense organization and arms transfers](../index.qmd#domain-defense-arms); see [all 23 statutes in it](index.html?domain=defense-arms).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

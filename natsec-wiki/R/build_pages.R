@@ -284,8 +284,9 @@ replaced_by_md <- function(id) {
   rows <- changes |> dplyr::filter(statute == id, action %in% c("superseded", "repealed"))
   purrr::map_chr(seq_len(nrow(rows)), \(i) {
     r <- rows[i, ]
+    # a code title's link already names its year ("the 1956 enactment of Title 10")
     paste0(if (!is.na(r$section)) paste0(sec_word(r$section), r$section, " of ") else "", law_link(r, article = TRUE),
-           " (", r$year, ")")
+           if (!identical(r$by_layer, "code")) paste0(" (", r$year, ")"))
   })
 }
 

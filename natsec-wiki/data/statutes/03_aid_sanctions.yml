@@ -298,7 +298,7 @@
     - "Sec. 203: power to investigate, block, regulate, or prohibit transactions and property subject to U.S. jurisdiction."
     - "Sec. 203(b): exceptions for personal communications, humanitarian donations, informational materials, and travel."
     - "Sec. 204: consultation with and reporting to Congress."
-    - "Sec. 206: civil and criminal penalties, raised substantially in 2007."
+    - "Sec. 206: civil and criminal penalties, raised in 2007 by the [[ieepa-enhancement-2007]]."
   significance: >-
     Almost every program administered by the Treasury Department's Office of
     Foreign Assets Control rests on it, each tied to an emergency under
@@ -419,7 +419,8 @@
   usc_path: "22/10101"
   status: in-force
   status_note: >-
-    In force. Its original six-year sunset was removed in 2022 by Pub. L. 117-110.
+    In force. Its original six-year sunset was removed in 2022 by Sec. 6 of the
+    Suspending Normal Trade Relations with Russia and Belarus Act (Pub. L. 117-110).
   summary: >-
     Authorizes visa bans and asset freezes against foreign individuals and
     entities responsible for serious human rights abuse or significant corruption
@@ -498,3 +499,128 @@
   sources:
     - label: "Wikipedia, National Defense Authorization Act for Fiscal Year 2026 (lists acts repealed)"
       url: "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act_for_Fiscal_Year_2026"
+
+- id: isa-extension-2016
+  title: Iran Sanctions Extension Act
+  short: Iran Sanctions Extension Act
+  year: 2016
+  enacted: "2016-12-15"
+  domain: aid-sanctions
+  layer: provision
+  public_law: "114-277"
+  stat: "130 Stat. 1409"
+  usc: "50 U.S.C. 1701 note"
+  status: superseded
+  status_note: >-
+    Its end date for the Iran Sanctions Act, December 31, 2026, was replaced with
+    December 31, 2031 by Sec. 201 of the Lindsey O. Graham Sanctioning Russia and Iran
+    Act of 2026.
+  summary: >-
+    Extended the Iran Sanctions Act of 1996 for ten years, from December 31, 2016 to
+    December 31, 2026. It became law without the President's signature.
+  provisions:
+    - "Sec. 2: amended Sec. 13(b) of the Iran Sanctions Act to replace December 31, 2016 with December 31, 2026."
+    - "Passed by the House on November 15 and the Senate on December 1, 2016; it became law on December 15 because the President did not return it within the time the Constitution allows."
+  significance: >-
+    It kept the [[iran-sanctions-1996]] in force after the 2015 nuclear agreement, which
+    Congress reviewed under the [[inara-2015]]. The [[graham-sanctions-2026]] extended the
+    act again, to 2031.
+  tags: [Iran, sanctions, sunset, extension]
+  checked: "2026-12-09"
+
+- id: ieepa-enhancement-2007
+  title: International Emergency Economic Powers Enhancement Act
+  short: IEEPA Enhancement Act (2007)
+  year: 2007
+  enacted: "2007-10-16"
+  domain: aid-sanctions
+  layer: provision
+  public_law: "110-96"
+  stat: "121 Stat. 1011"
+  usc: "50 U.S.C. 1705"
+  status: in-force
+  status_note: In force, as amended, at 50 U.S.C. 1705.
+  summary: >-
+    Raised the penalties for violating sanctions issued under IEEPA: civil penalties
+    of up to 250,000 dollars or twice the value of the transaction, whichever is
+    greater, and criminal penalties of up to 1 million dollars and 20 years in prison.
+  provisions:
+    - "Sec. 2(a): rewrote IEEPA Sec. 206 so that it is unlawful to violate, attempt or conspire to violate, or cause a violation of any license, order, regulation, or prohibition issued under IEEPA."
+    - "Civil penalty: up to the greater of 250,000 dollars or twice the amount of the transaction."
+    - "Criminal penalty, for willful violations: a fine of up to 1 million dollars, imprisonment of up to 20 years, or both."
+    - "Sec. 2(b): the civil penalties apply to cases pending or begun on or after enactment; the criminal penalties to cases begun on or after it."
+  significance: >-
+    These penalties apply to every sanctions program that rests on the
+    [[ieepa-1977]], including programs Congress set up by statute, such as the
+    [[glomag-2016]]. They are what give a designation its force against banks and
+    companies.
+  tags: [IEEPA, sanctions, penalties, enforcement]
+  checked: "2026-12-09"
+
+- id: russia-belarus-ntr-2022
+  title: Suspending Normal Trade Relations with Russia and Belarus Act
+  short: Russia-Belarus trade act (2022)
+  year: 2022
+  enacted: "2022-04-08"
+  domain: aid-sanctions
+  layer: authorizing
+  public_law: "117-110"
+  stat: "136 Stat. 1159"
+  status: in-force
+  status_note: >-
+    In force as enacted. Sec. 4 lets the President restore normal tariff rates for
+    either country for up to a year at a time after a certification to Congress;
+    whether any certification has been made was not checked for this entry. Check
+    current status.
+  summary: >-
+    Ended normal trade relations with Russia and Belarus in April 2022, applying the
+    higher column 2 tariff rates to their goods, and made the Global Magnitsky Act
+    permanent by repealing its sunset.
+  provisions:
+    - "Sec. 3: column 2 rates of duty apply to all products of Russia and Belarus, and the President may proclaim higher rates after consulting the trade committees."
+    - "Sec. 4: the President may resume column 1 rates for either country for periods of up to a year each, on a certification to Congress."
+    - "Sec. 5: cooperation and accountability at the World Trade Organization."
+    - "Sec. 6: repealed Sec. 1265 of the Global Magnitsky Act, its sunset."
+  significance: >-
+    Its trade sections act as sanctions through tariffs, outside the [[ieepa-1977]]
+    framework. Its last section made the [[glomag-2016]] permanent, so that sanctions
+    program no longer needs renewal. The [[graham-sanctions-2026]] later added duties
+    on Russian goods well above column 2 rates.
+  tags: [Russia, Belarus, trade, tariffs, sanctions, Global Magnitsky]
+  checked: "2026-12-09"
+
+- id: graham-sanctions-2026
+  title: Lindsey O. Graham Sanctioning Russia and Iran Act of 2026
+  short: Graham sanctions act (2026)
+  year: 2026
+  enacted: "2026-09-18"
+  domain: aid-sanctions
+  layer: authorizing
+  public_law: "119-111"
+  stat: "140 Stat. 1026"
+  status: in-force
+  status_note: >-
+    Signed September 18, 2026, as Division A of Pub. L. 119-111. The division ends five
+    years after enactment (Sec. 203), except the Iran Sanctions Act extension in
+    Sec. 201. How the Russia sanctions and duties have been carried out was not checked
+    for this entry. Check current status.
+  summary: >-
+    Requires sanctions on the Russian government and those who support it, duties on
+    Russian goods and on countries that buy Russian oil or gas, and extends the Iran
+    Sanctions Act to 2031. The Russia measures can end once Russia signs a peace
+    agreement that Ukraine accepts.
+  provisions:
+    - "Secs. 102-104: sanctions on persons affiliated with or supporting the Russian government, on financial institutions affiliated with it, and on other entities it owns or controls."
+    - "Secs. 105-111: prohibitions on transfers of funds involving Russia, U.S. listing and trading of Russian entities, U.S. investment, energy exports and energy investment, purchases of Russian sovereign debt, services to sanctioned persons, and imports."
+    - "Sec. 112: within 30 days, duties of up to 500 percent on all goods imported from Russia, including oil, gas, and coal."
+    - "Sec. 113: within 30 days, duties of up to 100 percent on goods from countries that buy Russian crude oil or natural gas or help evade sanctions."
+    - "Secs. 115 and 117: a waiver, and termination on a certification that Russia has signed a peace agreement accepted by Ukraine, among other conditions."
+    - "Sec. 201: extended the Iran Sanctions Act from December 31, 2026 to December 31, 2031."
+  significance: >-
+    It puts Russia sanctions in statute, alongside the emergency orders issued under
+    the [[ieepa-1977]], adds tariffs on third countries that buy Russian energy, and ties
+    the end of both to a settlement in Ukraine. Its Iran section kept the
+    [[iran-sanctions-1996]] in force past its 2026 end date. It builds on the
+    [[russia-belarus-ntr-2022]].
+  tags: [Russia, Iran, sanctions, tariffs, secondary sanctions, Ukraine]
+  checked: "2026-12-09"

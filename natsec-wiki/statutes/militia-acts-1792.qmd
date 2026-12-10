@@ -58,7 +58,7 @@ Repealed the Revised Statutes sections (secs. 232 and 1625 to 1660) that carried
 
 ## Where it sits
 
-- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 13 statutes in it](index.html?domain=foundations).
+- **Domain.** [Constitutional and code foundations](../index.qmd#domain-foundations); see [all 15 statutes in it](index.html?domain=foundations).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [Insurrection Act](insurrection-1807.qmd), [Militia Act of 1903](dick-act-1903.qmd), [Militia Act of 1795](militia-act-1795.qmd).
