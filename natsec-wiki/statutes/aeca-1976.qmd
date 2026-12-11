@@ -14,7 +14,7 @@ cite: Pub. L. 94-329; 90 Stat. 729; 22 U.S.C. 2751 et seq.
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 94-329, 90 Stat. 729](https://www.govinfo.gov/link/statute/90/729 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2751 et seq.](https://www.govinfo.gov/link/uscode/22/2751?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 94-329, 90 Stat. 729](https://www.govinfo.gov/link/statute/90/729 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1061/pdf/COMPS-1061.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2751 et seq.](https://www.govinfo.gov/link/uscode/22/2751?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

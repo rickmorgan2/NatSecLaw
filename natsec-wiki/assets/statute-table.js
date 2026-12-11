@@ -56,8 +56,8 @@
       tr.hidden = !matches(tr, words);
       if (!tr.hidden && !(hideHistoric && tr.classList.contains("historic-row"))) shown++;
     });
-    count.textContent = shown === rows.length ? "Showing all " + rows.length + " statutes."
-      : "Showing " + shown + " of " + rows.length + " statutes.";
+    count.textContent = shown === rows.length ? "Showing all " + rows.length + " entries."
+      : "Showing " + shown + " of " + rows.length + " entries.";
     empty.hidden = shown > 0;
   }
 

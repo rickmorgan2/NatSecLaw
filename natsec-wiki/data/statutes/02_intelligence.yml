@@ -32,6 +32,7 @@
     amending Title 10, touching this act in only two places. If a question concerns who
     is in charge of what in national security, the answer usually starts here, then
     moves to Title 10 for the military and Title 50 for intelligence.
+    Much of the detail on the intelligence side is in [[eo-12333|Executive Order 12333]].
   tags: [National Security Council, CIA, Department of Defense, organization, covert action]
 
 - id: cia-act-1949
@@ -89,6 +90,7 @@
     instead of 'information relating to the national defense'. That mismatch
     drives most of the controversy over its use against leakers and over mishandling
     cases. Prosecutions rely on [[cipa-1980]] to manage classified evidence.
+    What counts as classified is decided under [[eo-13526|Executive Order 13526]].
   tags: [espionage, leaks, classified information, criminal law]
 
 - id: hughes-ryan-1974
@@ -151,6 +153,8 @@
     Enacted after the Church Committee documented decades of warrantless
     surveillance of Americans. It is the base statute that the [[patriot-2001]],
     [[fisa-amendments-2008|the FISA Amendments Act]], the [[usa-freedom-2015]], and [[risaa-2024]] all amend.
+    Collection it does not regulate, much of it abroad, runs under [[eo-12333|Executive
+    Order 12333]].
   tags: [surveillance, FISC, Fourth Amendment, counterintelligence]
 
 - id: intel-oversight-1980
@@ -209,6 +213,7 @@
     It is procedural and creates no new secrecy privilege, but it is what makes
     prosecutions under the [[espionage-1917]] and terrorism cases workable in ordinary
     courts.
+    The rules for classifying the information come from [[eo-13526|Executive Order 13526]].
   tags: [classified information, criminal procedure, graymail]
 
 - id: patriot-2001

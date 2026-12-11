@@ -14,7 +14,7 @@ cite: Pub. L. 114-222; 130 Stat. 852; 28 U.S.C. 1605B; 18 U.S.C. 2333(d)
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 114-222, 130 Stat. 852](https://www.govinfo.gov/link/plaw/114/public/222 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [28 U.S.C. 1605B; 18 U.S.C. 2333(d)](https://www.govinfo.gov/link/uscode/28/1605B?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 114-222, 130 Stat. 852](https://www.govinfo.gov/link/plaw/114/public/222 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ222/html/PLAW-114publ222.htm#:~:text=Page%20130%20STAT.%20852 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [28 U.S.C. 1605B; 18 U.S.C. 2333(d)](https://www.govinfo.gov/link/uscode/28/1605B?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force. It became law over President Obama's veto: the Senate voted 97 to 1 an
 ## Changes it made to other laws
 
 ::: {.change data-statute="fsia-1976"}
-[2016]{.change-year} [Amended]{.change-action .action-amended} [FSIA](fsia-1976.qmd), by sec. 3 ([130 Stat. 853](https://www.govinfo.gov/link/statute/130/853 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} [FSIA](fsia-1976.qmd), by sec. 3 ([130 Stat. 853](https://www.govinfo.gov/link/statute/130/853 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ222/html/PLAW-114publ222.htm#:~:text=Page%20130%20STAT.%20853 "GovInfo web page, opened where the section begins"))
 
 Added 28 U.S.C. 1605B: a foreign state is not immune from suits for physical injury or death in the United States caused by international terrorism here and by the state's own tortious acts, whether or not it is designated a state sponsor of terrorism. Acts of war are excluded.
 

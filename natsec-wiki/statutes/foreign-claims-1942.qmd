@@ -14,7 +14,7 @@ cite: 55 Stat. 880; 10 U.S.C. 2734
 [Civilian harm]{.topic-badge .topic-civilian-harm} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [55 Stat. 880](https://www.govinfo.gov/link/statute/55/880 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 2734](https://www.govinfo.gov/link/uscode/10/2734?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [55 Stat. 880](https://www.govinfo.gov/link/statute/55/880 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 2734](https://www.govinfo.gov/link/uscode/10/2734?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

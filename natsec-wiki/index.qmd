@@ -20,9 +20,10 @@ in_flux  <- sum(grepl("Check current status", statutes$status_note))
 cat(
   "The federal laws and Supreme Court decisions that decide how the United States goes to war, gathers intelligence, ",
   "arms and aids other countries, imposes sanctions, and pays for all of it, along with the constitutional powers they rest on. ",
-  "It covers ", nrow(statutes), " statutes and ", nrow(cases), " cases. ",
+  "It covers ", sum(!statutes$is_order), " statutes, ", nrow(cases), " cases, and ", sum(statutes$is_order),
+  " executive orders the statutes depend on. ",
   "Every entry links to its official text, and the [knowledge graph](graph.qmd) maps the ", nrow(edges),
-  " recorded connections among them. Executive orders, regulations, and lower-court rulings appear only where a statute or case depends on them.\n\n",
+  " recorded connections among them. Regulations and lower-court rulings appear only where a statute or case depends on them.\n\n",
   sep = ""
 )
 
@@ -35,7 +36,7 @@ door <- \(href, title, count, text) paste0(
 cat(
   "```{=html}",
   "<nav class=\"doors\" aria-label=\"Main sections\">",
-  door("statutes/index.html", "Statutes", paste(nrow(statutes), "laws"),
+  door("statutes/index.html", "Statutes", paste(sum(!statutes$is_order), "laws"),
        "Look up any law: its bottom line, key provisions, status, and official text. Filter by topic, layer, status, or code title."),
   door("cases/index.html", "Court cases", paste(nrow(cases), "decisions"),
        "The Supreme Court decisions that define how the statutes work, each with the question before the Court and the holding."),

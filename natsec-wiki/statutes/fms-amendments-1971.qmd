@@ -14,7 +14,7 @@ cite: Pub. L. 91-672; 84 Stat. 2053; 22 U.S.C. 2412
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 91-672, 84 Stat. 2053](https://www.govinfo.gov/link/statute/84/2053 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2412](https://www.govinfo.gov/link/uscode/22/2412?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 91-672, 84 Stat. 2053](https://www.govinfo.gov/link/statute/84/2053 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2412](https://www.govinfo.gov/link/uscode/22/2412?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

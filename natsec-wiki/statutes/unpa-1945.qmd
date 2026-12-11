@@ -14,7 +14,7 @@ cite: Pub. L. 79-264; 59 Stat. 619; 22 U.S.C. 287-287e
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 79-264, 59 Stat. 619](https://www.govinfo.gov/link/statute/59/619 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 287-287e](https://www.govinfo.gov/link/uscode/22/287?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 79-264, 59 Stat. 619](https://www.govinfo.gov/link/statute/59/619 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1090/pdf/COMPS-1090.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 287-287e](https://www.govinfo.gov/link/uscode/22/287?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ In force.
 
 ## Where it sits
 
-- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes), [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes), [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

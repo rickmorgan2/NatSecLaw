@@ -14,7 +14,7 @@ cite: Pub. L. 116-94; 133 Stat. 2534; 22 U.S.C. 9801 et seq.
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 116-94, 133 Stat. 2534](https://www.govinfo.gov/link/plaw/116/public/94 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 9801 et seq.](https://www.govinfo.gov/link/uscode/22/9801?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 116-94, 133 Stat. 2534](https://www.govinfo.gov/link/plaw/116/public/94 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-116publ94/html/PLAW-116publ94.htm#:~:text=Page%20133%20STAT.%203060 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 9801 et seq.](https://www.govinfo.gov/link/uscode/22/9801?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

@@ -14,7 +14,7 @@ cite: Pub. L. 81-774; 64 Stat. 798; 50 U.S.C. 4501 et seq.
 [Emergency powers]{.topic-badge .topic-emergencies} [Partly expired]{.status .status-partly-expired} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 81-774, 64 Stat. 798](https://www.govinfo.gov/link/statute/64/798 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 4501 et seq.](https://www.govinfo.gov/link/uscode/50/4501?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 81-774, 64 Stat. 798](https://www.govinfo.gov/link/statute/64/798 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-8323/pdf/COMPS-8323.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 4501 et seq.](https://www.govinfo.gov/link/uscode/50/4501?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ Most authorities carry a sunset. They were extended from September 30, 2025 to J
 ## Changes by later laws
 
 ::: {.change}
-[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1791 ([132 Stat. 2238](https://www.govinfo.gov/link/statute/132/2238 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1791 ([132 Stat. 2238](https://www.govinfo.gov/link/statute/132/2238 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202238 "GovInfo web page, opened where the section begins"))
 
 Extended the act's expiring authorities (Sec. 717(a)) from September 30, 2019 to September 30, 2025.
 
@@ -50,14 +50,14 @@ Extended the act's expiring authorities (Sec. 717(a)) from September 30, 2019 to
 :::
 
 ::: {.change}
-[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FIRRMA (CFIUS)](firrma-2018.qmd), secs. 1703 and following ([132 Stat. 2177](https://www.govinfo.gov/link/statute/132/2177 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FIRRMA (CFIUS)](firrma-2018.qmd), secs. 1703 and following ([132 Stat. 2177](https://www.govinfo.gov/link/statute/132/2177 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202177 "GovInfo web page, opened where the section begins"))
 
 Rewrote much of Sec. 721, the statute behind reviews by the Committee on Foreign Investment in the United States: it widened the transactions the committee may review to some non-controlling investments and real estate deals (sec. 1703), required declarations for some deals (sec. 1706), and changed review timing (sec. 1709).
 
 :::
 
 ::: {.change}
-[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8101 ([139 Stat. 1837](https://www.govinfo.gov/link/statute/139/1837 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8101 ([139 Stat. 1837](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=1121 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201837 "GovInfo web page, opened where the section begins"))
 
 Extended the act's expiring authorities by a year, to September 30, 2026.
 
@@ -66,7 +66,7 @@ Extended the act's expiring authorities by a year, to September 30, 2026.
 :::
 
 ::: {.change}
-[2025]{.change-year} [Amended]{.change-action .action-amended} by the [COINS Act (outbound investment)](coins-2025.qmd), sec. 8521 ([139 Stat. 1924](https://www.govinfo.gov/link/statute/139/1924 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} by the [COINS Act (outbound investment)](coins-2025.qmd), sec. 8521 ([139 Stat. 1924](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=1208 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201924 "GovInfo web page, opened where the section begins"))
 
 Added Title VIII (50 U.S.C. 4581 to 4589), which lets the Treasury Department prohibit U.S. investments in sensitive technologies in China and other countries of concern and requires notice of others. Title VIII has its own end date, December 18, 2032 (sec. 8505), apart from the act's other expiring authorities.
 
@@ -78,7 +78,7 @@ Added Title VIII (50 U.S.C. 4581 to 4589), which lets the Treasury Department pr
 
 ## Where it sits
 
-- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 28 statutes), [Defense organization](index.html?topic=organization) (18 statutes), and [Arms transfers and technology](index.html?topic=arms-technology) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 29 statutes), [Defense organization](index.html?topic=organization) (18 statutes), and [Arms transfers and technology](index.html?topic=arms-technology) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [FIRRMA (CFIUS)](firrma-2018.qmd), [NDAA (annual)](ndaa-annual.qmd), [COINS Act (outbound investment)](coins-2025.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

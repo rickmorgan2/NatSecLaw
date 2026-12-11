@@ -31,7 +31,7 @@ Governs U.S. arms exports. It sets the purposes for which American weapons may b
 
 [Study note.]{.reading-note-label} Read Sec. 36(b) and (c) first: notice of major sales and the joint resolution of disapproval, which the President can veto, and the emergency waiver of the review period. Then read Secs. 3 and 4 on permitted uses and retransfer, and Sec. 38 on commercial licenses.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/729), [current code](https://www.govinfo.gov/link/uscode/22/2751?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aeca-1976"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/729) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1061/pdf/COMPS-1061.pdf), [current code](https://www.govinfo.gov/link/uscode/22/2751?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aeca-1976"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="fms"}
@@ -41,7 +41,7 @@ The government-to-government channel for selling U.S. defense articles, services
 
 [Study note.]{.reading-note-label} Read Secs. 21 and 22 for the two ways a sale is filled, from stocks or by procurement, and note that the buyer pays in advance, so the articles need no appropriation.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1323), [current code](https://www.govinfo.gov/link/uscode/22/2761?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fms"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1323) (scan), [current code](https://www.govinfo.gov/link/uscode/22/2761?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fms"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="fmf"}
@@ -51,7 +51,7 @@ The main U.S. program that pays for foreign governments' purchases of American w
 
 [Study note.]{.reading-note-label} Connect Sec. 23 to the appropriations act: Sec. 23 authorizes the financing, the annual State-foreign operations act provides the money and adds conditions, and the partner usually spends it through Foreign Military Sales.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1324), [current code](https://www.govinfo.gov/link/uscode/22/2763?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fmf"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1324) (scan), [current code](https://www.govinfo.gov/link/uscode/22/2763?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fmf"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="symington-glenn"}
@@ -71,7 +71,7 @@ The permanent statutory basis for Commerce Department controls on dual-use expor
 
 [Study note.]{.reading-note-label} Read for the move from emergency powers to a permanent statute, and Sec. 1758 on emerging and foundational technologies. The AECA covers munitions; ECRA covers dual-use items.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [current code](https://www.govinfo.gov/link/uscode/50/4811?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ecra-2018"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202208), [current code](https://www.govinfo.gov/link/uscode/50/4811?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ecra-2018"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="firrma-2018"}
@@ -81,7 +81,7 @@ Expanded the Committee on Foreign Investment in the United States, which reviews
 
 [Study note.]{.reading-note-label} Read for what CFIUS can now review beyond takeovers: non-controlling stakes in sensitive businesses and real estate near sensitive sites, with mandatory filings for some deals. It amended Section 721 of the Defense Production Act.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [current code](https://www.govinfo.gov/link/uscode/50/4565?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="firrma-2018"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202174), [current code](https://www.govinfo.gov/link/uscode/50/4565?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="firrma-2018"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="aea-1954"}
@@ -91,7 +91,7 @@ The governing law for both civilian and military uses of nuclear material in the
 
 [Study note.]{.reading-note-label} Read Sec. 123 for the nine nonproliferation criteria and congressional review of nuclear cooperation agreements, Sec. 135, added by the [Iran Nuclear Review Act](../../statutes/inara-2015.qmd), and the concept of Restricted Data.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/68/919), [current code](https://www.govinfo.gov/link/uscode/42/2011?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aea-1954"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/68/919) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1630/pdf/COMPS-1630.pdf), [current code](https://www.govinfo.gov/link/uscode/42/2011?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aea-1954"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="tra-1979"}
@@ -101,7 +101,7 @@ Passed after the United States recognized the People's Republic of China and end
 
 [Study note.]{.reading-note-label} Read Secs. 2 and 3: concern about any non-peaceful effort to determine Taiwan's future, the commitment to make defensive arms available, and the requirement to maintain U.S. capacity to resist coercion. Arms sales to Taiwan go through the AECA like other sales.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/93/14), [current code](https://www.govinfo.gov/link/uscode/22/3301?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="tra-1979"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/93/14) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap48.htm), [current code](https://www.govinfo.gov/link/uscode/22/3301?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="tra-1979"> I have read this</label>
 :::
 
 ## How they connect

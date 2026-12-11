@@ -15,7 +15,7 @@ cite: Pub. L. 94-329; 90 Stat. 732; 22 U.S.C. 2347 and following
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 94-329, 90 Stat. 732](https://www.govinfo.gov/link/statute/90/732 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2347 and following](https://www.govinfo.gov/link/uscode/22/2347?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 94-329, 90 Stat. 732](https://www.govinfo.gov/link/statute/90/732 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2347 and following](https://www.govinfo.gov/link/uscode/22/2347?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

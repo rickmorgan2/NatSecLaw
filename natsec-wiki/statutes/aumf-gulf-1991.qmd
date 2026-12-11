@@ -14,7 +14,7 @@ cite: Pub. L. 102-1; 105 Stat. 3; 50 U.S.C. 1541 note
 [Use of force]{.topic-badge .topic-use-of-force} [Repealed]{.status .status-repealed} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 102-1, 105 Stat. 3](https://www.govinfo.gov/link/statute/105/3 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 1541 note](https://www.govinfo.gov/link/uscode/50/1541?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 102-1, 105 Stat. 3](https://www.govinfo.gov/link/statute/105/3 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [Wikisource](https://en.wikisource.org/wiki/Authorization_for_Use_of_Military_Force_Against_Iraq_Resolution "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1541 note](https://www.govinfo.gov/link/uscode/50/1541?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -43,7 +43,7 @@ Repealed together with the 2002 Iraq authorization by the National Defense Autho
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8370 ([139 Stat. 1906](https://www.govinfo.gov/link/statute/139/1906 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8370 ([139 Stat. 1906](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=1190 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201906 "GovInfo web page, opened where the section begins"))
 
 Repealed the 1991 authorization, together with the 2002 Iraq authorization.
 

@@ -31,7 +31,7 @@ Lets the military departments appoint claims commissions to settle claims by inh
 
 [Study note.]{.reading-note-label} Read 10 U.S.C. 2734(b)(3), the combat exclusion: no claim may arise from combat, which is why combat harm needs the ex gratia authority later in this path.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/55/880), [current code](https://www.govinfo.gov/link/uscode/10/2734?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="foreign-claims-1942"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/55/880) (scan), [current code](https://www.govinfo.gov/link/uscode/10/2734?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="foreign-claims-1942"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-civilian-harm data-statute="civcas-report-2017"}
@@ -41,7 +41,7 @@ Requires the Secretary of Defense to report to the congressional defense committ
 
 [Study note.]{.reading-note-label} Read the required elements and the publication rule, then the later changes on its page: the FY2019, FY2020, FY2023, and FY2025 NDAAs each added detail or time.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/91), [current code](https://www.govinfo.gov/link/uscode/10/113?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="civcas-report-2017"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/91), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm#:~:text=Page%20131%20STAT.%201572), [current code](https://www.govinfo.gov/link/uscode/10/113?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="civcas-report-2017"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-civilian-harm data-statute="civcas-policy-2018"}
@@ -51,7 +51,7 @@ Directs the Under Secretary of Defense for Policy to designate a senior civilian
 
 [Study note.]{.reading-note-label} Read Sec. 936(b) for what the policy must cover: uniform standards for recording strikes and investigating allegations, a public way to submit allegations, and processes for acknowledging harm and offering payments.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [current code](https://www.govinfo.gov/link/uscode/10/134?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="civcas-policy-2018"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%201939), [current code](https://www.govinfo.gov/link/uscode/10/134?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="civcas-policy-2018"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-civilian-harm data-statute="ex-gratia-2019"}
@@ -61,7 +61,7 @@ Authorizes the Secretary of Defense to make ex gratia payments to foreign civili
 
 [Study note.]{.reading-note-label} Read Sec. 1213(a) to (d) and (i): the annual cap, the conditions, the rule that a payment admits no liability, the allegation procedures added in 2021, and the provision making it the sole authority for such payments.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/116/public/92), [current code](https://www.govinfo.gov/link/uscode/10/2731?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ex-gratia-2019"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/116/public/92), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%201629), [current code](https://www.govinfo.gov/link/uscode/10/2731?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ex-gratia-2019"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-civilian-harm data-statute="cp-coe-2022"}
@@ -71,7 +71,7 @@ Requires the Secretary of Defense to operate a Civilian Protection Center of Exc
 
 [Study note.]{.reading-note-label} Read the list of functions in 10 U.S.C. 184. Because they are in statute, the 2025 and 2026 staffing cuts raised the question whether a much smaller center still complies.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/117/public/263), [current code](https://www.govinfo.gov/link/uscode/10/184?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cp-coe-2022"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/117/public/263), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%202799), [current code](https://www.govinfo.gov/link/uscode/10/184?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cp-coe-2022"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="leahy-laws"}
@@ -91,7 +91,7 @@ Known as the McCain Amendment, it prohibits cruel, inhuman, or degrading treatme
 
 [Study note.]{.reading-note-label} Read Secs. 1002 and 1003: the Army Field Manual limit on Defense Department interrogations, extended to every agency in 2015, and the ban on cruel, inhuman, or degrading treatment wherever a person is held.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/109/public/148), [current code](https://www.govinfo.gov/link/uscode/42/2000dd?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dta-2005"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/109/public/148), [readable text](https://www.govinfo.gov/content/pkg/PLAW-109publ148/html/PLAW-109publ148.htm#:~:text=Page%20119%20STAT.%202739), [current code](https://www.govinfo.gov/link/uscode/42/2000dd?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dta-2005"> I have read this</label>
 :::
 
 ## How they connect

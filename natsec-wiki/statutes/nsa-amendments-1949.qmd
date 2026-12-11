@@ -14,7 +14,7 @@ cite: Pub. L. 81-216; 63 Stat. 578; 10 U.S.C. 111, 151
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 81-216, 63 Stat. 578](https://www.govinfo.gov/link/statute/63/578 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 111, 151](https://www.govinfo.gov/link/uscode/10/111?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 81-216, 63 Stat. 578](https://www.govinfo.gov/link/statute/63/578 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 111, 151](https://www.govinfo.gov/link/uscode/10/111?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

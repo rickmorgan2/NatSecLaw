@@ -14,7 +14,7 @@ cite: Pub. L. 88-408; 78 Stat. 384
 [Use of force]{.topic-badge .topic-use-of-force} [Repealed]{.status .status-repealed} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 88-408, 78 Stat. 384](https://www.govinfo.gov/link/statute/78/384 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 88-408, 78 Stat. 384](https://www.govinfo.gov/link/statute/78/384 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [National Archives](https://www.archives.gov/milestone-documents/tonkin-gulf-resolution "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

@@ -11,7 +11,7 @@ topic: Power of the purse
 [Power of the purse]{.topic-badge .topic-purse} [Supreme Court]{.status .status-case} [Decided February 18, 1975]{.cite} [9 to 0]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [420 U.S. 35](https://www.govinfo.gov/content/pkg/USREPORTS-420/pdf/USREPORTS-420-35.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [420 U.S. 35](https://www.govinfo.gov/content/pkg/USREPORTS-420/pdf/USREPORTS-420-35.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

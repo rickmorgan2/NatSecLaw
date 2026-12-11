@@ -31,7 +31,7 @@ The Constitution divides national security powers between Congress and the Presi
 
 [Study note.]{.reading-note-label} Read the clauses side by side. Congress's list in Article I, Section 8 is long and specific; the President's powers in Article II are few and general. Most disputes in this wiki are about the ground between them, such as whether the commander in chief may start hostilities that Congress has not authorized.
 
-[Read it: ]{.reading-links} <label class="read-check"><input type="checkbox" data-read="constitution-war-powers"> I have read this</label>
+[Read it: [readable text](https://www.archives.gov/founding-docs/constitution-transcript)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="constitution-war-powers"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-use-of-force data-statute="declarations-of-war"}
@@ -41,7 +41,7 @@ Congress has declared war eleven times, in five conflicts: the War of 1812, the 
 
 [Study note.]{.reading-note-label} Notice what a declaration does besides authorize force: it switches on standby statutes written for 'time of war', such as the [Alien Enemies Act](../../statutes/alien-enemies-1798.qmd). Then ask why Congress has used statutory authorizations instead since June 1942 (Unit 3).
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/2/755)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="declarations-of-war"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/2/755) (scan), [readable text](https://www.everycrsreport.com/reports/RL31133.html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="declarations-of-war"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-military-at-home data-statute="militia-acts-1792"}
@@ -51,7 +51,7 @@ Two acts passed a week apart. The first let the President call out state militia
 
 [Study note.]{.reading-note-label} Read for the conditions Congress put on the first calling-forth power, such as the proclamation ordering insurgents to disperse. That requirement survives in today's Insurrection Act (10 U.S.C. 254), which you meet in Unit 9.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/264), [current code](https://www.govinfo.gov/link/uscode/10/246?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="militia-acts-1792"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/264) (scan), [readable text](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/2nd_Congress/1st_Session/Chapter_28), [current code](https://www.govinfo.gov/link/uscode/10/246?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="militia-acts-1792"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="neutrality-1794"}
@@ -61,7 +61,7 @@ Makes it a crime for private persons to wage war from U.S. territory against a c
 
 [Study note.]{.reading-note-label} Congress has policed private war-making since 1794. Note that each offense is limited to acts against a country with which the United States is at peace.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/381), [current code](https://www.govinfo.gov/link/uscode/18/960?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="neutrality-1794"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/381) (scan), [readable text](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/3rd_Congress/1st_Session/Chapter_50), [current code](https://www.govinfo.gov/link/uscode/18/960?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="neutrality-1794"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="alien-enemies-1798"}
@@ -71,7 +71,7 @@ The only one of the Alien and Sedition Acts still in force. During a declared wa
 
 [Study note.]{.reading-note-label} Read the trigger closely: a declared war, or an invasion or predatory incursion by a foreign nation or government. Its 2025 use against members of a Venezuelan gang, the first outside a declared war, raised whether that trigger was met; the status note follows the litigation.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/577), [current code](https://www.govinfo.gov/link/uscode/50/21?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="alien-enemies-1798"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/577) (scan), [readable text](https://www.archives.gov/milestone-documents/alien-and-sedition-acts), [current code](https://www.govinfo.gov/link/uscode/50/21?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="alien-enemies-1798"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="logan-1799"}
@@ -81,7 +81,7 @@ Bars private citizens from corresponding with a foreign government, without auth
 
 [Study note.]{.reading-note-label} Read for its three elements: a citizen acting without authority, correspondence with a foreign government, and intent to influence that government in a dispute with the United States, or to defeat U.S. measures.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/613), [current code](https://www.govinfo.gov/link/uscode/18/953?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="logan-1799"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/1/613) (scan), [readable text](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/5th_Congress/3rd_Session/Chapter_1), [current code](https://www.govinfo.gov/link/uscode/18/953?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="logan-1799"> I have read this</label>
 :::
 
 ### Court cases
@@ -158,8 +158,20 @@ Each term links to a fuller explanation in the glossary.
 [Statutes at Large](../glossary.qmd#g-statutes-at-large)
 :   The official record of every law Congress enacts, in the order passed, cited by volume and page, such as 87 Stat. 555.
 
+[Enacted text](../glossary.qmd#g-enacted-text)
+:   A law exactly as Congress passed it. It never changes, even when later laws amend it.
+
+[Codified text](../glossary.qmd#g-codified-text)
+:   A law as it reads now in the U.S. Code, sorted by subject, with later changes worked in.
+
 [Declaration of war](../glossary.qmd#g-declaration-of-war)
 :   An act of Congress declaring that the country is at war. Congress has passed eleven, the last in 1942.
+
+[Executive order](../glossary.qmd#g-executive-order)
+:   A written direction from the President to the executive branch, binding when it rests on the Constitution or a statute.
+
+[Signing statement](../glossary.qmd#g-signing-statement)
+:   A President's written comment on signing a bill into law, sometimes saying how the administration will read it.
 
 ## Issues for Congress
 

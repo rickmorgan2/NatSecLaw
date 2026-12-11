@@ -14,7 +14,7 @@ cite: Pub. L. 96-450; 94 Stat. 1975; 50 U.S.C. 3091-3093
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 96-450, 94 Stat. 1975](https://www.govinfo.gov/link/statute/94/1975 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 3091-3093](https://www.govinfo.gov/link/uscode/50/3091?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 96-450, 94 Stat. 1975](https://www.govinfo.gov/link/statute/94/1975 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [50 U.S.C. 3091-3093](https://www.govinfo.gov/link/uscode/50/3091?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -63,7 +63,7 @@ Ended reporting of covert operations to as many as eight committees: each operat
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Hughes-Ryan Amendment](hughes-ryan-1974.qmd), [National Security Act](nsa-1947.qmd).
 - **Built upon by.** [Intelligence Authorization Act, FY1991](iaa-1991.qmd).

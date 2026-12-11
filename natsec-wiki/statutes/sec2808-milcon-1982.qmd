@@ -14,7 +14,7 @@ cite: Pub. L. 97-214; 96 Stat. 153; 10 U.S.C. 2808
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 97-214, 96 Stat. 153](https://www.govinfo.gov/link/statute/96/153 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 2808](https://www.govinfo.gov/link/uscode/10/2808?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 97-214, 96 Stat. 153](https://www.govinfo.gov/link/statute/96/153 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 2808](https://www.govinfo.gov/link/uscode/10/2808?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force. The FY2021 defense authorization capped its use at 500 million dollars
 ## Changes by later laws
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 2801 ([134 Stat. 4317](https://www.govinfo.gov/link/statute/134/4317 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 2801 ([134 Stat. 4317](https://www.govinfo.gov/link/statute/134/4317 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ283/html/PLAW-116publ283.htm#:~:text=Page%20134%20STAT.%204317 "GovInfo web page, opened where the section begins"))
 
 Capped the total cost of construction under the authority during a national emergency, generally at 500 million dollars, and barred the use of military family housing funds.
 
@@ -50,7 +50,7 @@ Capped the total cost of construction under the authority during a national emer
 
 ## Where it sits
 
-- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 28 statutes), [The power of the purse](index.html?topic=purse) (13 statutes), and [Defense organization](index.html?topic=organization) (18 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 29 statutes), [The power of the purse](index.html?topic=purse) (13 statutes), and [Defense organization](index.html?topic=organization) (18 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Emergencies Act](nea-1976.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

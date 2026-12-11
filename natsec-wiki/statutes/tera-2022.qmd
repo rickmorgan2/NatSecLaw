@@ -14,7 +14,7 @@ cite: Pub. L. 117-263; 136 Stat. 3292; 22 U.S.C. 3351 et seq.
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 117-263, 136 Stat. 3292](https://www.govinfo.gov/link/plaw/117/public/263 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 3351 et seq.](https://www.govinfo.gov/link/uscode/22/3351?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 117-263, 136 Stat. 3292](https://www.govinfo.gov/link/plaw/117/public/263 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203292 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 3351 et seq.](https://www.govinfo.gov/link/uscode/22/3351?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -52,7 +52,7 @@ Enacted the Taiwan Enhanced Resilience Act as Subtitle A of Title LV of Division
 ## Changes it made to other laws
 
 ::: {.change data-statute="pda-506"}
-[2022]{.change-year} [Amended]{.change-action .action-amended} [Presidential drawdown (Sec. 506)](pda-506.qmd), by sec. 5505(a) ([136 Stat. 3298](https://www.govinfo.gov/link/statute/136/3298 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Amended]{.change-action .action-amended} [Presidential drawdown (Sec. 506)](pda-506.qmd), by sec. 5505(a) ([136 Stat. 3298](https://www.govinfo.gov/link/statute/136/3298 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203298 "GovInfo web page, opened where the section begins"))
 
 Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense articles, services, and military education and training for Taiwan, up to 1 billion dollars a year, on top of the section's other amounts.
 

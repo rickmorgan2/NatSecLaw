@@ -42,10 +42,13 @@ cat(
 
 ## How statute links are built
 
-Each statute page links to two official texts, both on [GovInfo](https://www.govinfo.gov), the Government Publishing Office's authenticated repository:
+Each statute page links to two official texts on [GovInfo](https://www.govinfo.gov), the Government Publishing Office's authenticated repository, and to a version that is easier to read:
 
 - **Enacted text.** The public law as passed, for the 104th Congress (1995) onward, or otherwise the law as printed in the Statutes at Large. GovInfo holds every volume of the Statutes at Large back to 1789, so even the Militia Acts of 1792 link to their original printing.
 - **Current U.S. Code.** The section as codified today, from GovInfo's edition of the Code. Where a law sits in a statutory note, the link opens the section that carries the note.
+- **Readable text.** GovInfo's copies of laws enacted before 1995 are scanned pages. Where a better text exists, a third link opens it: for newer laws, GovInfo's plain web page; for older ones, a compilation of the act as amended, a whole chapter of the U.S. Code, or a transcription at the National Archives or Wikisource. Compilations and transcriptions are for reading; cite the official text.
+
+Executive orders link to the Federal Register instead.
 
 Links are built from each statute's citation by the patterns in the [GovInfo link service documentation](https://www.govinfo.gov/link-docs), so they are only as accurate as the citation. Two kinds of entry have no citation of their own: the Constitution page links to Constitution Annotated on Congress.gov, and composite pages such as the annual defense authorization link to specific enacted laws listed in their sources.
 
@@ -59,6 +62,7 @@ links |>
     Year = year,
     Status = factor(status_label),
     `Enacted text` = ext_link(enact_link, enact_label),
+    `Readable text` = purrr::map_chr(texts, \(x) paste(ext_link(x$url, x$label), collapse = "<br>")),
     `Current U.S. Code` = ext_link(code_link, code_label),
     `Other official sources` = purrr::map_chr(id, \(x) {
       s <- src_links |> dplyr::filter(statute_id == x, source_type == "Official government source")
@@ -85,7 +89,7 @@ Reports, articles, and official pages used for current-status notes and for fact
 
 ```{r}
 src_links |>
-  dplyr::filter(!grepl("GovInfo", source_type)) |>
+  dplyr::filter(!grepl("GovInfo|Readable", source_type)) |>
   dplyr::left_join(dplyr::select(statutes, statute_id = id, short), by = "statute_id") |>
   dplyr::transmute(Statute = page_link(statute_id, short), Source = ext_link(url, label), Type = factor(flag(official))) |>
   src_table()

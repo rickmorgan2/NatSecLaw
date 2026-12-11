@@ -14,7 +14,7 @@ cite: Pub. L. 77-11; 55 Stat. 31
 [Arms and technology]{.topic-badge .topic-arms-technology} [Superseded]{.status .status-superseded} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 77-11, 55 Stat. 31](https://www.govinfo.gov/link/statute/55/31 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 77-11, 55 Stat. 31](https://www.govinfo.gov/link/statute/55/31 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [National Archives](https://www.archives.gov/milestone-documents/lend-lease-act "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -86,7 +86,6 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text (GovInfo, official) is linked at the top of the page.
 
-- Official government source: [National Archives, Milestone Documents: Lend-Lease Act (1941)](https://www.archives.gov/milestone-documents/lend-lease-act)
 
 Tags: arms transfers, Second World War, security assistance, presidential discretion
 

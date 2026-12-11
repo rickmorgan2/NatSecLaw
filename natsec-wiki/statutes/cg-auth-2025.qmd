@@ -14,7 +14,7 @@ cite: Pub. L. 119-60; 139 Stat. 1658; 14 U.S.C. 4902
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1658](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [14 U.S.C. 4902](https://www.govinfo.gov/link/uscode/14/4902?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1658](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201658 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [14 U.S.C. 4902](https://www.govinfo.gov/link/uscode/14/4902?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ In force. Enacted as Division G of the FY2026 defense authorization; it authoriz
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 7001-7701 ([139 Stat. 1658](https://www.govinfo.gov/link/statute/139/1658 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 7001-7701 ([139 Stat. 1658](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=942 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Coast Guard Authorization Act of 2025 as Division G: two years of funding and strength levels, with policy on acquisitions, personnel, shipping, oil spills, and the response to sexual assault and harassment.
 

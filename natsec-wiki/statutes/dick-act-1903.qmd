@@ -14,7 +14,7 @@ cite: Pub. L. 57-33; 32 Stat. 775; 32 U.S.C. 101 et seq.
 [Military at home]{.topic-badge .topic-military-at-home} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 57-33, 32 Stat. 775](https://www.govinfo.gov/link/statute/32/775 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [32 U.S.C. 101 et seq.](https://www.govinfo.gov/link/uscode/32/101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 57-33, 32 Stat. 775](https://www.govinfo.gov/link/statute/32/775 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [Wikisource](https://en.wikisource.org/wiki/Militia_Act_of_1903 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [32 U.S.C. 101 et seq.](https://www.govinfo.gov/link/uscode/32/101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

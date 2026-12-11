@@ -14,7 +14,7 @@ cite: Pub. L. 108-375; 118 Stat. 1811; 10 U.S.C. 127e
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 108-375, 118 Stat. 1811](https://www.govinfo.gov/link/plaw/108/public/375 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 127e](https://www.govinfo.gov/link/uscode/10/127e?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 108-375, 118 Stat. 1811](https://www.govinfo.gov/link/plaw/108/public/375 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-108publ375/html/PLAW-108publ375.htm#:~:text=Page%20118%20STAT.%202086 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 127e](https://www.govinfo.gov/link/uscode/10/127e?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -49,7 +49,7 @@ Let the Secretary of Defense spend up to 25 million dollars a year to support fo
 :::
 
 ::: {.change}
-[2015]{.change-year} [Amended]{.change-action .action-amended} by the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1274 ([129 Stat. 1076](https://www.govinfo.gov/link/statute/129/1076 "Enacted text on GovInfo, at the page where the section begins"))
+[2015]{.change-year} [Amended]{.change-action .action-amended} by the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1274 ([129 Stat. 1076](https://www.govinfo.gov/link/statute/129/1076 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ92/html/PLAW-114publ92.htm#:~:text=Page%20129%20STAT.%201076 "GovInfo web page, opened where the section begins"))
 
 Raised the annual cap from 75 million to 85 million dollars and required notice to the defense committees before the authority is used.
 
@@ -58,7 +58,7 @@ Raised the annual cap from 75 million to 85 million dollars and required notice 
 :::
 
 ::: {.change}
-[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1203 ([130 Stat. 2474](https://www.govinfo.gov/link/statute/130/2474 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1203 ([130 Stat. 2474](https://www.govinfo.gov/link/statute/130/2474 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202474 "GovInfo web page, opened where the section begins"))
 
 Made the authority permanent as 10 U.S.C. 127e, raised the annual cap to 100 million dollars, and revised notice and reporting.
 
@@ -67,7 +67,7 @@ Made the authority permanent as 10 U.S.C. 127e, raised the annual cap to 100 mil
 :::
 
 ::: {.change}
-[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1031 ([131 Stat. 1550](https://www.govinfo.gov/link/statute/131/1550 "Enacted text on GovInfo, at the page where the section begins"))
+[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1031 ([131 Stat. 1550](https://www.govinfo.gov/link/statute/131/1550 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm#:~:text=Page%20131%20STAT.%201550 "GovInfo web page, opened where the section begins"))
 
 Gave the Assistant Secretary of Defense for Special Operations and Low-Intensity Conflict primary responsibility in the Secretary's office for overseeing support under 10 U.S.C. 127e, and moved the annual report to 120 days after the fiscal year ends, with an update six months later.
 
@@ -76,7 +76,7 @@ Gave the Assistant Secretary of Defense for Special Operations and Low-Intensity
 :::
 
 ::: {.change}
-[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1041 ([133 Stat. 1585](https://www.govinfo.gov/link/statute/133/1585 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1041 ([133 Stat. 1585](https://www.govinfo.gov/link/statute/133/1585 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%201585 "GovInfo web page, opened where the section begins"))
 
 Limited support to authorized ongoing operations and expanded the notice to the defense committees: the operation, the forces that will receive support, the support itself, the legal and operational authorities including execute orders, and how long the support is expected to last.
 
@@ -85,7 +85,7 @@ Limited support to authorized ongoing operations and expanded the notice to the 
 :::
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 1051 ([134 Stat. 3847](https://www.govinfo.gov/link/statute/134/3847 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 1051 ([134 Stat. 3847](https://www.govinfo.gov/link/statute/134/3847 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ283/html/PLAW-116publ283.htm#:~:text=Page%20134%20STAT.%203847 "GovInfo web page, opened where the section begins"))
 
 Set procedures for planning, starting, and ending activities under the authority and revised notice when an activity changes or ends.
 
@@ -95,7 +95,7 @@ Set procedures for planning, starting, and ending activities under the authority
 
 ## Where it sits
 
-- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

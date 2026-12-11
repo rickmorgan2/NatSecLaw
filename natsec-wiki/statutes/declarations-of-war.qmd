@@ -15,7 +15,7 @@ cite: 2 Stat. 755; 9 Stat. 9; 30 Stat. 364; 40 Stat. 1, 429; 55 Stat. 795-797; 5
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [2 Stat. 755; 9 Stat. 9; 30 Stat. 364; 40 Stat. 1, 429; 55 Stat. 795-797; 56 Stat. 307](https://www.govinfo.gov/link/statute/2/755 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [2 Stat. 755; 9 Stat. 9; 30 Stat. 364; 40 Stat. 1, 429; 55 Stat. 795-797; 56 Stat. 307](https://www.govinfo.gov/link/statute/2/755 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [All eleven, CRS report](https://www.everycrsreport.com/reports/RL31133.html "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

@@ -14,7 +14,7 @@ cite: Pub. L. 64-85; 39 Stat. 166; 10 U.S.C. 10101 et seq.
 [Military at home]{.topic-badge .topic-military-at-home} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 64-85, 39 Stat. 166](https://www.govinfo.gov/link/statute/39/166 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 10101 et seq.](https://www.govinfo.gov/link/uscode/10/10101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 64-85, 39 Stat. 166](https://www.govinfo.gov/link/statute/39/166 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 10101 et seq.](https://www.govinfo.gov/link/uscode/10/10101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

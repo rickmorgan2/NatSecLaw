@@ -14,7 +14,7 @@ cite: Pub. L. 102-228; 105 Stat. 1691; 22 U.S.C. 2551 note; 50 U.S.C. 3701 et se
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 102-228, 105 Stat. 1691](https://www.govinfo.gov/link/statute/105/1691 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq.](https://www.govinfo.gov/link/uscode/22/2551?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 102-228, 105 Stat. 1691](https://www.govinfo.gov/link/statute/105/1691 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq.](https://www.govinfo.gov/link/uscode/22/2551?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ The program continues as the Defense Department's Cooperative Threat Reduction p
 ## Changes by later laws
 
 ::: {.change}
-[2014]{.change-year} [Restated]{.change-action .action-restated} by the [FY2015 NDAA](../ndaa-history.qmd#fy2015), secs. 1311 and following ([128 Stat. 3595](https://www.govinfo.gov/link/statute/128/3595 "Enacted text on GovInfo, at the page where the section begins"))
+[2014]{.change-year} [Restated]{.change-action .action-restated} by the [FY2015 NDAA](../ndaa-history.qmd#fy2015), secs. 1311 and following ([128 Stat. 3595](https://www.govinfo.gov/link/statute/128/3595 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-113publ291/html/PLAW-113publ291.htm#:~:text=Page%20128%20STAT.%203595 "GovInfo web page, opened where the section begins"))
 
 Enacted the Department of Defense Cooperative Threat Reduction Act (50 U.S.C. 3701 and following), which gathered the program's authorities in one permanent statute, and repealed sections 212, 221, 222, and 231 of the 1991 act (sec. 1351).
 

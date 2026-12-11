@@ -14,7 +14,7 @@ cite: Pub. L. 98-473; 98 Stat. 1935
 [Power of the purse]{.topic-badge .topic-purse} [Lapsed]{.status .status-lapsed} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 98-473, 98 Stat. 1935](https://www.govinfo.gov/link/statute/98/1935 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 98-473, 98 Stat. 1935](https://www.govinfo.gov/link/statute/98/1935 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [Quoted in a CRS report](https://www.everycrsreport.com/reports/RS20775.html "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ The amendments were annual appropriations limits for fiscal years 1983 through 1
 
 ## Where it sits
 
-- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 13 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 13 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).

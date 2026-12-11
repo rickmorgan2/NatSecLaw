@@ -11,7 +11,7 @@ topic: Constitution and Code
 [Constitution and Code]{.topic-badge .topic-foundations} [Supreme Court]{.status .status-case} [Decided June 2, 1952]{.cite} [6 to 3]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [343 U.S. 579](https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [343 U.S. 579](https://www.govinfo.gov/content/pkg/USREPORTS-343/pdf/USREPORTS-343-579.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

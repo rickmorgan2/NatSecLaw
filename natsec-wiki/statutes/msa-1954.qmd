@@ -14,7 +14,7 @@ cite: Pub. L. 83-665; 68 Stat. 832
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [Superseded]{.status .status-superseded} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 83-665, 68 Stat. 832](https://www.govinfo.gov/link/statute/68/832 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 83-665, 68 Stat. 832](https://www.govinfo.gov/link/statute/68/832 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

@@ -14,7 +14,7 @@ cite: 2 Stat. 443; 10 U.S.C. 251-255
 [Military at home]{.topic-badge .topic-military-at-home} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [2 Stat. 443](https://www.govinfo.gov/link/statute/2/443 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 251-255](https://www.govinfo.gov/link/uscode/10/251?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [2 Stat. 443](https://www.govinfo.gov/link/statute/2/443 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [10 U.S.C. ch. 13 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap13.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 251-255](https://www.govinfo.gov/link/uscode/10/251?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force. The sections were renumbered from 10 U.S.C. 331-335 in 2016.
 ## Changes by later laws
 
 ::: {.change}
-[2006]{.change-year} [Amended]{.change-action .action-amended} by the [FY2007 NDAA](../ndaa-history.qmd#fy2007), sec. 1076 ([120 Stat. 2404](https://www.govinfo.gov/link/statute/120/2404 "Enacted text on GovInfo, at the page where the section begins"))
+[2006]{.change-year} [Amended]{.change-action .action-amended} by the [FY2007 NDAA](../ndaa-history.qmd#fy2007), sec. 1076 ([120 Stat. 2404](https://www.govinfo.gov/link/statute/120/2404 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-109publ364/html/PLAW-109publ364.htm#:~:text=Page%20120%20STAT.%202404 "GovInfo web page, opened where the section begins"))
 
 Rewrote 10 U.S.C. 333 to let the President use the armed forces, including the National Guard in federal service, to restore order after a natural disaster, epidemic, terrorist attack, or other condition that left state authorities unable to maintain it. The section is now 10 U.S.C. 253: the FY2017 NDAA (sec. 1241) renumbered the act's sections 331 to 335 as 251 to 255, and 333 is now the security cooperation authority to build partner capacity.
 
@@ -49,7 +49,7 @@ Rewrote 10 U.S.C. 333 to let the President use the armed forces, including the N
 :::
 
 ::: {.change}
-[2008]{.change-year} [Amended]{.change-action .action-amended} by the [FY2008 NDAA](../ndaa-history.qmd#fy2008), sec. 1068 ([122 Stat. 325](https://www.govinfo.gov/link/statute/122/325 "Enacted text on GovInfo, at the page where the section begins"))
+[2008]{.change-year} [Amended]{.change-action .action-amended} by the [FY2008 NDAA](../ndaa-history.qmd#fy2008), sec. 1068 ([122 Stat. 325](https://www.govinfo.gov/link/statute/122/325 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ181/html/PLAW-110publ181.htm#:~:text=Page%20122%20STAT.%20325 "GovInfo web page, opened where the section begins"))
 
 Repealed the 2006 changes and restored the earlier text of 10 U.S.C. 333 (now 253) and of the related Selected Reserve call-up provision.
 

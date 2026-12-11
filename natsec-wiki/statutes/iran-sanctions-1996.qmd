@@ -14,7 +14,7 @@ cite: Pub. L. 104-172; 110 Stat. 1541; 50 U.S.C. 1701 note
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 104-172, 110 Stat. 1541](https://www.govinfo.gov/link/plaw/104/public/172 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 1701 note](https://www.govinfo.gov/link/uscode/50/1701?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 104-172, 110 Stat. 1541](https://www.govinfo.gov/link/plaw/104/public/172 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ172/html/PLAW-104publ172.htm#:~:text=Page%20110%20STAT.%201541 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1701 note](https://www.govinfo.gov/link/uscode/50/1701?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,21 +40,21 @@ In force through December 31, 2031. Sec. 201 of the Lindsey O. Graham Sanctionin
 ## Changes by later laws
 
 ::: {.change}
-[2010]{.change-year} [Amended]{.change-action .action-amended} by the [CISADA](cisada-2010.qmd), sec. 102 ([124 Stat. 1317](https://www.govinfo.gov/link/statute/124/1317 "Enacted text on GovInfo, at the page where the section begins"))
+[2010]{.change-year} [Amended]{.change-action .action-amended} by the [CISADA](cisada-2010.qmd), sec. 102 ([124 Stat. 1317](https://www.govinfo.gov/link/statute/124/1317 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-111publ195/html/PLAW-111publ195.htm#:~:text=Page%20124%20STAT.%201317 "GovInfo web page, opened where the section begins"))
 
 Rewrote Sec. 5(a) so that sanctions reach not only investment in Iran's petroleum sector but also helping Iran produce refined petroleum products and selling them to Iran, and required the President to impose at least three of the act's sanctions on a violator.
 
 :::
 
 ::: {.change}
-[2016]{.change-year} [Extended]{.change-action .action-extended} by the [Iran Sanctions Extension Act](isa-extension-2016.qmd), sec. 2 ([130 Stat. 1409](https://www.govinfo.gov/link/statute/130/1409 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Extended]{.change-action .action-extended} by the [Iran Sanctions Extension Act](isa-extension-2016.qmd), sec. 2 ([130 Stat. 1409](https://www.govinfo.gov/link/statute/130/1409 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ277/html/PLAW-114publ277.htm#:~:text=Page%20130%20STAT.%201409 "GovInfo web page, opened where the section begins"))
 
 Extended the act from December 31, 2016 to December 31, 2026.
 
 :::
 
 ::: {.change}
-[2026]{.change-year} [Extended]{.change-action .action-extended} by the [Graham sanctions act (2026)](graham-sanctions-2026.qmd), sec. 201 ([140 Stat. 1048](https://www.govinfo.gov/link/statute/140/1048 "Enacted text on GovInfo, at the page where the section begins"))
+[2026]{.change-year} [Extended]{.change-action .action-extended} by the [Graham sanctions act (2026)](graham-sanctions-2026.qmd), sec. 201 ([140 Stat. 1048](https://www.govinfo.gov/content/pkg/PLAW-119publ111/pdf/PLAW-119publ111.pdf#page=24 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm#:~:text=Page%20140%20STAT.%201048 "GovInfo web page, opened where the section begins"))
 
 Extended the act from December 31, 2026 to December 31, 2031.
 
@@ -62,7 +62,7 @@ Extended the act from December 31, 2026 to December 31, 2031.
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Iran Sanctions Extension Act](isa-extension-2016.qmd), [Graham sanctions act (2026)](graham-sanctions-2026.qmd), [CISADA](cisada-2010.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

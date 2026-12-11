@@ -14,7 +14,7 @@ cite: 50 U.S.C. 1 et seq.
 [Constitution and Code]{.topic-badge .topic-foundations} [In force]{.status .status-in-force} [Code title overview]{.layer-badge}
 :::
 ::: {.cite-law}
-[Codified]{.cite-label} [50 U.S.C. 1 et seq.](https://www.govinfo.gov/app/collection/uscode/2024/title50 "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Codified]{.cite-label} [50 U.S.C. 1 et seq.](https://www.govinfo.gov/app/collection/uscode/2024/title50 "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -78,7 +78,7 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

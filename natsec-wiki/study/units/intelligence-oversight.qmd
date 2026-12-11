@@ -12,7 +12,7 @@ toc: true
 
 The intelligence oversight system grew out of the 1970s investigations. It moved from Hughes-Ryan's requirement of a presidential finding for CIA operations abroad to the current rule that the intelligence committees be kept fully and currently informed, and in 1991 to written findings and a statutory definition of covert action. After September 11, Congress separated leadership of the intelligence community from leadership of the CIA. Read this unit with the Title 10 and Title 50 page.
 
-Read the first three laws as a sequence. Hughes-Ryan required a presidential finding for covert operations, the 1980 act concentrated oversight in the two intelligence committees, and the 1991 act wrote today's covert action rules into the National Security Act. The National Security Act, the CIA Act, and IRTPA show how the agencies are organized and led; the Espionage Act and CIPA show how secrets are protected, and tried, in criminal cases. Much of this oversight happens in closed sessions, so the statutory reporting duties are the main way the committees learn what the agencies are doing.
+Read the first three laws as a sequence. Hughes-Ryan required a presidential finding for covert operations, the 1980 act concentrated oversight in the two intelligence committees, and the 1991 act wrote today's covert action rules into the National Security Act. The National Security Act, the CIA Act, and IRTPA show how the agencies are organized and led; the Espionage Act and CIPA show how secrets are protected, and tried, in criminal cases. Two executive orders fill in what the statutes leave out: [Executive Order 12333](../../statutes/eo-12333.qmd) sets the agencies' roles and the rules for information about Americans, and [Executive Order 13526](../../statutes/eo-13526.qmd) says what may be classified. Much of this oversight happens in closed sessions, so the statutory reporting duties are the main way the committees learn what the agencies are doing.
 
 ## What you should be able to do
 
@@ -31,7 +31,7 @@ Section 32 of the Foreign Assistance Act of 1974, which added section 662 to the
 
 [Study note.]{.reading-note-label} The first statutory check on covert operations: a presidential finding for each one, reported to as many as eight committees. The next two readings narrow the audience and formalize the rules.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/88/1795)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="hughes-ryan-1974"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/88/1795) (scan)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="hughes-ryan-1974"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="intel-oversight-1980"}
@@ -41,7 +41,7 @@ Enacted as part of the FY1981 intelligence authorization, it added the oversight
 
 [Study note.]{.reading-note-label} Read the 'fully and currently informed' standard, including significant anticipated activities, and the limited notice to eight leaders in extraordinary circumstances. Note that the committees' approval is expressly not required before an activity begins.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/94/1975), [current code](https://www.govinfo.gov/link/uscode/50/3091?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="intel-oversight-1980"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/94/1975) (scan), [current code](https://www.govinfo.gov/link/uscode/50/3091?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="intel-oversight-1980"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="iaa-1991"}
@@ -51,7 +51,7 @@ Rewrote the law of intelligence oversight and covert action. Title VI requires a
 
 [Study note.]{.reading-note-label} Read new Secs. 503(a), (c), and (e): a finding must be written and may not be retroactive, when notice is due, and the definition of covert action with its exceptions, among them traditional military activities.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/105/429), [current code](https://www.govinfo.gov/link/uscode/50/3093?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="iaa-1991"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/105/429) (scan), [current code](https://www.govinfo.gov/link/uscode/50/3093?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="iaa-1991"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-organization data-statute="nsa-1947"}
@@ -61,7 +61,7 @@ The founding charter of the modern national security system. It created the Nati
 
 [Study note.]{.reading-note-label} Return to the 1947 act to see where oversight now sits: Title V holds the reporting duties and covert action rules (50 U.S.C. 3091 to 3093), and Title I the Director of National Intelligence.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/61/495), [current code](https://www.govinfo.gov/link/uscode/50/3002?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nsa-1947"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/61/495) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1493/pdf/COMPS-1493.pdf), [current code](https://www.govinfo.gov/link/uscode/50/3002?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nsa-1947"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="cia-act-1949"}
@@ -71,7 +71,7 @@ Gave the CIA the administrative tools to operate in secret: authority to spend m
 
 [Study note.]{.reading-note-label} Reread Secs. 5, 6, and 8 with oversight in mind: they let the agency fund and staff itself out of public view, the gap the intelligence committees are meant to fill.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/63/208), [current code](https://www.govinfo.gov/link/uscode/50/3501?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cia-act-1949"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/63/208) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1435/pdf/COMPS-1435.pdf), [current code](https://www.govinfo.gov/link/uscode/50/3501?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cia-act-1949"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="irtpa-2004"}
@@ -81,7 +81,7 @@ Carried out the main recommendations of the 9/11 Commission. It separated leader
 
 [Study note.]{.reading-note-label} Read for the Director of National Intelligence's budget and tasking authority, the National Counterterrorism Center, and the Privacy and Civil Liberties Oversight Board.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/108/public/458), [current code](https://www.govinfo.gov/link/uscode/50/3023?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="irtpa-2004"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/108/public/458), [readable text](https://www.govinfo.gov/content/pkg/PLAW-108publ458/html/PLAW-108publ458.htm#:~:text=Page%20118%20STAT.%203638), [current code](https://www.govinfo.gov/link/uscode/50/3023?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="irtpa-2004"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="espionage-1917"}
@@ -91,7 +91,7 @@ The principal criminal statute protecting national defense information. It cover
 
 [Study note.]{.reading-note-label} Read 18 U.S.C. 793 and 794. Section 793 reaches people with lawful access who retain or disclose defense information without authority, not only spies, which is why it is used in leak cases.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/40/217), [current code](https://www.govinfo.gov/link/uscode/18/793?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="espionage-1917"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/40/217) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap37.htm), [current code](https://www.govinfo.gov/link/uscode/18/793?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="espionage-1917"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="cipa-1980"}
@@ -101,7 +101,7 @@ Sets pretrial and trial procedures for handling classified information in federa
 
 [Study note.]{.reading-note-label} Read Secs. 4 to 6 for the tools, deletions, summaries, substitutions, and pretrial hearings, that let a classified case go to trial without forcing the government to choose between disclosure and dismissal.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/94/2025)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cipa-1980"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/94/2025) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1439/pdf/COMPS-1439.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cipa-1980"> I have read this</label>
 :::
 
 Also read: [Title 10 and Title 50](../../title10-title50.qmd).
@@ -112,7 +112,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "iaa-1991", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "sec394-cyber-2018", "sec127e-2004", "fara-1938", "iaa-2026")
+unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "iaa-1991", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "eo-12333", "eo-13526", "sec394-cyber-2018", "sec127e-2004", "fara-1938", "iaa-2026")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -123,6 +123,8 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Further reading
 
+- [EO 12333 (intelligence)](../../statutes/eo-12333.qmd){.subj}: The basic rulebook for the intelligence agencies. President Reagan's order assigns each agency its role, limits how agencies may collect and keep information about Americans, and bans assassination.
+- [EO 13526 (classification)](../../statutes/eo-13526.qmd){.subj}: Sets the rules for classifying, protecting, and declassifying national security information.
 - [Section 394 (cyber)](../../statutes/sec394-cyber-2018.qmd){.subj}: Affirms the Defense Department's authority to conduct military operations in cyberspace, including clandestine ones and ones short of hostilities, and classifies clandestine military cyber activity as traditional military activity instead of covert action.
 - [Section 127e](../../statutes/sec127e-2004.qmd){.subj}: Lets the Secretary of Defense fund foreign forces, irregular forces, groups, or individuals who support or facilitate ongoing U.S. special operations against terrorism.
 - [FARA](../../statutes/fara-1938.qmd){.subj}: A disclosure law. People who act in the United States on behalf of foreign governments, parties, or other foreign principals in political or public relations work must register with the Justice Department and report their activities and payments.

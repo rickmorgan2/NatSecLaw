@@ -14,7 +14,7 @@ cite: 20 Stat. 152; 18 U.S.C. 1385
 [Military at home]{.topic-badge .topic-military-at-home} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [20 Stat. 152](https://www.govinfo.gov/link/statute/20/152 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [18 U.S.C. 1385](https://www.govinfo.gov/link/uscode/18/1385?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [20 Stat. 152](https://www.govinfo.gov/link/statute/20/152 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [18 U.S.C. 1385](https://www.govinfo.gov/link/uscode/18/1385?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force. Extended by name to the Navy, Marine Corps, and Space Force by the FY2
 ## Changes by later laws
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), sec. 1045 ([135 Stat. 1904](https://www.govinfo.gov/link/statute/135/1904 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), sec. 1045 ([135 Stat. 1904](https://www.govinfo.gov/link/statute/135/1904 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ81/html/PLAW-117publ81.htm#:~:text=Page%20135%20STAT.%201904 "GovInfo web page, opened where the section begins"))
 
 Amended 18 U.S.C. 1385 to name the Navy, Marine Corps, and Space Force alongside the Army and Air Force.
 

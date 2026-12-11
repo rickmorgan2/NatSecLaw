@@ -1,0 +1,115 @@
+# Executive orders: a short list, only where a law in this wiki depends on the order
+# or no statute covers the subject. Same schema as a statute, with layer: order and an `fr`
+# cite (Federal Register) in place of public_law and stat. Any President can change or
+# revoke an order, so recheck these whenever the watch list is rechecked.
+
+- id: eo-12333
+  title: "Executive Order 12333, United States Intelligence Activities"
+  short: "EO 12333 (intelligence)"
+  year: 1981
+  enacted: "1981-12-04"
+  topics: [intelligence]
+  layer: order
+  fr: "46 Fed. Reg. 59941"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force as amended in 2003, 2004, and 2008. A search of the Federal Register on
+    December 10, 2026 found no executive order since January 2025 that amends it.
+  summary: >-
+    The basic rulebook for the intelligence agencies. President Reagan's order assigns
+    each agency its role, limits how agencies may collect and keep information about
+    Americans, and bans assassination. It governs the intelligence collection that FISA
+    does not, including much of the collection abroad.
+  provisions:
+    - "Part 1: the roles of the National Security Council, the Director of National Intelligence, and each agency. Under Sec. 1.7(a)(4) only the CIA may conduct covert action unless the President decides another agency is more likely to succeed; the armed forces also may in a declared war, or in a period covered by a War Powers Resolution report."
+    - "Sec. 2.3: agencies may collect, keep, or share information about U.S. persons only under procedures the Attorney General approves, and only in listed categories, such as foreign intelligence and publicly available information."
+    - "Sec. 2.4: agencies must use the least intrusive collection techniques feasible inside the United States or against U.S. persons abroad."
+    - "Sec. 2.5: for a technique that would need a warrant in a criminal case, the Attorney General must find probable cause that the target is a foreign power or its agent. Surveillance that FISA covers must follow FISA."
+    - "Sec. 2.11: no one employed by or acting for the U.S. government may engage in, or conspire to engage in, assassination."
+    - "Sec. 2.13: no covert action may be intended to influence U.S. political processes, public opinion, policies, or media."
+  significance: >-
+    Statutes leave much of intelligence work to the President, and this order fills the
+    space. It rests on the [[nsa-1947]] and the President's constitutional powers, uses the
+    covert action rules of the [[iaa-1991]], and leaves electronic surveillance inside the
+    United States to [[fisa-1978|FISA]]. Because it is an order, a President can rewrite it
+    without Congress, though the intelligence committees oversee what is done under it
+    ([[intel-oversight-1980]]).
+  tags: [executive order, intelligence community, U.S. persons, assassination ban, covert action]
+  sources:
+    - label: "Federal Register, Executive Order 13470, the 2008 amendments"
+      url: "https://www.govinfo.gov/link/fr/73/45325"
+
+- id: eo-13526
+  title: "Executive Order 13526, Classified National Security Information"
+  short: "EO 13526 (classification)"
+  year: 2009
+  enacted: "2009-12-29"
+  topics: [intelligence]
+  layer: order
+  fr: "75 Fed. Reg. 707"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force. A search of the Federal Register on December 10, 2026 found no executive order
+    since January 2025 that amends or replaces it, and the Information Security Oversight
+    Office applied it in an August 2026 notice.
+  summary: >-
+    Sets the rules for classifying, protecting, and declassifying national security
+    information. President Obama's 2009 order defines the three levels, Top Secret, Secret,
+    and Confidential, limits who may classify and why, and declassifies most records of
+    historical value after 25 years. No statute does this for information in general.
+  provisions:
+    - "Sec. 1.1: information may be classified only by an official with that authority, only in a listed category, and only if releasing it could reasonably be expected to cause damage the official can identify or describe. If there is significant doubt, it may not be classified."
+    - "Sec. 1.2: the levels turn on the expected damage: exceptionally grave for Top Secret, serious for Secret, and any identifiable damage for Confidential."
+    - "Sec. 1.4: the categories include military plans, foreign government information, intelligence activities and sources, foreign relations, and weapons of mass destruction."
+    - "Sec. 1.7: information may not be classified to hide violations of law, inefficiency, or error, or to prevent embarrassment."
+    - "Secs. 3.3 and 3.5: records of permanent historical value are automatically declassified at 25 years unless exempted, and anyone may ask for review of a particular document."
+    - "Sec. 4.1: access takes a favorable eligibility decision, a signed nondisclosure agreement, and a need to know."
+  significance: >-
+    It decides what is secret; statutes deal with the consequences. The [[espionage-1917]]
+    punishes mishandling 'national defense' information, a term of its own that does not
+    depend on classification, and [[cipa-1980|CIPA]] governs information classified under an
+    order like this one when it comes up at trial. Nuclear weapons information is the
+    exception: it is classified by statute, the [[aea-1954]].
+  tags: [executive order, classification, declassification, secrecy, security clearances]
+  sources:
+    - label: "National Archives, Information Security Oversight Office, Notice 2026-04 (August 3, 2026)"
+      url: "https://www.archives.gov/files/isoo/notices/isoo-notice-2026-04-agencies-eligible-to-receive-referrals-from-automatic-declassification-at-25-50-and-75-years-update-508.pdf"
+
+- id: eo-13818
+  title: "Executive Order 13818, Blocking the Property of Persons Involved in Serious Human Rights Abuse or Corruption"
+  short: "EO 13818 (human rights)"
+  year: 2017
+  enacted: "2017-12-20"
+  topics: [emergencies]
+  layer: order
+  fr: "82 Fed. Reg. 60839"
+  checked: "2026-12-10"
+  status: in-force
+  status_note: >-
+    In force. The national emergency it rests on lapses unless the President renews it each
+    year; on November 30, 2026 the President continued it for another year (91 Fed. Reg.
+    79459).
+  summary: >-
+    Turns the Global Magnitsky Act into a working sanctions program. President Trump's 2017
+    order declares a national emergency over serious human rights abuse and corruption
+    abroad, blocks the property of people the Treasury Department names, and suspends their
+    entry into the United States.
+  provisions:
+    - "Sec. 1(a)(ii)(A): blocks the property of any foreign person the Treasury Secretary, in consultation with the Secretary of State and the Attorney General, determines is responsible for or complicit in serious human rights abuse."
+    - "Sec. 1(a)(ii)(B): does the same for current and former officials involved in corruption, such as misappropriating state assets or taking bribes."
+    - "Sec. 1(a)(iii): reaches those who materially assist a blocked person or the abuse itself, and companies a blocked person owns or controls."
+    - "Sec. 2: suspends the entry into the United States of anyone who meets the criteria."
+    - "Secs. 8 and 9: the Treasury and State Departments carry it out."
+  significance: >-
+    It shows how most sanctions work: a statute sets the policy, an emergency declared under
+    the [[nea-1976]] unlocks [[ieepa-1977|IEEPA]], and an order says what conduct is covered
+    and which department decides. It also reaches further than the [[glomag-2016]]. The act
+    covers gross violations of human rights against people who expose official wrongdoing or
+    defend basic freedoms; the order covers serious abuse against anyone, and corruption
+    without the act's word 'significant'.
+  tags: [executive order, sanctions, human rights, corruption, national emergency, Treasury Department]
+  sources:
+    - label: "Federal Register, Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption (November 30, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/79459"

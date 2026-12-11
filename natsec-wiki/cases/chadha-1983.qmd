@@ -11,7 +11,7 @@ topic: Constitution and Code
 [Constitution and Code]{.topic-badge .topic-foundations} [Supreme Court]{.status .status-case} [Decided June 23, 1983]{.cite} [7 to 2]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [462 U.S. 919](https://www.govinfo.gov/content/pkg/USREPORTS-462/pdf/USREPORTS-462-919.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [462 U.S. 919](https://www.govinfo.gov/content/pkg/USREPORTS-462/pdf/USREPORTS-462-919.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

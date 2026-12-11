@@ -14,7 +14,7 @@ cite: Pub. L. 96-8; 93 Stat. 14; 22 U.S.C. 3301 et seq.
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 96-8, 93 Stat. 14](https://www.govinfo.gov/link/statute/93/14 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 3301 et seq.](https://www.govinfo.gov/link/uscode/22/3301?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 96-8, 93 Stat. 14](https://www.govinfo.gov/link/statute/93/14 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [22 U.S.C. ch. 48 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap48.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 3301 et seq.](https://www.govinfo.gov/link/uscode/22/3301?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

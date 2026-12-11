@@ -258,7 +258,7 @@ function (el, x) {
 
   // layered view ----------------------------------------------------------------
   // Each layer is a band; its statutes wrap into rows sorted by lead topic, then year.
-  var LAYER_NAMES = { 0: "Constitution", 1: "Framework statutes", 2: "Specific authorizations", 3: "Targeted provisions", 4: "U.S. Code titles", 5: "Supreme Court cases" };
+  var LAYER_NAMES = { 0: "Constitution", 1: "Framework statutes", 2: "Specific authorizations", 3: "Targeted provisions", 4: "Executive orders", 5: "U.S. Code titles", 6: "Supreme Court cases" };
   var TOPIC_ORDER = ["foundations", "organization", "use-of-force", "purse", "emergencies", "intelligence",
     "military-at-home", "diplomacy-aid", "arms-technology", "civilian-harm"];
   var COL_W = 250, ROW_H = 100, BAND_GAP = 170;

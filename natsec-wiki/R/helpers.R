@@ -65,6 +65,7 @@ layer_labels <- c(
   framework    = "Framework statute",
   authorizing  = "Specific authorization",
   provision    = "Targeted provision",
+  order        = "Executive order",
   code         = "Code title overview"
 )
 
@@ -73,11 +74,12 @@ layer_desc <- c(
   framework    = "Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA.",
   authorizing  = "Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA.",
   provision    = "Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice.",
+  order        = "The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few, which laws here depend on, have pages.",
   code         = "Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations."
 )
 
 # vertical position in the graph's layered view; code titles sit at the bottom as the filing system
-layer_level <- c(constitution = 0, framework = 1, authorizing = 2, provision = 3, code = 4)
+layer_level <- c(constitution = 0, framework = 1, authorizing = 2, provision = 3, order = 4, code = 5)
 
 # eras for the timeline
 era_breaks <- tibble::tribble(
@@ -213,6 +215,8 @@ load_statutes <- function(dir = "data/statutes") {
     layer        = chr_field(recs, "layer"),
     public_law   = chr_field(recs, "public_law"),
     stat         = chr_field(recs, "stat"),
+    # an executive order's Federal Register cite
+    fr           = chr_field(recs, "fr"),
     usc          = chr_field(recs, "usc"),
     usc_path     = chr_field(recs, "usc_path"),
     # set only on pages that describe a whole U.S. Code title
@@ -226,6 +230,8 @@ load_statutes <- function(dir = "data/statutes") {
     sources      = list_field(recs, "sources"),
     # programs: account, appropriations act, administering agency, committees
     funding      = list_field(recs, "funding"),
+    # the President's statement on signing the law: text and url
+    signing      = list_field(recs, "signing"),
     checked      = dplyr::coalesce(chr_field(recs, "checked"), wiki_reviewed),
     # U.S. Code titles: parsed from the usc cite, plus any listed under usc_titles
     usc_titles   = purrr::map2(usc, list_field(recs, "usc_titles"), code_titles)
@@ -237,6 +243,7 @@ load_statutes <- function(dir = "data/statutes") {
       status_label = unname(status_labels[status]),
       layer_label  = unname(layer_labels[layer]),
       historic     = status %in% historic_status,
+      is_order     = layer %in% "order",
       era          = era_of(year)
     ) |>
     dplyr::arrange(year, title)
@@ -379,15 +386,20 @@ load_changes <- function(path = "data/changes.yml", statutes = load_statutes(), 
     what       = chr_field(recs, "what"),
     route      = chr_field(recs, "route"),
     route_note = chr_field(recs, "route_note"),
+    signing     = chr_field(recs, "signing"),
+    signing_url = chr_field(recs, "signing_url"),
     date       = chr_field(recs, "date")
   ) |>
-    dplyr::left_join(dplyr::select(acts, fy, act_enacted = enacted, statement_url), by = "fy", na_matches = "never") |>
+    dplyr::left_join(dplyr::select(acts, fy, act_enacted = enacted, act_law = public_law, statement_url),
+                     by = "fy", na_matches = "never") |>
     dplyr::left_join(dplyr::select(statutes, by = id, by_enacted = enacted, by_year = year, by_short = short,
-                                   by_layer = layer), by = "by") |>
+                                   by_layer = layer, by_law = public_law), by = "by") |>
     dplyr::mutate(
       date      = dplyr::coalesce(date, act_enacted, by_enacted),
       year      = dplyr::coalesce(as.integer(substr(date, 1, 4)), by_year),
-      stat_link = stat_url(stat)
+      stat_link = stat_url(stat),
+      # the same page as readable text, for changes made since 1995
+      text_link = dplyr::if_else(is.na(stat), NA_character_, plaw_text_url(dplyr::coalesce(act_law, by_law), stat))
     ) |>
     dplyr::arrange(year, date, fy)
 }
@@ -411,6 +423,50 @@ plaw_url <- function(public_law) {
   )
 }
 
+# Statutes at Large pages the GovInfo link service cannot open: volumes it has not posted
+# yet, and pages inside the Goldwater-Nichols Act. Each row is a PDF that holds the pages;
+# `first` is the Stat page on its first page
+stat_pdfs <- tibble::tribble(
+  ~volume, ~first, ~last, ~pdf,
+  100L,  992L, 1077L, "STATUTE-100/pdf/STATUTE-100-Pg992.pdf",
+  139L,  717L, 1976L, "PLAW-119publ60/pdf/PLAW-119publ60.pdf",
+  140L, 1025L, 1049L, "PLAW-119publ111/pdf/PLAW-119publ111.pdf"
+)
+
+# GovInfo's web-page text of a public law, 104th Congress onward. The text marks each
+# Statutes at Large page ("[[Page 139 STAT. 1920]]"), so given a page the link scrolls to it
+plaw_text_url <- function(public_law, stat = NA_character_) {
+  parts <- stringr::str_split_fixed(dplyr::coalesce(public_law, ""), "-", 2)
+  congress <- suppressWarnings(as.integer(parts[, 1]))
+  page <- stringr::str_match(dplyr::coalesce(stat, ""), "^(\\d+) Stat\\. ([0-9-]+)")
+  name <- paste0("PLAW-", parts[, 1], "publ", parts[, 2])
+  jump <- dplyr::if_else(is.na(page[, 1]), "",
+                         paste0("#:~:text=Page%20", page[, 2], "%20STAT.%20", gsub("-", "%2D", page[, 3])))
+  dplyr::if_else(!is.na(congress) & congress >= 104,
+                 paste0("https://www.govinfo.gov/content/pkg/", name, "/html/", name, ".htm", jump), NA_character_)
+}
+
+# GovInfo Federal Register link, from a cite like "46 Fed. Reg. 59941"
+fr_url <- function(fr) {
+  m <- stringr::str_match(dplyr::coalesce(fr, ""), "^(\\d+) Fed\\. Reg\\. ([0-9,]+)")
+  dplyr::if_else(is.na(m[, 1]), NA_character_,
+                 paste0("https://www.govinfo.gov/link/fr/", m[, 2], "/", gsub(",", "", m[, 3])))
+}
+
+# readable text for laws whose official copy is a scan: one row per link (id, label, url),
+# or, for a law inside a big act, the Stat page where it begins (page)
+load_text_links <- function(path = "data/text_links.csv") readr::read_csv(path, col_types = "cccc")
+
+# one law's readable text: the sources listed for it, or else GovInfo's web page
+readable_text <- function(id, public_law, stat, text_links) {
+  rows <- text_links[text_links$id == id, ]
+  listed <- rows[!is.na(rows$url), c("label", "url")]
+  if (nrow(listed)) return(listed)
+  url <- plaw_text_url(public_law, dplyr::coalesce(rows$page[1], stat))
+  if (is.na(url)) return(tibble::tibble(label = character(0), url = character(0)))
+  tibble::tibble(label = "GovInfo web page", url = url)
+}
+
 # GovInfo Statutes at Large link. GovInfo holds every volume from 1789; the link
 # service needs a numeric volume and the law's first page, so cites like
 # "70A Stat. 1" or "112 Stat. 2681-761" fall back to the volume's page.
@@ -418,8 +474,13 @@ stat_url <- function(stat) {
   m <- stringr::str_match(dplyr::coalesce(stat, ""), "^(\\d+A?) Stat\\. ([0-9-]+)")
   vol <- m[, 2]
   page <- m[, 3]
+  n_page <- suppressWarnings(as.integer(page))
+  pdf <- purrr::map2_int(suppressWarnings(as.integer(vol)), n_page, \(v, p) {
+    which(stat_pdfs$volume == v & stat_pdfs$first <= p & stat_pdfs$last >= p)[1]
+  })
   dplyr::case_when(
     is.na(vol) ~ NA_character_,
+    !is.na(pdf) ~ paste0("https://www.govinfo.gov/content/pkg/", stat_pdfs$pdf[pdf], "#page=", n_page - stat_pdfs$first[pdf] + 1L),
     grepl("^\\d+$", vol) & grepl("^\\d+$", page) ~ paste0("https://www.govinfo.gov/link/statute/", vol, "/", page),
     .default = paste0("https://www.govinfo.gov/app/details/STATUTE-", vol)
   )
@@ -477,18 +538,25 @@ is_official <- function(url) {
   !is.na(host) & grepl("\\.(gov|mil)$", host)
 }
 
-# official links for one statute row: enacted text first, then the current code
-official_links <- function(statutes) {
+# links for one statute row: enacted text first, then the current code, and the readable
+# text (`texts`, a label and URL per row)
+official_links <- function(statutes, text_links = load_text_links()) {
   statutes |>
     dplyr::mutate(
       plaw_link  = plaw_url(public_law),
       stat_link  = stat_url(stat),
-      enact_link = dplyr::coalesce(plaw_link, stat_link),
+      fr_link    = fr_url(fr),
+      enact_link = dplyr::coalesce(plaw_link, stat_link, fr_link),
       enact_label = dplyr::case_when(
         !is.na(plaw_link) ~ paste("Pub. L.", public_law),
         !is.na(stat_link) ~ stat,
+        !is.na(fr_link) ~ fr,
         .default = NA_character_
       ),
+      # page images: the Statutes at Large before 1995, and the Federal Register before 1994
+      scanned = is.na(plaw_link) &
+        (!is.na(stat_link) | dplyr::coalesce(as.integer(stringr::str_extract(fr, "^\\d+")), 99L) < 59L),
+      texts = purrr::pmap(list(id, public_law, stat), \(i, law, pg) readable_text(i, law, pg, text_links)),
       code_target = dplyr::if_else(grepl("^formerly", dplyr::coalesce(usc, "")), NA_character_, usc_target(usc, usc_path)),
       code_link   = usc_url(code_target),
       code_label  = dplyr::if_else(is.na(code_link), NA_character_,
@@ -501,10 +569,13 @@ build_sources <- function(statutes) {
   links <- official_links(statutes)
 
   primary_long <- dplyr::bind_rows(
-    links |> dplyr::transmute(statute_id = id, source_type = "Enacted text (GovInfo, official)",
-                              label = enact_label, url = enact_link),
+    links |> dplyr::transmute(statute_id = id, label = enact_label, url = enact_link,
+                              source_type = dplyr::if_else(is_order, "Order as issued (GovInfo, official)",
+                                                           "Enacted text (GovInfo, official)")),
     links |> dplyr::transmute(statute_id = id, source_type = "Current U.S. Code (GovInfo, official)",
-                              label = code_label, url = code_link)
+                              label = code_label, url = code_link),
+    purrr::map2(links$id, links$texts, \(i, x) dplyr::mutate(x, statute_id = i, source_type = "Readable text")) |>
+      purrr::list_rbind()
   ) |>
     dplyr::filter(!is.na(url))
 

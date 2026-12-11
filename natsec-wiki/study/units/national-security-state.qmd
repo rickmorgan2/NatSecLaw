@@ -31,7 +31,7 @@ The founding charter of the modern national security system. It created the Nati
 
 [Study note.]{.reading-note-label} Read Title I, which created the National Security Council and the CIA, and Title II, which set up the National Military Establishment. Its 'Changes by later laws' section shows how the next readings rebuilt Title II and how the 1980, 1991, and 2004 laws added the intelligence provisions you meet in Unit 6.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/61/495), [current code](https://www.govinfo.gov/link/uscode/50/3002?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nsa-1947"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/61/495) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1493/pdf/COMPS-1493.pdf), [current code](https://www.govinfo.gov/link/uscode/50/3002?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nsa-1947"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-organization data-statute="nsa-amendments-1949"}
@@ -41,7 +41,7 @@ Fixed the weak structure created in 1947. It turned the National Military Establ
 
 [Study note.]{.reading-note-label} Compare it with the 1947 text: an executive department replaces the loose establishment, the service secretaries leave the cabinet and the National Security Council, and a Chairman of the Joint Chiefs appears, without command authority.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/63/578), [current code](https://www.govinfo.gov/link/uscode/10/111?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nsa-amendments-1949"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/63/578) (scan), [current code](https://www.govinfo.gov/link/uscode/10/111?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nsa-amendments-1949"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="cia-act-1949"}
@@ -51,7 +51,7 @@ Gave the CIA the administrative tools to operate in secret: authority to spend m
 
 [Study note.]{.reading-note-label} Read Secs. 5, 6, and 8 for the authorities that let the CIA work in secret: confidential transfers of funds, exemption from disclosing its organization and staff, and spending accounted for on the Director's certificate.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/63/208), [current code](https://www.govinfo.gov/link/uscode/50/3501?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cia-act-1949"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/63/208) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1435/pdf/COMPS-1435.pdf), [current code](https://www.govinfo.gov/link/uscode/50/3501?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cia-act-1949"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-organization data-statute="dod-reorg-1958"}
@@ -61,7 +61,7 @@ President Eisenhower's reorganization. It took the military departments out of t
 
 [Study note.]{.reading-note-label} Read for the chain of command: orders run from the President through the Secretary of Defense to the unified and specified commands, and the military departments organize, train, and equip. Goldwater-Nichols finished this design in 1986.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/72/514), [current code](https://www.govinfo.gov/link/uscode/10/162?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dod-reorg-1958"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/72/514) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6.htm), [current code](https://www.govinfo.gov/link/uscode/10/162?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dod-reorg-1958"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-organization data-statute="ucmj-1950"}
@@ -71,7 +71,7 @@ The criminal code and court system of the U.S. armed forces. It replaced the sep
 
 [Study note.]{.reading-note-label} Skim the structure: who is subject to the code (Art. 2), nonjudicial punishment (Art. 15), the three kinds of courts-martial, the punitive articles, and the civilian Court of Appeals for the Armed Forces at the top.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/64/107), [current code](https://www.govinfo.gov/link/uscode/10/801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ucmj-1950"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/64/107) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partII-chap47.htm), [current code](https://www.govinfo.gov/link/uscode/10/801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ucmj-1950"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="dpa-1950"}
@@ -81,7 +81,7 @@ A Korean War statute that lets the President direct private industry in the inte
 
 [Study note.]{.reading-note-label} Read Title I (priority orders), Title III (financing production), and Title VII, which also holds Section 721, the basis of foreign investment review in Unit 11. Parts of the act expire unless Congress extends them; check the status note.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/64/798), [current code](https://www.govinfo.gov/link/uscode/50/4501?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dpa-1950"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/64/798) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-8323/pdf/COMPS-8323.pdf), [current code](https://www.govinfo.gov/link/uscode/50/4501?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dpa-1950"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-organization data-statute="selective-service-1948"}
@@ -91,7 +91,7 @@ The standing law of conscription. It provides for registering men at 18 and main
 
 [Study note.]{.reading-note-label} Read for what still operates: registration and the Selective Service System. Induction authority lapsed in 1973, and Sec. 535 of the FY2026 NDAA makes registration automatic from December 18, 2026.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/62/604), [current code](https://www.govinfo.gov/link/uscode/50/3801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="selective-service-1948"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/62/604) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-527/pdf/COMPS-527.pdf), [current code](https://www.govinfo.gov/link/uscode/50/3801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="selective-service-1948"> I have read this</label>
 :::
 
 ## How they connect

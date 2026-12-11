@@ -14,7 +14,7 @@ cite: Pub. L. 104-114; 110 Stat. 785; 22 U.S.C. 6021 et seq.
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 104-114, 110 Stat. 785](https://www.govinfo.gov/link/plaw/104/public/114 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 6021 et seq.](https://www.govinfo.gov/link/uscode/22/6021?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 104-114, 110 Stat. 785](https://www.govinfo.gov/link/plaw/104/public/114 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ114/html/PLAW-104publ114.htm#:~:text=Page%20110%20STAT.%20785 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 6021 et seq.](https://www.govinfo.gov/link/uscode/22/6021?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force. Title III lawsuits, suspended by every President for 23 years, have be
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Trading with the Enemy Act](twea-1917.qmd), [Foreign Assistance Act](faa-1961.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

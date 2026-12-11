@@ -14,7 +14,7 @@ cite: 22 U.S.C. 2378d; 10 U.S.C. 362
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Codified]{.cite-label} [22 U.S.C. 2378d; 10 U.S.C. 362](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Codified (readable text)]{.cite-label} [22 U.S.C. 2378d; 10 U.S.C. 362](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force. The State Department version is Section 620M of the Foreign Assistance
 ## Changes by later laws
 
 ::: {.change}
-[2014]{.change-year} [Codified]{.change-action .action-codified} by the [FY2015 NDAA](../ndaa-history.qmd#fy2015), sec. 1204 ([128 Stat. 3531](https://www.govinfo.gov/link/statute/128/3531 "Enacted text on GovInfo, at the page where the section begins"))
+[2014]{.change-year} [Codified]{.change-action .action-codified} by the [FY2015 NDAA](../ndaa-history.qmd#fy2015), sec. 1204 ([128 Stat. 3531](https://www.govinfo.gov/link/statute/128/3531 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-113publ291/html/PLAW-113publ291.htm#:~:text=Page%20128%20STAT.%203531 "GovInfo web page, opened where the section begins"))
 
 Made the Defense Department Leahy law permanent as 10 U.S.C. 2249e: no Defense training, equipment, or other assistance to a foreign security unit if the Secretary has credible information that it committed a gross violation of human rights.
 
@@ -49,7 +49,7 @@ Made the Defense Department Leahy law permanent as 10 U.S.C. 2249e: no Defense t
 :::
 
 ::: {.change}
-[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1241(l) ([130 Stat. 2509](https://www.govinfo.gov/link/statute/130/2509 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1241(l) ([130 Stat. 2509](https://www.govinfo.gov/link/statute/130/2509 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202509 "GovInfo web page, opened where the section begins"))
 
 Moved the Defense Department Leahy law into the new security cooperation chapter as 10 U.S.C. 362 and amended it.
 

@@ -14,7 +14,7 @@ cite: Pub. L. 92-403; 86 Stat. 619; 1 U.S.C. 112b
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 92-403, 86 Stat. 619](https://www.govinfo.gov/link/statute/86/619 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [1 U.S.C. 112b](https://www.govinfo.gov/link/uscode/1/112b?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 92-403, 86 Stat. 619](https://www.govinfo.gov/link/statute/86/619 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [1 U.S.C. 112b](https://www.govinfo.gov/link/uscode/1/112b?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force, substantially rewritten by section 5947 of the FY2023 National Defense
 ## Changes by later laws
 
 ::: {.change}
-[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 5947 ([136 Stat. 3476](https://www.govinfo.gov/link/statute/136/3476 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 5947 ([136 Stat. 3476](https://www.govinfo.gov/link/statute/136/3476 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203476 "GovInfo web page, opened where the section begins"))
 
 Rewrote 1 U.S.C. 112b: the State Department must send Congress the text of international agreements, and of certain non-binding instruments, with supporting documents, and publish the agreements.
 

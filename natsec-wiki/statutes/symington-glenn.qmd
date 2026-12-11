@@ -14,7 +14,7 @@ cite: 22 U.S.C. 2799aa, 2799aa-1
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Codified]{.cite-label} [22 U.S.C. 2799aa, 2799aa-1](https://www.govinfo.gov/link/uscode/22/2799aa?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Codified (readable text)]{.cite-label} [22 U.S.C. 2799aa, 2799aa-1](https://www.govinfo.gov/link/uscode/22/2799aa?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

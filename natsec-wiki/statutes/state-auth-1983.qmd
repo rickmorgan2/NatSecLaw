@@ -14,7 +14,7 @@ cite: Pub. L. 98-164; 97 Stat. 1017; 50 U.S.C. 1546a; 22 U.S.C. 4411-4416
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 98-164, 97 Stat. 1017](https://www.govinfo.gov/link/statute/97/1017 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 1546a; 22 U.S.C. 4411-4416](https://www.govinfo.gov/link/uscode/50/1546a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 98-164, 97 Stat. 1017](https://www.govinfo.gov/link/statute/97/1017 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [50 U.S.C. 1546a; 22 U.S.C. 4411-4416](https://www.govinfo.gov/link/uscode/50/1546a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

@@ -11,7 +11,7 @@ topic: Emergency powers
 [Emergency powers]{.topic-badge .topic-emergencies} [Supreme Court]{.status .status-case} [Decided February 20, 2026]{.cite} [6 to 3]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [607 U.S. ___](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [607 U.S. ___](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

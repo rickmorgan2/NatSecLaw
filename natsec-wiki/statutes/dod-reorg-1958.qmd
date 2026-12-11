@@ -14,7 +14,7 @@ cite: Pub. L. 85-599; 72 Stat. 514; 10 U.S.C. 113, 162, 164
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 85-599, 72 Stat. 514](https://www.govinfo.gov/link/statute/72/514 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 113, 162, 164](https://www.govinfo.gov/link/uscode/10/162?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 85-599, 72 Stat. 514](https://www.govinfo.gov/link/statute/72/514 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [10 U.S.C. ch. 6 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 113, 162, 164](https://www.govinfo.gov/link/uscode/10/162?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force as carried forward and strengthened by the 1986 reorganization. The cor
 ## Changes by later laws
 
 ::: {.change}
-[1986]{.change-year} [Amended]{.change-action .action-amended} by the [Goldwater-Nichols Act](goldwater-nichols-1986.qmd), sec. 211 ([100 Stat. 1011](https://www.govinfo.gov/link/statute/100/1011 "Enacted text on GovInfo, at the page where the section begins"))
+[1986]{.change-year} [Amended]{.change-action .action-amended} by the [Goldwater-Nichols Act](goldwater-nichols-1986.qmd), sec. 211 ([100 Stat. 1011](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=20 "Enacted text on GovInfo, at the page where the section begins"))
 
 Replaced the combatant command provision the 1958 act wrote (sec. 202(j) of the National Security Act, carried into Title 10 as section 124 in 1962, a number since reused) with chapter 6 of Title 10. The chain of command runs from the President to the Secretary of Defense and from the Secretary to the combatant commander, and the commander's authority over assigned forces is spelled out: directing operations, joint training, and logistics; organizing and employing forces; and assigning command functions.
 

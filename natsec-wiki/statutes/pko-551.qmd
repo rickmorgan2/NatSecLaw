@@ -14,7 +14,7 @@ cite: Pub. L. 95-384; 92 Stat. 736; 22 U.S.C. 2348
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 95-384, 92 Stat. 736](https://www.govinfo.gov/link/statute/92/736 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2348](https://www.govinfo.gov/link/uscode/22/2348?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 95-384, 92 Stat. 736](https://www.govinfo.gov/link/statute/92/736 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2348](https://www.govinfo.gov/link/uscode/22/2348?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

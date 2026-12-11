@@ -14,7 +14,7 @@ cite: Pub. L. 104-132; 110 Stat. 1214; 8 U.S.C. 1189; 18 U.S.C. 2339B
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 104-132, 110 Stat. 1214](https://www.govinfo.gov/link/plaw/104/public/132 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [8 U.S.C. 1189; 18 U.S.C. 2339B](https://www.govinfo.gov/link/uscode/8/1189?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 104-132, 110 Stat. 1214](https://www.govinfo.gov/link/plaw/104/public/132 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ132/html/PLAW-104publ132.htm#:~:text=Page%20110%20STAT.%201214 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [8 U.S.C. 1189; 18 U.S.C. 2339B](https://www.govinfo.gov/link/uscode/8/1189?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,14 +40,14 @@ In force as amended.
 ## Changes by later laws
 
 ::: {.change}
-[2001]{.change-year} [Amended]{.change-action .action-amended} by the [USA PATRIOT Act](patriot-2001.qmd), sec. 805 ([115 Stat. 377](https://www.govinfo.gov/link/statute/115/377 "Enacted text on GovInfo, at the page where the section begins"))
+[2001]{.change-year} [Amended]{.change-action .action-amended} by the [USA PATRIOT Act](patriot-2001.qmd), sec. 805 ([115 Stat. 377](https://www.govinfo.gov/link/statute/115/377 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20377 "GovInfo web page, opened where the section begins"))
 
 Added 'expert advice or assistance' to the definition of material support in 18 U.S.C. 2339A(b), the definition the act's ban on support to designated foreign terrorist organizations (18 U.S.C. 2339B) also uses.
 
 :::
 
 ::: {.change}
-[2004]{.change-year} [Amended]{.change-action .action-amended} by the [IRTPA](irtpa-2004.qmd), sec. 6603 ([118 Stat. 3762](https://www.govinfo.gov/link/statute/118/3762 "Enacted text on GovInfo, at the page where the section begins"))
+[2004]{.change-year} [Amended]{.change-action .action-amended} by the [IRTPA](irtpa-2004.qmd), sec. 6603 ([118 Stat. 3762](https://www.govinfo.gov/link/statute/118/3762 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-108publ458/html/PLAW-108publ458.htm#:~:text=Page%20118%20STAT.%203762 "GovInfo web page, opened where the section begins"))
 
 Rewrote the material support definition to cover any property or service and defined 'training' and 'expert advice or assistance'; required proof that the defendant knew the organization was designated or engaged in terrorism; and reached conduct abroad by U.S. nationals and others. The Supreme Court upheld the ban, as amended, in [Humanitarian Law Project](../cases/hlp-2010.qmd).
 
@@ -56,7 +56,7 @@ Rewrote the material support definition to cover any property or service and def
 ## Changes it made to other laws
 
 ::: {.change data-statute="fsia-1976"}
-[1996]{.change-year} [Amended]{.change-action .action-amended} [FSIA](fsia-1976.qmd), by sec. 221 ([110 Stat. 1241](https://www.govinfo.gov/link/statute/110/1241 "Enacted text on GovInfo, at the page where the section begins"))
+[1996]{.change-year} [Amended]{.change-action .action-amended} [FSIA](fsia-1976.qmd), by sec. 221 ([110 Stat. 1241](https://www.govinfo.gov/link/statute/110/1241 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ132/html/PLAW-104publ132.htm#:~:text=Page%20110%20STAT.%201241 "GovInfo web page, opened where the section begins"))
 
 Added the first terrorism exception, 28 U.S.C. 1605(a)(7): a foreign state designated as a state sponsor of terrorism is not immune from suits for personal injury or death caused by torture, extrajudicial killing, aircraft sabotage, hostage taking, or material support for those acts by its officials or agents.
 
@@ -68,7 +68,7 @@ Added the first terrorism exception, 28 U.S.C. 1605(a)(7): a foreign state desig
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FSIA](fsia-1976.qmd).
 - **Built upon by.** [USA PATRIOT Act](patriot-2001.qmd), [IRTPA](irtpa-2004.qmd), [JASTA](jasta-2016.qmd).

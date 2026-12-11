@@ -14,7 +14,7 @@ cite: Pub. L. 119-60; 139 Stat. 1606; 50 U.S.C. 3024, 3057
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1606](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 3024, 3057](https://www.govinfo.gov/link/uscode/50/3024?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1606](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201606 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3024, 3057](https://www.govinfo.gov/link/uscode/50/3024?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ In force. Enacted as Division F of the FY2026 defense authorization; its funding
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 6001-6806 ([139 Stat. 1606](https://www.govinfo.gov/link/statute/139/1606 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 6001-6806 ([139 Stat. 1606](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=890 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Intelligence Authorization Act for Fiscal Year 2026 as Division F. It ended the National Counterproliferation and Biosecurity Center and the Office of Engagement, both under the Director of National Intelligence, and set rules on artificial intelligence, the terrorist watchlist, and FBI investigations of candidates and officeholders.
 
@@ -52,7 +52,7 @@ Enacted the Intelligence Authorization Act for Fiscal Year 2026 as Division F. I
 ## Changes it made to other laws
 
 ::: {.change data-statute="nsa-1947"}
-[2025]{.change-year} [Amended]{.change-action .action-amended} [National Security Act](nsa-1947.qmd), by secs. 6402, 6404, and 6405 ([139 Stat. 1615](https://www.govinfo.gov/link/statute/139/1615 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} [National Security Act](nsa-1947.qmd), by secs. 6402, 6404, and 6405 ([139 Stat. 1615](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=899 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201615 "GovInfo web page, opened where the section begins"))
 
 Trimmed the Office of the Director of National Intelligence: repealed the Director's authority to create new national intelligence centers (sec. 6402), ended the National Counterproliferation and Biosecurity Center and its director, leaving an official the Director appoints to oversee counterproliferation work under sec. 119A (sec. 6404), and repealed sec. 122, ending the Office of Engagement (sec. 6405). The center and the authority to create centers both dated from the [IRTPA](irtpa-2004.qmd).
 
@@ -60,7 +60,7 @@ Trimmed the Office of the Director of National Intelligence: repealed the Direct
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd), [National Security Act](nsa-1947.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

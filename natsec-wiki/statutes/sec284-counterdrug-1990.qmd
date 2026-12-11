@@ -14,7 +14,7 @@ cite: Pub. L. 101-510; 104 Stat. 1485; 10 U.S.C. 284; 10 U.S.C. 124
 [Military at home]{.topic-badge .topic-military-at-home} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 101-510, 104 Stat. 1485](https://www.govinfo.gov/link/statute/104/1485 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 284; 10 U.S.C. 124](https://www.govinfo.gov/link/uscode/10/284?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 101-510, 104 Stat. 1485](https://www.govinfo.gov/link/statute/104/1485 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 284; 10 U.S.C. 124](https://www.govinfo.gov/link/uscode/10/284?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -47,7 +47,7 @@ Authorized the Defense Department to support the counterdrug activities of other
 :::
 
 ::: {.change}
-[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1011 ([130 Stat. 2381](https://www.govinfo.gov/link/statute/130/2381 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Codified]{.change-action .action-codified} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1011 ([130 Stat. 2381](https://www.govinfo.gov/link/statute/130/2381 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202381 "GovInfo web page, opened where the section begins"))
 
 Made the authority permanent as 10 U.S.C. 284 (first numbered 384) and extended it to support for countering transnational organized crime.
 
@@ -56,7 +56,7 @@ Made the authority permanent as 10 U.S.C. 284 (first numbered 384) and extended 
 :::
 
 ::: {.change}
-[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 1010 ([139 Stat. 1030](https://www.govinfo.gov/link/statute/139/1030 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 1010 ([139 Stat. 1030](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=314 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201030 "GovInfo web page, opened where the section begins"))
 
 Added to the annual report on support provided under 10 U.S.C. 284: objectives, plans to sustain what the support built, and the support given to each agency.
 

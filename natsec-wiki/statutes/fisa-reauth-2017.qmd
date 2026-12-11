@@ -14,7 +14,7 @@ cite: Pub. L. 115-118; 132 Stat. 3
 [Intelligence]{.topic-badge .topic-intelligence} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 115-118, 132 Stat. 3](https://www.govinfo.gov/link/plaw/115/public/118 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 115-118, 132 Stat. 3](https://www.govinfo.gov/link/plaw/115/public/118 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm#:~:text=Page%20132%20STAT.%203 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,14 +41,14 @@ Its extension of Title VII ran to December 31, 2023, and its changes to Section 
 ## Changes it made to other laws
 
 ::: {.change data-statute="fisa-reauth-2012"}
-[2018]{.change-year} [Superseded]{.change-action .action-superseded} [FISA reauthorization (2012)](fisa-reauth-2012.qmd), by sec. 201 ([132 Stat. 19](https://www.govinfo.gov/link/statute/132/19 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Superseded]{.change-action .action-superseded} [FISA reauthorization (2012)](fisa-reauth-2012.qmd), by sec. 201 ([132 Stat. 19](https://www.govinfo.gov/link/statute/132/19 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm#:~:text=Page%20132%20STAT.%2019 "GovInfo web page, opened where the section begins"))
 
 Replaced the end date the 2012 act had set, December 31, 2017, with December 31, 2023.
 
 :::
 
 ::: {.change data-statute="fisa-amendments-2008"}
-[2018]{.change-year} [Extended]{.change-action .action-extended} [FISA Amendments Act (702)](fisa-amendments-2008.qmd), by secs. 101, 103, 201 ([132 Stat. 4](https://www.govinfo.gov/link/statute/132/4 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Extended]{.change-action .action-extended} [FISA Amendments Act (702)](fisa-amendments-2008.qmd), by secs. 101, 103, 201 ([132 Stat. 4](https://www.govinfo.gov/link/statute/132/4 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm#:~:text=Page%20132%20STAT.%204 "GovInfo web page, opened where the section begins"))
 
 Extended Title VII to December 31, 2023 (sec. 201), required querying procedures for Section 702 information (sec. 101), and barred 'abouts' collection except under a procedure that includes notice to Congress (sec. 103).
 
@@ -56,7 +56,7 @@ Extended Title VII to December 31, 2023 (sec. 201), required querying procedures
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA Amendments Act (702)](fisa-amendments-2008.qmd), [FISA reauthorization (2012)](fisa-reauth-2012.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

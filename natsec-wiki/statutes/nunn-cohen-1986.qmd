@@ -14,7 +14,7 @@ cite: Pub. L. 99-661; 100 Stat. 3816; 10 U.S.C. 167
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 99-661, 100 Stat. 3816](https://www.govinfo.gov/link/statute/100/3816 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 167](https://www.govinfo.gov/link/uscode/10/167?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 99-661, 100 Stat. 3816](https://www.govinfo.gov/link/statute/100/3816 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 167](https://www.govinfo.gov/link/uscode/10/167?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

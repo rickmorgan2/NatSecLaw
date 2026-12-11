@@ -14,7 +14,7 @@ cite: 33 Stat. 1257; 31 U.S.C. 1341-1342, 1349-1351, 1511-1519
 [Power of the purse]{.topic-badge .topic-purse} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [33 Stat. 1257](https://www.govinfo.gov/link/statute/33/1257 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [31 U.S.C. 1341-1342, 1349-1351, 1511-1519](https://www.govinfo.gov/link/uscode/31/1341?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [33 Stat. 1257](https://www.govinfo.gov/link/statute/33/1257 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [31 U.S.C. ch. 13 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [31 U.S.C. 1341-1342, 1349-1351, 1511-1519](https://www.govinfo.gov/link/uscode/31/1341?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

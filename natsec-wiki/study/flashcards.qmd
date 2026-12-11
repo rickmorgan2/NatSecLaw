@@ -37,16 +37,16 @@ statute_back <- function(s) {
   )
 }
 statute_cards <- statutes |>
-  dplyr::left_join(dplyr::select(links, id, enact_link, code_link), by = "id") |>
-  dplyr::mutate(units = purrr::map_chr(id, unit_of)) |>
+  dplyr::left_join(dplyr::select(links, id, enact_link, code_link, texts), by = "id") |>
+  dplyr::mutate(units = purrr::map_chr(id, unit_of), text = purrr::map_chr(texts, \(x) x$url[1])) |>
   dplyr::transmute(
     kind = "statute", id, front = short, hint = paste(year, "·", topic_name),
     prompt = "What does it do, and why does it matter?",
     back = purrr::map_chr(seq_len(dplyr::n()), \(i) statute_back(dplyr::pick(dplyr::everything())[i, ])),
-    meta = purrr::pmap_chr(list(status_label, layer_label, usc, units), \(st, l, u, un)
+    meta = purrr::pmap_chr(list(status_label, layer_label, dplyr::coalesce(usc, fr), units), \(st, l, u, un)
       paste(c(st, l, if (!is.na(u)) u, unit_title(un)), collapse = " · ")),
     topic, topics = purrr::map_chr(topics, paste, collapse = " "), historic, url = paste0("../statutes/", id, ".html"),
-    official = dplyr::coalesce(enact_link, code_link), units
+    official = dplyr::coalesce(enact_link, code_link), text, units
   )
 
 # cases: the holding and vote, why it matters, the laws it decided, and whether it still holds
@@ -179,7 +179,8 @@ cat(
     card.setAttribute("data-topic", c.topic || "");
     card.innerHTML = flipped
       ? '<div class="fc-back">' + c.back + '<p class="fc-meta">' + c.meta + '</p><p class="fc-links"><a href="' + c.url + '">' + (c.kind === "term" ? "Open the glossary" : "Open the page") + '</a>' +
-        (c.official ? ' · <a href="' + c.official + '" target="_blank" rel="noopener">' + (c.kind === "case" ? "Opinion" : "Official text") + '</a>' : '') + '</p></div>'
+        (c.official ? ' · <a href="' + c.official + '" target="_blank" rel="noopener">' + (c.kind === "case" ? "Opinion" : "Official text") + '</a>' : '') +
+        (c.text ? ' · <a href="' + c.text + '" target="_blank" rel="noopener">Readable text</a>' : '') + '</p></div>'
       : '<div class="fc-front"><div class="fc-title">' + c.front + '</div><div class="fc-hint">' + c.hint + '</div><div class="fc-prompt">' + c.prompt + '</div><div class="fc-tap">Tap or click to flip</div></div>';
     status.textContent = "Card " + (i + 1) + " of " + deck.length + " · " + dueCount + " due for review · " + doneCount + " well learned";
   }

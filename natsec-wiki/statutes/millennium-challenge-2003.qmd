@@ -14,7 +14,7 @@ cite: Pub. L. 108-199; 118 Stat. 211; 22 U.S.C. 7701 et seq.
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 108-199, 118 Stat. 211](https://www.govinfo.gov/link/plaw/108/public/199 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 7701 et seq.](https://www.govinfo.gov/link/uscode/22/7701?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 108-199, 118 Stat. 211](https://www.govinfo.gov/link/plaw/108/public/199 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-108publ199/html/PLAW-108publ199.htm#:~:text=Page%20118%20STAT.%20211 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 7701 et seq.](https://www.govinfo.gov/link/uscode/22/7701?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

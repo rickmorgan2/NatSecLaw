@@ -14,7 +14,7 @@ cite: Pub. L. 107-296; 116 Stat. 2135; 6 U.S.C. 101 et seq.
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 107-296, 116 Stat. 2135](https://www.govinfo.gov/link/plaw/107/public/296 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [6 U.S.C. 101 et seq.](https://www.govinfo.gov/link/uscode/6/101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 107-296, 116 Stat. 2135](https://www.govinfo.gov/link/plaw/107/public/296 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-107publ296/html/PLAW-107publ296.htm#:~:text=Page%20116%20STAT.%202135 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [6 U.S.C. 101 et seq.](https://www.govinfo.gov/link/uscode/6/101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force as amended.
 ## Changes by later laws
 
 ::: {.change}
-[2018]{.change-year} [Amended]{.change-action .action-amended} by the [CISA Act (2018)](cisa-act-2018.qmd), sec. 2 ([132 Stat. 4168](https://www.govinfo.gov/link/statute/132/4168 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Amended]{.change-action .action-amended} by the [CISA Act (2018)](cisa-act-2018.qmd), sec. 2 ([132 Stat. 4168](https://www.govinfo.gov/link/statute/132/4168 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ278/html/PLAW-115publ278.htm#:~:text=Page%20132%20STAT.%204168 "GovInfo web page, opened where the section begins"))
 
 Added Title XXII, which renamed the National Protection and Programs Directorate the Cybersecurity and Infrastructure Security Agency and set out its leadership and functions (6 U.S.C. 652).
 
@@ -48,7 +48,7 @@ Added Title XXII, which renamed the National Protection and Programs Directorate
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Cyber Info Sharing Act](cisa-2015.qmd), [CISA Act (2018)](cisa-act-2018.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).

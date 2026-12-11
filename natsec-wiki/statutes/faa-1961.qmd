@@ -14,7 +14,7 @@ cite: Pub. L. 87-195; 75 Stat. 424; 22 U.S.C. 2151 et seq.
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 87-195, 75 Stat. 424](https://www.govinfo.gov/link/statute/75/424 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2151 et seq.](https://www.govinfo.gov/link/uscode/22/2151?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 87-195, 75 Stat. 424](https://www.govinfo.gov/link/statute/75/424 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1071/pdf/COMPS-1071.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2151 et seq.](https://www.govinfo.gov/link/uscode/22/2151?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

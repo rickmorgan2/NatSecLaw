@@ -14,7 +14,7 @@ cite: Pub. L. 81-506; 64 Stat. 107; 10 U.S.C. 801-946a
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 81-506, 64 Stat. 107](https://www.govinfo.gov/link/statute/64/107 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 801-946a](https://www.govinfo.gov/link/uscode/10/801?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 81-506, 64 Stat. 107](https://www.govinfo.gov/link/statute/64/107 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [10 U.S.C. ch. 47 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partII-chap47.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 801-946a](https://www.govinfo.gov/link/uscode/10/801?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ In force. Heavily revised by the Military Justice Act of 2016 (FY2017 defense au
 ## Changes by later laws
 
 ::: {.change}
-[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), secs. 5001 and following (Division E) ([130 Stat. 2894](https://www.govinfo.gov/link/statute/130/2894 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), secs. 5001 and following (Division E) ([130 Stat. 2894](https://www.govinfo.gov/link/statute/130/2894 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202894 "GovInfo web page, opened where the section begins"))
 
 The Military Justice Act of 2016, a broad revision of the UCMJ: it reorganized the punitive articles and changed court-martial procedure and sentencing.
 
@@ -50,7 +50,7 @@ The Military Justice Act of 2016, a broad revision of the UCMJ: it reorganized t
 :::
 
 ::: {.change}
-[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), secs. 531-539C ([135 Stat. 1692](https://www.govinfo.gov/link/statute/135/1692 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), secs. 531-539C ([135 Stat. 1692](https://www.govinfo.gov/link/statute/135/1692 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ81/html/PLAW-117publ81.htm#:~:text=Page%20135%20STAT.%201692 "GovInfo web page, opened where the section begins"))
 
 Created offices of special trial counsel, outside the chain of command, with authority to decide whether to refer charges of sexual assault, murder, and other covered offenses, effective two years after enactment.
 

@@ -14,7 +14,7 @@ cite: Pub. L. 110-55; 121 Stat. 552; formerly 50 U.S.C. 1805a-1805c
 [Intelligence]{.topic-badge .topic-intelligence} [Superseded]{.status .status-superseded} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 110-55, 121 Stat. 552](https://www.govinfo.gov/link/plaw/110/public/55 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [formerly 50 U.S.C. 1805a-1805c]{.cite}
+[[Enacted]{.cite-label} [Pub. L. 110-55, 121 Stat. 552](https://www.govinfo.gov/link/plaw/110/public/55 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-110publ55/html/PLAW-110publ55.htm#:~:text=Page%20121%20STAT.%20552 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [formerly 50 U.S.C. 1805a-1805c]{.cite}]{.cite-group}
 :::
 ::::
 
@@ -44,7 +44,7 @@ Its amendments to FISA were set to expire 180 days after enactment (Sec. 6(c)) a
 ## Changes by later laws
 
 ::: {.change}
-[2008]{.change-year} [Superseded]{.change-action .action-superseded} by the [FISA Amendments Act (702)](fisa-amendments-2008.qmd), sec. 403(a) ([122 Stat. 2473](https://www.govinfo.gov/link/statute/122/2473 "Enacted text on GovInfo, at the page where the section begins"))
+[2008]{.change-year} [Superseded]{.change-action .action-superseded} by the [FISA Amendments Act (702)](fisa-amendments-2008.qmd), sec. 403(a) ([122 Stat. 2473](https://www.govinfo.gov/link/statute/122/2473 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm#:~:text=Page%20122%20STAT.%202473 "GovInfo web page, opened where the section begins"))
 
 Repealed the Protect America Act's FISA sections, its reporting section, and its transition rule, subject to transition procedures (Sec. 404), and replaced them with Title VII.
 
@@ -61,7 +61,7 @@ Added temporary Secs. 105A to 105C: collection directed at people reasonably bel
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd).
 - **Built upon by.** [FISA Amendments Act (702)](fisa-amendments-2008.qmd).

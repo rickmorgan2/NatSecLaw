@@ -240,7 +240,7 @@
     Created in 2004 to head the intelligence community, a role the CIA director had
     held. The Director of National Intelligence is the President's principal
     intelligence adviser and builds the national intelligence budget.
-  statutes: [irtpa-2004, nsa-1947]
+  statutes: [irtpa-2004, nsa-1947, eo-12333]
   source: {label: "GovInfo, 50 U.S.C. 3023", url: "https://www.govinfo.gov/link/uscode/50/3023?link-type=html"}
 
 - id: cia
@@ -251,7 +251,7 @@
     Created by the National Security Act of 1947. Collects human intelligence,
     produces all-source analysis, and conducts covert action on presidential
     findings reported to the intelligence committees.
-  statutes: [nsa-1947, cia-act-1949, intel-oversight-1980, boland-1982]
+  statutes: [nsa-1947, cia-act-1949, intel-oversight-1980, boland-1982, eo-12333]
   source: {label: "GovInfo, 50 U.S.C. 3035", url: "https://www.govinfo.gov/link/uscode/50/3035?link-type=html"}
 
 - id: nsa-agency
@@ -262,7 +262,7 @@
     The Defense Department's signals intelligence and cybersecurity agency,
     established by presidential directive in 1952. Its collection inside the
     United States and against U.S. persons is governed by FISA.
-  statutes: [fisa-1978, fisa-amendments-2008, usa-freedom-2015, risaa-2024]
+  statutes: [fisa-1978, fisa-amendments-2008, usa-freedom-2015, risaa-2024, eo-12333]
   source: {label: "National Security Agency", url: "https://www.nsa.gov"}
 
 - id: ofac
@@ -272,7 +272,7 @@
   role: >-
     Administers and enforces most U.S. sanctions programs, including those under
     IEEPA, and maintains the Specially Designated Nationals list.
-  statutes: [ieepa-1977, twea-1917, glomag-2016, caatsa-2017, helms-burton-1996]
+  statutes: [ieepa-1977, twea-1917, glomag-2016, caatsa-2017, helms-burton-1996, eo-13818]
   source: {label: "Office of Foreign Assets Control", url: "https://ofac.treasury.gov"}
 
 - id: bis

@@ -31,7 +31,7 @@ The most important reorganization of the Defense Department since 1947. It took 
 
 [Study note.]{.reading-note-label} Read for three things: the chain of command from the President through the Secretary to the combatant commanders, the Chairman as principal military adviser, and joint duty as a condition of promotion to general or flag rank. Note that it amended Title 10, where the 1947 act's defense provisions had moved, and that the FY2017 NDAA revised the Chairman's role.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/100/992), [current code](https://www.govinfo.gov/link/uscode/10/151?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="goldwater-nichols-1986"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=1) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap5.htm), [current code](https://www.govinfo.gov/link/uscode/10/151?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="goldwater-nichols-1986"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-organization data-statute="nunn-cohen-1986"}
@@ -41,7 +41,7 @@ Section 1311 of the FY1987 defense authorization. It created U.S. Special Operat
 
 [Study note.]{.reading-note-label} Congress designing a command over the Pentagon's objections: a unified command with service-like authority to train, equip, and budget, and a civilian assistant secretary to oversee it.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/100/3816), [current code](https://www.govinfo.gov/link/uscode/10/167?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nunn-cohen-1986"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/100/3816) (scan), [current code](https://www.govinfo.gov/link/uscode/10/167?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nunn-cohen-1986"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-organization data-statute="ndaa-annual"}
@@ -61,7 +61,7 @@ Lets the Secretary of Defense fund foreign forces, irregular forces, groups, or 
 
 [Study note.]{.reading-note-label} Read for the distinction the unit asks about: surrogate forces supporting U.S. operations, under a capped authority with chief of mission concurrence and notice to the defense committees. Compare partner capacity building under Chapter 16 in Unit 10.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/108/public/375), [current code](https://www.govinfo.gov/link/uscode/10/127e?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec127e-2004"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/108/public/375), [readable text](https://www.govinfo.gov/content/pkg/PLAW-108publ375/html/PLAW-108publ375.htm#:~:text=Page%20118%20STAT.%202086), [current code](https://www.govinfo.gov/link/uscode/10/127e?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec127e-2004"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-use-of-force data-statute="sec394-cyber-2018"}
@@ -71,7 +71,7 @@ Affirms the Defense Department's authority to conduct military operations in cyb
 
 [Study note.]{.reading-note-label} Read Sec. 394(c), which treats a clandestine military cyber operation as a traditional military activity, outside the covert action finding process, and Sec. 395's 48-hour notice to the armed services committees.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [current code](https://www.govinfo.gov/link/uscode/10/394?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec394-cyber-2018"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202123), [current code](https://www.govinfo.gov/link/uscode/10/394?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec394-cyber-2018"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="sec2808-milcon-1982"}
@@ -81,7 +81,7 @@ One of the standby powers unlocked by a national emergency. When a declared war 
 
 [Study note.]{.reading-note-label} Read the trigger: a declared war, or a national emergency that requires use of the armed forces. It ties this unit to the emergency powers in Unit 5 and the purse in Unit 4; the 2019 border barrier construction relied on it.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/96/153), [current code](https://www.govinfo.gov/link/uscode/10/2808?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec2808-milcon-1982"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/96/153) (scan), [current code](https://www.govinfo.gov/link/uscode/10/2808?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec2808-milcon-1982"> I have read this</label>
 :::
 
 Also read: [Title 10 and Title 50](../../title10-title50.qmd).

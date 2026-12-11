@@ -84,6 +84,27 @@
         under a public law number, such as Pub. L. 93-148, and is then bound into the Statutes
         at Large. Use it to see exactly what Congress passed, and the U.S. Code to see the law
         with later amendments worked in. GovInfo has every volume back to 1789.
+    - term: Enacted text
+      definition: >-
+        A law exactly as Congress passed it. It never changes, even when later laws amend it.
+      more: >-
+        It comes out as a public law, such as Pub. L. 93-148, and is then bound into the
+        Statutes at Large. Read it to see what Congress did at the time, including parts that
+        may never reach the U.S. Code, such as appropriations and temporary provisions. The
+        [[posse-comitatus-1878]] shows the difference: as enacted in 1878 it covers only the
+        Army, while its codified text also names the Navy, Marine Corps, Air Force, and Space
+        Force, because later laws added them.
+    - term: Codified text
+      aliases: [codified]
+      definition: >-
+        A law as it reads now in the U.S. Code, sorted by subject, with later changes worked in.
+      more: >-
+        Read it to see what the law says today. One act can be spread over several titles, and
+        some parts appear only as notes or not at all. Whether it is the final word depends on
+        the title: in a positive law title, such as [[title10-usc|Title 10]], the Code is the
+        law; in others, such as [[title50-usc|Title 50]], the enacted laws control if the two
+        differ. GovInfo's edition of the Code can run a year or more behind, so a very recent
+        law may not be in it yet.
     - term: Declaration of war
       definition: >-
         An act of Congress declaring that the country is at war. Congress has passed eleven,
@@ -94,6 +115,26 @@
         cover five wars, from 1812 to the Second World War ([[declarations-of-war]]). Since
         then Congress has passed narrower authorizations for use of military force, which do
         not trigger most of those statutes.
+    - term: Executive order
+      definition: >-
+        A written direction from the President to the executive branch, binding when it rests on the Constitution or a statute.
+      more: >-
+        Orders are numbered and published in the Federal Register. One cannot override a
+        statute, and a court can strike one down: [[youngstown-1952]] threw out an order
+        seizing the steel mills because no law allowed it. A later President can revoke an
+        order without Congress, and Congress can override one by passing a law. This wiki
+        gives pages to a few that its laws depend on, such as [[eo-12333|Executive Order
+        12333]] on intelligence.
+    - term: Signing statement
+      aliases: [signing statements]
+      definition: >-
+        A President's written comment on signing a bill into law, sometimes saying how the administration will read it.
+      more: >-
+        It is not law and cannot change the act. Its use is as a warning: it shows which
+        provisions a President thinks intrude on presidential power and may read narrowly.
+        Signing [[caatsa-2017|CAATSA]] in 2017, for example, President Trump wrote that its
+        procedure for Congress to review Russia sanctions conflicts in part with
+        [[chadha-1983]]. GovInfo publishes the statements.
   questions:
     - q: Which branch holds the power to declare war, and which commands the forces once committed?
       a: Congress declares war, raises and supports armies, provides a navy, and makes rules for the forces under Article I, Section 8; the President is commander in chief under Article II. The [[constitution-war-powers]] page lays out the clauses and the undefined ground between them.
@@ -528,7 +569,8 @@
     below, specific authorizations on top.
 
     Follow one program through the layers. A declaration under the NEA names the
-    threat; an executive order under IEEPA blocks property and bars transactions; the
+    threat; an executive order under IEEPA blocks property and bars transactions, as
+    [[eo-13818|Executive Order 13818]] does for human rights abuse and corruption; the
     Treasury Department's Office of Foreign Assets Control administers the program.
     Statutes such as [[caatsa-2017|CAATSA]] and the [[iran-sanctions-1996]] then require
     some sanctions or limit their removal, and the [[inara-2015]] gives Congress a
@@ -571,7 +613,7 @@
       Read for the review mechanism: the agreement goes to Congress within five days,
       statutory sanctions relief is barred during the review period, and compliance is
       certified every 90 days. Compare CAATSA's review procedure for Russia.
-  further: [helms-burton-1996, caesar-2019, sec232-1962, trade-act-1974, aedpa-1996, fsia-1976, jasta-2016, cisada-2010, fraa-1985, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026]
+  further: [eo-13818, helms-burton-1996, caesar-2019, sec232-1962, trade-act-1974, aedpa-1996, fsia-1976, jasta-2016, cisada-2010, fraa-1985, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026]
   cases: [dames-moore-1981, learning-resources-2026, hlp-2010]
   terms:
     - term: National emergency
@@ -645,9 +687,11 @@
     intelligence committees, and the 1991 act wrote today's covert action rules into
     the National Security Act. The National Security Act, the CIA Act, and IRTPA show
     how the agencies are organized and led; the Espionage Act and CIPA show how secrets
-    are protected, and tried, in criminal cases. Much of this oversight happens in
-    closed sessions, so the statutory reporting duties are the main way the committees
-    learn what the agencies are doing.
+    are protected, and tried, in criminal cases. Two executive orders fill in what the
+    statutes leave out: [[eo-12333|Executive Order 12333]] sets the agencies' roles and the
+    rules for information about Americans, and [[eo-13526|Executive Order 13526]] says what
+    may be classified. Much of this oversight happens in closed sessions, so the statutory
+    reporting duties are the main way the committees learn what the agencies are doing.
   objectives:
     - Explain what a covert action finding is and who must receive notice.
     - Describe what IRTPA changed about intelligence community leadership.
@@ -686,7 +730,7 @@
       Read Secs. 4 to 6 for the tools, deletions, summaries, substitutions, and pretrial
       hearings, that let a classified case go to trial without forcing the government to
       choose between disclosure and dismissal.
-  further: [sec394-cyber-2018, sec127e-2004, fara-1938, iaa-2026]
+  further: [eo-12333, eo-13526, sec394-cyber-2018, sec127e-2004, fara-1938, iaa-2026]
   pages: [{label: "Title 10 and Title 50", href: "../../title10-title50.qmd"}]
   terms:
     - term: Covert action
@@ -762,8 +806,9 @@
     certifications. Most legislative fights since 2001 have been about the second, and
     about how agencies may search what they collect. Track the sunsets, because much
     of this law expires unless Congress acts; each statute page lists the extensions
-    under 'Changes by later laws'. [[clapper-2013]] explains why challenges to Section
-    702 in ordinary courts rarely reach the merits.
+    under 'Changes by later laws'. FISA does not cover everything: collection outside it,
+    much of it abroad, runs under [[eo-12333|Executive Order 12333]]. [[clapper-2013]]
+    explains why challenges to Section 702 in ordinary courts rarely reach the merits.
   objectives:
     - Explain what the FISA court must find before approving traditional surveillance.
     - Describe how Section 702 differs from an individual FISA order.
@@ -791,7 +836,7 @@
       Read the FBI query rules and the broadened definition of electronic communication
       service provider, its most contested change. Its two-year extension ran to April
       2026.
-  further: [cisa-2015, cisa-act-2018, hsa-2002, nsa-1947, paa-2007, fisa-reauth-2012, fisa-reauth-2017]
+  further: [eo-12333, cisa-2015, cisa-act-2018, hsa-2002, nsa-1947, paa-2007, fisa-reauth-2012, fisa-reauth-2017]
   cases: [clapper-2013]
   terms:
     - term: Section 702

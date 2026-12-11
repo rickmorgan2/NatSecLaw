@@ -14,7 +14,7 @@ cite: Pub. L. 107-56; 115 Stat. 272
 [Intelligence]{.topic-badge .topic-intelligence} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 107-56, 115 Stat. 272](https://www.govinfo.gov/link/plaw/107/public/56 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 107-56, 115 Stat. 272](https://www.govinfo.gov/link/plaw/107/public/56 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20272 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ Most of the act is permanent. Section 215 (business records) and section 206 (ro
 ## Changes by later laws
 
 ::: {.change}
-[2015]{.change-year} [Amended]{.change-action .action-amended} by the [USA FREEDOM Act](usa-freedom-2015.qmd), secs. 101 to 103 and 705 ([129 Stat. 269](https://www.govinfo.gov/link/statute/129/269 "Enacted text on GovInfo, at the page where the section begins"))
+[2015]{.change-year} [Amended]{.change-action .action-amended} by the [USA FREEDOM Act](usa-freedom-2015.qmd), secs. 101 to 103 and 705 ([129 Stat. 269](https://www.govinfo.gov/link/statute/129/269 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ23/html/PLAW-114publ23.htm#:~:text=Page%20129%20STAT.%20269 "GovInfo web page, opened where the section begins"))
 
 Rewrote the business records authority that Section 215 had expanded, barring bulk collection and creating a narrower order for call detail records (secs. 101 to 103), and extended the expiring provisions, among them the business records and roving wiretap authorities, to December 15, 2019 (sec. 705).
 
@@ -50,21 +50,21 @@ Rewrote the business records authority that Section 215 had expanded, barring bu
 ## Changes it made to other laws
 
 ::: {.change data-statute="fisa-1978"}
-[2001]{.change-year} [Amended]{.change-action .action-amended} [FISA](fisa-1978.qmd), by secs. 206, 215, 218 ([115 Stat. 282](https://www.govinfo.gov/link/statute/115/282 "Enacted text on GovInfo, at the page where the section begins"))
+[2001]{.change-year} [Amended]{.change-action .action-amended} [FISA](fisa-1978.qmd), by secs. 206, 215, 218 ([115 Stat. 282](https://www.govinfo.gov/link/statute/115/282 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20282 "GovInfo web page, opened where the section begins"))
 
 Required foreign intelligence to be only 'a significant purpose' of surveillance (sec. 218), broadened orders for business records and other tangible things (sec. 215), and authorized roving wiretaps (sec. 206).
 
 :::
 
 ::: {.change data-statute="aedpa-1996"}
-[2001]{.change-year} [Amended]{.change-action .action-amended} [AEDPA (terrorism)](aedpa-1996.qmd), by sec. 805 ([115 Stat. 377](https://www.govinfo.gov/link/statute/115/377 "Enacted text on GovInfo, at the page where the section begins"))
+[2001]{.change-year} [Amended]{.change-action .action-amended} [AEDPA (terrorism)](aedpa-1996.qmd), by sec. 805 ([115 Stat. 377](https://www.govinfo.gov/link/statute/115/377 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20377 "GovInfo web page, opened where the section begins"))
 
 Added 'expert advice or assistance' to the definition of material support in 18 U.S.C. 2339A(b), the definition the act's ban on support to designated foreign terrorist organizations (18 U.S.C. 2339B) also uses.
 
 :::
 
 ::: {.change data-statute="ieepa-1977"}
-[2001]{.change-year} [Amended]{.change-action .action-amended} [IEEPA](ieepa-1977.qmd), by sec. 106 ([115 Stat. 277](https://www.govinfo.gov/link/statute/115/277 "Enacted text on GovInfo, at the page where the section begins"))
+[2001]{.change-year} [Amended]{.change-action .action-amended} [IEEPA](ieepa-1977.qmd), by sec. 106 ([115 Stat. 277](https://www.govinfo.gov/link/statute/115/277 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20277 "GovInfo web page, opened where the section begins"))
 
 Let the President block property while an investigation is pending; when the United States is in armed hostilities or has been attacked, confiscate property of the foreign persons, organizations, or countries that planned, authorized, aided, or engaged in them; and give a reviewing court classified evidence ex parte and in camera.
 
@@ -72,7 +72,7 @@ Let the President block property while an investigation is pending; when the Uni
 
 ## Where it sits
 
-- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 25 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 27 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [IEEPA](ieepa-1977.qmd), [AEDPA (terrorism)](aedpa-1996.qmd).
 - **Built upon by.** [USA FREEDOM Act](usa-freedom-2015.qmd).

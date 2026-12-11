@@ -14,7 +14,7 @@ cite: Pub. L. 99-247; 100 Stat. 9; 22 U.S.C. 2753, 2776, 2796b
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 99-247, 100 Stat. 9](https://www.govinfo.gov/link/statute/100/9 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2753, 2776, 2796b](https://www.govinfo.gov/link/uscode/22/2776?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 99-247, 100 Stat. 9](https://www.govinfo.gov/link/statute/100/9 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2753, 2776, 2796b](https://www.govinfo.gov/link/uscode/22/2776?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

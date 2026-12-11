@@ -14,7 +14,7 @@ cite: Title 10 U.S.C. (various)
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Codified]{.cite-label} [Title 10 U.S.C. (various)]{.cite}
+[[Codified]{.cite-label} [Title 10 U.S.C. (various)]{.cite}]{.cite-group}
 :::
 ::::
 

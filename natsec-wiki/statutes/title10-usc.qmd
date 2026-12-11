@@ -14,7 +14,7 @@ cite: Pub. L. 84-1028; 70A Stat. 1; 10 U.S.C. 101 et seq.
 [Constitution and Code]{.topic-badge .topic-foundations} [In force]{.status .status-in-force} [Code title overview]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 84-1028, 70A Stat. 1](https://www.govinfo.gov/app/details/STATUTE-70A "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 101 et seq.](https://www.govinfo.gov/app/collection/uscode/2024/title10 "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 84-1028, 70A Stat. 1](https://www.govinfo.gov/app/details/STATUTE-70A "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 101 et seq.](https://www.govinfo.gov/app/collection/uscode/2024/title10 "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force as positive law, amended every year through the defense authorization.
 ## Changes by later laws
 
 ::: {.change}
-[1986]{.change-year} [Amended]{.change-action .action-amended} by the [Goldwater-Nichols Act](goldwater-nichols-1986.qmd), Titles I to V ([100 Stat. 994](https://www.govinfo.gov/link/statute/100/994 "Enacted text on GovInfo, at the page where the section begins"))
+[1986]{.change-year} [Amended]{.change-action .action-amended} by the [Goldwater-Nichols Act](goldwater-nichols-1986.qmd), Titles I to V ([100 Stat. 994](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=3 "Enacted text on GovInfo, at the page where the section begins"))
 
 Rewrote the defense organization chapters of Title 10: the Department and the Secretary of Defense (chapter 2); the Joint Chiefs, with the Chairman as principal military adviser to the President, the National Security Council, and the Secretary, a new Vice Chairman, and the Joint Staff under the Chairman (chapter 5); the combatant commands and their commanders' authority (chapter 6); joint officer management, with joint duty required for promotion to general or flag rank (Title IV); and the headquarters staffs of the military departments (Title V).
 

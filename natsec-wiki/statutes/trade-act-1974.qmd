@@ -14,7 +14,7 @@ cite: Pub. L. 93-618; 88 Stat. 1978; 19 U.S.C. 2101 et seq.
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 93-618, 88 Stat. 1978](https://www.govinfo.gov/link/statute/88/1978 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [19 U.S.C. 2101 et seq.](https://www.govinfo.gov/link/uscode/19/2132?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 93-618, 88 Stat. 1978](https://www.govinfo.gov/link/statute/88/1978 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-10384/pdf/COMPS-10384.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [19 U.S.C. 2101 et seq.](https://www.govinfo.gov/link/uscode/19/2132?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force as amended; Section 301 was rewritten in 1979 and amended several times
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (further reading).

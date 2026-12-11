@@ -14,7 +14,7 @@ cite: Pub. L. 119-60; 139 Stat. 1560; 22 U.S.C. 2651a
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1560](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 2651a](https://www.govinfo.gov/link/uscode/22/2651a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1560](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201560 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2651a](https://www.govinfo.gov/link/uscode/22/2651a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ In force. Enacted as Division E of the FY2026 defense authorization.
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 5001-5608 ([139 Stat. 1560](https://www.govinfo.gov/link/statute/139/1560 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 5001-5608 ([139 Stat. 1560](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=844 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Department of State Authorization Act for Fiscal Year 2026 as Division E. It wrote the Department's senior officers and bureaus into law, and it requires notice to Congress before a bureau's jurisdiction changes or staff at certain posts are cut deeply.
 
@@ -52,7 +52,7 @@ Enacted the Department of State Authorization Act for Fiscal Year 2026 as Divisi
 ## Changes it made to other laws
 
 ::: {.change data-statute="state-basic-1956"}
-[2025]{.change-year} [Amended]{.change-action .action-amended} [State Basic Authorities Act](state-basic-1956.qmd), by secs. 5111-5162 ([139 Stat. 1562](https://www.govinfo.gov/link/statute/139/1562 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} [State Basic Authorities Act](state-basic-1956.qmd), by secs. 5111-5162 ([139 Stat. 1562](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=846 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201562 "GovInfo web page, opened where the section begins"))
 
 Wrote the Department's senior structure into Sec. 1 (22 U.S.C. 2651a): the Under Secretaries for Management and for Political Affairs, and assistant secretaries and bureaus for administration, consular affairs, human resources, diplomatic technology, and each regional bureau.
 

@@ -22,6 +22,7 @@ unit_ids   <- unlist(purrr::map(units, \(u) c(u$core, u$further)))
 unit_cases <- unlist(purrr::map(units, "cases"))
 answer_txt <- unlist(purrr::map(units, \(u) purrr::map_chr(u$questions, "a")))
 prov_txt   <- unlist(statutes$provisions)
+sign_txt   <- c(unlist(purrr::map(statutes$signing, "text")), changes$signing)
 issue_txt  <- unlist(purrr::map(units, \(u) purrr::map(u$issues, \(i) c(i$context, unlist(i$sides)))))
 unit_txt   <- unlist(purrr::map(units, \(u) c(u$overview, unlist(u$notes))))
 gloss      <- load_glossary(units)
@@ -59,7 +60,7 @@ stopifnot(
   "missing or unknown layer"      = all(statutes$layer %in% names(layer_labels)),
   "edge points to unknown id"     = all(c(edges$from, edges$to) %in% statutes$id),
   "unknown relation in edges"     = all(edges$relation %in% edge_relations),
-  "[[wiki link]] to unknown id"   = all(wiki_ids(c(statutes$summary, statutes$significance, prov_txt, answer_txt, issue_txt,
+  "[[wiki link]] to unknown id"   = all(wiki_ids(c(statutes$summary, statutes$significance, prov_txt, sign_txt, answer_txt, issue_txt,
                                                    unit_txt, cases$holding, cases$significance, cases$response,
                                                    cases$standing)) %in% c(statutes$id, cases$id)),
   "[[wiki link]] in a glossary term to unknown id" = all(wiki_ids(c(gloss$definition, gloss$more)) %in% c(statutes$id, cases$id)),
@@ -82,6 +83,11 @@ stopifnot(
                                             length(topics) == length(topic_labels),
   "topics.yml points to unknown unit" = all(unlist(purrr::map(topics, "units")) %in% purrr::map_chr(units, "id")),
   "[[wiki link]] in topics.yml to unknown id" = all(wiki_ids(purrr::map_chr(topics, "summary")) %in% c(statutes$id, cases$id)),
+  "text_links.csv points to unknown statute" = all(load_text_links()$id %in% statutes$id),
+  "executive order without a Federal Register cite" = all(!is.na(statutes$fr[statutes$is_order])),
+  "signing statement without text or a link" =
+    all(purrr::map_lgl(purrr::compact(statutes$signing), \(x) all(c("text", "url") %in% names(x)))) &&
+    all(is.na(changes$signing) == is.na(changes$signing_url)),
   "duplicate fiscal year in ndaa_acts.yml" = !anyDuplicated(acts$fy),
   "change to an unknown statute"  = all(changes$statute %in% statutes$id),
   "change by an unknown law"      = all(changes$by %in% statutes$id),
@@ -301,6 +307,20 @@ funding_md <- function(s) {
   )
 }
 
+# the President's statement on signing the law, where it speaks to something on this page
+signing_md <- function(s) {
+  g <- s$signing[[1]]
+  if (!length(g)) return(character(0))
+  c(
+    "## Signing statement",
+    "",
+    paste0(link_wiki(g$text, statutes), " ([Read the statement](", g$url, ").)"),
+    "",
+    "A signing statement gives the President's view of a law. It is not part of the law.",
+    ""
+  )
+}
+
 # court cases that decided questions about this statute
 courts_md <- function(id) {
   hits <- purrr::keep(seq_len(nrow(cases)), \(i) id %in% purrr::map_chr(cases$statutes[[i]], "id"))
@@ -336,10 +356,12 @@ link_once <- function(text, url, seen, tip = NULL) {
   paste0("[", text, "](", url, if (length(tip)) paste0(" \"", tip, "\""), ")")
 }
 
-# "sec. 1203 (130 Stat. 2474)", the page linked to the enacted text where the section begins
+# "sec. 1203 (130 Stat. 2474, readable text)", linked to the page where the section begins
 section_md <- function(r, seen) {
+  text <- if (!is.na(r$text_link) && !r$text_link %in% seen$urls)
+    paste0(", ", link_once("readable text", r$text_link, seen, "GovInfo web page, opened where the section begins"))
   pg <- if (!is.na(r$stat)) paste0("(", link_once(r$stat, r$stat_link, seen,
-                                                  "Enacted text on GovInfo, at the page where the section begins"), ")")
+                                                  "Enacted text on GovInfo, at the page where the section begins"), text, ")")
   paste(c(if (!is.na(r$section)) paste0(sec_word(r$section), r$section), pg), collapse = " ")
 }
 
@@ -361,8 +383,10 @@ change_md <- function(r, seen, side = "target") {
   route <- if (!is.na(r$route)) paste0(
     "[How it got in:]{.change-label} ", link_once(route_labels[[r$route]], "../ndaa.qmd#routes", seen), ". ",
     link_wiki(dplyr::coalesce(r$route_note, ""), statutes), statement)
+  signing <- if (!is.na(r$signing)) paste0("[Signing statement:]{.change-label} ", link_wiki(r$signing, statutes),
+                                           " ([read it](", r$signing_url, "))")
   open <- if (side == "source") paste0("::: {.change data-statute=\"", r$statute, "\"}") else "::: {.change}"
-  c(open, head, "", link_wiki(r$what, statutes), "", if (length(route)) c(route, ""), ":::", "")
+  c(open, head, "", link_wiki(r$what, statutes), "", if (length(route)) c(route, ""), if (length(signing)) c(signing, ""), ":::", "")
 }
 
 # later laws that changed this statute, oldest first
@@ -405,7 +429,8 @@ sources_md <- function(s, l, seen) {
     dplyr::filter(statute_id == s$id, source_type %in% c("Official government source", "Secondary or status source"),
                   !sub("/$", "", url) %in% sub("/$", "", seen$urls)) |>
     dplyr::distinct(url, .keep_all = TRUE)
-  have <- c(if (!is.na(l$enact_link)) "enacted text", if (!is.na(l$code_link)) "current U.S. Code")
+  have <- c(if (!is.na(l$enact_link)) if (s$is_order) "order as issued" else "enacted text",
+            if (!is.na(l$code_link)) "current U.S. Code")
   c(
     if (length(have)) c(paste0("The ", paste(have, collapse = " and "), " (GovInfo, official) ",
                                if (length(have) == 2) "are" else "is", " linked at the top of the page."), ""),
@@ -417,16 +442,28 @@ sources_md <- function(s, l, seen) {
 law_md <- function(label, text, url, tip) {
   if (is.na(text) || !nzchar(text)) return(NULL)
   cite <- if (is.na(url)) paste0("[", text, "]{.cite}") else paste0("[", text, "](", url, " \"", tip, "\"){.cite .cite-link}")
-  paste0("[", label, "]{.cite-label} ", cite)
+  cite_group(label, cite)
 }
+
+# a label and its links, kept together when the bar wraps
+cite_group <- function(label, cites) paste0("[[", label, "]{.cite-label} ", paste(cites, collapse = " "), "]{.cite-group}")
 
 # the bar under the title: lead topic, status, and layer, then the enacted law and its
 # place in the U.S. Code, each linked once to its official text
 header_md <- function(s, l) {
-  enacted <- paste(stats::na.omit(c(if (!is.na(s$public_law)) paste("Pub. L.", s$public_law), s$stat)), collapse = ", ")
+  enacted <- paste(stats::na.omit(c(if (!is.na(s$public_law)) paste("Pub. L.", s$public_law), s$stat, s$fr)), collapse = ", ")
+  texts <- l$texts[[1]]
+  # one "Readable text" label, then a link for each source
+  readable <- if (nrow(texts)) cite_group("Readable text", paste0(
+    "[", texts$label, "](", texts$url, " \"Text that is easier to read and search\"){.cite .cite-link}"))
   law <- c(
-    law_md("Enacted", enacted, l$enact_link, "Enacted text on GovInfo (official)"),
-    law_md("Codified", s$usc, l$code_link, "Current U.S. Code on GovInfo (official)")
+    law_md(paste0(if (s$is_order) "Issued" else "Enacted", if (l$scanned) " (scan)"), enacted, l$enact_link,
+           paste0(if (s$is_order) "The order" else "Enacted text", " on GovInfo (official)", if (l$scanned) ", as page images")),
+    readable,
+    # with no other readable text, a linked section of the current Code is it; the pages for
+    # whole Code titles link to a contents list, so they do not say so
+    law_md(if (nrow(texts) || is.na(l$code_link) || !is.na(s$code_title)) "Codified" else "Codified (readable text)",
+           s$usc, l$code_link, "Current U.S. Code on GovInfo (official)")
   )
   c(
     paste0(":::: {.cite-bar .topic-", s$topic, "}"),
@@ -444,7 +481,7 @@ header_md <- function(s, l) {
 page_md <- function(s, l) {
   cites <- c(
     if (!is.na(s$public_law)) paste("Pub. L.", s$public_law),
-    stats::na.omit(c(s$stat, s$usc))
+    stats::na.omit(c(s$stat, s$fr, s$usc))
   )
 
   # no categories: the bar under the title shows the lead topic, status, and layer once
@@ -467,8 +504,17 @@ page_md <- function(s, l) {
     ""
   )
 
+  # an order is not a statute, so say what it is
+  order_note <- if (s$is_order) c(
+    "::: {.callout-note appearance=\"simple\" icon=\"false\"}",
+    paste0("This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes ",
+           "it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress."),
+    ":::",
+    ""
+  )
+
   # link each document once: the bar's links first, then change cards, then sources
-  seen <- new_seen(c(l$enact_link, l$code_link))
+  seen <- new_seen(c(l$enact_link, l$code_link, l$texts[[1]]$url))
   changes_part <- c(changes_md(s, seen), changes_made_md(s, seen))
   sources_part <- sources_md(s, l, seen)
 
@@ -481,6 +527,7 @@ page_md <- function(s, l) {
     "",
     header_md(s, l),
     historic_note,
+    order_note,
     link_wiki(s$summary, statutes),
     "",
     "## Key provisions",
@@ -497,6 +544,7 @@ page_md <- function(s, l) {
     "",
     paste0("[Last checked ", long_date(s$checked), ".]{.checked}"),
     "",
+    signing_md(s),
     funding_md(s),
     changes_part,
     courts_md(s$id),
@@ -544,8 +592,8 @@ for (i in seq_len(nrow(statutes))) {
 
 esc <- \(x) htmltools::htmlEscape(dplyr::coalesce(as.character(x), ""))
 code_nums <- purrr::map(statutes$usc_titles, \(x) sort(as.integer(x)))
-cite_txt <- purrr::pmap_chr(list(statutes$public_law, statutes$stat, statutes$usc), \(p, st, u)
-  paste(stats::na.omit(c(if (!is.na(p)) paste("Pub. L.", p), st, u)), collapse = "; "))
+cite_txt <- purrr::pmap_chr(list(statutes$public_law, statutes$stat, statutes$fr, statutes$usc), \(p, st, f, u)
+  paste(stats::na.omit(c(if (!is.na(p)) paste("Pub. L.", p), st, f, u)), collapse = "; "))
 
 select_md <- function(id, label, all, values, labels, counts) {
   c(paste0("<label for=\"sf-", id, "\">", label),
@@ -587,7 +635,8 @@ sort_th <- \(key, label, cls) paste0("<th class=\"", cls, "\" data-sort=\"", key
 write_if_changed(c(
   "---",
   "title: \"Statutes\"",
-  paste0("subtitle: \"All ", nrow(statutes), " laws in the wiki, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
+  paste0("subtitle: \"All ", sum(!statutes$is_order), " laws in the wiki, and ", sum(statutes$is_order),
+         " executive orders they depend on, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
   "toc: false",
   "page-layout: full",
   "---",
@@ -655,8 +704,11 @@ prune("study/units", paste0(purrr::map_chr(units, "id"), ".qmd"))
 reading_card <- function(id, core = TRUE, note = NULL) {
   s <- statutes[statutes$id == id, ]
   l <- links[links$id == id, ]
+  text <- l$texts[[1]]$url[1]
   read <- c(
-    if (!is.na(l$enact_link)) paste0("[enacted text](", l$enact_link, ")"),
+    if (!is.na(l$enact_link)) paste0("[", if (s$is_order) "the order" else "enacted text", "](", l$enact_link, ")",
+                                     if (l$scanned) " (scan)"),
+    if (!is.na(text)) paste0("[readable text](", text, ")"),
     if (!is.na(l$code_link)) paste0("[current code](", l$code_link, ")")
   )
   c(
@@ -921,7 +973,8 @@ statutes |>
     id, title, year, enacted, topic = topic_label,
     other_topics = purrr::map_chr(topics, \(x) paste(topic_labels[x[-1]], collapse = "; ")),
     layer = layer_label, status = status_label,
-    public_law, statutes_at_large = stat, us_code = usc,
+    public_law, statutes_at_large = stat, federal_register = fr, us_code = usc,
+    readable_text = purrr::map_chr(links$texts[match(id, links$id)], \(x) paste(x$url, collapse = "; ")),
     usc_titles = purrr::map_chr(usc_titles, \(x) paste(x, collapse = "; ")),
     wiki_page = paste0("statutes/", id, ".html")
   ) |>
@@ -960,7 +1013,8 @@ all_sources <- dplyr::bind_rows(
 readr::write_csv(all_sources, "data/all_sources.csv", na = "")
 
 message(
-  "Built ", nrow(statutes), " statute pages, ", nrow(cases), " case pages, ", length(insts), " who's who entries, ",
+  "Built ", sum(!statutes$is_order), " statute pages, ", sum(statutes$is_order), " executive order pages, ",
+  nrow(cases), " case pages, ", length(insts), " who's who entries, ",
   if (length(members)) paste0(length(members), " member lenses, "),
   length(units), " study units, ", nrow(edges), " edges, ",
   nrow(all_sources), " source links (", sum(all_sources$official), " official)."

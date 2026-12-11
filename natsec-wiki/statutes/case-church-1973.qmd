@@ -14,7 +14,7 @@ cite: Pub. L. 93-50; 87 Stat. 129
 [Power of the purse]{.topic-badge .topic-purse} [Lapsed]{.status .status-lapsed} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 93-50, 87 Stat. 129](https://www.govinfo.gov/link/statute/87/129 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 93-50, 87 Stat. 129](https://www.govinfo.gov/link/statute/87/129 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [Quoted in a CRS report](https://www.everycrsreport.com/reports/RL33803.html "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

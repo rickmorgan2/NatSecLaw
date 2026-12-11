@@ -14,7 +14,7 @@ cite: Pub. L. 81-329; 63 Stat. 714
 [Arms and technology]{.topic-badge .topic-arms-technology} [Superseded]{.status .status-superseded} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 81-329, 63 Stat. 714](https://www.govinfo.gov/link/statute/63/714 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 81-329, 63 Stat. 714](https://www.govinfo.gov/link/statute/63/714 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

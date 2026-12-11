@@ -14,7 +14,7 @@ cite: Pub. L. 109-366; 120 Stat. 2600; 10 U.S.C. 948a-950t
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 109-366, 120 Stat. 2600](https://www.govinfo.gov/link/plaw/109/public/366 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 948a-950t](https://www.govinfo.gov/link/uscode/10/948a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 109-366, 120 Stat. 2600](https://www.govinfo.gov/link/plaw/109/public/366 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-109publ366/html/PLAW-109publ366.htm#:~:text=Page%20120%20STAT.%202600 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 948a-950t](https://www.govinfo.gov/link/uscode/10/948a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force as replaced by the Military Commissions Act of 2009 (Title XVIII of the
 ## Changes by later laws
 
 ::: {.change}
-[2009]{.change-year} [Amended]{.change-action .action-amended} by the [FY2010 NDAA](../ndaa-history.qmd#fy2010), secs. 1801-1807 ([123 Stat. 2574](https://www.govinfo.gov/link/statute/123/2574 "Enacted text on GovInfo, at the page where the section begins"))
+[2009]{.change-year} [Amended]{.change-action .action-amended} by the [FY2010 NDAA](../ndaa-history.qmd#fy2010), secs. 1801-1807 ([123 Stat. 2574](https://www.govinfo.gov/link/statute/123/2574 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-111publ84/html/PLAW-111publ84.htm#:~:text=Page%20123%20STAT.%202574 "GovInfo web page, opened where the section begins"))
 
 Rewrote chapter 47A of title 10 as the Military Commissions Act of 2009: it replaced 'unlawful enemy combatant' with 'unprivileged enemy belligerent' and changed the rules on coerced statements, hearsay, defense counsel, and appeals.
 

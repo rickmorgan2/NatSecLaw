@@ -14,7 +14,7 @@ cite: Pub. L. 114-92; 129 Stat. 1068
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 114-92, 129 Stat. 1068](https://www.govinfo.gov/link/plaw/114/public/92 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 114-92, 129 Stat. 1068](https://www.govinfo.gov/link/plaw/114/public/92 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ92/html/PLAW-114publ92.htm#:~:text=Page%20129%20STAT.%201068 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -56,7 +56,7 @@ Created the Ukraine Security Assistance Initiative: 300 million dollars of fisca
 :::
 
 ::: {.change}
-[2016]{.change-year} [Extended]{.change-action .action-extended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1237 ([130 Stat. 2494](https://www.govinfo.gov/link/statute/130/2494 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Extended]{.change-action .action-extended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1237 ([130 Stat. 2494](https://www.govinfo.gov/link/statute/130/2494 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202494 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2018 and authorized 350 million dollars for fiscal 2017.
 
@@ -65,7 +65,7 @@ Extended the initiative to December 31, 2018 and authorized 350 million dollars 
 :::
 
 ::: {.change}
-[2017]{.change-year} [Extended]{.change-action .action-extended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1234 ([131 Stat. 1659](https://www.govinfo.gov/link/statute/131/1659 "Enacted text on GovInfo, at the page where the section begins"))
+[2017]{.change-year} [Extended]{.change-action .action-extended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1234 ([131 Stat. 1659](https://www.govinfo.gov/link/statute/131/1659 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm#:~:text=Page%20131%20STAT.%201659 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2020, authorized 350 million dollars for fiscal 2018, and added kinds of aid such as air and coastal defense radars and treatment of wounded soldiers.
 
@@ -74,7 +74,7 @@ Extended the initiative to December 31, 2020, authorized 350 million dollars for
 :::
 
 ::: {.change}
-[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1246 ([132 Stat. 2049](https://www.govinfo.gov/link/statute/132/2049 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1246 ([132 Stat. 2049](https://www.govinfo.gov/link/statute/132/2049 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202049 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2021, authorized 250 million dollars for fiscal 2019 with 50 million for lethal aid, and added training to maintain and use the systems provided.
 
@@ -83,7 +83,7 @@ Extended the initiative to December 31, 2021, authorized 250 million dollars for
 :::
 
 ::: {.change}
-[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1244 ([133 Stat. 1658](https://www.govinfo.gov/link/statute/133/1658 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1244 ([133 Stat. 1658](https://www.govinfo.gov/link/statute/133/1658 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%201658 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2022, authorized 300 million dollars for fiscal 2020, required the State Department's concurrence instead of coordination, and added coastal defense and anti-ship missile systems.
 
@@ -92,7 +92,7 @@ Extended the initiative to December 31, 2022, authorized 300 million dollars for
 :::
 
 ::: {.change}
-[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 1235 ([134 Stat. 3938](https://www.govinfo.gov/link/statute/134/3938 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 1235 ([134 Stat. 3938](https://www.govinfo.gov/link/statute/134/3938 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ283/html/PLAW-116publ283.htm#:~:text=Page%20134%20STAT.%203938 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2023 and authorized 250 million dollars for fiscal 2021, with 75 million for lethal aid.
 
@@ -101,7 +101,7 @@ Extended the initiative to December 31, 2023 and authorized 250 million dollars 
 :::
 
 ::: {.change}
-[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), sec. 1232 ([135 Stat. 1974](https://www.govinfo.gov/link/statute/135/1974 "Enacted text on GovInfo, at the page where the section begins"))
+[2021]{.change-year} [Extended]{.change-action .action-extended} by the [FY2022 NDAA](../ndaa-history.qmd#fy2022), sec. 1232 ([135 Stat. 1974](https://www.govinfo.gov/link/statute/135/1974 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ81/html/PLAW-117publ81.htm#:~:text=Page%20135%20STAT.%201974 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2024 and authorized 300 million dollars for fiscal 2022.
 
@@ -110,7 +110,7 @@ Extended the initiative to December 31, 2024 and authorized 300 million dollars 
 :::
 
 ::: {.change}
-[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1241 ([136 Stat. 2841](https://www.govinfo.gov/link/statute/136/2841 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1241 ([136 Stat. 2841](https://www.govinfo.gov/link/statute/136/2841 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%202841 "GovInfo web page, opened where the section begins"))
 
 Authorized 800 million dollars for fiscal 2023, allowed equipment to replenish stocks that allies and partners gave Ukraine, and kept the end date at December 31, 2024.
 
@@ -119,7 +119,7 @@ Authorized 800 million dollars for fiscal 2023, allowed equipment to replenish s
 :::
 
 ::: {.change}
-[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa-history.qmd#fy2024), sec. 1241 ([137 Stat. 458](https://www.govinfo.gov/link/statute/137/458 "Enacted text on GovInfo, at the page where the section begins"))
+[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa-history.qmd#fy2024), sec. 1241 ([137 Stat. 458](https://www.govinfo.gov/link/statute/137/458 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm#:~:text=Page%20137%20STAT.%20458 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2026 and authorized 300 million dollars for each of fiscal 2024 and 2025.
 
@@ -128,7 +128,7 @@ Extended the initiative to December 31, 2026 and authorized 300 million dollars 
 :::
 
 ::: {.change}
-[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 1243 ([139 Stat. 1102](https://www.govinfo.gov/link/statute/139/1102 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 1243 ([139 Stat. 1102](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=386 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201102 "GovInfo web page, opened where the section begins"))
 
 Extended the initiative to December 31, 2029 and authorized 400 million dollars for each of fiscal 2026 and 2027.
 
@@ -175,6 +175,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text (GovInfo, official) is linked at the top of the page.
 
+- Official government source: [GovInfo, Pub. L. 119-60 (FY2026 NDAA), Sec. 1243](https://www.govinfo.gov/link/statute/139/1102)
 - Official government source: [House Appropriations Committee Democrats, FY27 Defense bill summary](https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/fy27-defense-bill-summary.pdf)
 - Secondary or status source: [Kyiv Independent, US Senate committee backs 750 million dollars in Ukraine aid in 2027 defense budget](https://kyivindependent.com/us-senate-committee-backs-750-million-in-ukraine-aid-in-2027-defense-budget/)
 

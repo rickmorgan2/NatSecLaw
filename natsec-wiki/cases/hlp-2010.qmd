@@ -11,7 +11,7 @@ topic: Emergency powers
 [Emergency powers]{.topic-badge .topic-emergencies} [Supreme Court]{.status .status-case} [Decided June 21, 2010]{.cite} [6 to 3]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [561 U.S. 1](https://www.govinfo.gov/content/pkg/USREPORTS-561/pdf/USREPORTS-561-1.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [561 U.S. 1](https://www.govinfo.gov/content/pkg/USREPORTS-561/pdf/USREPORTS-561-1.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

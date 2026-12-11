@@ -12,7 +12,7 @@ toc: true
 
 FISA created a court process for foreign intelligence surveillance inside the United States. After September 11 Congress widened collection, then in 2008 added Section 702 for targeting foreigners abroad through U.S. providers, then in 2015 ended bulk telephone records collection. The live questions concern sunsets and how agencies may search lawfully collected data for Americans' information.
 
-Keep two kinds of authority apart: individual court orders under FISA's original titles, and programmatic collection under Section 702, approved through annual certifications. Most legislative fights since 2001 have been about the second, and about how agencies may search what they collect. Track the sunsets, because much of this law expires unless Congress acts; each statute page lists the extensions under 'Changes by later laws'. [Clapper v. Amnesty](../../cases/clapper-2013.qmd) explains why challenges to Section 702 in ordinary courts rarely reach the merits.
+Keep two kinds of authority apart: individual court orders under FISA's original titles, and programmatic collection under Section 702, approved through annual certifications. Most legislative fights since 2001 have been about the second, and about how agencies may search what they collect. Track the sunsets, because much of this law expires unless Congress acts; each statute page lists the extensions under 'Changes by later laws'. FISA does not cover everything: collection outside it, much of it abroad, runs under [Executive Order 12333](../../statutes/eo-12333.qmd). [Clapper v. Amnesty](../../cases/clapper-2013.qmd) explains why challenges to Section 702 in ordinary courts rarely reach the merits.
 
 ## What you should be able to do
 
@@ -31,7 +31,7 @@ Created a judicial process for foreign intelligence surveillance inside the Unit
 
 [Study note.]{.reading-note-label} Read Title I's core requirement: probable cause, found by the Foreign Intelligence Surveillance Court, that the target is a foreign power or an agent of one. Then note the later titles for physical searches, pen registers, and business records, added in the 1990s.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/92/1783), [current code](https://www.govinfo.gov/link/uscode/50/1801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-1978"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/92/1783) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1449/pdf/COMPS-1449.pdf), [current code](https://www.govinfo.gov/link/uscode/50/1801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-1978"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="patriot-2001"}
@@ -41,7 +41,7 @@ An omnibus counterterrorism law passed six weeks after September 11. It widened 
 
 [Study note.]{.reading-note-label} Read Secs. 215 and 218 for what they did to FISA: orders for 'any tangible things', and the 'significant purpose' test. Section 215 became the basis for bulk collection of telephone records, which the USA FREEDOM Act ended.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/56)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="patriot-2001"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/56), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20272)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="patriot-2001"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="fisa-amendments-2008"}
@@ -51,7 +51,7 @@ Added Title VII to FISA. Section 702 lets the government target non-U.S. persons
 
 [Study note.]{.reading-note-label} Read Sec. 702 for how programmatic collection differs from an individual order: annual certifications approved by the court, with targeting, minimization, and querying procedures, aimed at non-U.S. persons reasonably believed to be abroad. Then check its status: it lapsed in mid-June 2026.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/110/public/261), [current code](https://www.govinfo.gov/link/uscode/50/1881a?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-amendments-2008"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/110/public/261), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm#:~:text=Page%20122%20STAT.%202436), [current code](https://www.govinfo.gov/link/uscode/50/1881a?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-amendments-2008"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="usa-freedom-2015"}
@@ -61,7 +61,7 @@ The legislative response to the 2013 Snowden disclosures. It ended bulk collecti
 
 [Study note.]{.reading-note-label} Read for the ban on bulk collection, the specific selection term requirement, and the amici who can argue before the court in novel cases.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/23)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="usa-freedom-2015"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/23), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ23/html/PLAW-114publ23.htm#:~:text=Page%20129%20STAT.%20268)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="usa-freedom-2015"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="risaa-2024"}
@@ -71,7 +71,7 @@ Reauthorized Section 702 for two years, the shortest extension to date, and made
 
 [Study note.]{.reading-note-label} Read the FBI query rules and the broadened definition of electronic communication service provider, its most contested change. Its two-year extension ran to April 2026.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/118/public/49)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="risaa-2024"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/118/public/49), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm#:~:text=Page%20138%20STAT.%20862)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="risaa-2024"> I have read this</label>
 :::
 
 ### Court cases
@@ -92,7 +92,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("fisa-1978", "patriot-2001", "fisa-amendments-2008", "usa-freedom-2015", "risaa-2024", "cisa-2015", "cisa-act-2018", "hsa-2002", "nsa-1947", "paa-2007", "fisa-reauth-2012", "fisa-reauth-2017")
+unit_ids <- c("fisa-1978", "patriot-2001", "fisa-amendments-2008", "usa-freedom-2015", "risaa-2024", "eo-12333", "cisa-2015", "cisa-act-2018", "hsa-2002", "nsa-1947", "paa-2007", "fisa-reauth-2012", "fisa-reauth-2017")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -103,6 +103,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 
 ## Further reading
 
+- [EO 12333 (intelligence)](../../statutes/eo-12333.qmd){.subj}: The basic rulebook for the intelligence agencies. President Reagan's order assigns each agency its role, limits how agencies may collect and keep information about Americans, and bans assassination.
 - [Cyber Info Sharing Act](../../statutes/cisa-2015.qmd){.subj}: Enacted as Division N of the Consolidated Appropriations Act, 2016. It set up a voluntary system for companies and the federal government to share cyber threat indicators and defensive measures, with legal protection for companies that take part.
 - [CISA Act (2018)](../../statutes/cisa-act-2018.qmd){.subj}: Renamed the Department of Homeland Security's National Protection and Programs Directorate the Cybersecurity and Infrastructure Security Agency, headed by a Director, and gathered its cybersecurity and infrastructure security authorities in a new title of the Homeland Security Act.
 - [Homeland Security Act](../../statutes/hsa-2002.qmd){.subj}: Created the Department of Homeland Security by merging 22 agencies, the largest federal reorganization since 1947.

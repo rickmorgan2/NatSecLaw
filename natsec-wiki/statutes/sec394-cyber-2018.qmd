@@ -14,7 +14,7 @@ cite: Pub. L. 115-232; 132 Stat. 1636; 10 U.S.C. 394-395
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 115-232, 132 Stat. 1636](https://www.govinfo.gov/link/plaw/115/public/232 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 394-395](https://www.govinfo.gov/link/uscode/10/394?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 115-232, 132 Stat. 1636](https://www.govinfo.gov/link/plaw/115/public/232 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202123 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 394-395](https://www.govinfo.gov/link/uscode/10/394?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force. First enacted as 10 U.S.C. 130g by Sec. 1642 of the FY2016 defense aut
 ## Changes by later laws
 
 ::: {.change}
-[2015]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1642 ([129 Stat. 1116](https://www.govinfo.gov/link/statute/129/1116 "Enacted text on GovInfo, at the page where the section begins"))
+[2015]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1642 ([129 Stat. 1116](https://www.govinfo.gov/link/statute/129/1116 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ92/html/PLAW-114publ92.htm#:~:text=Page%20129%20STAT.%201116 "GovInfo web page, opened where the section begins"))
 
 Added 10 U.S.C. 130g, authorizing the Secretary of Defense to prepare and, when authorized, conduct military cyber operations in response to malicious cyber activity by a foreign power.
 
@@ -49,7 +49,7 @@ Added 10 U.S.C. 130g, authorizing the Secretary of Defense to prepare and, when 
 :::
 
 ::: {.change}
-[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1631 ([131 Stat. 1736](https://www.govinfo.gov/link/statute/131/1736 "Enacted text on GovInfo, at the page where the section begins"))
+[2017]{.change-year} [Amended]{.change-action .action-amended} by the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1631 ([131 Stat. 1736](https://www.govinfo.gov/link/statute/131/1736 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm#:~:text=Page%20131%20STAT.%201736 "GovInfo web page, opened where the section begins"))
 
 Added written notice to the defense committees of sensitive military cyber operations and of reviews of cyber weapons (then 10 U.S.C. 130j and 130k).
 
@@ -77,7 +77,7 @@ Broadened section 394 to military cyber activities and operations, including cla
 
 ## Where it sits
 
-- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

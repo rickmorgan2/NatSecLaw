@@ -14,7 +14,7 @@ cite: Pub. L. 94-583; 90 Stat. 2891; 28 U.S.C. 1330, 1602-1611
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 94-583, 90 Stat. 2891](https://www.govinfo.gov/link/statute/90/2891 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [28 U.S.C. 1330, 1602-1611](https://www.govinfo.gov/link/uscode/28/1604?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 94-583, 90 Stat. 2891](https://www.govinfo.gov/link/statute/90/2891 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [28 U.S.C. ch. 97 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-partIV-chap97.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [28 U.S.C. 1330, 1602-1611](https://www.govinfo.gov/link/uscode/28/1604?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,14 +41,14 @@ In force as amended, most significantly by the terrorism exceptions added in 199
 ## Changes by later laws
 
 ::: {.change}
-[1996]{.change-year} [Amended]{.change-action .action-amended} by the [AEDPA (terrorism)](aedpa-1996.qmd), sec. 221 ([110 Stat. 1241](https://www.govinfo.gov/link/statute/110/1241 "Enacted text on GovInfo, at the page where the section begins"))
+[1996]{.change-year} [Amended]{.change-action .action-amended} by the [AEDPA (terrorism)](aedpa-1996.qmd), sec. 221 ([110 Stat. 1241](https://www.govinfo.gov/link/statute/110/1241 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ132/html/PLAW-104publ132.htm#:~:text=Page%20110%20STAT.%201241 "GovInfo web page, opened where the section begins"))
 
 Added the first terrorism exception, 28 U.S.C. 1605(a)(7): a foreign state designated as a state sponsor of terrorism is not immune from suits for personal injury or death caused by torture, extrajudicial killing, aircraft sabotage, hostage taking, or material support for those acts by its officials or agents.
 
 :::
 
 ::: {.change}
-[2008]{.change-year} [Amended]{.change-action .action-amended} by the [FY2008 NDAA](../ndaa-history.qmd#fy2008), sec. 1083 ([122 Stat. 338](https://www.govinfo.gov/link/statute/122/338 "Enacted text on GovInfo, at the page where the section begins"))
+[2008]{.change-year} [Amended]{.change-action .action-amended} by the [FY2008 NDAA](../ndaa-history.qmd#fy2008), sec. 1083 ([122 Stat. 338](https://www.govinfo.gov/link/statute/122/338 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ181/html/PLAW-110publ181.htm#:~:text=Page%20122%20STAT.%20338 "GovInfo web page, opened where the section begins"))
 
 Replaced the 1996 exception with 28 U.S.C. 1605A, which gives victims a federal cause of action against state sponsors of terrorism, allows punitive damages, and makes it easier to reach the state's property to pay judgments. The President may waive the section for Iraq (sec. 1083(d)).
 
@@ -57,7 +57,7 @@ Replaced the 1996 exception with 28 U.S.C. 1605A, which gives victims a federal 
 :::
 
 ::: {.change}
-[2016]{.change-year} [Amended]{.change-action .action-amended} by the [JASTA](jasta-2016.qmd), sec. 3 ([130 Stat. 853](https://www.govinfo.gov/link/statute/130/853 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [JASTA](jasta-2016.qmd), sec. 3 ([130 Stat. 853](https://www.govinfo.gov/link/statute/130/853 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ222/html/PLAW-114publ222.htm#:~:text=Page%20130%20STAT.%20853 "GovInfo web page, opened where the section begins"))
 
 Added 28 U.S.C. 1605B: a foreign state is not immune from suits for physical injury or death in the United States caused by international terrorism here and by the state's own tortious acts, whether or not it is designated a state sponsor of terrorism. Acts of war are excluded.
 
@@ -65,7 +65,7 @@ Added 28 U.S.C. 1605B: a foreign state is not immune from suits for physical inj
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [AEDPA (terrorism)](aedpa-1996.qmd), [NDAA (annual)](ndaa-annual.qmd), [JASTA](jasta-2016.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).

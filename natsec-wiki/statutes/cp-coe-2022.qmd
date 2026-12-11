@@ -14,7 +14,7 @@ cite: Pub. L. 117-263; 136 Stat. 2799; 10 U.S.C. 184
 [Civilian harm]{.topic-badge .topic-civilian-harm} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 117-263, 136 Stat. 2799](https://www.govinfo.gov/link/plaw/117/public/263 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 184](https://www.govinfo.gov/link/uscode/10/184?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 117-263, 136 Stat. 2799](https://www.govinfo.gov/link/plaw/117/public/263 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%202799 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 184](https://www.govinfo.gov/link/uscode/10/184?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ In force. The center was established under the statute and published its annual 
 ## Changes by later laws
 
 ::: {.change}
-[2022]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1082 ([136 Stat. 2798](https://www.govinfo.gov/link/statute/136/2798 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1082 ([136 Stat. 2798](https://www.govinfo.gov/link/statute/136/2798 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%202798 "GovInfo web page, opened where the section begins"))
 
 Established the Civilian Protection Center of Excellence (10 U.S.C. 184) to advance practices for preventing, mitigating, and responding to civilian harm.
 

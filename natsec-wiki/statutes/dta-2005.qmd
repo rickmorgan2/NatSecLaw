@@ -14,7 +14,7 @@ cite: Pub. L. 109-148; 119 Stat. 2739; 42 U.S.C. 2000dd
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 109-148, 119 Stat. 2739](https://www.govinfo.gov/link/plaw/109/public/148 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [42 U.S.C. 2000dd](https://www.govinfo.gov/link/uscode/42/2000dd?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 109-148, 119 Stat. 2739](https://www.govinfo.gov/link/plaw/109/public/148 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-109publ148/html/PLAW-109publ148.htm#:~:text=Page%20119%20STAT.%202739 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [42 U.S.C. 2000dd](https://www.govinfo.gov/link/uscode/42/2000dd?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -37,10 +37,16 @@ In force as amended. Its limits on habeas review were narrowed by the Supreme Co
 
 [Last checked November 10, 2026.]{.checked}
 
+## Signing statement
+
+Signing these provisions as part of the fiscal 2006 defense appropriations act on December 30, 2005, President Bush wrote that the executive branch would read them consistently with the President's constitutional authority as Commander in Chief, and would read Sec. 1005 to close the courts to pending habeas cases. The Supreme Court rejected the second reading in [Hamdan](../cases/hamdan-2006.qmd). ([Read the statement](https://www.govinfo.gov/content/pkg/WCPD-2006-01-02/html/WCPD-2006-01-02-Pg1918.htm).)
+
+A signing statement gives the President's view of a law. It is not part of the law.
+
 ## Changes by later laws
 
 ::: {.change}
-[2006]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2006 NDAA](../ndaa-history.qmd#fy2006), secs. 1401-1406 ([119 Stat. 3474](https://www.govinfo.gov/link/statute/119/3474 "Enacted text on GovInfo, at the page where the section begins"))
+[2006]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2006 NDAA](../ndaa-history.qmd#fy2006), secs. 1401-1406 ([119 Stat. 3474](https://www.govinfo.gov/link/statute/119/3474 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-109publ163/html/PLAW-109publ163.htm#:~:text=Page%20119%20STAT.%203474 "GovInfo web page, opened where the section begins"))
 
 Enacted the Detainee Treatment Act as Title XIV: uniform interrogation standards for Defense Department detainees, a ban on cruel, inhuman, or degrading treatment by any U.S. agency, a defense for personnel who relied on legal advice, and review procedures for Guantanamo detainees. The same text was enacted in the fiscal 2006 defense appropriations act.
 
@@ -56,7 +62,7 @@ Rewrote the habeas bar that the DTA had added to 28 U.S.C. 2241(e), extending it
 :::
 
 ::: {.change}
-[2015]{.change-year} [Extended]{.change-action .action-extended} by the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1045 ([129 Stat. 977](https://www.govinfo.gov/link/statute/129/977 "Enacted text on GovInfo, at the page where the section begins"))
+[2015]{.change-year} [Extended]{.change-action .action-extended} by the [FY2016 NDAA](../ndaa-history.qmd#fy2016), sec. 1045 ([129 Stat. 977](https://www.govinfo.gov/link/statute/129/977 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ92/html/PLAW-114publ92.htm#:~:text=Page%20129%20STAT.%20977 "GovInfo web page, opened where the section begins"))
 
 Applied the act's Army Field Manual limit on interrogation, which had covered Defense Department detainees, to anyone in the custody or effective control of any U.S. government agency, or held in a U.S. facility, in any armed conflict (42 U.S.C. 2000dd-2).
 

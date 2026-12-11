@@ -14,7 +14,7 @@ cite: Pub. L. 114-17; 129 Stat. 201; 42 U.S.C. 2160e
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 114-17, 129 Stat. 201](https://www.govinfo.gov/link/plaw/114/public/17 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [42 U.S.C. 2160e](https://www.govinfo.gov/link/uscode/42/2160e?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 114-17, 129 Stat. 201](https://www.govinfo.gov/link/plaw/114/public/17 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ17/html/PLAW-114publ17.htm#:~:text=Page%20129%20STAT.%20201 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [42 U.S.C. 2160e](https://www.govinfo.gov/link/uscode/42/2160e?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -48,7 +48,7 @@ Added Sec. 135, congressional review of any agreement with Iran on its nuclear p
 
 ## Where it sits
 
-- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 28 statutes) and [Arms transfers and technology](index.html?topic=arms-technology) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 29 statutes) and [Arms transfers and technology](index.html?topic=arms-technology) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Atomic Energy Act](aea-1954.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

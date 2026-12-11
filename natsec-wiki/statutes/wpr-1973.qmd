@@ -14,7 +14,7 @@ cite: Pub. L. 93-148; 87 Stat. 555; 50 U.S.C. 1541-1550
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 93-148, 87 Stat. 555](https://www.govinfo.gov/link/statute/87/555 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 1541-1550](https://www.govinfo.gov/link/uscode/50/1541?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 93-148, 87 Stat. 555](https://www.govinfo.gov/link/statute/87/555 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1508/pdf/COMPS-1508.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1541-1550](https://www.govinfo.gov/link/uscode/50/1541?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

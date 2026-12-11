@@ -14,7 +14,7 @@ cite: Pub. L. 114-113; 129 Stat. 2935; 6 U.S.C. 1501-1510
 [Intelligence]{.topic-badge .topic-intelligence} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 114-113, 129 Stat. 2935](https://www.govinfo.gov/link/plaw/114/public/113 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [6 U.S.C. 1501-1510](https://www.govinfo.gov/link/uscode/6/1501?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 114-113, 129 Stat. 2935](https://www.govinfo.gov/link/plaw/114/public/113 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ113/html/PLAW-114publ113.htm#:~:text=Page%20129%20STAT.%202935 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [6 U.S.C. 1501-1510](https://www.govinfo.gov/link/uscode/6/1501?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ Running on short extensions. The original ten-year term ended September 30, 2025
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Homeland Security Act](hsa-2002.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

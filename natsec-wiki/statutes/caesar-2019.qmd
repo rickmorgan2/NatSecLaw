@@ -14,7 +14,7 @@ cite: Pub. L. 116-92; 133 Stat. 1198; 22 U.S.C. 8791 note
 [Emergency powers]{.topic-badge .topic-emergencies} [Repealed]{.status .status-repealed} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 116-92, 133 Stat. 1198](https://www.govinfo.gov/link/plaw/116/public/92 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 8791 note](https://www.govinfo.gov/link/uscode/22/8791?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 116-92, 133 Stat. 1198](https://www.govinfo.gov/link/plaw/116/public/92 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%202291 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 8791 note](https://www.govinfo.gov/link/uscode/22/8791?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -52,7 +52,7 @@ Enacted the Caesar Act as Title LXXIV of Division F: sanctions on foreign person
 :::
 
 ::: {.change}
-[2024]{.change-year} [Extended]{.change-action .action-extended} by the [FY2025 NDAA](../ndaa-history.qmd#fy2025), sec. 5123 ([138 Stat. 2436](https://www.govinfo.gov/link/statute/138/2436 "Enacted text on GovInfo, at the page where the section begins"))
+[2024]{.change-year} [Extended]{.change-action .action-extended} by the [FY2025 NDAA](../ndaa-history.qmd#fy2025), sec. 5123 ([138 Stat. 2436](https://www.govinfo.gov/link/statute/138/2436 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ159/html/PLAW-118publ159.htm#:~:text=Page%20138%20STAT.%202436 "GovInfo web page, opened where the section begins"))
 
 Extended the act's sunset (Sec. 7438) to December 31, 2029.
 
@@ -61,7 +61,7 @@ Extended the act's sunset (Sec. 7438) to December 31, 2029.
 :::
 
 ::: {.change}
-[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8369 ([139 Stat. 1905](https://www.govinfo.gov/link/statute/139/1905 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Repealed]{.change-action .action-repealed} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8369 ([139 Stat. 1905](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=1189 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201905 "GovInfo web page, opened where the section begins"))
 
 Repealed the act. The President must report to Congress within 90 days, and every 180 days for four years after that, certifying whether the Syrian government meets conditions the section lists.
 
@@ -71,7 +71,7 @@ Repealed the act. The President must report to Congress within 90 days, and ever
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

@@ -19,7 +19,7 @@ The manifest is rebuilt from `data/` on every render, so it always matches the p
 
 ## Documents
 
-One row per statute, `r nrow(statutes)` in all.
+One row per statute or executive order, `r nrow(statutes)` in all.
 
 ```{r}
 statutes |>

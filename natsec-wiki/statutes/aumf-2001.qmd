@@ -14,7 +14,7 @@ cite: Pub. L. 107-40; 115 Stat. 224; 50 U.S.C. 1541 note
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 107-40, 115 Stat. 224](https://www.govinfo.gov/link/plaw/107/public/40 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 1541 note](https://www.govinfo.gov/link/uscode/50/1541?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 107-40, 115 Stat. 224](https://www.govinfo.gov/link/plaw/107/public/40 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-107publ40/html/PLAW-107publ40.htm#:~:text=Page%20115%20STAT.%20224 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1541 note](https://www.govinfo.gov/link/uscode/50/1541?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,11 +39,13 @@ In force with no sunset. It survived the December 2025 repeal of the two Iraq au
 ## Changes by later laws
 
 ::: {.change}
-[2011]{.change-year} [Clarified]{.change-action .action-clarified} by the [FY2012 NDAA](../ndaa-history.qmd#fy2012), sec. 1021 ([125 Stat. 1562](https://www.govinfo.gov/link/statute/125/1562 "Enacted text on GovInfo, at the page where the section begins"))
+[2011]{.change-year} [Clarified]{.change-action .action-clarified} by the [FY2012 NDAA](../ndaa-history.qmd#fy2012), sec. 1021 ([125 Stat. 1562](https://www.govinfo.gov/link/statute/125/1562 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-112publ81/html/PLAW-112publ81.htm#:~:text=Page%20125%20STAT.%201562 "GovInfo web page, opened where the section begins"))
 
 Affirmed, without amending the AUMF, that it includes authority to detain covered persons, defined to include members and substantial supporters of al-Qaeda, the Taliban, and associated forces.
 
 [How it got in:]{.change-label} [Both bills](../ndaa.qmd#routes). The House bill (sec. 1034) affirmed the armed conflict; the Senate amendment (sec. 1031) affirmed detention authority. The House receded to the Senate text. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-112hrpt329))
+
+[Signing statement:]{.change-label} Signing the act on December 31, 2011, President Obama wrote that the section 'breaks no new ground and is unnecessary' because the 2001 AUMF already included the authority. ([read it](https://www.govinfo.gov/content/pkg/DCPD-201100978/html/DCPD-201100978.htm))
 
 :::
 

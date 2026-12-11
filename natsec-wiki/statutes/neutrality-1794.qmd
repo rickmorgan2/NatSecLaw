@@ -14,7 +14,7 @@ cite: 1 Stat. 381; 18 U.S.C. 958-962
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [1 Stat. 381](https://www.govinfo.gov/link/statute/1/381 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [18 U.S.C. 958-962](https://www.govinfo.gov/link/uscode/18/960?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [1 Stat. 381](https://www.govinfo.gov/link/statute/1/381 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [Wikisource](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/3rd_Congress/1st_Session/Chapter_50 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [18 U.S.C. 958-962](https://www.govinfo.gov/link/uscode/18/960?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

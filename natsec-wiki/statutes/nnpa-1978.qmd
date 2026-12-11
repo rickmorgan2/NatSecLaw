@@ -14,7 +14,7 @@ cite: Pub. L. 95-242; 92 Stat. 120; 22 U.S.C. 3201 et seq.
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 95-242, 92 Stat. 120](https://www.govinfo.gov/link/statute/92/120 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [22 U.S.C. 3201 et seq.](https://www.govinfo.gov/link/uscode/22/3201?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 95-242, 92 Stat. 120](https://www.govinfo.gov/link/statute/92/120 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [22 U.S.C. ch. 47 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap47.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 3201 et seq.](https://www.govinfo.gov/link/uscode/22/3201?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

@@ -14,7 +14,7 @@ cite: 22 U.S.C. 1 et seq.
 [Constitution and Code]{.topic-badge .topic-foundations} [In force]{.status .status-in-force} [Code title overview]{.layer-badge}
 :::
 ::: {.cite-law}
-[Codified]{.cite-label} [22 U.S.C. 1 et seq.](https://www.govinfo.gov/app/collection/uscode/2024/title22 "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Codified]{.cite-label} [22 U.S.C. 1 et seq.](https://www.govinfo.gov/app/collection/uscode/2024/title22 "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

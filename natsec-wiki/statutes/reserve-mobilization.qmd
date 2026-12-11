@@ -14,7 +14,7 @@ cite: Pub. L. 82-476; 66 Stat. 481; 10 U.S.C. 12301-12304b, 12406
 [Military at home]{.topic-badge .topic-military-at-home} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 82-476, 66 Stat. 481](https://www.govinfo.gov/link/statute/66/481 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 12301-12304b, 12406](https://www.govinfo.gov/link/uscode/10/12301?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 82-476, 66 Stat. 481](https://www.govinfo.gov/link/statute/66/481 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [10 U.S.C. ch. 1209 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleE-partII-chap1209.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 12301-12304b, 12406](https://www.govinfo.gov/link/uscode/10/12301?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -42,7 +42,7 @@ In force. On December 23, 2025 the Supreme Court, in Trump v. Illinois, left in 
 ## Changes by later laws
 
 ::: {.change}
-[2011]{.change-year} [Amended]{.change-action .action-amended} by the [FY2012 NDAA](../ndaa-history.qmd#fy2012), sec. 515 ([125 Stat. 1394](https://www.govinfo.gov/link/statute/125/1394 "Enacted text on GovInfo, at the page where the section begins"))
+[2011]{.change-year} [Amended]{.change-action .action-amended} by the [FY2012 NDAA](../ndaa-history.qmd#fy2012), sec. 515 ([125 Stat. 1394](https://www.govinfo.gov/link/statute/125/1394 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-112publ81/html/PLAW-112publ81.htm#:~:text=Page%20125%20STAT.%201394 "GovInfo web page, opened where the section begins"))
 
 Added 10 U.S.C. 12304a: the Secretary of Defense may order federal reserve units to active duty for up to 120 days to respond to a major disaster or emergency when a governor asks for federal help.
 
@@ -51,7 +51,7 @@ Added 10 U.S.C. 12304a: the Secretary of Defense may order federal reserve units
 :::
 
 ::: {.change}
-[2011]{.change-year} [Amended]{.change-action .action-amended} by the [FY2012 NDAA](../ndaa-history.qmd#fy2012), sec. 516 ([125 Stat. 1395](https://www.govinfo.gov/link/statute/125/1395 "Enacted text on GovInfo, at the page where the section begins"))
+[2011]{.change-year} [Amended]{.change-action .action-amended} by the [FY2012 NDAA](../ndaa-history.qmd#fy2012), sec. 516 ([125 Stat. 1395](https://www.govinfo.gov/link/statute/125/1395 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-112publ81/html/PLAW-112publ81.htm#:~:text=Page%20125%20STAT.%201395 "GovInfo web page, opened where the section begins"))
 
 Added 10 U.S.C. 12304b: a service secretary may order Selected Reserve units to active duty, without their consent, for up to 365 days for preplanned missions in support of the combatant commands.
 

@@ -61,7 +61,7 @@ check_phone <- function(docs, pages) {
 check_site <- function(root) {
   docs <- file.path(root, "docs")
   if (!file.exists(file.path(docs, "index.html"))) stop("docs/ is empty. Render first.", call. = FALSE)
-  phone_pages <- c("index.html", "graph.html", "statutes/wpr-1973.html", "statutes/fmf.html",
+  phone_pages <- c("index.html", "graph.html", "statutes/wpr-1973.html", "statutes/eo-12333.html", "statutes/fmf.html",
                    "cases/youngstown-1952.html", "study/index.html", "study/units/purse.html",
                    "study/flashcards.html", "study/glossary.html", "whos-who.html", "sources.html",
                    "ndaa.html", "ndaa-history.html", "cases/index.html", "statutes/index.html", "in-flux.html")

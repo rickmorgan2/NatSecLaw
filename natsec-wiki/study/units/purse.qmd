@@ -32,7 +32,7 @@ The annual law that provides the Defense Department's money. The NDAA sets polic
 
 [Study note.]{.reading-note-label} Learn the title structure (personnel, operation and maintenance, procurement, research, and so on), then the Title VIII general provisions, where standing limits on the use of funds live. Keep the [NDAA](../../statutes/ndaa-annual.qmd) in mind as its authorizing counterpart.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="defense-approps-annual"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm#:~:text=Page%20140%20STAT.%20174)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="defense-approps-annual"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="sfops-approps-annual"}
@@ -42,7 +42,7 @@ The annual law that funds the State Department and foreign assistance, including
 
 [Study note.]{.reading-note-label} Find Title IV, which funds FMF, IMET, and peacekeeping, and the Title VII general provisions numbered from Sec. 7001, which carry standing conditions such as the coup restriction. Much foreign aid policy is set here each year.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sfops-approps-annual"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm#:~:text=Page%20140%20STAT.%20513)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sfops-approps-annual"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="antideficiency"}
@@ -52,7 +52,7 @@ The fiscal law that makes the purse enforceable. Federal officials may not spend
 
 [Study note.]{.reading-note-label} Read 31 U.S.C. 1341 and 1342 first: no spending beyond or ahead of an appropriation, and no voluntary services except in emergencies. Together they decide what stops and what continues in a shutdown.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/33/1257), [current code](https://www.govinfo.gov/link/uscode/31/1341?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="antideficiency"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/33/1257) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13.htm), [current code](https://www.govinfo.gov/link/uscode/31/1341?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="antideficiency"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="impoundment-1974"}
@@ -62,7 +62,7 @@ Title X of the Congressional Budget and Impoundment Control Act of 1974. It requ
 
 [Study note.]{.reading-note-label} Read Secs. 1012 and 1013 for the two kinds of impoundment, rescissions and deferrals, and Sec. 1016 for the Comptroller General's power to sue. The disputes since 2025 over pocket rescissions turn on these sections.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/88/332), [current code](https://www.govinfo.gov/link/uscode/2/683?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="impoundment-1974"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/88/332) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap17B.htm), [current code](https://www.govinfo.gov/link/uscode/2/683?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="impoundment-1974"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="sec8005-transfer"}
@@ -72,7 +72,7 @@ The recurring section of the annual Defense appropriations act that lets the Sec
 
 [Study note.]{.reading-note-label} Read for its limits: an annual cap, higher-priority needs based on unforeseen military requirements, never an item Congress denied, and prompt notice. The 2019 border barrier transfers tested those limits.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec8005-transfer"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm#:~:text=Page%20140%20STAT.%20196)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec8005-transfer"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="sec7008-coup"}
@@ -82,7 +82,7 @@ Bars the use of foreign assistance funds to finance assistance directly to the g
 
 [Study note.]{.reading-note-label} Read the trigger, a duly elected head of government deposed by a coup or decree in which the military plays a decisive role, then the exceptions and how aid resumes. The fiscal 2026 act added a national security waiver.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec7008-coup"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm#:~:text=Page%20140%20STAT.%20539)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec7008-coup"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="case-church-1973"}
@@ -92,7 +92,7 @@ The funding cutoff that ended U.S. combat in Indochina. Section 307 of the Secon
 
 [Study note.]{.reading-note-label} The clearest case of Congress ending a war through the purse: a dated bar on funds for U.S. combat in or over Indochina.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/87/129)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="case-church-1973"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/87/129) (scan), [readable text](https://www.everycrsreport.com/reports/RL33803.html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="case-church-1973"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="boland-1982"}
@@ -102,7 +102,7 @@ A series of appropriations limits on U.S. support for the Contras fighting Nicar
 
 [Study note.]{.reading-note-label} Compare the drafting across the series: the 1982 bar turned on purpose, funds 'for the purpose of' overthrowing Nicaragua's government, while the 1984 version barred any direct or indirect support by the agencies involved in intelligence activities.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/98/1935)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="boland-1982"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/98/1935) (scan), [readable text](https://www.everycrsreport.com/reports/RS20775.html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="boland-1982"> I have read this</label>
 :::
 
 ### Court cases

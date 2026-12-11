@@ -14,7 +14,7 @@ cite: Pub. L. 119-111; 140 Stat. 1026
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 119-111, 140 Stat. 1026](https://www.govinfo.gov/link/plaw/119/public/111 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 119-111, 140 Stat. 1026](https://www.govinfo.gov/link/plaw/119/public/111 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm#:~:text=Page%20140%20STAT.%201026 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -42,7 +42,7 @@ Signed September 18, 2026, as Division A of Pub. L. 119-111. The division ends f
 ## Changes it made to other laws
 
 ::: {.change data-statute="iran-sanctions-1996"}
-[2026]{.change-year} [Extended]{.change-action .action-extended} [Iran Sanctions Act](iran-sanctions-1996.qmd), by sec. 201 ([140 Stat. 1048](https://www.govinfo.gov/link/statute/140/1048 "Enacted text on GovInfo, at the page where the section begins"))
+[2026]{.change-year} [Extended]{.change-action .action-extended} [Iran Sanctions Act](iran-sanctions-1996.qmd), by sec. 201 ([140 Stat. 1048](https://www.govinfo.gov/content/pkg/PLAW-119publ111/pdf/PLAW-119publ111.pdf#page=24 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm#:~:text=Page%20140%20STAT.%201048 "GovInfo web page, opened where the section begins"))
 
 Extended the act from December 31, 2026 to December 31, 2031.
 
@@ -57,7 +57,7 @@ Replaced the end date the 2016 act had set, December 31, 2026, with December 31,
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Iran Sanctions Act](iran-sanctions-1996.qmd), [Iran Sanctions Extension Act](isa-extension-2016.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

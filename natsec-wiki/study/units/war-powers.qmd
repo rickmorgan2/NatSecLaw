@@ -31,7 +31,7 @@ Passed over President Nixon's veto, the War Powers Resolution is Congress's fram
 
 [Study note.]{.reading-note-label} Read Secs. 3, 4(a)(1), and 5(b) and (c) together: consultation, the 48-hour report, the 60-day clock, and the concurrent resolution that [INS v. Chadha](../../cases/chadha-1983.qmd) called into question. Then read Sec. 8: authority to use force is not to be inferred from appropriations acts or treaties.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/87/555), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="wpr-1973"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/87/555) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1508/pdf/COMPS-1508.pdf), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="wpr-1973"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-use-of-force data-statute="tonkin-1964"}
@@ -41,7 +41,7 @@ A joint resolution approving 'all necessary measures' by the President to repel 
 
 [Study note.]{.reading-note-label} Read it as the background to the War Powers Resolution: approval of 'all necessary measures' with no end date other than a presidential determination or a concurrent resolution. Congress repealed it in a 1971 law.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/78/384)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="tonkin-1964"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/78/384) (scan), [readable text](https://www.archives.gov/milestone-documents/tonkin-gulf-resolution)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="tonkin-1964"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-use-of-force data-statute="aumf-gulf-1991"}
@@ -51,7 +51,7 @@ Authorized the President to use force under U.N. Security Council Resolution 678
 
 [Study note.]{.reading-note-label} Note the structure: force tied to Security Council Resolution 678, a presidential determination to Congress before force is used, and a statement that it is the specific authorization the War Powers Resolution requires.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/105/3), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-gulf-1991"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/105/3) (scan), [readable text](https://en.wikisource.org/wiki/Authorization_for_Use_of_Military_Force_Against_Iraq_Resolution), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-gulf-1991"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-use-of-force data-statute="aumf-2001"}
@@ -61,7 +61,7 @@ Enacted a week after the September 11 attacks, this joint resolution authorizes 
 
 [Study note.]{.reading-note-label} Read Sec. 2(a) word by word. The authority runs to those connected with the September 11 attacks, so its use against groups formed later rests on how that link is read. Note what is absent: a named enemy, a geographic limit, and an end date.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/40), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-2001"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/40), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ40/html/PLAW-107publ40.htm#:~:text=Page%20115%20STAT.%20224), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-2001"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-use-of-force data-statute="aumf-iraq-2002"}
@@ -71,7 +71,7 @@ Authorized the President to use the armed forces to defend U.S. national securit
 
 [Study note.]{.reading-note-label} Read it beside the 1991 authorization. Both tie force to Security Council resolutions and declare themselves specific statutory authorization, but this one adds the broader purpose of defending against the continuing threat posed by Iraq. Both were repealed in December 2025.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/243), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-iraq-2002"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/243), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ243/html/PLAW-107publ243.htm#:~:text=Page%20116%20STAT.%201498), [current code](https://www.govinfo.gov/link/uscode/50/1541?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aumf-iraq-2002"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-use-of-force data-statute="unpa-1945"}
@@ -81,7 +81,7 @@ Governs U.S. participation in the United Nations: how representatives are appoin
 
 [Study note.]{.reading-note-label} Read Sec. 5, which lets the President carry out Security Council sanctions, and Sec. 6, which requires Congress to approve any agreement placing U.S. forces at the Council's disposal; none has been concluded. Compare the 1991 authorization, in which Congress itself authorized force to carry out a Council resolution.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/59/619), [current code](https://www.govinfo.gov/link/uscode/22/287?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="unpa-1945"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/59/619) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1090/pdf/COMPS-1090.pdf), [current code](https://www.govinfo.gov/link/uscode/22/287?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="unpa-1945"> I have read this</label>
 :::
 
 ### Court cases

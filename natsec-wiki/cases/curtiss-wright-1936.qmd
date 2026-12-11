@@ -11,7 +11,7 @@ topic: Constitution and Code
 [Constitution and Code]{.topic-badge .topic-foundations} [Supreme Court]{.status .status-case} [Decided December 21, 1936]{.cite} [7 to 1]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [299 U.S. 304](https://www.govinfo.gov/content/pkg/USREPORTS-299/pdf/USREPORTS-299-304.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [299 U.S. 304](https://www.govinfo.gov/content/pkg/USREPORTS-299/pdf/USREPORTS-299-304.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

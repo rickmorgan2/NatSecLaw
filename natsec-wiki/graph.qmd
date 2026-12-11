@@ -1,6 +1,6 @@
 ---
 title: "Knowledge graph"
-subtitle: "Each node is a statute. Each line is a documented relationship between two statutes."
+subtitle: "Each node is a statute, an executive order, or a Supreme Court case. Each line is a documented relationship between two of them."
 toc: false
 page-layout: full
 ---
@@ -14,7 +14,7 @@ cases    <- load_cases()
 short_of <- c(stats::setNames(statutes$short, statutes$id), stats::setNames(cases$short, cases$id))
 ```
 
-**How to use it.** Statutes are circles, squares, and triangles; Supreme Court cases are diamonds. Pick a topic to fade the others, or narrow by code title or layer. A law shows under every topic it has; its color is its lead topic. Select a statute to see what it is and to filter the table below to its connections; select a line to see why two statutes are linked. Switch to **Authority layers** to see the hierarchy from the Constitution down to single code sections. On a phone, pinch to zoom, drag to move around, and use **Full screen** for more room.
+**How to use it.** Statutes and executive orders are circles, squares, and triangles; Supreme Court cases are diamonds. Pick a topic to fade the others, or narrow by code title or layer. A law shows under every topic it has; its color is its lead topic. Select a statute to see what it is and to filter the table below to its connections; select a line to see why two statutes are linked. Switch to **Authority layers** to see the hierarchy from the Constitution down to single code sections. On a phone, pinch to zoom, drag to move around, and use **Full screen** for more room.
 
 ::: {#graph-stage .graph-stage}
 
@@ -109,7 +109,7 @@ case_nodes <- cases |>
     id, kind = "case", label = short,
     value = as.integer(purrr::map_int(statutes, length)),
     color = unname(topic_colors[topic]), basecolor = color,
-    shape = "diamond", level = 5L, topic, topics = purrr::map_chr(topics, paste, collapse = " "),
+    shape = "diamond", level = 6L, topic, topics = purrr::map_chr(topics, paste, collapse = " "),
     layer = "case", historic = FALSE, titles = "",
     fulltitle = paste0(name, ", ", citation, " (", year, ")"), year,
     status_label = "Court case", layer_label = "Supreme Court", topic_label = topic_text,

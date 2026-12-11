@@ -14,7 +14,7 @@ cite: Pub. L. 80-759; 62 Stat. 604; 50 U.S.C. 3801 et seq.
 [Defense organization]{.topic-badge .topic-organization} [Partly expired]{.status .status-partly-expired} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 80-759, 62 Stat. 604](https://www.govinfo.gov/link/statute/62/604 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 3801 et seq.](https://www.govinfo.gov/link/uscode/50/3801?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 80-759, 62 Stat. 604](https://www.govinfo.gov/link/statute/62/604 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-527/pdf/COMPS-527.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3801 et seq.](https://www.govinfo.gov/link/uscode/50/3801?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ The registration requirement is in force. Authority to induct expired on July 1,
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 535 ([139 Stat. 871](https://www.govinfo.gov/link/statute/139/871 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 535 ([139 Stat. 871](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=155 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%20871 "GovInfo web page, opened where the section begins"))
 
 Rewrote Sec. 3 so that men aged 18 to 26 are registered automatically by the Selective Service System, using information from federal agencies, effective one year after enactment.
 

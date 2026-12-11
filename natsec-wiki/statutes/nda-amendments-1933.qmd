@@ -14,7 +14,7 @@ cite: Pub. L. 73-64; 48 Stat. 153
 [Military at home]{.topic-badge .topic-military-at-home} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 73-64, 48 Stat. 153](https://www.govinfo.gov/link/statute/48/153 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 73-64, 48 Stat. 153](https://www.govinfo.gov/link/statute/48/153 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

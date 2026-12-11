@@ -78,7 +78,7 @@ change_card <- function(r, first) {
   # link a page once; a second change in the same section gets the cite as text
   pg <- if (is.na(r$stat_link)) "" else if (r$stat_link %in% seen_urls) paste0(" (", r$stat, ")") else {
     seen_urls <<- c(seen_urls, r$stat_link)
-    paste0(" ([", r$stat, "](", r$stat_link, "))")
+    paste0(" ([", r$stat, "](", r$stat_link, ")", if (!is.na(r$text_link)) paste0(", [readable text](", r$text_link, ")"), ")")
   }
   label <- \(x) paste0("[", x, "]{.change-label} ")
   parts <- c(
@@ -92,6 +92,8 @@ change_card <- function(r, first) {
            link_wiki(r$what, statutes, prefix = "statutes/")),
     if (!is.na(r$route)) paste0(label("How it got in:"), route_labels[[r$route]], ". ",
                                 link_wiki(dplyr::coalesce(r$route_note, ""), statutes, prefix = "statutes/")),
+    if (!is.na(r$signing)) paste0(label("Signing statement:"), link_wiki(r$signing, statutes, prefix = "statutes/"),
+                                  " ([read it](", r$signing_url, "))"),
     if (!r$action %in% c("repealed", "superseded")) paste0(label("Since then:"), since_txt(r))
   )
   c(paste0("::: {.change data-statute=\"", s$id, "\"}"), paste(parts, collapse = "\n\n"), ":::", "")
@@ -104,7 +106,9 @@ for (i in seq_len(nrow(listed))) {
     dplyr::arrange(action != "enacted", as.integer(stringr::str_extract(section, "\\d+")))
   cat("\n\n### Fiscal ", a$fy, " {#fy", a$fy, "}\n\n", sep = "")
   cat("**", a$title, ".** ", a$highlights, "\n\n", sep = "")
-  cat("[", a$bill, ", [Pub. L. ", a$public_law, "](", a$act_url, "), ", a$stat, "; became law ", long_date(a$enacted), ".",
+  text <- plaw_text_url(a$public_law)
+  cat("[", a$bill, ", [Pub. L. ", a$public_law, "](", a$act_url, ")", if (!is.na(text)) paste0(" ([readable text](", text, "))"),
+      ", ", a$stat, "; became law ", long_date(a$enacted), ".",
       if (!is.na(a$note)) paste0(" ", a$note),
       if (!is.na(a$statement_url)) paste0(if (grepl("^Joint", a$statement_label)) " [" else " Explanatory statement: [", a$statement_label, "](", a$statement_url, ").")
       else " Its conference report predates GovInfo's collection, so no explanatory statement is linked.",

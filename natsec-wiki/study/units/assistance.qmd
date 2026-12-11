@@ -31,7 +31,7 @@ The basic law of U.S. foreign aid. It separated economic from military assistanc
 
 [Study note.]{.reading-note-label} Skim the architecture: Part I for development, Part II for security assistance, the human rights conditions in Secs. 116 and 502B, and advance notice to Congress in Sec. 634A. Several readings in this unit are sections of this act or conditions on it.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/75/424), [current code](https://www.govinfo.gov/link/uscode/22/2151?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="faa-1961"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/75/424) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1071/pdf/COMPS-1071.pdf), [current code](https://www.govinfo.gov/link/uscode/22/2151?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="faa-1961"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="imet"}
@@ -41,7 +41,7 @@ Grant-funded professional military education and training, in the United States 
 
 [Study note.]{.reading-note-label} Read Sec. 541 for who may be trained, including civilians, and why: professionalization, civilian control of the military, and respect for human rights as well as technical skill.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/732), [current code](https://www.govinfo.gov/link/uscode/22/2347?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="imet"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/732) (scan), [current code](https://www.govinfo.gov/link/uscode/22/2347?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="imet"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="pko-551"}
@@ -51,7 +51,7 @@ Authority to assist friendly countries and international organizations with peac
 
 [Study note.]{.reading-note-label} Read Sec. 551, and note what the account does not pay for: U.S. assessed dues for UN peacekeeping come from a separate State Department account.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/92/736), [current code](https://www.govinfo.gov/link/uscode/22/2348?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="pko-551"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/92/736) (scan), [current code](https://www.govinfo.gov/link/uscode/22/2348?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="pko-551"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="seccoop-2016"}
@@ -61,7 +61,7 @@ The FY2017 defense authorization gathered dozens of scattered Defense Department
 
 [Study note.]{.reading-note-label} Read 10 U.S.C. 333, the global train-and-equip authority, which needs State Department concurrence, and 10 U.S.C. 383 on assessment, monitoring, and evaluation. Section 333 was an Insurrection Act section until 2016, so check the date of anything you read that cites it.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/328), [current code](https://www.govinfo.gov/link/uscode/10/333?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="seccoop-2016"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/328), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202497), [current code](https://www.govinfo.gov/link/uscode/10/333?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="seccoop-2016"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="leahy-laws"}
@@ -81,7 +81,7 @@ Enacted as Title V of Division J of the Further Consolidated Appropriations Act,
 
 [Study note.]{.reading-note-label} Read for the method: a ten-year strategy, priority countries, country plans with reports to Congress, and a dedicated fund. Check the status note for what has expired.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/116/public/94), [current code](https://www.govinfo.gov/link/uscode/22/9801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="gfa-2019"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/116/public/94), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ94/html/PLAW-116publ94.htm#:~:text=Page%20133%20STAT.%203060), [current code](https://www.govinfo.gov/link/uscode/22/9801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="gfa-2019"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="wps-2017"}
@@ -91,7 +91,7 @@ Makes it U.S. policy to promote the meaningful participation of women in conflic
 
 [Study note.]{.reading-note-label} Read for what it requires: a government-wide strategy with agency plans, training for diplomatic, development, and defense personnel, and reports to Congress.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/68), [current code](https://www.govinfo.gov/link/uscode/22/2152j?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="wps-2017"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/68), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ68/html/PLAW-115publ68.htm#:~:text=Page%20131%20STAT.%201202), [current code](https://www.govinfo.gov/link/uscode/22/2152j?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="wps-2017"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="wiesel-2018"}
@@ -101,7 +101,7 @@ Declares that preventing genocide and other atrocities is a national interest of
 
 [Study note.]{.reading-note-label} Read for the policy that preventing atrocities is a national security interest, and for the annual report to Congress on atrocity risks and the government's response.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/441), [current code](https://www.govinfo.gov/link/uscode/22/2656?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="wiesel-2018"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/441), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ441/html/PLAW-115publ441.htm#:~:text=Page%20132%20STAT.%205586), [current code](https://www.govinfo.gov/link/uscode/22/2656?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="wiesel-2018"> I have read this</label>
 :::
 
 Also read: [Title 10 and Title 50: neighboring titles](../../title10-title50.qmd#neighboring-titles).

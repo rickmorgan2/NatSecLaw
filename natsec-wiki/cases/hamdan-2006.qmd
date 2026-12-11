@@ -11,7 +11,7 @@ topic: Use of force
 [Use of force]{.topic-badge .topic-use-of-force} [Supreme Court]{.status .status-case} [Decided June 29, 2006]{.cite} [5 to 3]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [548 U.S. 557](https://www.govinfo.gov/content/pkg/USREPORTS-548/pdf/USREPORTS-548-557.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [548 U.S. 557](https://www.govinfo.gov/content/pkg/USREPORTS-548/pdf/USREPORTS-548-557.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

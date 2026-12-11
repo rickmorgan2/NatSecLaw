@@ -14,7 +14,7 @@ cite: Pub. L. 119-75; 140 Stat. 539
 [Power of the purse]{.topic-badge .topic-purse} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 119-75, 140 Stat. 539](https://www.govinfo.gov/link/plaw/119/public/75 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 119-75, 140 Stat. 539](https://www.govinfo.gov/link/plaw/119/public/75 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm#:~:text=Page%20140%20STAT.%20539 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

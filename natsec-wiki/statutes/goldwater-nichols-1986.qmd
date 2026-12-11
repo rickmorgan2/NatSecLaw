@@ -14,7 +14,7 @@ cite: Pub. L. 99-433; 100 Stat. 992; 10 U.S.C. 151 et seq.
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 99-433, 100 Stat. 992](https://www.govinfo.gov/link/statute/100/992 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 151 et seq.](https://www.govinfo.gov/link/uscode/10/151?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 99-433, 100 Stat. 992](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=1 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [10 U.S.C. ch. 5 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap5.htm "Text that is easier to read and search"){.cite .cite-link} [10 U.S.C. ch. 6 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 151 et seq.](https://www.govinfo.gov/link/uscode/10/151?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -41,7 +41,7 @@ In force as amended, with notable adjustments in the FY2017 defense authorizatio
 ## Changes by later laws
 
 ::: {.change}
-[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 921 ([130 Stat. 2351](https://www.govinfo.gov/link/statute/130/2351 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 921 ([130 Stat. 2351](https://www.govinfo.gov/link/statute/130/2351 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202351 "GovInfo web page, opened where the section begins"))
 
 Rewrote the Chairman's functions (10 U.S.C. 153) around strategic direction and planning, global military integration, including advice on moving forces among the combatant commands to meet threats that cross regions and domains, joint readiness, and joint capability development. It lengthened the Chairman's term from two years to four, starting in 2019, and let the other Joint Chiefs give military advice after first informing the Secretary and the Chairman.
 
@@ -50,7 +50,7 @@ Rewrote the Chairman's functions (10 U.S.C. 153) around strategic direction and 
 :::
 
 ::: {.change}
-[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 924 ([130 Stat. 2358](https://www.govinfo.gov/link/statute/130/2358 "Enacted text on GovInfo, at the page where the section begins"))
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 924 ([130 Stat. 2358](https://www.govinfo.gov/link/statute/130/2358 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202358 "GovInfo web page, opened where the section begins"))
 
 Changed the 1986 rule that the military departments assign all their forces to the combatant commands: they now assign specified forces as the Secretary of Defense directs, and forces not assigned stay with their departments (10 U.S.C. 162).
 
@@ -61,7 +61,7 @@ Changed the 1986 rule that the military departments assign all their forces to t
 ## Changes it made to other laws
 
 ::: {.change data-statute="nsa-1947"}
-[1986]{.change-year} [Amended]{.change-action .action-amended} [National Security Act](nsa-1947.qmd), by secs. 203 and 603 ([100 Stat. 1011](https://www.govinfo.gov/link/statute/100/1011 "Enacted text on GovInfo, at the page where the section begins"))
+[1986]{.change-year} [Amended]{.change-action .action-amended} [National Security Act](nsa-1947.qmd), by secs. 203 and 603 ([100 Stat. 1011](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=20 "Enacted text on GovInfo, at the page where the section begins"))
 
 Rebuilt the defense structure the 1947 act created, mostly by amending [Title 10](title10-usc.qmd), where those provisions had moved by 1986: it made the Chairman of the Joint Chiefs the principal military adviser to the President, the National Security Council, and the Secretary of Defense, and ran the chain of command from the President through the Secretary to the combatant commanders. It changed the 1947 act itself in two places. Sec. 203 let the Chairman attend and take part in Council meetings (sec. 101(e); the current text, 50 U.S.C. 3021(c)(2), lists the Chairman among the officials the President may designate to attend). Sec. 603 (100 Stat. 1074) required an annual National Security Strategy report from the President, due with the budget (sec. 104, renumbered 108 in 1992; 50 U.S.C. 3043).
 
@@ -75,7 +75,7 @@ Replaced the combatant command provision the 1958 act wrote (sec. 202(j) of the 
 :::
 
 ::: {.change data-statute="title10-usc"}
-[1986]{.change-year} [Amended]{.change-action .action-amended} [Title 10 U.S.C.](title10-usc.qmd), by Titles I to V ([100 Stat. 994](https://www.govinfo.gov/link/statute/100/994 "Enacted text on GovInfo, at the page where the section begins"))
+[1986]{.change-year} [Amended]{.change-action .action-amended} [Title 10 U.S.C.](title10-usc.qmd), by Titles I to V ([100 Stat. 994](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=3 "Enacted text on GovInfo, at the page where the section begins"))
 
 Rewrote the defense organization chapters of Title 10: the Department and the Secretary of Defense (chapter 2); the Joint Chiefs, with the Chairman as principal military adviser to the President, the National Security Council, and the Secretary, a new Vice Chairman, and the Joint Staff under the Chairman (chapter 5); the combatant commands and their commanders' authority (chapter 6); joint officer management, with joint duty required for promotion to general or flag rank (Title IV); and the headquarters staffs of the military departments (Title V).
 

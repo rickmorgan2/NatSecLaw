@@ -137,7 +137,13 @@ main.content .cite-bar p { font-family: $font-family-sans-serif; }
   text-transform: uppercase;
   color: $ink-soft;
 }
-.cite-law .cite + .cite-label { margin-left: 0.6rem; }
+.cite-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.45rem;
+  align-items: center;
+  margin-right: 0.6rem;
+}
 
 .topic-badge {
   padding: 0.05rem 0.55rem;
@@ -738,6 +744,7 @@ body.graph-full-open { overflow: hidden; }
 .stack-framework    { border-left-color: #3d5476; }
 .stack-authorizing  { border-left-color: #6a7f9e; }
 .stack-provision    { border-left-color: #a3b2c7; }
+.stack-order        { border-left-color: #b9a27a; }
 .stack-code         { border-left-color: #cfd6df; background: #fbfbfc; }
 
 .stack-head {

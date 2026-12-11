@@ -18,6 +18,8 @@
 #               such as defense organization into Title 10, say so.
 #   route       ndaa-annual only: house | senate | both | final (how the provision got in)
 #   route_note  ndaa-annual only: what the explanatory statement says, in brief
+#   signing     optional: what the President's signing statement said about this change, in one
+#               neutral sentence; signing_url links the statement on GovInfo
 #
 # A statute whose status is superseded or repealed needs a superseded or repealed record.
 # Every record needs an edge between `by` and `statute` in data/edges.csv.
@@ -181,6 +183,11 @@
   route_note: >-
     The House bill (sec. 1034) affirmed the armed conflict; the Senate amendment
     (sec. 1031) affirmed detention authority. The House receded to the Senate text.
+  signing: >-
+    Signing the act on December 31, 2011, President Obama wrote that the section 'breaks
+    no new ground and is unnecessary' because the 2001 AUMF already included the
+    authority.
+  signing_url: "https://www.govinfo.gov/content/pkg/DCPD-201100978/html/DCPD-201100978.htm"
 
 - statute: reserve-mobilization
   by: ndaa-annual

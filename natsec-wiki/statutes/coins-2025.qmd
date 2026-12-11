@@ -14,7 +14,7 @@ cite: Pub. L. 119-60; 139 Stat. 1920; DPA Title VIII, 50 U.S.C. 4581-4589
 [Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1920](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [DPA Title VIII, 50 U.S.C. 4581-4589]{.cite}
+[[Enacted]{.cite-label} [Pub. L. 119-60, 139 Stat. 1920](https://www.govinfo.gov/link/plaw/119/public/60 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201920 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [DPA Title VIII, 50 U.S.C. 4581-4589]{.cite}]{.cite-group}
 :::
 ::::
 
@@ -42,7 +42,7 @@ In force until December 18, 2032, seven years after enactment (sec. 8505). The a
 ## Changes by later laws
 
 ::: {.change}
-[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 8501-8531 ([139 Stat. 1920](https://www.govinfo.gov/link/statute/139/1920 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 8501-8531 ([139 Stat. 1920](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=1204 "Enacted text on GovInfo, at the page where the section begins"))
 
 Enacted the Comprehensive Outbound Investment National Security Act as Title LXXXV of Division H: Treasury rules that prohibit, or require notice of, U.S. investments in sensitive technologies in China and other countries of concern, set to expire seven years after enactment.
 
@@ -53,7 +53,7 @@ Enacted the Comprehensive Outbound Investment National Security Act as Title LXX
 ## Changes it made to other laws
 
 ::: {.change data-statute="dpa-1950"}
-[2025]{.change-year} [Amended]{.change-action .action-amended} [Defense Production Act](dpa-1950.qmd), by sec. 8521 ([139 Stat. 1924](https://www.govinfo.gov/link/statute/139/1924 "Enacted text on GovInfo, at the page where the section begins"))
+[2025]{.change-year} [Amended]{.change-action .action-amended} [Defense Production Act](dpa-1950.qmd), by sec. 8521 ([139 Stat. 1924](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=1208 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201924 "GovInfo web page, opened where the section begins"))
 
 Added Title VIII (50 U.S.C. 4581 to 4589), which lets the Treasury Department prohibit U.S. investments in sensitive technologies in China and other countries of concern and requires notice of others. Title VIII has its own end date, December 18, 2032 (sec. 8505), apart from the act's other expiring authorities.
 
@@ -61,7 +61,7 @@ Added Title VIII (50 U.S.C. 4581 to 4589), which lets the Treasury Department pr
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd), [Defense Production Act](dpa-1950.qmd), [IEEPA](ieepa-1977.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

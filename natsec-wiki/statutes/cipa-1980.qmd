@@ -14,7 +14,7 @@ cite: Pub. L. 96-456; 94 Stat. 2025; 18 U.S.C. App. 3
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 96-456, 94 Stat. 2025](https://www.govinfo.gov/link/statute/94/2025 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [18 U.S.C. App. 3]{.cite}
+[[Enacted (scan)]{.cite-label} [Pub. L. 96-456, 94 Stat. 2025](https://www.govinfo.gov/link/statute/94/2025 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1439/pdf/COMPS-1439.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [18 U.S.C. App. 3]{.cite}]{.cite-group}
 :::
 ::::
 
@@ -29,7 +29,7 @@ Sets pretrial and trial procedures for handling classified information in federa
 
 ## Why it matters
 
-It is procedural and creates no new secrecy privilege, but it is what makes prosecutions under the [Espionage Act](espionage-1917.qmd) and terrorism cases workable in ordinary courts.
+It is procedural and creates no new secrecy privilege, but it is what makes prosecutions under the [Espionage Act](espionage-1917.qmd) and terrorism cases workable in ordinary courts. The rules for classifying the information come from [Executive Order 13526](eo-13526.qmd).
 
 ## Current status
 
@@ -39,7 +39,7 @@ In force.
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 6: Intelligence and its oversight](../study/units/intelligence-oversight.qmd) (core reading).
@@ -49,6 +49,7 @@ In force.
 | This statute | Other statute | Note |
 |---|---|---|
 | related to | [Espionage Act](espionage-1917.qmd){.subj} | CIPA procedures make Espionage Act prosecutions workable. |
+| related to | [EO 13526 (classification)](eo-13526.qmd){.subj} | CIPA's trial procedures protect information classified under an executive order, a statute, or a regulation. |
 
 ## Knowledge graph
 
@@ -62,7 +63,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cipa-1980","label":"CIPA","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"cipa-1980.html","title":"<b>Classified Information Procedures Act<\/b><br>1980 | In force | Framework statute"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"}],"edges":[{"from":"cipa-1980","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"CIPA <b>related to<\/b> Espionage Act<br>CIPA procedures make Espionage Act prosecutions workable."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cipa-1980","label":"CIPA","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"cipa-1980.html","title":"<b>Classified Information Procedures Act<\/b><br>1980 | In force | Framework statute"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"eo-13526","label":"EO 13526 (classification)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"eo-13526.html","title":"<b>Executive Order 13526, Classified National Security Information<\/b><br>2009 | In force | Executive order"}],"edges":[{"from":"cipa-1980","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"CIPA <b>related to<\/b> Espionage Act<br>CIPA procedures make Espionage Act prosecutions workable."},{"from":"eo-13526","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"EO 13526 (classification) <b>related to<\/b> Espionage Act<br>The order decides what is classified; the act punishes mishandling national defense information, a separate term."},{"from":"eo-13526","to":"cipa-1980","arrows":"","dashes":true,"color":"#b4bac1","title":"EO 13526 (classification) <b>related to<\/b> CIPA<br>CIPA's trial procedures protect information classified under an executive order, a statute, or a regulation."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

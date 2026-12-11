@@ -14,7 +14,7 @@ cite: Pub. L. 110-96; 121 Stat. 1011; 50 U.S.C. 1705
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 110-96, 121 Stat. 1011](https://www.govinfo.gov/link/plaw/110/public/96 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 1705](https://www.govinfo.gov/link/uscode/50/1705?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 110-96, 121 Stat. 1011](https://www.govinfo.gov/link/plaw/110/public/96 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-110publ96/html/PLAW-110publ96.htm#:~:text=Page%20121%20STAT.%201011 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1705](https://www.govinfo.gov/link/uscode/50/1705?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -48,7 +48,7 @@ Rewrote Sec. 206, the penalties: attempts, conspiracies, and causing a violation
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (28 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [IEEPA](ieepa-1977.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

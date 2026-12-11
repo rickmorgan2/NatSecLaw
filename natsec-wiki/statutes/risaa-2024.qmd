@@ -14,7 +14,7 @@ cite: Pub. L. 118-49; 138 Stat. 862
 [Intelligence]{.topic-badge .topic-intelligence} [Lapsed]{.status .status-lapsed} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 118-49, 138 Stat. 862](https://www.govinfo.gov/link/plaw/118/public/49 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 118-49, 138 Stat. 862](https://www.govinfo.gov/link/plaw/118/public/49 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm#:~:text=Page%20138%20STAT.%20862 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -47,7 +47,7 @@ Required FBI personnel to get approval from a supervisor or authorized attorney 
 :::
 
 ::: {.change data-statute="fisa-amendments-2008"}
-[2024]{.change-year} [Extended]{.change-action .action-extended} [FISA Amendments Act (702)](fisa-amendments-2008.qmd), by sec. 19 ([138 Stat. 891](https://www.govinfo.gov/link/statute/138/891 "Enacted text on GovInfo, at the page where the section begins"))
+[2024]{.change-year} [Extended]{.change-action .action-extended} [FISA Amendments Act (702)](fisa-amendments-2008.qmd), by sec. 19 ([138 Stat. 891](https://www.govinfo.gov/link/statute/138/891 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm#:~:text=Page%20138%20STAT.%20891 "GovInfo web page, opened where the section begins"))
 
 Reauthorized Title VII, including Section 702, for two years from enactment, to April 2026.
 
@@ -55,7 +55,7 @@ Reauthorized Title VII, including Section 702, for two years from enactment, to 
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [FISA Amendments Act (702)](fisa-amendments-2008.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

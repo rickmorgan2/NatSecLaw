@@ -14,7 +14,7 @@ cite: Pub. L. 93-559; 88 Stat. 1795; formerly 22 U.S.C. 2422
 [Intelligence]{.topic-badge .topic-intelligence} [Superseded]{.status .status-superseded} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 93-559, 88 Stat. 1795](https://www.govinfo.gov/link/statute/88/1795 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [formerly 22 U.S.C. 2422]{.cite}
+[[Enacted (scan)]{.cite-label} [Pub. L. 93-559, 88 Stat. 1795](https://www.govinfo.gov/link/statute/88/1795 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [formerly 22 U.S.C. 2422]{.cite}]{.cite-group}
 :::
 ::::
 
@@ -66,7 +66,7 @@ Added Sec. 662, which barred CIA spending on operations abroad, other than intel
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd).
 - **Built upon by.** [Intel Oversight Act](intel-oversight-1980.qmd), [Intelligence Authorization Act, FY1991](iaa-1991.qmd).

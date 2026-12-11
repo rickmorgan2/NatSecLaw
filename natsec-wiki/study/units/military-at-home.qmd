@@ -31,7 +31,7 @@ A one-sentence criminal statute that bars using federal military forces to execu
 
 [Study note.]{.reading-note-label} Read the single sentence and its limits: it covers federal forces, not the National Guard in state status, and gives way where the Constitution or an act of Congress expressly authorizes. 10 U.S.C. 271 to 284 allow support short of direct participation in searches, seizures, and arrests.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/20/152), [current code](https://www.govinfo.gov/link/uscode/18/1385?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="posse-comitatus-1878"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/20/152) (scan), [current code](https://www.govinfo.gov/link/uscode/18/1385?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="posse-comitatus-1878"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-military-at-home data-statute="insurrection-1807"}
@@ -41,7 +41,7 @@ A set of provisions, first enacted in 1807 and broadened in 1861 and 1871, that 
 
 [Study note.]{.reading-note-label} Read 10 U.S.C. 251 to 254, numbered 331 to 334 until 2016: the grounds for using troops at home and the proclamation to disperse. It is the main statutory exception to Posse Comitatus. Its page shows the 2006 expansion and its 2008 repeal.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/2/443), [current code](https://www.govinfo.gov/link/uscode/10/251?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="insurrection-1807"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/2/443) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap13.htm), [current code](https://www.govinfo.gov/link/uscode/10/251?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="insurrection-1807"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-military-at-home data-statute="reserve-mobilization"}
@@ -51,7 +51,7 @@ The set of Title 10 provisions, descended from the Armed Forces Reserve Act of 1
 
 [Study note.]{.reading-note-label} Sort the tiers by trigger, size, and length, from the 365-day presidential call-up to full mobilization, and read Sec. 12406, the federal call-up of the Guard for invasion, rebellion, or inability to execute the laws. Then contrast Title 32 status.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/66/481), [current code](https://www.govinfo.gov/link/uscode/10/12301?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="reserve-mobilization"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/66/481) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleE-partII-chap1209.htm), [current code](https://www.govinfo.gov/link/uscode/10/12301?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="reserve-mobilization"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-military-at-home data-statute="sec502f-guard"}
@@ -61,7 +61,7 @@ Lets the Army and Air Force order National Guard members to training or other du
 
 [Study note.]{.reading-note-label} Read Sec. 502(f)(2)(A): Guard members may be ordered to duty supporting operations or missions requested by the President or the Secretary of Defense while they stay in Title 32 status under their governors, so the Posse Comitatus Act does not reach them. Compare federalizing them under Sec. 12406, the previous reading.
 
-[Read it: [enacted text](https://www.govinfo.gov/app/details/STATUTE-70A), [current code](https://www.govinfo.gov/link/uscode/32/502?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec502f-guard"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/app/details/STATUTE-70A) (scan), [current code](https://www.govinfo.gov/link/uscode/32/502?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec502f-guard"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-military-at-home data-statute="dick-act-1903"}
@@ -71,7 +71,7 @@ Replaced the 1792 militia system. It divided the militia into an organized part,
 
 [Study note.]{.reading-note-label} Read for the bargain that created the modern Guard: federal money, arms, and inspection in exchange for meeting Army standards.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/32/775), [current code](https://www.govinfo.gov/link/uscode/32/101?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dick-act-1903"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/32/775) (scan), [readable text](https://en.wikisource.org/wiki/Militia_Act_of_1903), [current code](https://www.govinfo.gov/link/uscode/32/101?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dick-act-1903"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-military-at-home data-statute="national-defense-act-1916"}
@@ -81,7 +81,7 @@ The first comprehensive statute organizing U.S. land forces. It defined the Army
 
 [Study note.]{.reading-note-label} Read for the dual oath and the power to draft the Guard into federal service for use overseas, the start of the Guard's double status.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/39/166), [current code](https://www.govinfo.gov/link/uscode/10/10101?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="national-defense-act-1916"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/39/166) (scan), [current code](https://www.govinfo.gov/link/uscode/10/10101?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="national-defense-act-1916"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-military-at-home data-statute="sec284-counterdrug-1990"}
@@ -91,7 +91,7 @@ Authorizes the Defense Department to support the counterdrug and counter transna
 
 [Study note.]{.reading-note-label} Read the kinds of support the Defense Department may give when a law enforcement agency asks, including the border construction authority in Sec. 284(b)(7), and keep Posse Comitatus in mind: support, not arrests.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/104/1485), [current code](https://www.govinfo.gov/link/uscode/10/284?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec284-counterdrug-1990"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/104/1485) (scan), [current code](https://www.govinfo.gov/link/uscode/10/284?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="sec284-counterdrug-1990"> I have read this</label>
 :::
 
 ## How they connect

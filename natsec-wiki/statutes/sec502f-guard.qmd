@@ -14,7 +14,7 @@ cite: Pub. L. 84-1028; 70A Stat. 610; 32 U.S.C. 502(f)
 [Military at home]{.topic-badge .topic-military-at-home} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 84-1028, 70A Stat. 610](https://www.govinfo.gov/app/details/STATUTE-70A "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [32 U.S.C. 502(f)](https://www.govinfo.gov/link/uscode/32/502?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted (scan)]{.cite-label} [Pub. L. 84-1028, 70A Stat. 610](https://www.govinfo.gov/app/details/STATUTE-70A "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [32 U.S.C. 502(f)](https://www.govinfo.gov/link/uscode/32/502?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force as amended by the FY2007 defense authorization.
 ## Changes by later laws
 
 ::: {.change}
-[2006]{.change-year} [Amended]{.change-action .action-amended} by the [FY2007 NDAA](../ndaa-history.qmd#fy2007), sec. 525(c) ([120 Stat. 2195](https://www.govinfo.gov/link/statute/120/2195 "Enacted text on GovInfo, at the page where the section begins"))
+[2006]{.change-year} [Amended]{.change-action .action-amended} by the [FY2007 NDAA](../ndaa-history.qmd#fy2007), sec. 525(c) ([120 Stat. 2195](https://www.govinfo.gov/link/statute/120/2195 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-109publ364/html/PLAW-109publ364.htm#:~:text=Page%20120%20STAT.%202195 "GovInfo web page, opened where the section begins"))
 
 Added Sec. 502(f)(2): Title 32 duty may include support of operations or missions undertaken by the member's unit at the request of the President or the Secretary of Defense, and support of certain training missions in the United States.
 

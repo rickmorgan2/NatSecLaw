@@ -14,7 +14,7 @@ cite: Pub. L. 112-238; 126 Stat. 1631
 [Intelligence]{.topic-badge .topic-intelligence} [Superseded]{.status .status-superseded} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 112-238, 126 Stat. 1631](https://www.govinfo.gov/link/plaw/112/public/238 "Enacted text on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 112-238, 126 Stat. 1631](https://www.govinfo.gov/link/plaw/112/public/238 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-112publ238/html/PLAW-112publ238.htm#:~:text=Page%20126%20STAT.%201631 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -42,7 +42,7 @@ Its end date for Title VII, December 31, 2017, was replaced with December 31, 20
 ## Changes by later laws
 
 ::: {.change}
-[2018]{.change-year} [Superseded]{.change-action .action-superseded} by the [FISA reauthorization (2017)](fisa-reauth-2017.qmd), sec. 201 ([132 Stat. 19](https://www.govinfo.gov/link/statute/132/19 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Superseded]{.change-action .action-superseded} by the [FISA reauthorization (2017)](fisa-reauth-2017.qmd), sec. 201 ([132 Stat. 19](https://www.govinfo.gov/link/statute/132/19 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm#:~:text=Page%20132%20STAT.%2019 "GovInfo web page, opened where the section begins"))
 
 Replaced the end date the 2012 act had set, December 31, 2017, with December 31, 2023.
 
@@ -59,7 +59,7 @@ Extended Title VII from December 31, 2012 to December 31, 2017.
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA Amendments Act (702)](fisa-amendments-2008.qmd).
 - **Built upon by.** [FISA reauthorization (2017)](fisa-reauth-2017.qmd).

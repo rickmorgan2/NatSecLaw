@@ -14,7 +14,7 @@ cite: Pub. L. 115-91; 131 Stat. 1572; 10 U.S.C. 113 note
 [Civilian harm]{.topic-badge .topic-civilian-harm} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 115-91, 131 Stat. 1572](https://www.govinfo.gov/link/plaw/115/public/91 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 113 note](https://www.govinfo.gov/link/uscode/10/113?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 115-91, 131 Stat. 1572](https://www.govinfo.gov/link/plaw/115/public/91 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm#:~:text=Page%20131%20STAT.%201572 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 113 note](https://www.govinfo.gov/link/uscode/10/113?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -50,7 +50,7 @@ Required an annual Defense Department report on civilian casualties caused by U.
 :::
 
 ::: {.change}
-[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1062 ([132 Stat. 1970](https://www.govinfo.gov/link/statute/132/1970 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Amended]{.change-action .action-amended} by the [FY2019 NDAA](../ndaa-history.qmd#fy2019), sec. 1062 ([132 Stat. 1970](https://www.govinfo.gov/link/statute/132/1970 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%201970 "GovInfo web page, opened where the section begins"))
 
 Required the report to list each mission, strike, engagement, raid, or incident, to separate those killed from those injured, to describe how it makes ex gratia payments, and to note updates to earlier reports. The unclassified version must answer every required element and be published when submitted unless the Secretary certifies a threat to national security.
 
@@ -59,7 +59,7 @@ Required the report to list each mission, strike, engagement, raid, or incident,
 :::
 
 ::: {.change}
-[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1703 ([133 Stat. 1797](https://www.govinfo.gov/link/statute/133/1797 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Extended]{.change-action .action-extended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1703 ([133 Stat. 1797](https://www.govinfo.gov/link/statute/133/1797 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%201797 "GovInfo web page, opened where the section begins"))
 
 Extended the requirement from five to seven years after the 2017 enactment and expanded the report: how the Department investigates allegations, including its use of witnesses, survivors, and outside reports; steps to mitigate harm; payments or other assistance to those harmed; reasons for differences from nongovernmental counts; and the definitions of combatant and non-combatant used.
 
@@ -68,7 +68,7 @@ Extended the requirement from five to seven years after the 2017 enactment and e
 :::
 
 ::: {.change}
-[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1056 ([136 Stat. 2779](https://www.govinfo.gov/link/statute/136/2779 "Enacted text on GovInfo, at the page where the section begins"))
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 1056 ([136 Stat. 2779](https://www.govinfo.gov/link/statute/136/2779 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%202779 "GovInfo web page, opened where the section begins"))
 
 Added detail to each incident in the report: the nearest identifiable place, the justification or authority for each strike, casualty ranges with the numbers of men, women, and children where practicable, a summary of each completed assessment, and whether investigators interviewed witnesses, visited the site, or considered outside information. It also required a description of new or updated civilian harm policies.
 
@@ -77,7 +77,7 @@ Added detail to each incident in the report: the nearest identifiable place, the
 :::
 
 ::: {.change}
-[2024]{.change-year} [Extended]{.change-action .action-extended} by the [FY2025 NDAA](../ndaa-history.qmd#fy2025), sec. 1064 ([138 Stat. 2070](https://www.govinfo.gov/link/statute/138/2070 "Enacted text on GovInfo, at the page where the section begins"))
+[2024]{.change-year} [Extended]{.change-action .action-extended} by the [FY2025 NDAA](../ndaa-history.qmd#fy2025), sec. 1064 ([138 Stat. 2070](https://www.govinfo.gov/link/statute/138/2070 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ159/html/PLAW-118publ159.htm#:~:text=Page%20138%20STAT.%202070 "GovInfo web page, opened where the section begins"))
 
 Replaced the report's seven-year end date with December 31, 2030.
 

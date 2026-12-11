@@ -14,7 +14,7 @@ cite: Pub. L. 115-232; 132 Stat. 1939; 10 U.S.C. 134 note
 [Civilian harm]{.topic-badge .topic-civilian-harm} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 115-232, 132 Stat. 1939](https://www.govinfo.gov/link/plaw/115/public/232 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [10 U.S.C. 134 note](https://www.govinfo.gov/link/uscode/10/134?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 115-232, 132 Stat. 1939](https://www.govinfo.gov/link/plaw/115/public/232 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%201939 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 134 note](https://www.govinfo.gov/link/uscode/10/134?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -50,7 +50,7 @@ Required the Under Secretary of Defense for Policy to designate a senior civilia
 :::
 
 ::: {.change}
-[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1282 ([133 Stat. 1706](https://www.govinfo.gov/link/statute/133/1706 "Enacted text on GovInfo, at the page where the section begins"))
+[2019]{.change-year} [Amended]{.change-action .action-amended} by the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1282 ([133 Stat. 1706](https://www.govinfo.gov/link/statute/133/1706 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%201706 "GovInfo web page, opened where the section begins"))
 
 Added to the policy's required elements, among them acknowledging individuals misidentified as combatants and offering ex gratia payments or other assistance that is reasonable and culturally appropriate.
 

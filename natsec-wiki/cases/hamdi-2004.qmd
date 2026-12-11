@@ -11,7 +11,7 @@ topic: Use of force
 [Use of force]{.topic-badge .topic-use-of-force} [Supreme Court]{.status .status-case} [Decided June 28, 2004]{.cite} [Plurality opinion; judgment 6 to 3]{.cite}
 :::
 ::: {.cite-law}
-[Opinion]{.cite-label} [542 U.S. 507](https://www.govinfo.gov/content/pkg/USREPORTS-542/pdf/USREPORTS-542-507.pdf "Official opinion"){.cite .cite-link}
+[[Opinion]{.cite-label} [542 U.S. 507](https://www.govinfo.gov/content/pkg/USREPORTS-542/pdf/USREPORTS-542-507.pdf "Official opinion"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 

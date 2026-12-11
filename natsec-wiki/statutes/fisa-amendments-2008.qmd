@@ -14,7 +14,7 @@ cite: Pub. L. 110-261; 122 Stat. 2436; 50 U.S.C. 1881-1881g
 [Intelligence]{.topic-badge .topic-intelligence} [Lapsed]{.status .status-lapsed} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[Enacted]{.cite-label} [Pub. L. 110-261, 122 Stat. 2436](https://www.govinfo.gov/link/plaw/110/public/261 "Enacted text on GovInfo (official)"){.cite .cite-link} [Codified]{.cite-label} [50 U.S.C. 1881-1881g](https://www.govinfo.gov/link/uscode/50/1881a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}
+[[Enacted]{.cite-label} [Pub. L. 110-261, 122 Stat. 2436](https://www.govinfo.gov/link/plaw/110/public/261 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm#:~:text=Page%20122%20STAT.%202436 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1881-1881g](https://www.govinfo.gov/link/uscode/50/1881a?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,21 +40,21 @@ Title VII, including Section 702, lapsed in mid-June 2026 for the first time sin
 ## Changes by later laws
 
 ::: {.change}
-[2012]{.change-year} [Extended]{.change-action .action-extended} by the [FISA reauthorization (2012)](fisa-reauth-2012.qmd), sec. 2 ([126 Stat. 1631](https://www.govinfo.gov/link/statute/126/1631 "Enacted text on GovInfo, at the page where the section begins"))
+[2012]{.change-year} [Extended]{.change-action .action-extended} by the [FISA reauthorization (2012)](fisa-reauth-2012.qmd), sec. 2 ([126 Stat. 1631](https://www.govinfo.gov/link/statute/126/1631 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-112publ238/html/PLAW-112publ238.htm#:~:text=Page%20126%20STAT.%201631 "GovInfo web page, opened where the section begins"))
 
 Extended Title VII from December 31, 2012 to December 31, 2017.
 
 :::
 
 ::: {.change}
-[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FISA reauthorization (2017)](fisa-reauth-2017.qmd), secs. 101, 103, 201 ([132 Stat. 4](https://www.govinfo.gov/link/statute/132/4 "Enacted text on GovInfo, at the page where the section begins"))
+[2018]{.change-year} [Extended]{.change-action .action-extended} by the [FISA reauthorization (2017)](fisa-reauth-2017.qmd), secs. 101, 103, 201 ([132 Stat. 4](https://www.govinfo.gov/link/statute/132/4 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm#:~:text=Page%20132%20STAT.%204 "GovInfo web page, opened where the section begins"))
 
 Extended Title VII to December 31, 2023 (sec. 201), required querying procedures for Section 702 information (sec. 101), and barred 'abouts' collection except under a procedure that includes notice to Congress (sec. 103).
 
 :::
 
 ::: {.change}
-[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa-history.qmd#fy2024), sec. 7902 ([137 Stat. 1108](https://www.govinfo.gov/link/statute/137/1108 "Enacted text on GovInfo, at the page where the section begins"))
+[2023]{.change-year} [Extended]{.change-action .action-extended} by the [FY2024 NDAA](../ndaa-history.qmd#fy2024), sec. 7902 ([137 Stat. 1108](https://www.govinfo.gov/link/statute/137/1108 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm#:~:text=Page%20137%20STAT.%201108 "GovInfo web page, opened where the section begins"))
 
 Extended Title VII, including Section 702, from December 31, 2023 to April 19, 2024, in Division G, the Intelligence Authorization Act for Fiscal Year 2024.
 
@@ -63,7 +63,7 @@ Extended Title VII, including Section 702, from December 31, 2023 to April 19, 2
 :::
 
 ::: {.change}
-[2024]{.change-year} [Extended]{.change-action .action-extended} by the [RISAA](risaa-2024.qmd), sec. 19 ([138 Stat. 891](https://www.govinfo.gov/link/statute/138/891 "Enacted text on GovInfo, at the page where the section begins"))
+[2024]{.change-year} [Extended]{.change-action .action-extended} by the [RISAA](risaa-2024.qmd), sec. 19 ([138 Stat. 891](https://www.govinfo.gov/link/statute/138/891 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm#:~:text=Page%20138%20STAT.%20891 "GovInfo web page, opened where the section begins"))
 
 Reauthorized Title VII, including Section 702, for two years from enactment, to April 2026.
 
@@ -72,14 +72,14 @@ Reauthorized Title VII, including Section 702, for two years from enactment, to 
 ## Changes it made to other laws
 
 ::: {.change data-statute="fisa-1978"}
-[2008]{.change-year} [Amended]{.change-action .action-amended} [FISA](fisa-1978.qmd), by secs. 101, 102, and 201 ([122 Stat. 2437](https://www.govinfo.gov/link/statute/122/2437 "Enacted text on GovInfo, at the page where the section begins"))
+[2008]{.change-year} [Amended]{.change-action .action-amended} [FISA](fisa-1978.qmd), by secs. 101, 102, and 201 ([122 Stat. 2437](https://www.govinfo.gov/link/statute/122/2437 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm#:~:text=Page%20122%20STAT.%202437 "GovInfo web page, opened where the section begins"))
 
 Added Title VII: Section 702 collection targeting non-U.S. persons reasonably believed to be abroad, under annual court-approved certifications, and individual court orders to target U.S. persons abroad (sec. 101). It also made FISA and the criminal wiretap laws the exclusive means for electronic surveillance (sec. 102) and added Title VIII, which protects providers that assisted the government, including in the program run after September 11 (sec. 201).
 
 :::
 
 ::: {.change data-statute="paa-2007"}
-[2008]{.change-year} [Superseded]{.change-action .action-superseded} [Protect America Act](paa-2007.qmd), by sec. 403(a) ([122 Stat. 2473](https://www.govinfo.gov/link/statute/122/2473 "Enacted text on GovInfo, at the page where the section begins"))
+[2008]{.change-year} [Superseded]{.change-action .action-superseded} [Protect America Act](paa-2007.qmd), by sec. 403(a) ([122 Stat. 2473](https://www.govinfo.gov/link/statute/122/2473 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm#:~:text=Page%20122%20STAT.%202473 "GovInfo web page, opened where the section begins"))
 
 Repealed the Protect America Act's FISA sections, its reporting section, and its transition rule, subject to transition procedures (Sec. 404), and replaced them with Title VII.
 
@@ -91,7 +91,7 @@ Repealed the Protect America Act's FISA sections, its reporting section, and its
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [Protect America Act](paa-2007.qmd).
 - **Built upon by.** [RISAA](risaa-2024.qmd), [FISA reauthorization (2012)](fisa-reauth-2012.qmd), [FISA reauthorization (2017)](fisa-reauth-2017.qmd), [NDAA (annual)](ndaa-annual.qmd).
