@@ -1,0 +1,292 @@
+# What Presidents objected to in NDAA signing statements, and what the public record shows
+# happened next (D-032). objections.qmd shows it. A pilot: the fiscal 2026 statement in full,
+# and follow-ups on a few sections.
+#
+# followups: sections with a public record. Newest law first; an older case goes last.
+#   status    not-done   an official source says the section was not followed
+#             likely-overdue   the deadline passed and a bill would withhold money until it is met
+#             under-way  the government is carrying it out; parts are not due yet
+#             followed   public reports show no departure from it
+#             untested   the section limits an action that, on the public record, has not happened
+#   required, objection, happened, ask (or lesson)   short, neutral, sourced; [[id]] links and markdown links allowed
+#   checked   the date the record was searched
+# statements: each section the statement names, grouped by the reason it gives.
+#   says      the reason, quoting the statement
+#   sections  section as the statement cites it; page is the Statutes at Large page where the
+#             section begins; what it does; due, the deadline, worked out from the law
+# Never say a statement caused an agency to act, and never read "no public record" as "not done".
+
+followups:
+  - title: Sensitive military activities
+    fy: 2026
+    section: "1622"
+    stat: "139 Stat. 1182"
+    status: likely-overdue
+    checked: "2026-12-11"
+    required: >-
+      Keep the Armed Services and Appropriations committees fully informed of sensitive military
+      activities, and tell them in writing within 48 hours of finding that one was compromised or
+      failed (10 U.S.C. 130g). The Defense Department had until June 16, 2026 to set procedures for this.
+    objection: >-
+      The statement says the section 'purports to require' sharing sensitive national security
+      information. It will be carried out 'only to the extent' consistent with the President's
+      authority to control that information.
+    happened: >-
+      The [compromise NDAA for fiscal 2027](https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf#page=1115),
+      released December 8, 2026, would hold back a quarter of the travel money for the Secretary
+      of Defense's office until the department submits the procedures and meets three other demands
+      (sec. 1056). That suggests it had not submitted them. The bill is not law.
+    ask: >-
+      Have the procedures been set? How many 48-hour notices have been sent? Has anything been
+      held back for the reason the statement gives?
+
+  - title: Munitions for more than one war
+    fy: 2026
+    section: "364"
+    stat: "139 Stat. 834"
+    status: likely-overdue
+    checked: "2026-12-11"
+    required: >-
+      A report by June 16, 2026 on the critical munitions needed to fight in more than one region
+      at once, and a plan for meeting the need within 90 days after that.
+    objection: >-
+      The statement lists this report among those that seek privileged information. They will be
+      treated 'consistent with the President's constitutional authority to withhold information'.
+    happened: >-
+      The [compromise NDAA for fiscal 2027](https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf#page=305)
+      would hold back a tenth of the travel money for the Pentagon's acquisition office until the
+      report and the plan arrive (sec. 346). That suggests they had not. The bill is not law.
+    ask: >-
+      When will the report and plan arrive? Will any of it be held back as privileged?
+
+  - title: U.S. forces in Europe
+    fy: 2026
+    section: "1249"
+    stat: "139 Stat. 1108"
+    status: untested
+    checked: "2026-12-11"
+    required: >-
+      No fiscal 2026 money may be used to cut U.S. forces in Europe below 76,000 for more than 45
+      days, to merge or give up sites, to move out equipment that cost more than $500,000, or to give
+      up NATO's top military post. Each is barred until 60 days after the Secretary of Defense and the
+      European commander certify to Congress that it serves the national interest and that allies
+      were consulted. The section ends December 31, 2027.
+    objection: >-
+      The statement says sections like this 'encompass only actions for which' advance notice 'is
+      feasible and consistent with' the President's powers as Commander in Chief and in foreign affairs.
+    happened: >-
+      The number of troops was still above the limit, at about 80,000, on
+      [December 9, 2026](https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html).
+      But the [Congressional Research Service](https://www.everycrsreport.com/reports/R49018.html)
+      counted plans announced by July 2026 to withdraw at least 9,000 troops and possibly 13,000,
+      including about 5,000 from Germany, and one to send 5,000 more to Poland. The chairs of both Armed Services committees said they were
+      '[very concerned](https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6572)'. We
+      found no public record of a certification.
+    ask: >-
+      Has any site, or any equipment that cost more than $500,000, left European Command? Those
+      limits apply whatever the number of troops. Were the briefings due April 15 and September 15,
+      2026 given? Does the limit reach money for fiscal 2027?
+
+  - title: U.S. forces in South Korea
+    fy: 2026
+    section: "1268"
+    stat: "139 Stat. 1121"
+    status: untested
+    checked: "2026-12-11"
+    required: >-
+      No money the act authorizes may be used to cut U.S. forces in South Korea below about 28,500,
+      or to hand South Korea wartime command in a way that departs from the agreed plan, until 60
+      days after the Secretary of Defense sends Congress a certification and an assessment.
+    objection: >-
+      The same as for Europe: the statement reads the section to cover only actions for which
+      advance notice 'is feasible and consistent with' the President's powers.
+    happened: >-
+      About 28,500 troops were there in February 2026, according to the [Congressional Research
+      Service](https://www.everycrsreport.com/reports/R48877.html). We found no report of a cut or a
+      handover since. The compromise NDAA for fiscal 2027 would renew the limit and apply it to any
+      handover of command (sec. 1236).
+    ask: >-
+      How many troops are there now? Do units sent from South Korea to other regions count?
+
+  - title: Guantanamo detainees
+    fy: 2026
+    section: "1032-1035"
+    stat: "139 Stat. 1034"
+    status: followed
+    checked: "2026-12-11"
+    required: >-
+      No Defense Department money may be used to move Guantanamo detainees to the United States or
+      to certain countries, or to build a place in the United States to hold them, through December
+      31, 2026; or to close the base or give up control of it, through fiscal 2026.
+    objection: >-
+      The statement says these 'purport to dictate the position of the United States in external
+      military and foreign affairs'. Presidents of both parties have objected to limits like these:
+      President Obama on signing the fiscal 2014 act, President Trump the 2018, 2020, and 2026
+      acts, and President Biden the 2023, 2024, and 2025 acts.
+    happened: >-
+      We found no report of a transfer these sections bar. Fifteen men were held there in [January
+      2026](https://ccrjustice.org/home/get-involved/tools-resources/publications/report-faces-guantanamo).
+      The compromise NDAA for fiscal 2027 would renew all four limits for a year (secs. 1031 to 1034).
+    ask: >-
+      Is any transfer planned? For most transfers abroad, a [2015 law](https://www.govinfo.gov/content/pkg/PLAW-114publ92/html/PLAW-114publ92.htm)
+      requires a certification to Congress 30 days before (Pub. L. 114-92, sec. 1034).
+
+  - title: Limits on U.S. investment abroad
+    fy: 2026
+    section: "8521"
+    stat: "139 Stat. 1924"
+    status: under-way
+    checked: "2026-12-11"
+    required: >-
+      The [[coins-2025]] lets the Treasury Department bar U.S. investments in certain technologies in
+      China and other countries of concern, and has it require notice of others and report to Congress
+      every year, starting by June 18, 2027.
+    objection: >-
+      The statement names the section twice, among those that seek privileged information and those
+      that ask for recommendations to Congress. It does not object to the limits on investment.
+    happened: >-
+      Treasury [proposed its rules](https://www.govinfo.gov/link/fr/91/67396) on October 26, 2026. The
+      reports the statement objects to are not due yet.
+    ask: >-
+      Will the first report cover everything the law lists?
+
+  - title: Notice before moving a Guantanamo detainee
+    fy: 2014
+    section: "1035"
+    stat: "127 Stat. 851"
+    status: not-done
+    checked: "2026-12-11"
+    statement: "https://www.govinfo.gov/content/pkg/PPP-2013-book2/pdf/PPP-2013-book2-doc-pg1394.pdf"
+    required: >-
+      The Secretary of Defense had to notify eight committees at least 30 days before sending a
+      detainee to another country.
+    objection: >-
+      On signing the act in December 2013, President Obama wrote that the section would 'in certain
+      circumstances' violate the separation of powers, and that the executive branch needed to be
+      able 'to act swiftly' in negotiating transfers.
+    happened: >-
+      Five months later, on May 31, 2014, the Defense Department sent five Taliban detainees to Qatar
+      in exchange for Army Sergeant Bowe Bergdahl. It told Congress [that day, and in writing on June
+      2](https://www.govinfo.gov/content/pkg/CRPT-113hrpt569/html/CRPT-113hrpt569.htm). Asked at a
+      [hearing](https://www.govinfo.gov/content/pkg/CHRG-113hhrg88456/html/CHRG-113hhrg88456.htm)
+      whether he had given the 30 days' notice, Secretary Hagel said no, but that the department had
+      complied with the law. Its general counsel testified that the notice rule yields where it would interfere with the
+      President's duty to protect service members, and that the department had followed it in every
+      earlier transfer. [GAO](https://www.gao.gov/products/b-326013) found that the transfer broke the
+      notice rule and the [[antideficiency]]. It did not rule on the constitutional claim.
+    lesson: >-
+      When a statement says that a section may not bind in some case, ask early what the agency will
+      do if that case comes up. Here the general counsel agreed that the statement had made the
+      President's view clear.
+
+statements:
+  - fy: 2026
+    date: "2025-12-18"
+    president: President Trump
+    url: "https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm"
+    volume: 139
+    groups:
+      - title: Information for Congress
+        says: >-
+          The statement says these 'purport to require the President to submit information to the
+          Congress' that is privileged. They will be treated 'consistent with the President's
+          constitutional authority to withhold information' that could harm foreign relations,
+          national security, or the executive branch's work.
+        sections:
+          - {section: "364(a)", page: 834, what: "A report on the critical munitions needed to fight in more than one region at once.", due: "June 16, 2026"}
+          - {section: "383(d)", page: 846, what: "A report on how well the armed forces could mobilize for a war in the Indo-Pacific.", due: "December 18, 2027"}
+          - {section: "737", page: 937, what: "An unclassified report on the mental health effects of using drones in combat.", due: "December 18, 2026"}
+          - {section: "851", page: 981, what: "Bars federal contracts with certain biotechnology companies, with notices and yearly intelligence reports to Congress.", due: "First report June 16, 2026"}
+          - {section: "1070", page: 1050, what: "A report on military operations at the southern border, updated every 180 days.", due: "June 16, 2026"}
+          - {section: "1235", page: 1098, what: "A yearly report on military exercises with Israel.", due: "First report June 16, 2026"}
+          - {section: "1245", page: 1104, what: "A report on allies' military aid to Ukraine.", due: "Every 90 days"}
+          - {section: "1253", page: 1113, what: "Sets up a defense industry partnership with Indo-Pacific allies, with yearly reports.", due: "First report March 1, 2027"}
+          - {section: "1546", page: 1170, what: "The Army may not cut certain electronic warfare testing until it explains the decision to Congress.", due: "Before acting"}
+          - {section: "1622", page: 1182, what: "Congress must be kept informed of sensitive military activities, and told within 48 hours when one is compromised or fails.", due: "Procedures June 16, 2026"}
+          - {section: "1806(c)", page: 1237, what: "The Defense Department must give the Government Accountability Office what it asks for about new contract cost rules.", due: ""}
+          - {section: "3111", page: 1336, what: "Gathers the laws on nuclear weapons programs into [[title10-usc|Title 10]].", due: ""}
+          - {section: "6102(b)(3)", page: 1609, what: "The President may not make the classified intelligence budget public, except as the law allows.", due: ""}
+          - {section: "6303", page: 1610, what: "Congress must be told how closing an embassy or consulate would affect intelligence.", due: "Each closing"}
+          - {section: "6502(b)", page: 1620, what: "Lets the CIA stop drones near its sites, with reports to Congress every 90 days.", due: "First report March 18, 2026"}
+          - {section: "6521", page: 1630, what: "The FBI must tell leaders of Congress when it opens a counterintelligence case on a federal candidate or officeholder.", due: "Within 15 days"}
+          - {section: "6524", page: 1632, what: "A yearly FBI count of its national security cases.", due: "First report January 17, 2026"}
+          - {section: "6712", page: 1649, what: "A yearly report on governments that spy in the United States and have more officials or privileges here than Americans have there.", due: "First report March 18, 2026"}
+          - {section: "7213", page: 1695, what: "The Coast Guard may not buy a foreign-built ship unless the President makes an exception, tells Congress, and waits 30 days.", due: "Each exception"}
+          - {section: "8102(b)", page: 1837, what: "The yearly [[firrma-2018|CFIUS]] report must say whether its list of sensitive sites reflects updates agencies asked for.", due: "Every year"}
+          - {section: "8315(1)(A)(iii)", page: 1857, what: "A fentanyl sanctions report must say whether senior Chinese officials aided trafficking.", due: ""}
+          - {section: "8341(a)", page: 1878, what: "A report on Russian and Chinese influence campaigns in the Western Balkans.", due: "June 16, 2026"}
+          - {section: "8361(b)(3)(A)", page: 1884, what: "A report on North Korean human rights must cover talks with South Korea on reuniting divided Korean American families.", due: ""}
+          - {section: "8363(h)", page: 1885, what: "Reports on U.S. help in prosecuting atrocities in Ukraine, and on sanctions over the abduction of Ukrainian children.", due: "February 16, 2026"}
+          - {section: "8521", page: 1924, what: "The [[coins-2025]]: limits on U.S. investment in China and other countries of concern, with yearly reports.", due: "First report June 18, 2027"}
+      - title: Recommendations to Congress
+        says: >-
+          The statement says these require the executive branch 'to recommend certain legislative
+          measures', which the Constitution leaves to the President's judgment. It also names
+          sections 1253(f), 3111, and 8521, listed above. It objects to section 3111 a third time, for
+          requiring budget requests 'in particular forms'.
+        sections:
+          - {section: "552", page: 877, what: "Adds Space Force programs to the list of military schools with their own budget requests.", due: "Every budget"}
+          - {section: "565(b)", page: 883, what: "A report on whether the Defense Department should be a jurisdiction under the national sex offender registry law.", due: "December 18, 2026"}
+          - {section: "589D(c)(2)", page: 898, what: "The final report on a child care pilot must say whether to make it permanent.", due: "After the pilot ends"}
+          - {section: "652", page: 913, what: "A proposed law on who may shop at military stores.", due: "April 1, 2026"}
+          - {section: "912(g)(3)", page: 1015, what: "The counter-drone task force's yearly report must include recommendations.", due: "Every year"}
+          - {section: "1692(c)(2)", page: 1206, what: "Briefings on keeping certain people out of military cloud systems must include recommendations.", due: "June 1, 2027"}
+          - {section: "1828(c)(4)", page: 1251, what: "A report on buying commercial products must say what Congress could do to help.", due: "June 16, 2026"}
+          - {section: "1833(e)", page: 1253, what: "A report on a program for adopting commercial technology must say whether to continue it.", due: "December 18, 2027"}
+          - {section: "2803", page: 1293, what: "Each military department must give Congress a 20-year infrastructure plan and certify that the budget pays for it.", due: "With the fiscal 2027 budget"}
+          - {section: "2887(e)", page: 1331, what: "Reports on a pilot of advanced building methods must include recommendations.", due: "First report June 18, 2027"}
+          - {section: "2888(f)", page: 1332, what: "The report on a utility contract pilot must propose legislation.", due: "After the pilot ends"}
+          - {section: "3123", page: 1467, what: "A proposed law to give the nuclear weapons agency more flexible agreements.", due: "March 1, 2026"}
+          - {section: "7262", page: 1737, what: "A Coast Guard policy on drug smuggling at sea, with a briefing on what it would take to carry out.", due: "December 18, 2026"}
+          - {section: "7277", page: 1750, what: "A yearly Coast Guard report must say which reports to Congress could be dropped or combined.", due: "First report December 18, 2026"}
+          - {section: "7511(a)", page: 1790, what: "Coast Guard reports on misconduct must say what laws need to change.", due: "Every year"}
+          - {section: "8202(a)(2)", page: 1840, what: "The national strategy on child exploitation must recommend legislation.", due: "Every four years"}
+      - title: Military and foreign affairs
+        says: >-
+          The statement says these 'purport to dictate the position of the United States in external
+          military and foreign affairs'. They will be treated consistently with the President's
+          authority as Commander in Chief and 'to conduct the foreign affairs of the United States'.
+        sections:
+          - {section: "343", page: 823, what: "The Air Force must make major equipment repair with allies part of at least one Indo-Pacific exercise a year.", due: "Every year"}
+          - {section: "1032", page: 1034, what: "Bars Defense Department money for moving Guantanamo detainees to the United States.", due: "Ends December 31, 2026"}
+          - {section: "1033", page: 1034, what: "Bars it for building or changing places in the United States to hold them.", due: "Ends December 31, 2026"}
+          - {section: "1034", page: 1034, what: "Bars it for sending them to certain countries.", due: "Ends December 31, 2026"}
+          - {section: "1035", page: 1035, what: "Bars it for closing the base or giving up control of it.", due: "Through fiscal 2026"}
+          - {section: "1048(d)(4)(B)", page: 1040, what: "If the Defense Department sets up an eastern training range, others, possibly including allies, must help coordinate its use.", due: ""}
+          - {section: "1266", page: 1120, what: "The Defense Department must seek a joint drone program with Taiwan.", due: "March 1, 2026"}
+          - {section: "5143", page: 1570, what: "Creates an ambassador for the Arctic, confirmed by the Senate, and lists the duties.", due: ""}
+          - {section: "8304(a)", page: 1853, what: "The United States must support Taiwan's admission to the International Monetary Fund, if Taiwan seeks it.", due: ""}
+      - title: Notice or certification before acting
+        says: >-
+          These require a certification, notice, or report before the President 'directs certain
+          military or diplomatic actions'. The statement says they cover 'only actions for which such
+          advance certification, notification, or report is feasible and consistent with' the
+          President's powers. It also names section 1546, listed above.
+        sections:
+          - {section: "1249", page: 1108, what: "Limits cuts to U.S. forces, sites, and equipment in Europe.", due: "Ends December 31, 2027"}
+          - {section: "1268", page: 1121, what: "Limits cuts to U.S. forces in South Korea and changes in wartime command.", due: ""}
+          - {section: "1507", page: 1145, what: "The Defense Department may not cut certain cyber testing teams without a certification to Congress.", due: "Before acting"}
+          - {section: "1655", page: 1196, what: "Missile defenses on Guam may not be removed until 10 days after notice to Congress.", due: "Before acting"}
+      - title: Military resources
+        says: >-
+          The statement says these 'purport to restrict the President's authority to control the
+          personnel and materiel' needed for military missions. They will be carried out 'consistent
+          with the President's authority as Commander in Chief'.
+        sections:
+          - {section: "915(a)", page: 1021, what: "The Navy may not shut down its Pacific expeditionary combat command for a year.", due: "Until December 18, 2026"}
+          - {section: "1046(a)", page: 1038, what: "The Army may not retire Gray Eagle drones without a certification to Congress.", due: "Before acting"}
+      - title: Money held back until an action is taken
+        says: >-
+          The statement says these will be treated consistently with the President's 'exclusive
+          constitutional authorities as Commander in Chief', and read so that they do not 'impair the
+          President's ability to manage the executive branch'.
+        sections:
+          - {section: "1635", page: 1187, what: "Moves oversight of nuclear weapons systems to one Pentagon office, and holds back travel money until that is done.", due: "February 1, 2026"}
+          - {section: "1638", page: 1189, what: "Holds back some Air Force travel money until Congress is told that an authority has been delegated.", due: ""}
+      - title: Sensitive information
+        says: >-
+          These will be carried out 'only to the extent that they are consistent with the President's
+          constitutional authority to control the dissemination of sensitive national security
+          information'. The statement also names section 1622, listed above.
+        sections:
+          - {section: "6504", page: 1627, what: "Sets up a chaplain corps at the CIA, whose chaplains must get security clearances.", due: ""}

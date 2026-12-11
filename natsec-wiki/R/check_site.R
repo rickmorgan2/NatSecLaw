@@ -64,7 +64,7 @@ check_site <- function(root) {
   phone_pages <- c("index.html", "graph.html", "statutes/wpr-1973.html", "statutes/eo-12333.html", "statutes/fmf.html",
                    "cases/youngstown-1952.html", "study/index.html", "study/units/purse.html",
                    "study/flashcards.html", "study/glossary.html", "whos-who.html", "sources.html",
-                   "ndaa.html", "ndaa-history.html", "orders-statements.html", "cases/index.html", "statutes/index.html", "in-flux.html")
+                   "ndaa.html", "ndaa-history.html", "orders-statements.html", "objections.html", "cases/index.html", "statutes/index.html", "in-flux.html")
   phone_pages <- phone_pages[file.exists(file.path(docs, phone_pages))]
   problems <- c(check_links(docs), check_phone(docs, phone_pages))
   if (length(problems)) {

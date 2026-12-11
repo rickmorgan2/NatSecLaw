@@ -38,6 +38,12 @@ In force. Enacted as Division G of the FY2026 defense authorization; it authoriz
 
 [Last checked December 10, 2026.]{.checked}
 
+## Signing statement
+
+Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025, President Trump objected to Sec. 7213, on telling Congress before the Coast Guard buys a foreign-built ship, and to three sections that he said call for recommendations to Congress (7262, 7277, and 7511(a)). He wrote that they would be treated consistently with the President's constitutional powers. ([Read the statement](https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm).)
+
+A signing statement gives the President's view of a law. It is not part of the law. See [what these statements do](../orders-statements.qmd#signing-statements).
+
 ## Changes by later laws
 
 This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/14/4902?link-type=html) list them all.

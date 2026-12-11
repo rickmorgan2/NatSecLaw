@@ -45,6 +45,7 @@ data/institutions.yml       Who's who entries (source of truth)
 data/glossary.yml           glossary terms not tied to a unit, such as the NDAA terms (source of truth)
 data/topics.yml             what each topic covers and the units that teach it, for the home page (source of truth)
 data/changes.yml            later laws that enacted, amended, extended, restated, repealed, or superseded an entry (source of truth)
+data/objections.yml         NDAA signing-statement objections and what happened next, for objections.qmd (source of truth; a pilot, D-032)
 data/ndaa_acts.yml          the defense authorization acts that changes.yml cites: bill, public law, Stat, date, explanatory statement, and a one-sentence summary (highlights)
 data/text_links.csv         readable text for laws whose official copy is a scan, and the page where a law begins inside a big act
 data/reference_sources.csv  general sources
@@ -65,7 +66,7 @@ statutes/*.qmd              GENERATED, never edit; statutes/index.qmd is the fil
 study/units/*.qmd           GENERATED from units.yml
 cases/*.qmd                 GENERATED from cases.yml, including cases/index.qmd
 data/manifest_*.csv, data/all_sources.csv   GENERATED (manifest_cases.csv lists the cases)
-index.qmd (home: section cards and what each topic covers) graph.qmd ndaa.qmd ndaa-history.qmd in-flux.qmd title10-title50.qmd orders-statements.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
+index.qmd (home: section cards and what each topic covers) graph.qmd ndaa.qmd ndaa-history.qmd objections.qmd in-flux.qmd title10-title50.qmd orders-statements.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
 study/index.qmd flashcards.qmd timeline.qmd glossary.qmd                     study pages
 docs/                       GENERATED site; ignored by git, published to the gh-pages branch by `deploy.R publish`
 styles.scss                 theme; topic colors must match R/helpers.R
@@ -165,6 +166,16 @@ Rules:
 4. Search for current committee assignments and recent legislation before editing; these change with each Congress. Assignments for the 120th Congress were not yet announced on November 10, 2026.
 5. Keep the notice that each lens is independent and not affiliated with the member's office.
 6. Members are named in version 2 (the owner reversed the version 1 rule on November 10, 2026).
+
+## Signing-statement objections
+
+`data/objections.yml` feeds `objections.qmd` (D-032). Its header comment gives the fields. `statements` lists every section a statement names, grouped by the reason the statement gives; `followups` covers the few sections with a public record of what happened.
+
+1. Quote the statement for its reasons. Read each section in the public law before saying what it requires, and work out deadlines from the law.
+2. An objection is not a refusal, and not a cause. "No public record" is not "not done": the public reports portal leaves out reports to the Armed Services, Appropriations, Intelligence, and Foreign Affairs or Foreign Relations committees (Pub. L. 117-263, sec. 7242).
+3. "Not carried out" needs an official source that says so. Give the administration's side too.
+4. A statement that objects to part of a law with a page also gets a `signing` note there.
+5. Use examples from both parties. Date every follow-up (`checked`), and recheck them with the watch list.
 
 ## Changes by later laws
 
@@ -282,6 +293,7 @@ The entries whose status notes end with "Check current status." are on the publi
 - `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 9. Senators were weighing year-end legislation as a vehicle.
 - `coins-2025` (added December 10, 2026): Treasury's proposed outbound investment rules were published October 26, 2026 (91 Fed. Reg. 67396) and comments closed December 7; no final rule as of December 10. The act calls for rules by about March 13, 2027. When they issue, update the status note and the Venezuela line in the provisions, and check whether GovInfo's Code has 50 U.S.C. 4581 to 4589 yet.
 - The nine executive orders (`eo-12333`, `eo-13224`, `eo-13526`, `eo-13603`, `eo-13637`, `eo-13818`, `eo-13873`, `eo-14086`, `eo-14117`; all in force December 11, 2026): search the Federal Register for orders that amend or revoke them. Three rest on emergencies renewed each year: 13224 in September, 13818 in December, and 13873 (with 14117) in May. The emergency behind `eo-13818` runs to December 20, 2027 unless renewed.
+- `objections.qmd` (added December 11, 2026): recheck every follow-up in `data/objections.yml`. The two "likely overdue" labels, and the Guantanamo, Europe, and South Korea entries, cite the fiscal 2027 compromise bill (its secs. 346, 1031 to 1034, 1056, 1222, and 1236), which was not law on December 11; update them when it passes or changes, and add its signing statement. In December 2026 the President threatened to withdraw troops from Europe and Asia if government funding lapsed (Stars and Stripes, December 9).
 - `selective-service-1948`: automatic registration under Sec. 535 of Pub. L. 119-60 takes effect December 18, 2026 (checked against GovInfo). Confirm the final implementing rule.
 - `wpr-1973`: H. Con. Res. 86 (Iran) adopted by both chambers June 23, 2026 (enrolled text on GovInfo); later joint resolutions failed in the Senate. Watch for how the executive branch responds and any further votes.
 - `impoundment-1974`: second pocket rescission (about 810 million dollars) sent September 2026; GAO called it unlawful. Watch litigation.

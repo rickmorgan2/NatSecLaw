@@ -223,6 +223,16 @@ main.content .change p:first-child { font-family: $font-family-sans-serif; }
 .action-extended { background: #9a6a12; }
 .action-repealed, .action-superseded { background: #8c2f39; }
 .change-law { color: $ink-soft; }
+// what happened after a signing-statement objection (objections.qmd)
+.obj-not-done { background: #8c2f39; }
+.obj-likely-overdue { background: #9a6a12; }
+.obj-untested { background: $ink-soft; }
+.obj-under-way { background: #3b5b92; }
+.obj-followed { background: #2f6f4f; }
+.obj-card-not-done { border-left-color: #8c2f39; }
+.obj-card-likely-overdue { border-left-color: #9a6a12; }
+.obj-card-under-way { border-left-color: #3b5b92; }
+.obj-card-followed { border-left-color: #2f6f4f; }
 .act-cite { font-family: $font-family-sans-serif; font-size: 0.88rem; color: $ink-soft; }
 .change .change-label { font-family: $font-family-sans-serif; font-size: 0.85rem; font-weight: 600; color: $ink-soft; }
 .change:has(.action-repealed), .change:has(.action-superseded) { border-left-color: #8c2f39; }

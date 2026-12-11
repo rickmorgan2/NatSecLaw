@@ -38,6 +38,12 @@ In force. Enacted as Division E of the FY2026 defense authorization.
 
 [Last checked December 10, 2026.]{.checked}
 
+## Signing statement
+
+Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025, President Trump listed Sec. 5143, which creates an ambassador for the Arctic, among sections that 'purport to dictate the position of the United States in external military and foreign affairs'. ([Read the statement](https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm).)
+
+A signing statement gives the President's view of a law. It is not part of the law. See [what these statements do](../orders-statements.qmd#signing-statements).
+
 ## Changes by later laws
 
 This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2651a?link-type=html) list them all.

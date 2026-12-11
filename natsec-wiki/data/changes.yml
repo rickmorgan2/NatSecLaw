@@ -429,6 +429,11 @@
   route_note: >-
     The House bill had it (sec. 1651); the Senate amendment did not. The Senate receded
     with an amendment putting weapon reviews on a quarterly schedule.
+  signing: >-
+    Signing the act on December 12, 2017, President Trump listed the section among those that
+    seek information protected by executive privilege, and wrote that they would be treated
+    consistently with the President's authority to withhold it.
+  signing_url: "https://www.govinfo.gov/content/pkg/DCPD-201700906/html/DCPD-201700906.htm"
 
 - statute: sec394-cyber-2018
   by: ndaa-annual

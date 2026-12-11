@@ -38,6 +38,12 @@ In force. Enacted as Division F of the FY2026 defense authorization; its funding
 
 [Last checked December 10, 2026.]{.checked}
 
+## Signing statement
+
+Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025, President Trump objected to seven of its sections, most of them on giving Congress information, such as notice of counterintelligence cases on candidates and officeholders (Sec. 6521). He wrote that they would be treated consistently with the President's authority to withhold or control national security information. ([Read the statement](https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm).)
+
+A signing statement gives the President's view of a law. It is not part of the law. See [what these statements do](../orders-statements.qmd#signing-statements).
+
 ## Changes by later laws
 
 This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3024?link-type=html) list them all.

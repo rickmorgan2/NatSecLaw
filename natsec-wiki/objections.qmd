@@ -1,0 +1,70 @@
+---
+title: "Signing-statement objections"
+subtitle: "What Presidents objected to on signing the NDAA, and what the public record shows happened next."
+toc: true
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+obj      <- load_objections()
+latest   <- obj$statements[[1]]
+n_secs   <- sum(purrr::map_int(latest$groups, \(g) length(g$sections)))
+wl       <- \(x) link_wiki(x, statutes, prefix = "statutes/")
+```
+
+::: {.callout-note appearance="simple" icon="false"}
+**A pilot.** It covers the whole statement on the fiscal `r latest$fy` act and follows up a few sections, including an older one. Checked December 11, 2026.
+:::
+
+A President who signs the annual [defense authorization](ndaa.qmd) often objects to parts of it in a [signing statement](orders-statements.qmd#signing-statements). Those parts are still law. This page lists the objections and, where the public record allows, follows up on what happened, so that staff know what to ask.
+
+## How to read this page
+
+- **An objection is not a refusal.** Most say only that a section will be read consistently with the President's powers.
+- **An objection is not a cause.** If an agency did not carry out a section, the statement may not be why. The Government Accountability Office found that agencies had not carried out 6 of 19 provisions it checked, but could not say the statements were the reason ([B-308603](https://www.govinfo.gov/content/pkg/GAOREPORTS-B-308603/html/GAOREPORTS-B-308603.htm), 2007).
+- **"No public record" does not mean "not done".** Most of these sections call for reports. A 2022 law put reports to Congress on a public website, but left out those that go to the Armed Services, Appropriations, Intelligence, or Foreign Affairs and Foreign Relations committees ([Pub. L. 117-263, sec. 7242](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203678)). The committees know what they received. The public usually does not.
+
+## What happened next
+
+```{r}
+#| results: asis
+cat("| Label | Meaning |", "|:---|:------------|",
+    paste0("| [", objection_status, "]{.change-action .obj-", names(objection_status), "} | ", objection_meaning[names(objection_status)], " |"),
+    "", sep = "\n")
+
+label <- \(x) paste0("[", x, "]{.change-label} ")
+for (f in obj$followups) {
+  secs <- if (grepl("-", f$section)) paste("secs.", sub("-", " to ", f$section)) else paste("sec.", f$section)
+  cat(paste0(
+    "::: {.change .obj-card-", f$status, "}\n",
+    "[", objection_status[[f$status]], "]{.change-action .obj-", f$status, "} **", f$title, "** (fiscal ", f$fy, ", [", secs, "](", stat_url(f$stat), "))\n\n",
+    label("What the law requires:"), wl(f$required), "\n\n",
+    label("The objection:"), wl(f$objection), if (!is.null(f$statement)) paste0(" ([read it](", f$statement, "))"), "\n\n",
+    label("What happened:"), wl(f$happened), "\n\n",
+    if (!is.null(f$ask)) paste0(label("Ask:"), wl(f$ask)) else paste0(label("The lesson:"), wl(f$lesson)), "\n",
+    ":::\n\n"
+  ))
+}
+```
+
+## Every section objected to: fiscal `r latest$fy`
+
+`r latest$president`'s [statement](`r latest$url`) of December 18, 2025 names `r n_secs` sections of the [fiscal 2026 act](ndaa-history.qmd#fy2026), and introduces most of its lists with "including", so it may mean others too. (GovInfo notes that it had no original to check its copy against.) Some are parts of laws with their own pages: the [State Department authorization](statutes/state-auth-2026.qmd) (5143), the [intelligence authorization](statutes/iaa-2026.qmd) (6102 to 6712), the [Coast Guard authorization](statutes/cg-auth-2025.qmd) (7213 to 7511), and the [COINS Act](statutes/coins-2025.qmd) (8521). Deadlines are counted from the day the act was signed.
+
+```{r}
+#| results: asis
+for (g in latest$groups) {
+  cat(paste0("### ", g$title, "\n\n", wl(g$says), "\n\n"))
+  rows <- purrr::map_chr(g$sections, \(s) paste0(
+    "| [", s$section, "](", stat_url(paste0(latest$volume, " Stat. ", s$page)), ") | ", wl(s$what), " | ", s$due, " |"))
+  cat("| Section | What it does | Due |", "|:---|:-----------|:---|", rows, "", "", sep = "\n")
+}
+```
+
+## Finding out what happened
+
+- **Ask the committee.** The committees named in the section know whether a report arrived.
+- **Look in the Congressional Record.** Each chamber lists the reports and letters it receives under "Executive Communications", though not always the ones sent straight to a committee.
+- **Ask the agency in writing** whether it is carrying out the section as written, and whether it has held anything back for the reason the statement gives.
+- **Use the next bill.** Congress can hold back money until a report arrives, as the compromise NDAA for fiscal 2027 would do twice for sections on this page.

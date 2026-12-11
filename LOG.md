@@ -6,7 +6,7 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-11
 
-### Executive orders and signing statements explained (committed with this entry; D-028)
+### Executive orders and signing statements explained (committed in a8920ce, published in df085c4; D-028)
 
 **Task:** Correct the wiki's claim that laws depend on executive orders, then explain how orders and signing statements relate to the laws.
 
@@ -21,8 +21,7 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - The owner pointed out that laws don't depend on orders. D-028's test for which orders get a page had the same error and is reworded.
 
 **Open threads**
-- **Not published:** the new page is on main; the live site shows only the wording fix. Publish with `Rscript R/deploy.R publish`.
-- The owner asked whether the wiki should track how NDAA signing-statement objections were carried out. Not decided.
+- The owner asked whether the wiki should track how NDAA signing-statement objections were carried out. Decided the same day: a pilot (D-032).
 - **The continuing resolution expires today, December 11, 2026.** Recheck `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`, `dpa-1950`, and `cisa-2015`. Not rechecked this session.
 - FY2027 NDAA: when enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, and update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`.
 - The rest of the watch list in `natsec-wiki/CLAUDE_README.md`, including the nine executive orders.

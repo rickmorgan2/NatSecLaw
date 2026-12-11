@@ -631,6 +631,14 @@
   tags: [cybersecurity, critical infrastructure, Department of Homeland Security]
 
 - id: iaa-2026
+  signing:
+    text: >-
+      Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025,
+      President Trump objected to seven of its sections, most of them on giving Congress
+      information, such as notice of counterintelligence cases on candidates and officeholders
+      (Sec. 6521). He wrote that they would be treated consistently with the President's authority
+      to withhold or control national security information.
+    url: "https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm"
   title: Intelligence Authorization Act for Fiscal Year 2026
   short: Intelligence Authorization (FY2026)
   year: 2025

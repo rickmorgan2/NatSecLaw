@@ -91,6 +91,11 @@ stopifnot(
   "signing statement without text or a link" =
     all(purrr::map_lgl(purrr::compact(statutes$signing), \(x) all(c("text", "url") %in% names(x)))) &&
     all(is.na(changes$signing) == is.na(changes$signing_url)),
+  "unknown status in objections.yml" =
+    all(purrr::map_chr(load_objections()$followups, "status") %in% names(objection_status)),
+  "[[wiki link]] in objections.yml to unknown id" =
+    all(wiki_ids(readLines("data/objections.yml", encoding = "UTF-8")[!grepl("^#", readLines("data/objections.yml", encoding = "UTF-8"))]) %in%
+          c(statutes$id, cases$id)),
   "duplicate fiscal year in ndaa_acts.yml" = !anyDuplicated(acts$fy),
   "change to an unknown statute"  = all(changes$statute %in% statutes$id),
   "change by an unknown law"      = all(changes$by[!no_page] %in% statutes$id),

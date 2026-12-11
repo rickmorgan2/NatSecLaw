@@ -460,6 +460,13 @@
   tags: [arms sales, congressional review, joint resolution, Chadha]
 
 - id: tera-2022
+  signing:
+    text: >-
+      Signing the act as part of the fiscal 2023 defense authorization on December 23, 2022,
+      President Biden wrote that reports under Sec. 5510 would include highly sensitive classified
+      information, and that he would not treat Sec. 5518(d), on Taiwan's part in international
+      organizations, as limiting what he may say for the United States abroad.
+    url: "https://www.govinfo.gov/content/pkg/DCPD-202201143/html/DCPD-202201143.htm"
   title: Taiwan Enhanced Resilience Act
   short: Taiwan Enhanced Resilience Act
   year: 2022
@@ -495,6 +502,14 @@
   tags: [Taiwan, security assistance, Foreign Military Financing, drawdown, arms sales]
 
 - id: cg-auth-2025
+  signing:
+    text: >-
+      Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025,
+      President Trump objected to Sec. 7213, on telling Congress before the Coast Guard buys a
+      foreign-built ship, and to three sections that he said call for recommendations to Congress
+      (7262, 7277, and 7511(a)). He wrote that they would be treated consistently with the
+      President's constitutional powers.
+    url: "https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm"
   title: Coast Guard Authorization Act of 2025
   short: Coast Guard Authorization (2025)
   year: 2025
@@ -530,6 +545,13 @@
   tags: [Coast Guard, authorization, Department of Homeland Security, maritime]
 
 - id: coins-2025
+  signing:
+    text: >-
+      Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025,
+      President Trump listed it among sections that seek privileged information for Congress or
+      ask for recommendations, to be treated consistently with the President's constitutional
+      powers. The statement does not object to its limits on investment.
+    url: "https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm"
   title: Comprehensive Outbound Investment National Security Act of 2025
   short: COINS Act (outbound investment)
   year: 2025

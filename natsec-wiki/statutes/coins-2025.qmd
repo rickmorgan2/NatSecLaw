@@ -39,6 +39,12 @@ In force until December 18, 2032, seven years after enactment (sec. 8505). The a
 
 [Last checked December 10, 2026.]{.checked}
 
+## Signing statement
+
+Signing the act as part of the fiscal 2026 defense authorization on December 18, 2025, President Trump listed it among sections that seek privileged information for Congress or ask for recommendations, to be treated consistently with the President's constitutional powers. The statement does not object to its limits on investment. ([Read the statement](https://www.govinfo.gov/content/pkg/DCPD-202501207/html/DCPD-202501207.htm).)
+
+A signing statement gives the President's view of a law. It is not part of the law. See [what these statements do](../orders-statements.qmd#signing-statements).
+
 ## Changes by later laws
 
 This is the main change, not every amendment.

@@ -269,3 +269,11 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 - **Context:** The owner could not tell the arrows apart, found the legend arrows too small and the popup hidden behind the panel, and wanted to follow paths by selecting several laws.
 - **Decision:** Each relationship has its own bright color, checked with the data-viz palette validator across all pairs; court rulings are ink and loose links gray. Lines stay about two pixels wide at any zoom. On the main graph, Ctrl-click (Command on a Mac; press and hold on a phone) adds a law's connections to those shown, but only if that law is already highlighted, so the picked laws always form one network.
 - **Consequences:** A new relation needs a color that passes the validator with the rest. Taking a law off also takes off any that only it connected.
+
+## D-032: Track signing-statement objections, starting with a pilot
+
+- **Date:** 2026-12-11
+- **Status:** Accepted as a pilot. `data/objections.yml`, `objections.qmd`, `R/helpers.R` (`objection_status`, `load_objections()`).
+- **Context:** The owner asked whether the wiki should track how NDAA signing-statement objections were carried out, as oversight material.
+- **Decision:** List the objections and the public evidence, not a compliance scorecard. The pilot lists all 59 sections named in the fiscal 2026 statement and follows up seven cases, six from fiscal 2026 and the 2014 Guantanamo transfer. It never says a statement caused an agency to act, and "not carried out" needs an official source.
+- **Consequences:** The follow-ups go stale and are on the watch list. Most outcomes stay unknown, because reports to the defense, intelligence, foreign affairs, and spending committees are left out of the public portal. Other years' statements can be added to the same file.

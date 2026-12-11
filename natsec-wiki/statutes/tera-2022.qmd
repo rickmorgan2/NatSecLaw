@@ -38,6 +38,12 @@ In force. Its authorization of grant financing runs through fiscal 2027; the amo
 
 [Last checked December 10, 2026.]{.checked}
 
+## Signing statement
+
+Signing the act as part of the fiscal 2023 defense authorization on December 23, 2022, President Biden wrote that reports under Sec. 5510 would include highly sensitive classified information, and that he would not treat Sec. 5518(d), on Taiwan's part in international organizations, as limiting what he may say for the United States abroad. ([Read the statement](https://www.govinfo.gov/content/pkg/DCPD-202201143/html/DCPD-202201143.htm).)
+
+A signing statement gives the President's view of a law. It is not part of the law. See [what these statements do](../orders-statements.qmd#signing-statements).
+
 ## Changes by later laws
 
 This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/3351?link-type=html) list them all.

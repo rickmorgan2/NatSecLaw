@@ -387,6 +387,24 @@ load_ndaa_acts <- function(path = "data/ndaa_acts.yml") {
     dplyr::arrange(fy)
 }
 
+# NDAA signing-statement objections (D-032): labels for what happened next, in the order shown
+objection_status <- c(
+  "not-done"       = "Not carried out",
+  "likely-overdue" = "Likely overdue",
+  "untested"       = "Not tested so far",
+  "under-way"      = "Under way",
+  "followed"       = "Followed so far"
+)
+objection_meaning <- c(
+  "not-done"       = "An official source says the section was not followed.",
+  "likely-overdue" = "The deadline has passed, and a bill in Congress would hold back money until the section is carried out.",
+  "untested"       = "The section limits an action that, on the public record, has not been taken.",
+  "under-way"      = "The government is carrying out the section, and parts of it are not due yet.",
+  "followed"       = "We found no public report that the section was broken."
+)
+
+load_objections <- function(path = "data/objections.yml") yaml::read_yaml(path)
+
 # one row per change, dated by the NDAA's enactment or else the changing law's. The changing
 # law is an entry here (`by`) or, if it has no page, is named in the record (`law`)
 load_changes <- function(path = "data/changes.yml", statutes = load_statutes(), acts = load_ndaa_acts()) {

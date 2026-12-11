@@ -57,6 +57,8 @@ Added written notice to the defense committees of sensitive military cyber opera
 
 [How it got in:]{.change-label} House bill. The House bill had it (sec. 1651); the Senate amendment did not. The Senate receded with an amendment putting weapon reviews on a quarterly schedule. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-115hrpt404))
 
+[Signing statement:]{.change-label} Signing the act on December 12, 2017, President Trump listed the section among those that seek information protected by executive privilege, and wrote that they would be treated consistently with the President's authority to withhold it. ([read it](https://www.govinfo.gov/content/pkg/DCPD-201700906/html/DCPD-201700906.htm))
+
 :::
 
 ::: {.change}

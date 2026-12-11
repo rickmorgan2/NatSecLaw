@@ -94,7 +94,7 @@ Many statements only praise the bill. The ones to read object to particular sect
 ### What to do with one
 
 - **Look for it** when a bill touches the President's powers. GovInfo's [Compilation of Presidential Documents](https://www.govinfo.gov/app/collection/cpd) has them.
-- **Use it as a list of questions.** For each section the President objected to, ask the agency in writing whether it is carrying out the section as written.
+- **Use it as a list of questions.** For each section the President objected to, ask the agency in writing whether it is carrying out the section as written. [Signing-statement objections](objections.qmd) does this for the NDAA.
 - **Know the reporting law.** When the Justice Department or another agency adopts a policy of not enforcing a law because it considers the law unconstitutional, it must report that to Congress within 30 days ([28 U.S.C. 530D](https://www.govinfo.gov/link/uscode/28/530D)).
 - **Cite the law, not the statement.** The statement tells you what the President thinks. The law is what Congress passed.
 
