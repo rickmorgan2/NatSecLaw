@@ -17,7 +17,7 @@ wl       <- \(x) link_wiki(x, statutes, prefix = "statutes/")
 **A pilot.** It covers the whole statement on the fiscal `r latest$fy` act and follows up a few sections, including an older one. Checked December 11, 2026.
 :::
 
-A President who signs the annual [defense authorization](ndaa.qmd) often objects to parts of it in a [signing statement](orders-statements.qmd#signing-statements). Those parts are still law. This page lists the objections and, where the public record allows, follows up on what happened, so that staff know what to ask.
+A President who signs the annual [defense authorization](ndaa.qmd) often objects to parts of it in a [signing statement](orders-statements.qmd#signing-statements). Those parts are still law. This page lists the objections and, where the public record allows, follows up on what happened.
 
 ## How to read this page
 
