@@ -46,7 +46,7 @@ In force. A search of the Federal Register on December 10, 2026 found no executi
 ## Where it sits
 
 - **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (31 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
-- **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few, which laws here depend on, have pages. ([How the layers work](../study/index.qmd#the-authority-stack))
+- **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or cover a subject that no statute does. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 6: Intelligence and its oversight](../study/units/intelligence-oversight.qmd) (further reading).

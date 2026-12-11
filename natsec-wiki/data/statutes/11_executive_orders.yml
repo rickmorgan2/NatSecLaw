@@ -1,5 +1,5 @@
-# Executive orders: a short list, only where a law in this wiki depends on the order
-# or no statute covers the subject. Same schema as a statute, with layer: order and an `fr`
+# Executive orders: a short list, only those that carry out a law in this wiki or cover a
+# subject no statute does. Same schema as a statute, with layer: order and an `fr`
 # cite (Federal Register) in place of public_law and stat. Any President can change or
 # revoke an order, so recheck these whenever the watch list is rechecked.
 

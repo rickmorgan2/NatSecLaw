@@ -1,6 +1,6 @@
 ---
 title: "Statutes"
-subtitle: "All 137 laws in the wiki, and 9 executive orders they depend on, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject."
+subtitle: "All 137 laws in the wiki, and 9 executive orders that carry out those laws or fill gaps they leave, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject."
 toc: false
 page-layout: full
 ---

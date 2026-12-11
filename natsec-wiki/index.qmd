@@ -21,9 +21,9 @@ cat(
   "The federal laws and Supreme Court decisions that decide how the United States goes to war, gathers intelligence, ",
   "arms and aids other countries, imposes sanctions, and pays for all of it, along with the constitutional powers they rest on. ",
   "It covers ", sum(!statutes$is_order), " statutes, ", nrow(cases), " cases, and ", sum(statutes$is_order),
-  " executive orders the statutes depend on. ",
+  " executive orders that carry out those statutes or fill gaps they leave. ",
   "Every entry links to its official text, and the [knowledge graph](graph.qmd) maps the ", nrow(edges),
-  " recorded connections among them. Regulations and lower-court rulings appear only where a statute or case depends on them.\n\n",
+  " recorded connections among them. Regulations and lower-court rulings appear only where they help explain a statute or case.\n\n",
   sep = ""
 )
 

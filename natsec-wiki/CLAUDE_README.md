@@ -130,7 +130,7 @@ Every statute needs at least one of `public_law`, `stat`, `usc`, or `usc_path` s
 | `framework` | Standing laws that create institutions or general procedures other laws plug into (NSA 1947, WPR, NEA, IEEPA, FISA, FAA, AECA). |
 | `authorizing` | Laws aimed at a particular conflict, country, program, or problem, usually working through a framework statute (AUMFs, country sanctions acts, program statutes, the NDAA and the two annual appropriations series). |
 | `provision` | Single sections that grant a narrow authority, impose a condition, or require a report (127e, 2808, Leahy, the civilian harm sections, program authorities such as FMF and IMET, recurring appropriations provisions such as Sec. 7008). |
-| `order` | Executive orders. A short list: only where a law here depends on the order, or no statute covers the subject. Nine so far. They live in `data/statutes/11_executive_orders.yml` and use the statute schema with `fr` in place of `public_law` and `stat`; their pages say they are not statutes, and the counts on the site leave them out of "statutes". |
+| `order` | Executive orders. A short list: only those that carry out a law here, or cover a subject no statute does. Never write that a law depends on an order; an order draws its power from the Constitution or a statute. Nine so far. They live in `data/statutes/11_executive_orders.yml` and use the statute schema with `fr` in place of `public_law` and `stat`; their pages say they are not statutes, and the counts on the site leave them out of "statutes". |
 | `code` | The four U.S. Code title overview pages. |
 
 ## Official links

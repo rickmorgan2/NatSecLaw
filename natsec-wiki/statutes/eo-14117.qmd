@@ -47,7 +47,7 @@ In force. The Justice Department's rule carrying it out, 28 CFR Part 202, took e
 ## Where it sits
 
 - **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 31 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (35 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
-- **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few, which laws here depend on, have pages. ([How the layers work](../study/index.qmd#the-authority-stack))
+- **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or cover a subject that no statute does. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [EO 13873 (tech supply chain)](eo-13873.qmd), [IEEPA](ieepa-1977.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (further reading).

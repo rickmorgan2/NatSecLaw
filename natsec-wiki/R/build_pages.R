@@ -658,7 +658,7 @@ write_if_changed(c(
   "---",
   "title: \"Statutes\"",
   paste0("subtitle: \"All ", sum(!statutes$is_order), " laws in the wiki, and ", sum(statutes$is_order),
-         " executive orders they depend on, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
+         " executive orders that carry out those laws or fill gaps they leave, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
   "toc: false",
   "page-layout: full",
   "---",

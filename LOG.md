@@ -6,7 +6,7 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-11
 
-### Five amending laws and six executive orders (committed with this entry; D-028, D-030)
+### Five amending laws and six executive orders (committed in ab54db8, published in 742f636; D-028, D-030)
 
 **Task:** Give pages to five of the laws the amendment research had only named, and to six more executive orders.
 
@@ -19,7 +19,7 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - Checks: every new outside link returned 200. The full check passed: 186 pages, 0 broken links; 17 phone pages, 0 problems.
 
 **Why / decisions**
-- The owner asked for both sets. Order pages follow D-028's test: a law here depends on the order, or no statute covers the subject.
+- The owner asked for both sets. Order pages follow D-028's test: the order carries out a law here, or covers a subject no statute does.
 - `internal-security-1950` is "partly expired" rather than "repealed": two of its crimes and its rewrite of 18 U.S.C. 793 are still law, and "repealed" would hide it from "Current law only".
 - `nppa-1994` shares Pub. L. 103-236 with other titles that have no page, so the build's check that a law with a page is cited by id skips that number.
 
@@ -27,7 +27,6 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 - The Federal Register's disposition notes for EO 13224 omit the 2019 order that rewrote its section 1. Read the amending orders; don't rely on the notes alone.
 
 **Open threads**
-- **Not published:** this work is on main, but the live site still shows the December 10 publish. Publish with `Rscript R/deploy.R publish`.
 - **The continuing resolution expires today, December 11, 2026.** Recheck `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`, `dpa-1950`, and `cisa-2015`. Not rechecked this session.
 - FY2027 NDAA: when enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, and update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`.
 - The rest of the watch list in `natsec-wiki/CLAUDE_README.md`, including the nine executive orders.
