@@ -101,7 +101,7 @@ Sets pretrial and trial procedures for handling classified information in federa
 
 [Study note.]{.reading-note-label} Read Secs. 4 to 6 for the tools, deletions, summaries, substitutions, and pretrial hearings, that let a classified case go to trial without forcing the government to choose between disclosure and dismissal.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/94/2025) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1439/pdf/COMPS-1439.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cipa-1980"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/94/2025) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1439/pdf/COMPS-1439.pdf), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-app-classifie.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="cipa-1980"> I have read this</label>
 :::
 
 Also read: [Title 10 and Title 50](../../title10-title50.qmd).

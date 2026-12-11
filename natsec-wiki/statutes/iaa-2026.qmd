@@ -40,6 +40,8 @@ In force. Enacted as Division F of the FY2026 defense authorization; its funding
 
 ## Changes by later laws
 
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3024?link-type=html) list them all.
+
 ::: {.change}
 [2025]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2026 NDAA](../ndaa-history.qmd#fy2026), secs. 6001-6806 ([139 Stat. 1606](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=890 "Enacted text on GovInfo, at the page where the section begins"))
 
@@ -58,11 +60,25 @@ Trimmed the Office of the Director of National Intelligence: repealed the Direct
 
 :::
 
+::: {.change data-statute="irtpa-2004"}
+[2025]{.change-year} [Amended]{.change-action .action-amended} [IRTPA](irtpa-2004.qmd), by secs. 6402 and 6404 (139 Stat. 1615)
+
+Trimmed the office the 2004 act created. It repealed the Director's authority to set up new national intelligence centers and ended the National Counterproliferation and Biosecurity Center, moving that work into the Director's own office.
+
+:::
+
+::: {.change data-statute="cia-act-1949"}
+[2025]{.change-year} [Amended]{.change-action .action-amended} [CIA Act](cia-act-1949.qmd), by secs. 6501 and 6502 ([139 Stat. 1619](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=903 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201619 "GovInfo web page, opened where the section begins"))
+
+Required the Director to define in writing the novel and significant spending the CIA must report to Congress, and let CIA security officers act against drones that threaten agency sites in the United States.
+
+:::
+
 ## Where it sits
 
 - **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Builds on.** [NDAA (annual)](ndaa-annual.qmd), [National Security Act](nsa-1947.qmd).
+- **Builds on.** [NDAA (annual)](ndaa-annual.qmd), [National Security Act](nsa-1947.qmd), [CIA Act](cia-act-1949.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 6: Intelligence and its oversight](../study/units/intelligence-oversight.qmd) (further reading).
@@ -74,6 +90,7 @@ Trimmed the Office of the Director of National Intelligence: repealed the Direct
 | enacted in | [NDAA (annual)](ndaa-annual.qmd){.subj} | Division F of the FY2026 NDAA. |
 | amends | [National Security Act](nsa-1947.qmd){.subj} | Title LXIV trimmed the Office of the Director of National Intelligence. |
 | related to | [IRTPA](irtpa-2004.qmd){.subj} | Ended the counterproliferation center and the Director's power to create intelligence centers, both from IRTPA secs. 1022 and 1023. |
+| amends | [CIA Act](cia-act-1949.qmd){.subj} | Required a definition of the unusual spending the CIA must report, and let it counter drones at its sites. |
 
 ## Knowledge graph
 
@@ -85,9 +102,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#5c6670;border-top-style:solid"></span>enacted in &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"iaa-2026","label":"Intelligence Authorization (FY2026)","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"iaa-2026.html","title":"<b>Intelligence Authorization Act for Fiscal Year 2026<\/b><br>2025 | In force | Specific authorization"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"nsa-1947","label":"National Security Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"nsa-1947.html","title":"<b>National Security Act of 1947<\/b><br>1947 | In force | Framework statute"},{"id":"irtpa-2004","label":"IRTPA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"irtpa-2004.html","title":"<b>Intelligence Reform and Terrorism Prevention Act of 2004<\/b><br>2004 | In force | Framework statute"}],"edges":[{"from":"irtpa-2004","to":"nsa-1947","arrows":"to","dashes":false,"color":"#3b5b92","title":"IRTPA <b>amends<\/b> National Security Act<br>Created the Director of National Intelligence within the National Security Act framework."},{"from":"iaa-2026","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#5c6670","title":"Intelligence Authorization (FY2026) <b>enacted in<\/b> NDAA (annual)<br>Division F of the FY2026 NDAA."},{"from":"iaa-2026","to":"nsa-1947","arrows":"to","dashes":false,"color":"#3b5b92","title":"Intelligence Authorization (FY2026) <b>amends<\/b> National Security Act<br>Title LXIV trimmed the Office of the Director of National Intelligence."},{"from":"iaa-2026","to":"irtpa-2004","arrows":"","dashes":true,"color":"#b4bac1","title":"Intelligence Authorization (FY2026) <b>related to<\/b> IRTPA<br>Ended the counterproliferation center and the Director's power to create intelligence centers, both from IRTPA secs. 1022 and 1023."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"iaa-2026","label":"Intelligence Authorization (FY2026)","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"iaa-2026.html","title":"<b>Intelligence Authorization Act for Fiscal Year 2026<\/b><br>2025 | In force | Specific authorization"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"nsa-1947","label":"National Security Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"nsa-1947.html","title":"<b>National Security Act of 1947<\/b><br>1947 | In force | Framework statute"},{"id":"irtpa-2004","label":"IRTPA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"irtpa-2004.html","title":"<b>Intelligence Reform and Terrorism Prevention Act of 2004<\/b><br>2004 | In force | Framework statute"},{"id":"cia-act-1949","label":"CIA Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cia-act-1949.html","title":"<b>Central Intelligence Agency Act of 1949<\/b><br>1949 | In force | Framework statute"}],"edges":[{"from":"cia-act-1949","to":"nsa-1947","arrows":"to","dashes":false,"color":"#208042","title":"CIA Act <b>relies on<\/b> National Security Act<br>Supplies administrative and fiscal authorities for the agency created in 1947."},{"from":"irtpa-2004","to":"nsa-1947","arrows":"to","dashes":false,"color":"#3363f2","title":"IRTPA <b>amends<\/b> National Security Act<br>Created the Director of National Intelligence within the National Security Act framework."},{"from":"iaa-2026","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#7512b7","title":"Intelligence Authorization (FY2026) <b>enacted in<\/b> NDAA (annual)<br>Division F of the FY2026 NDAA."},{"from":"iaa-2026","to":"nsa-1947","arrows":"to","dashes":false,"color":"#3363f2","title":"Intelligence Authorization (FY2026) <b>amends<\/b> National Security Act<br>Title LXIV trimmed the Office of the Director of National Intelligence."},{"from":"iaa-2026","to":"irtpa-2004","arrows":"","dashes":true,"color":"#a3abb5","title":"Intelligence Authorization (FY2026) <b>related to<\/b> IRTPA<br>Ended the counterproliferation center and the Director's power to create intelligence centers, both from IRTPA secs. 1022 and 1023."},{"from":"irtpa-2004","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#3363f2","title":"IRTPA <b>amends<\/b> CIA Act<br>The CIA's power to withhold information about itself now rests on the Director of National Intelligence's duty to protect sources and methods."},{"from":"ndaa-annual","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> CIA Act<br>The fiscal 2023 and 2024 acts carried intelligence bills that added notice of unusual spending and rules on sexual assault reports."},{"from":"iaa-2026","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#3363f2","title":"Intelligence Authorization (FY2026) <b>amends<\/b> CIA Act<br>Required a definition of the unusual spending the CIA must report, and let it counter drones at its sites."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

@@ -43,6 +43,8 @@ Repealed in 1954 by Sec. 542(a)(5) of the Mutual Security Act of 1954, which con
 
 ## Changes by later laws
 
+This is the main change, not every amendment.
+
 ::: {.change}
 [1954]{.change-year} [Superseded]{.change-action .action-superseded} by the [Mutual Security Act of 1954](msa-1954.qmd), sec. 542(a)(5) ([68 Stat. 861](https://www.govinfo.gov/link/statute/68/861 "Enacted text on GovInfo, at the page where the section begins"))
 
@@ -85,9 +87,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-triangle"></span>Repealed or superseded</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b07a1e;border-top-style:solid"></span>succeeds &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#cf811a" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#cf811a"/></svg>succeeds</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"mdaa-1949","label":"Mutual Defense Assistance Act","color":"#6690bb","shape":"triangleDown","size":24,"focal":true,"historic":true,"url":"mdaa-1949.html","title":"<b>Mutual Defense Assistance Act of 1949<\/b><br>1949 | Superseded | Specific authorization"},{"id":"lend-lease-1941","label":"Lend-Lease Act","color":"#6690bb","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"lend-lease-1941.html","title":"<b>Lend-Lease Act<\/b><br>1941 | Superseded | Specific authorization"},{"id":"msa-1954","label":"Mutual Security Act of 1954","color":"#6c4289","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"msa-1954.html","title":"<b>Mutual Security Act of 1954<\/b><br>1954 | Superseded | Specific authorization"}],"edges":[{"from":"mdaa-1949","to":"lend-lease-1941","arrows":"to","dashes":false,"color":"#b07a1e","title":"Mutual Defense Assistance Act <b>succeeds<\/b> Lend-Lease Act<br>The postwar program of military aid to allies that took Lend-Lease's place."},{"from":"msa-1954","to":"mdaa-1949","arrows":"to","dashes":false,"color":"#b07a1e","title":"Mutual Security Act of 1954 <b>succeeds<\/b> Mutual Defense Assistance Act<br>Repealed and absorbed it (Sec. 542(a)(5))."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"mdaa-1949","label":"Mutual Defense Assistance Act","color":"#6690bb","shape":"triangleDown","size":24,"focal":true,"historic":true,"url":"mdaa-1949.html","title":"<b>Mutual Defense Assistance Act of 1949<\/b><br>1949 | Superseded | Specific authorization"},{"id":"lend-lease-1941","label":"Lend-Lease Act","color":"#6690bb","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"lend-lease-1941.html","title":"<b>Lend-Lease Act<\/b><br>1941 | Superseded | Specific authorization"},{"id":"msa-1954","label":"Mutual Security Act of 1954","color":"#6c4289","shape":"triangleDown","size":14,"focal":false,"historic":true,"url":"msa-1954.html","title":"<b>Mutual Security Act of 1954<\/b><br>1954 | Superseded | Specific authorization"}],"edges":[{"from":"mdaa-1949","to":"lend-lease-1941","arrows":"to","dashes":false,"color":"#cf811a","title":"Mutual Defense Assistance Act <b>succeeds<\/b> Lend-Lease Act<br>The postwar program of military aid to allies that took Lend-Lease's place."},{"from":"msa-1954","to":"mdaa-1949","arrows":"to","dashes":false,"color":"#cf811a","title":"Mutual Security Act of 1954 <b>succeeds<\/b> Mutual Defense Assistance Act<br>Repealed and absorbed it (Sec. 542(a)(5))."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

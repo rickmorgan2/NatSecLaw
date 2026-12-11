@@ -24,6 +24,7 @@ Lets the President send weapons, equipment, services, and training from existing
 
 - Sec. 506(a)(1): up to $100 million a year in defense articles, services, and training for an unforeseen emergency that cannot be met under the Arms Export Control Act or other law.
 - Sec. 506(a)(2): up to $200 million a year, from any agency, for counternarcotics, disaster relief, antiterrorism, nonproliferation, refugee assistance, and cooperation with Vietnam, Cambodia, and Laos on U.S. personnel missing from the Vietnam War.
+- Sec. 506(a)(3), added in 2022: up to $1 billion a year in defense articles, services, and training for Taiwan.
 - Each drawdown rests on a presidential determination reported to Congress.
 
 ## Why it matters
@@ -44,6 +45,43 @@ In force. The annual caps can be raised by statute, as supplemental appropriatio
 
 ## Changes by later laws
 
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2318?link-type=html) list them all.
+
+::: {.change}
+[1976]{.change-year} [Amended]{.change-action .action-amended} by the [Arms Export Control Act](aeca-1976.qmd), sec. 102 ([90 Stat. 730](https://www.govinfo.gov/link/statute/90/730 "Enacted text on GovInfo, at the page where the section begins"))
+
+Limited drawdowns to unforeseen emergencies that require immediate military assistance and cannot be met under the arms sales law or any other.
+
+:::
+
+::: {.change}
+[1979]{.change-year} [Amended]{.change-action .action-amended} by the International Security Assistance Act of 1979 (Pub. L. 96-92), sec. 5 ([93 Stat. 702](https://www.govinfo.gov/link/statute/93/702 "Enacted text on GovInfo, at the page where the section begins"))
+
+Required notice to Congress of a drawdown, added military training to what may be drawn down, and set a yearly cap of 10 million dollars. Later laws raised the cap to 50 million (1980) and 75 million (1981).
+
+:::
+
+::: {.change}
+[1989]{.change-year} [Amended]{.change-action .action-amended} by the Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1990 (Pub. L. 101-167), sec. 551 ([103 Stat. 1236](https://www.govinfo.gov/link/statute/103/1236 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added a second drawdown power, section 506(a)(2), for fighting drug trafficking, disaster relief, and helping refugees.
+
+:::
+
+::: {.change}
+[1996]{.change-year} [Amended]{.change-action .action-amended} by the 1996 defense and security assistance amendments (Pub. L. 104-164), sec. 103 ([110 Stat. 1423](https://www.govinfo.gov/link/statute/110/1423 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ164/html/PLAW-104publ164.htm#:~:text=Page%20110%20STAT.%201423 "GovInfo web page, opened where the section begins"))
+
+Raised the emergency cap to its present 100 million dollars a year and opened the second power to the stocks and services of any federal agency.
+
+:::
+
+::: {.change}
+[2000]{.change-year} [Amended]{.change-action .action-amended} by the Security Assistance Act of 2000 (Pub. L. 106-280), sec. 121 ([114 Stat. 850](https://www.govinfo.gov/link/statute/114/850 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-106publ280/html/PLAW-106publ280.htm#:~:text=Page%20114%20STAT.%20850 "GovInfo web page, opened where the section begins"))
+
+Raised the second power's cap to its present 200 million dollars a year and added antiterrorism, nonproliferation, and the search for Americans missing from the Vietnam War to its purposes.
+
+:::
+
 ::: {.change}
 [2022]{.change-year} [Amended]{.change-action .action-amended} by the [Taiwan Enhanced Resilience Act](tera-2022.qmd), sec. 5505(a) ([136 Stat. 3298](https://www.govinfo.gov/link/statute/136/3298 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203298 "GovInfo web page, opened where the section begins"))
 
@@ -56,7 +94,7 @@ Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense article
 - **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [Defense appropriations (annual)](defense-approps-annual.qmd).
-- **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd).
+- **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd), [Arms Export Control Act](aeca-1976.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 10: Foreign assistance, fragility, and partners](../study/units/assistance.qmd) (further reading); [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (further reading).
@@ -69,6 +107,7 @@ Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense article
 | funded through | [Defense appropriations (annual)](defense-approps-annual.qmd){.subj} | Stocks drawn down are replaced with Defense appropriations, often in supplementals. |
 | related to | [Ukraine Security Assistance Initiative](usai-2016.qmd){.subj} | The two main channels of U.S. military aid to Ukraine: drawdown from stocks and new procurement. |
 | amended by | [Taiwan Enhanced Resilience Act](tera-2022.qmd){.subj} | Sec. 5505 added drawdown authority for Taiwan of up to 1 billion dollars a year. |
+| amended by | [Arms Export Control Act](aeca-1976.qmd){.subj} | Limited drawdowns to unforeseen emergencies that other law cannot meet. |
 
 ## Knowledge graph
 
@@ -80,9 +119,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#8a6d3b;border-top-style:solid"></span>part of &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#5f7d2b;border-top-style:solid"></span>funded through &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#0191b2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#0191b2"/></svg>part of</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#834400" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#834400"/></svg>funded through</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"pda-506","label":"Presidential drawdown (Sec. 506)","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"pda-506.html","title":"<b>Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506)<\/b><br>1961 | In force | Targeted provision"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"},{"id":"defense-approps-annual","label":"Defense appropriations (annual)","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"defense-approps-annual.html","title":"<b>Department of Defense Appropriations Act (annual series)<\/b><br>1949 | In force | Specific authorization"},{"id":"usai-2016","label":"Ukraine Security Assistance Initiative","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"usai-2016.html","title":"<b>Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250)<\/b><br>2015 | In force | Targeted provision"},{"id":"tera-2022","label":"Taiwan Enhanced Resilience Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"tera-2022.html","title":"<b>Taiwan Enhanced Resilience Act<\/b><br>2022 | In force | Specific authorization"}],"edges":[{"from":"pda-506","to":"faa-1961","arrows":"to","dashes":false,"color":"#8a6d3b","title":"Presidential drawdown (Sec. 506) <b>part of<\/b> Foreign Assistance Act<br>Sec. 506 of the Foreign Assistance Act."},{"from":"pda-506","to":"defense-approps-annual","arrows":"to","dashes":false,"color":"#5f7d2b","title":"Presidential drawdown (Sec. 506) <b>funded through<\/b> Defense appropriations (annual)<br>Stocks drawn down are replaced with Defense appropriations, often in supplementals."},{"from":"pda-506","to":"usai-2016","arrows":"","dashes":true,"color":"#b4bac1","title":"Presidential drawdown (Sec. 506) <b>related to<\/b> Ukraine Security Assistance Initiative<br>The two main channels of U.S. military aid to Ukraine: drawdown from stocks and new procurement."},{"from":"tera-2022","to":"pda-506","arrows":"to","dashes":false,"color":"#3b5b92","title":"Taiwan Enhanced Resilience Act <b>amends<\/b> Presidential drawdown (Sec. 506)<br>Sec. 5505 added drawdown authority for Taiwan of up to 1 billion dollars a year."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"pda-506","label":"Presidential drawdown (Sec. 506)","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"pda-506.html","title":"<b>Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506)<\/b><br>1961 | In force | Targeted provision"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"},{"id":"defense-approps-annual","label":"Defense appropriations (annual)","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"defense-approps-annual.html","title":"<b>Department of Defense Appropriations Act (annual series)<\/b><br>1949 | In force | Specific authorization"},{"id":"usai-2016","label":"Ukraine Security Assistance Initiative","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"usai-2016.html","title":"<b>Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250)<\/b><br>2015 | In force | Targeted provision"},{"id":"tera-2022","label":"Taiwan Enhanced Resilience Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"tera-2022.html","title":"<b>Taiwan Enhanced Resilience Act<\/b><br>2022 | In force | Specific authorization"},{"id":"aeca-1976","label":"Arms Export Control Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"aeca-1976.html","title":"<b>Arms Export Control Act<\/b><br>1976 | In force | Framework statute"}],"edges":[{"from":"aeca-1976","to":"faa-1961","arrows":"","dashes":true,"color":"#a3abb5","title":"Arms Export Control Act <b>related to<\/b> Foreign Assistance Act<br>Arms sales law split off from the assistance law; the two are administered together."},{"from":"pda-506","to":"faa-1961","arrows":"to","dashes":false,"color":"#0191b2","title":"Presidential drawdown (Sec. 506) <b>part of<\/b> Foreign Assistance Act<br>Sec. 506 of the Foreign Assistance Act."},{"from":"pda-506","to":"defense-approps-annual","arrows":"to","dashes":false,"color":"#834400","title":"Presidential drawdown (Sec. 506) <b>funded through<\/b> Defense appropriations (annual)<br>Stocks drawn down are replaced with Defense appropriations, often in supplementals."},{"from":"pda-506","to":"usai-2016","arrows":"","dashes":true,"color":"#a3abb5","title":"Presidential drawdown (Sec. 506) <b>related to<\/b> Ukraine Security Assistance Initiative<br>The two main channels of U.S. military aid to Ukraine: drawdown from stocks and new procurement."},{"from":"tera-2022","to":"pda-506","arrows":"to","dashes":false,"color":"#3363f2","title":"Taiwan Enhanced Resilience Act <b>amends<\/b> Presidential drawdown (Sec. 506)<br>Sec. 5505 added drawdown authority for Taiwan of up to 1 billion dollars a year."},{"from":"aeca-1976","to":"pda-506","arrows":"to","dashes":false,"color":"#3363f2","title":"Arms Export Control Act <b>amends<\/b> Presidential drawdown (Sec. 506)<br>Limited drawdowns to unforeseen emergencies that other law cannot meet."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

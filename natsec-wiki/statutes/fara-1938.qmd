@@ -37,6 +37,38 @@ In force. Enforcement priorities have shifted with each recent administration.
 
 [Last checked November 10, 2026.]{.checked}
 
+## Changes by later laws
+
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/611?link-type=html) list them all.
+
+::: {.change}
+[1942]{.change-year} [Amended]{.change-action .action-amended} by the Act of April 29, 1942 (Pub. L. 77-532), [56 Stat. 248](https://www.govinfo.gov/link/statute/56/248 "Enacted text on GovInfo, at the page where the law begins")
+
+Rewrote the act for wartime. It made public disclosure of foreign propaganda the act's stated purpose, required propaganda to be labeled and filed with the government, and moved enforcement from the State Department to the Attorney General.
+
+:::
+
+::: {.change}
+[1966]{.change-year} [Amended]{.change-action .action-amended} by the Act of July 4, 1966 (Pub. L. 89-486), [80 Stat. 244](https://www.govinfo.gov/link/statute/80/244 "Enacted text on GovInfo, at the page where the law begins")
+
+Turned the act from propaganda toward lobbying. It tied registration to work done under a foreign principal's direction or control, such as political activity or representing the principal before U.S. officials; exempted lawyers' court and agency work; and barred fees that depend on political success and campaign contributions made for a foreign principal.
+
+:::
+
+::: {.change}
+[1995]{.change-year} [Amended]{.change-action .action-amended} by the Lobbying Disclosure Act of 1995 (Pub. L. 104-65), sec. 9 ([109 Stat. 699](https://www.govinfo.gov/link/statute/109/699 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ65/html/PLAW-104publ65.htm#:~:text=Page%20109%20STAT.%20699 "GovInfo web page, opened where the section begins"))
+
+Exempted agents of foreign companies and individuals who register as lobbyists under the 1995 act instead. Agents of foreign governments and political parties still register under the 1938 act. It also replaced the term "political propaganda" with "informational materials."
+
+:::
+
+::: {.change}
+[2007]{.change-year} [Amended]{.change-action .action-amended} by the Honest Leadership and Open Government Act of 2007 (Pub. L. 110-81), sec. 212 ([121 Stat. 749](https://www.govinfo.gov/link/statute/121/749 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ81/html/PLAW-110publ81.htm#:~:text=Page%20121%20STAT.%20749 "GovInfo web page, opened where the section begins"))
+
+Required registration statements to be filed electronically and the Attorney General to post them in a free, searchable public database.
+
+:::
+
 ## Where it sits
 
 - **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 27 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
@@ -63,9 +95,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"}],"edges":[{"from":"fara-1938","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Espionage Act<br>Disclosure and prohibition approaches to foreign influence; often charged in the same counterintelligence cases."},{"from":"fara-1938","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Smith-Mundt Act<br>One governs foreign influence inside the United States, the other U.S. influence abroad."},{"from":"fara-1938","to":"logan-1799","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Logan Act<br>Disclosure, not prosecution, became the working tool against private dealings with foreign governments."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"}],"edges":[{"from":"fara-1938","to":"espionage-1917","arrows":"","dashes":true,"color":"#a3abb5","title":"FARA <b>related to<\/b> Espionage Act<br>Disclosure and prohibition approaches to foreign influence; often charged in the same counterintelligence cases."},{"from":"fara-1938","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#a3abb5","title":"FARA <b>related to<\/b> Smith-Mundt Act<br>One governs foreign influence inside the United States, the other U.S. influence abroad."},{"from":"fara-1938","to":"logan-1799","arrows":"","dashes":true,"color":"#a3abb5","title":"FARA <b>related to<\/b> Logan Act<br>Disclosure, not prosecution, became the working tool against private dealings with foreign governments."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

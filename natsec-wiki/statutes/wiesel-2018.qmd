@@ -36,6 +36,10 @@ In force. The annual reporting requirement had an initial six-year term.
 
 [Last checked November 10, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2656?link-type=html) list every amendment.
+
 ## Where it sits
 
 - **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
@@ -60,9 +64,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"wiesel-2018","label":"Elie Wiesel Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"wiesel-2018.html","title":"<b>Elie Wiesel Genocide and Atrocities Prevention Act of 2018<\/b><br>2019 | In force | Specific authorization"},{"id":"gfa-2019","label":"Global Fragility Act","color":"#6c4289","shape":"square","size":14,"focal":false,"historic":false,"url":"gfa-2019.html","title":"<b>Global Fragility Act of 2019<\/b><br>2019 | Partly expired | Specific authorization"}],"edges":[{"from":"wiesel-2018","to":"gfa-2019","arrows":"","dashes":true,"color":"#b4bac1","title":"Elie Wiesel Act <b>related to<\/b> Global Fragility Act<br>Companion prevention statutes: atrocity prevention and fragility."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"wiesel-2018","label":"Elie Wiesel Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"wiesel-2018.html","title":"<b>Elie Wiesel Genocide and Atrocities Prevention Act of 2018<\/b><br>2019 | In force | Specific authorization"},{"id":"gfa-2019","label":"Global Fragility Act","color":"#6c4289","shape":"square","size":14,"focal":false,"historic":false,"url":"gfa-2019.html","title":"<b>Global Fragility Act of 2019<\/b><br>2019 | Partly expired | Specific authorization"}],"edges":[{"from":"wiesel-2018","to":"gfa-2019","arrows":"","dashes":true,"color":"#a3abb5","title":"Elie Wiesel Act <b>related to<\/b> Global Fragility Act<br>Companion prevention statutes: atrocity prevention and fragility."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

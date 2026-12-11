@@ -32,9 +32,71 @@ The act predates the classification system and never mentions it, speaking inste
 
 ## Current status
 
-In force. The 1918 Sedition Act amendments were repealed in 1921; section 798 on communications intelligence was added in 1950.
+In force. The 1918 Sedition Act amendments were repealed in 1921. The offense of disclosing communications intelligence, now section 798, dates from 1950.
 
 [Last checked November 10, 2026.]{.checked}
+
+## Changes by later laws
+
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/18/793?link-type=html) list them all.
+
+::: {.change}
+[1918]{.change-year} [Amended]{.change-action .action-amended} by the Sedition Act of 1918 (Pub. L. 65-150), [40 Stat. 553](https://www.govinfo.gov/link/statute/40/553 "Enacted text on GovInfo, at the page where the law begins")
+
+Made it a crime, in wartime, to utter or publish disloyal or abusive language about the government, the Constitution, the flag, or the armed forces, or to support the enemy's cause by word or act. Congress repealed the amendment on March 3, 1921, and restored the 1917 text (41 Stat. 1360).
+
+:::
+
+::: {.change}
+[1948]{.change-year} [Restated]{.change-action .action-restated} by the 1948 enactment of Title 18, U.S. Code (Pub. L. 80-772), [62 Stat. 683](https://www.govinfo.gov/link/statute/62/683 "Enacted text on GovInfo, at the page where the law begins")
+
+Moved the espionage offenses from Title 50 to the new criminal code, as 18 U.S.C. 792 to 794, and the wartime interference offenses, as 18 U.S.C. 2388.
+
+:::
+
+::: {.change}
+[1950]{.change-year} [Amended]{.change-action .action-amended} by the Act of May 13, 1950 (Pub. L. 81-513), [64 Stat. 159](https://www.govinfo.gov/link/statute/64/159 "Enacted text on GovInfo, at the page where the law begins")
+
+Added a separate crime of disclosing classified information about codes, ciphers, and communications intelligence. Unlike the 1917 act, it applies to information the government has classified. A 1951 law (65 Stat. 719) placed it in Title 18 as section 798.
+
+:::
+
+::: {.change}
+[1950]{.change-year} [Amended]{.change-action .action-amended} by the Internal Security Act of 1950 (Pub. L. 81-831), sec. 18 ([64 Stat. 1003](https://www.govinfo.gov/link/statute/64/1003 "Enacted text on GovInfo, at the page where the section begins"))
+
+Rewrote 18 U.S.C. 793 into its present form. It separates people with lawful access to defense information (subsection (d)), who must return it when asked, from people who hold it without authorization (subsection (e)), who must return it without being asked, and it punishes conspiracy.
+
+:::
+
+::: {.change}
+[1954]{.change-year} [Amended]{.change-action .action-amended} by the Espionage and Sabotage Act of 1954 (Pub. L. 83-777), sec. 201 ([68 Stat. 1219](https://www.govinfo.gov/link/statute/68/1219 "Enacted text on GovInfo, at the page where the section begins"))
+
+Raised the penalty for passing defense information to a foreign government in peacetime to death or any prison term up to life. The death penalty had been limited to wartime.
+
+:::
+
+::: {.change}
+[1961]{.change-year} [Amended]{.change-action .action-amended} by the Act of October 4, 1961 (Pub. L. 87-369), sec. 1 ([75 Stat. 795](https://www.govinfo.gov/link/statute/75/795 "Enacted text on GovInfo, at the page where the section begins"))
+
+Extended the espionage laws to acts abroad by repealing 18 U.S.C. 791, which had limited them to the United States, the high seas, and U.S. maritime jurisdiction.
+
+:::
+
+::: {.change}
+[1994]{.change-year} [Amended]{.change-action .action-amended} by the Violent Crime Control and Law Enforcement Act of 1994 (Pub. L. 103-322), sec. 60003 ([108 Stat. 1968](https://www.govinfo.gov/link/statute/108/1968 "Enacted text on GovInfo, at the page where the section begins"))
+
+Narrowed the death penalty for peacetime espionage to offenses that led to the death of a U.S. agent, or that directly concerned nuclear weapons, military satellites, early warning systems, war plans, communications intelligence, or another major weapons system or element of defense strategy.
+
+:::
+
+## Changes it made to other laws
+
+::: {.change data-statute="neutrality-1794"}
+[1917]{.change-year} [Amended]{.change-action .action-amended} [Neutrality Act](neutrality-1794.qmd), by Title V ([40 Stat. 221](https://www.govinfo.gov/link/statute/40/221 "Enacted text on GovInfo, at the page where the section begins"))
+
+Strengthened enforcement. It let the President detain armed ships that might be delivered to a warring country and extended the ban on military expeditions to naval ones and to people who pay for or take part in them.
+
+:::
 
 ## Where it sits
 
@@ -63,9 +125,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"twea-1917","label":"Trading with the Enemy Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"twea-1917.html","title":"<b>Trading with the Enemy Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"neutrality-1794","label":"Neutrality Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"neutrality-1794.html","title":"<b>Neutrality Act of 1794<\/b><br>1794 | In force | Framework statute"},{"id":"cipa-1980","label":"CIPA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cipa-1980.html","title":"<b>Classified Information Procedures Act<\/b><br>1980 | In force | Framework statute"},{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"},{"id":"eo-13526","label":"EO 13526 (classification)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"eo-13526.html","title":"<b>Executive Order 13526, Classified National Security Information<\/b><br>2009 | In force | Executive order"}],"edges":[{"from":"cipa-1980","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"CIPA <b>related to<\/b> Espionage Act<br>CIPA procedures make Espionage Act prosecutions workable."},{"from":"espionage-1917","to":"twea-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"Espionage Act <b>related to<\/b> Trading with the Enemy Act<br>Companion First World War security statutes passed four months apart."},{"from":"fara-1938","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Espionage Act<br>Disclosure and prohibition approaches to foreign influence; often charged in the same counterintelligence cases."},{"from":"espionage-1917","to":"neutrality-1794","arrows":"","dashes":true,"color":"#b4bac1","title":"Espionage Act <b>related to<\/b> Neutrality Act<br>The 1917 act added to the enforcement of neutrality."},{"from":"eo-13526","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"EO 13526 (classification) <b>related to<\/b> Espionage Act<br>The order decides what is classified; the act punishes mishandling national defense information, a separate term."},{"from":"eo-13526","to":"cipa-1980","arrows":"","dashes":true,"color":"#b4bac1","title":"EO 13526 (classification) <b>related to<\/b> CIPA<br>CIPA's trial procedures protect information classified under an executive order, a statute, or a regulation."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"twea-1917","label":"Trading with the Enemy Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"twea-1917.html","title":"<b>Trading with the Enemy Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"neutrality-1794","label":"Neutrality Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"neutrality-1794.html","title":"<b>Neutrality Act of 1794<\/b><br>1794 | In force | Framework statute"},{"id":"cipa-1980","label":"CIPA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cipa-1980.html","title":"<b>Classified Information Procedures Act<\/b><br>1980 | In force | Framework statute"},{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"},{"id":"eo-13526","label":"EO 13526 (classification)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"eo-13526.html","title":"<b>Executive Order 13526, Classified National Security Information<\/b><br>2009 | In force | Executive order"}],"edges":[{"from":"cipa-1980","to":"espionage-1917","arrows":"","dashes":true,"color":"#a3abb5","title":"CIPA <b>related to<\/b> Espionage Act<br>CIPA procedures make Espionage Act prosecutions workable."},{"from":"espionage-1917","to":"twea-1917","arrows":"","dashes":true,"color":"#a3abb5","title":"Espionage Act <b>related to<\/b> Trading with the Enemy Act<br>Companion First World War security statutes passed four months apart."},{"from":"fara-1938","to":"espionage-1917","arrows":"","dashes":true,"color":"#a3abb5","title":"FARA <b>related to<\/b> Espionage Act<br>Disclosure and prohibition approaches to foreign influence; often charged in the same counterintelligence cases."},{"from":"espionage-1917","to":"neutrality-1794","arrows":"","dashes":true,"color":"#a3abb5","title":"Espionage Act <b>related to<\/b> Neutrality Act<br>The 1917 act added to the enforcement of neutrality."},{"from":"eo-13526","to":"espionage-1917","arrows":"","dashes":true,"color":"#a3abb5","title":"EO 13526 (classification) <b>related to<\/b> Espionage Act<br>The order decides what is classified; the act punishes mishandling national defense information, a separate term."},{"from":"eo-13526","to":"cipa-1980","arrows":"","dashes":true,"color":"#a3abb5","title":"EO 13526 (classification) <b>related to<\/b> CIPA<br>CIPA's trial procedures protect information classified under an executive order, a statute, or a regulation."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

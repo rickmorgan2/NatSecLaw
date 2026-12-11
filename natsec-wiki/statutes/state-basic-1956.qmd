@@ -39,10 +39,42 @@ In force and amended by most State Department authorization acts.
 
 ## Changes by later laws
 
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2651a?link-type=html) list them all.
+
+::: {.change}
+[1982]{.change-year} [Amended]{.change-action .action-amended} by the Foreign Missions Act (Pub. L. 97-241), sec. 202 ([96 Stat. 282](https://www.govinfo.gov/link/statute/96/282 "Enacted text on GovInfo, at the page where the section begins"))
+
+Added Title II, which lets the Secretary regulate foreign embassies and consulates in the United States, including what property they acquire, with an eye to how the other country treats U.S. missions.
+
+:::
+
+::: {.change}
+[1984]{.change-year} [Amended]{.change-action .action-amended} by the 1984 Act to Combat International Terrorism (Pub. L. 98-533), sec. 102 ([98 Stat. 2708](https://www.govinfo.gov/link/statute/98/2708 "Enacted text on GovInfo, at the page where the section begins"))
+
+Created the State Department's rewards for information about terrorism, now section 36 and known as Rewards for Justice.
+
+:::
+
+::: {.change}
+[1994]{.change-year} [Amended]{.change-action .action-amended} by the Foreign Relations Authorization Act, Fiscal Years 1994 and 1995 (Pub. L. 103-236), sec. 161 ([108 Stat. 402](https://www.govinfo.gov/link/statute/108/402 "Enacted text on GovInfo, at the page where the section begins"))
+
+Rewrote section 1 as the department's organization chart in law. It vested nearly all of the department's authorities in the Secretary, who may delegate them, and capped the number of under secretaries and assistant secretaries.
+
+:::
+
 ::: {.change}
 [1998]{.change-year} [Amended]{.change-action .action-amended} by the [Foreign Affairs Reform Act](farra-1998.qmd)
 
 Restructured the State Department to absorb the Arms Control and Disarmament Agency and the U.S. Information Agency.
+
+:::
+
+::: {.change}
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 9502 ([136 Stat. 3898](https://www.govinfo.gov/link/statute/136/3898 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203898 "GovInfo web page, opened where the section begins"))
+
+Created the Bureau of Cyberspace and Digital Policy, headed by a Senate-confirmed official with the rank of ambassador, to lead U.S. cyber diplomacy.
+
+[How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). Part of the State Department authorization, which the Senate amendment carried as a division. The House bill had no similar provision. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2022-12-08/CREC-2022-12-08-pt3-PgH9425-2))
 
 :::
 
@@ -57,7 +89,7 @@ Wrote the Department's senior structure into Sec. 1 (22 U.S.C. 2651a): the Under
 
 - **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [Foreign Affairs Reform Act](farra-1998.qmd), [State Dept. Authorization (2026)](state-auth-2026.qmd).
+- **Built upon by.** [Foreign Affairs Reform Act](farra-1998.qmd), [State Dept. Authorization (2026)](state-auth-2026.qmd), [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 10: Foreign assistance, fragility, and partners](../study/units/assistance.qmd) (further reading).
@@ -70,6 +102,7 @@ Wrote the Department's senior structure into Sec. 1 (22 U.S.C. 2651a): the Under
 | related to | [Foreign Service Act](fsa-1980.qmd){.subj} | Personnel system for the department organized by the Basic Authorities Act. |
 | related to | [Smith-Mundt Act](smith-mundt-1948.qmd){.subj} | Public diplomacy is carried out within the State Department structure. |
 | amended by | [State Dept. Authorization (2026)](state-auth-2026.qmd){.subj} | Wrote the Department's under secretaries, assistant secretaries, and bureaus into Sec. 1 of the act. |
+| amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | The fiscal 2023 act carried a State Department bill that created the cyberspace bureau. |
 
 ## Knowledge graph
 
@@ -79,11 +112,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"state-basic-1956","label":"State Basic Authorities Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"state-basic-1956.html","title":"<b>State Department Basic Authorities Act of 1956<\/b><br>1956 | In force | Framework statute"},{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"},{"id":"fsa-1980","label":"Foreign Service Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"fsa-1980.html","title":"<b>Foreign Service Act of 1980<\/b><br>1980 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"state-auth-2026","label":"State Dept. Authorization (2026)","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-auth-2026.html","title":"<b>Department of State Authorization Act for Fiscal Year 2026<\/b><br>2025 | In force | Specific authorization"}],"edges":[{"from":"farra-1998","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3b5b92","title":"Foreign Affairs Reform Act <b>amends<\/b> State Basic Authorities Act<br>Restructured the State Department to absorb two independent agencies."},{"from":"farra-1998","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Affairs Reform Act <b>related to<\/b> Smith-Mundt Act<br>Abolished the U.S. Information Agency and moved public diplomacy into State."},{"from":"fsa-1980","to":"state-basic-1956","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Service Act <b>related to<\/b> State Basic Authorities Act<br>Personnel system for the department organized by the Basic Authorities Act."},{"from":"fsa-1980","to":"farra-1998","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Service Act <b>related to<\/b> Foreign Affairs Reform Act<br>The Foreign Service covers both State and USAID officers."},{"from":"smith-mundt-1948","to":"state-basic-1956","arrows":"","dashes":true,"color":"#b4bac1","title":"Smith-Mundt Act <b>related to<\/b> State Basic Authorities Act<br>Public diplomacy is carried out within the State Department structure."},{"from":"state-auth-2026","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3b5b92","title":"State Dept. Authorization (2026) <b>amends<\/b> State Basic Authorities Act<br>Wrote the Department's under secretaries, assistant secretaries, and bureaus into Sec. 1 of the act."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"state-basic-1956","label":"State Basic Authorities Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"state-basic-1956.html","title":"<b>State Department Basic Authorities Act of 1956<\/b><br>1956 | In force | Framework statute"},{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"},{"id":"fsa-1980","label":"Foreign Service Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"fsa-1980.html","title":"<b>Foreign Service Act of 1980<\/b><br>1980 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"state-auth-2026","label":"State Dept. Authorization (2026)","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-auth-2026.html","title":"<b>Department of State Authorization Act for Fiscal Year 2026<\/b><br>2025 | In force | Specific authorization"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"farra-1998","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Affairs Reform Act <b>amends<\/b> State Basic Authorities Act<br>Restructured the State Department to absorb two independent agencies."},{"from":"farra-1998","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Affairs Reform Act <b>related to<\/b> Smith-Mundt Act<br>Abolished the U.S. Information Agency and moved public diplomacy into State."},{"from":"fsa-1980","to":"state-basic-1956","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Service Act <b>related to<\/b> State Basic Authorities Act<br>Personnel system for the department organized by the Basic Authorities Act."},{"from":"fsa-1980","to":"farra-1998","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Service Act <b>related to<\/b> Foreign Affairs Reform Act<br>The Foreign Service covers both State and USAID officers."},{"from":"ndaa-annual","to":"smith-mundt-1948","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Smith-Mundt Act<br>The Smith-Mundt Modernization Act was Sec. 1078 of the FY2013 NDAA."},{"from":"smith-mundt-1948","to":"state-basic-1956","arrows":"","dashes":true,"color":"#a3abb5","title":"Smith-Mundt Act <b>related to<\/b> State Basic Authorities Act<br>Public diplomacy is carried out within the State Department structure."},{"from":"state-auth-2026","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#7512b7","title":"State Dept. Authorization (2026) <b>enacted in<\/b> NDAA (annual)<br>Division E of the FY2026 NDAA."},{"from":"state-auth-2026","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3363f2","title":"State Dept. Authorization (2026) <b>amends<\/b> State Basic Authorities Act<br>Wrote the Department's under secretaries, assistant secretaries, and bureaus into Sec. 1 of the act."},{"from":"ndaa-annual","to":"fsa-1980","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Foreign Service Act<br>The fiscal 2022 act carried a State Department bill that changed the rules on suspending members."},{"from":"ndaa-annual","to":"farra-1998","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Foreign Affairs Reform Act<br>The fiscal 2017 act put a chief executive in place of the broadcasting agency's board."},{"from":"ndaa-annual","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> State Basic Authorities Act<br>The fiscal 2023 act carried a State Department bill that created the cyberspace bureau."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

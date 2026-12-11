@@ -36,6 +36,19 @@ In force. In 2025 the administration moved USAID's remaining functions into the 
 
 [Last checked December 9, 2026.]{.checked}
 
+## Changes by later laws
+
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/6501?link-type=html) list them all.
+
+::: {.change}
+[2016]{.change-year} [Amended]{.change-action .action-amended} by the [FY2017 NDAA](../ndaa-history.qmd#fy2017), sec. 1288 ([130 Stat. 2548](https://www.govinfo.gov/link/statute/130/2548 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202548 "GovInfo web page, opened where the section begins"))
+
+Put a chief executive confirmed by the Senate in charge of the broadcasting agency the 1998 act had made independent, in place of its nine-member bipartisan board. The agency has been called the U.S. Agency for Global Media since 2018.
+
+[How it got in:]{.change-label} [House bill](../ndaa.qmd#routes). The House amendment had it (secs. 1259D and 1259E); the Senate bill had no similar provision. The Senate receded with amendments. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-114hrpt840))
+
+:::
+
 ## Changes it made to other laws
 
 ::: {.change data-statute="state-basic-1956"}
@@ -45,11 +58,26 @@ Restructured the State Department to absorb the Arms Control and Disarmament Age
 
 :::
 
+::: {.change data-statute="fsa-1980"}
+[1998]{.change-year} [Amended]{.change-action .action-amended} [Foreign Service Act](fsa-1980.qmd), by secs. 1335 and 1422 ([112 Stat. 2681-786](https://www.govinfo.gov/app/details/STATUTE-112 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-105publ277/html/PLAW-105publ277.htm#:~:text=Page%20112%20STAT.%202681%2D786 "GovInfo web page, opened where the section begins"))
+
+Adjusted the act to the end of the U.S. Information Agency: the Broadcasting Board of Governors and the head of USAID took their places among the agencies that use the Foreign Service personnel system.
+
+:::
+
+::: {.change data-statute="smith-mundt-1948"}
+[1998]{.change-year} [Amended]{.change-action .action-amended} [Smith-Mundt Act](smith-mundt-1948.qmd), by secs. 1311-1312 (112 Stat. 2681-776, [readable text](https://www.govinfo.gov/content/pkg/PLAW-105publ277/html/PLAW-105publ277.htm#:~:text=Page%20112%20STAT.%202681%2D776 "GovInfo web page, opened where the section begins"))
+
+Abolished the U.S. Information Agency, which had carried out the 1948 act abroad, and moved its work, other than broadcasting, to the State Department.
+
+:::
+
 ## Where it sits
 
 - **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [State Basic Authorities Act](state-basic-1956.qmd).
+- **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 10: Foreign assistance, fragility, and partners](../study/units/assistance.qmd) (further reading).
@@ -62,6 +90,7 @@ Restructured the State Department to absorb the Arms Control and Disarmament Age
 | amends | [State Basic Authorities Act](state-basic-1956.qmd){.subj} | Restructured the State Department to absorb two independent agencies. |
 | related to | [Smith-Mundt Act](smith-mundt-1948.qmd){.subj} | Abolished the U.S. Information Agency and moved public diplomacy into State. |
 | related to | [Foreign Service Act](fsa-1980.qmd){.subj} | The Foreign Service covers both State and USAID officers. |
+| amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | The fiscal 2017 act put a chief executive in place of the broadcasting agency's board. |
 
 ## Knowledge graph
 
@@ -71,11 +100,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"},{"id":"state-basic-1956","label":"State Basic Authorities Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-basic-1956.html","title":"<b>State Department Basic Authorities Act of 1956<\/b><br>1956 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"fsa-1980","label":"Foreign Service Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"fsa-1980.html","title":"<b>Foreign Service Act of 1980<\/b><br>1980 | In force | Framework statute"}],"edges":[{"from":"farra-1998","to":"faa-1961","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Affairs Reform Act <b>related to<\/b> Foreign Assistance Act<br>Gave statutory status to the agency created to carry out the Foreign Assistance Act."},{"from":"farra-1998","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3b5b92","title":"Foreign Affairs Reform Act <b>amends<\/b> State Basic Authorities Act<br>Restructured the State Department to absorb two independent agencies."},{"from":"farra-1998","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Affairs Reform Act <b>related to<\/b> Smith-Mundt Act<br>Abolished the U.S. Information Agency and moved public diplomacy into State."},{"from":"fsa-1980","to":"state-basic-1956","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Service Act <b>related to<\/b> State Basic Authorities Act<br>Personnel system for the department organized by the Basic Authorities Act."},{"from":"fsa-1980","to":"farra-1998","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Service Act <b>related to<\/b> Foreign Affairs Reform Act<br>The Foreign Service covers both State and USAID officers."},{"from":"smith-mundt-1948","to":"state-basic-1956","arrows":"","dashes":true,"color":"#b4bac1","title":"Smith-Mundt Act <b>related to<\/b> State Basic Authorities Act<br>Public diplomacy is carried out within the State Department structure."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"},{"id":"state-basic-1956","label":"State Basic Authorities Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-basic-1956.html","title":"<b>State Department Basic Authorities Act of 1956<\/b><br>1956 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"fsa-1980","label":"Foreign Service Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"fsa-1980.html","title":"<b>Foreign Service Act of 1980<\/b><br>1980 | In force | Framework statute"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"farra-1998","to":"faa-1961","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Affairs Reform Act <b>related to<\/b> Foreign Assistance Act<br>Gave statutory status to the agency created to carry out the Foreign Assistance Act."},{"from":"farra-1998","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Affairs Reform Act <b>amends<\/b> State Basic Authorities Act<br>Restructured the State Department to absorb two independent agencies."},{"from":"farra-1998","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Affairs Reform Act <b>related to<\/b> Smith-Mundt Act<br>Abolished the U.S. Information Agency and moved public diplomacy into State."},{"from":"fsa-1980","to":"state-basic-1956","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Service Act <b>related to<\/b> State Basic Authorities Act<br>Personnel system for the department organized by the Basic Authorities Act."},{"from":"fsa-1980","to":"farra-1998","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Service Act <b>related to<\/b> Foreign Affairs Reform Act<br>The Foreign Service covers both State and USAID officers."},{"from":"ndaa-annual","to":"smith-mundt-1948","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Smith-Mundt Act<br>The Smith-Mundt Modernization Act was Sec. 1078 of the FY2013 NDAA."},{"from":"smith-mundt-1948","to":"state-basic-1956","arrows":"","dashes":true,"color":"#a3abb5","title":"Smith-Mundt Act <b>related to<\/b> State Basic Authorities Act<br>Public diplomacy is carried out within the State Department structure."},{"from":"ndaa-annual","to":"faa-1961","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Foreign Assistance Act<br>The fiscal 2024 act added a fund for cybersecurity and digital aid."},{"from":"ndaa-annual","to":"fsa-1980","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Foreign Service Act<br>The fiscal 2022 act carried a State Department bill that changed the rules on suspending members."},{"from":"ndaa-annual","to":"farra-1998","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Foreign Affairs Reform Act<br>The fiscal 2017 act put a chief executive in place of the broadcasting agency's board."},{"from":"ndaa-annual","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> State Basic Authorities Act<br>The fiscal 2023 act carried a State Department bill that created the cyberspace bureau."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

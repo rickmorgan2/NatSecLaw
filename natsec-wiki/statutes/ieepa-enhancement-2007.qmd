@@ -37,6 +37,10 @@ In force, as amended, at 50 U.S.C. 1705.
 
 [Last checked December 9, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/1705?link-type=html) list every amendment.
+
 ## Changes it made to other laws
 
 ::: {.change data-statute="ieepa-1977"}
@@ -71,9 +75,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"ieepa-enhancement-2007","label":"IEEPA Enhancement Act (2007)","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"ieepa-enhancement-2007.html","title":"<b>International Emergency Economic Powers Enhancement Act<\/b><br>2007 | In force | Targeted provision"},{"id":"ieepa-1977","label":"IEEPA","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"ieepa-1977.html","title":"<b>International Emergency Economic Powers Act<\/b><br>1977 | In force | Framework statute"}],"edges":[{"from":"ieepa-enhancement-2007","to":"ieepa-1977","arrows":"to","dashes":false,"color":"#3b5b92","title":"IEEPA Enhancement Act (2007) <b>amends<\/b> IEEPA<br>Rewrote the penalty section, Sec. 206."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"ieepa-enhancement-2007","label":"IEEPA Enhancement Act (2007)","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"ieepa-enhancement-2007.html","title":"<b>International Emergency Economic Powers Enhancement Act<\/b><br>2007 | In force | Targeted provision"},{"id":"ieepa-1977","label":"IEEPA","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"ieepa-1977.html","title":"<b>International Emergency Economic Powers Act<\/b><br>1977 | In force | Framework statute"}],"edges":[{"from":"ieepa-enhancement-2007","to":"ieepa-1977","arrows":"to","dashes":false,"color":"#3363f2","title":"IEEPA Enhancement Act (2007) <b>amends<\/b> IEEPA<br>Rewrote the penalty section, Sec. 206."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

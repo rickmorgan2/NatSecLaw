@@ -10,19 +10,22 @@ source("R/helpers.R")
 statutes <- load_statutes()
 acts <- load_ndaa_acts()
 changes <- load_changes(statutes = statutes, acts = acts)
-ndaa_changes <- changes |> dplyr::filter(by == "ndaa-annual")
+ndaa_changes <- changes |> dplyr::filter(by %in% "ndaa-annual")
 short_of <- stats::setNames(statutes$short, statutes$id)
 sec_txt <- \(x) paste0(ifelse(grepl("[,-]| and |following", x), "secs. ", "sec. "), x)
 
 status_now <- c("in-force" = "in force", "partly-expired" = "partly expired", lapsed = "lapsed",
                 repealed = "repealed", superseded = "superseded")
 
-# the later laws that changed the same entry, each linked once; an acronym takes no "the"
+# the later laws that changed the same entry, each linked once if it has a page; an acronym
+# takes no "the"
 later_laws <- function(r) {
   later <- changes |> dplyr::filter(statute == r$statute, date > r$date)
-  unique(ifelse(later$by == "ndaa-annual", paste0("the [fiscal ", later$fy, " act](#fy", later$fy, ")"),
-                paste0(ifelse(grepl(" ", short_of[later$by]), "the ", ""),
-                       "[", short_of[later$by], "](statutes/", later$by, ".qmd)")))
+  unique(dplyr::case_when(
+    is.na(later$by) ~ paste("the", later$law),
+    later$by == "ndaa-annual" ~ paste0("the [fiscal ", later$fy, " act](#fy", later$fy, ")"),
+    .default = paste0(ifelse(grepl(" ", short_of[later$by]), "the ", ""),
+                      "[", short_of[later$by], "](statutes/", later$by, ".qmd)")))
 }
 
 # "Changed again by the fiscal 2018 act. The law is in force."

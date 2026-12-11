@@ -11,7 +11,9 @@ function (el, x) {
   nodesDS.get().forEach(function (n) { base[n.id] = n; });
   edgesDS.get().forEach(function (e) { ebase[e.id] = e; });
 
-  var state = { topics: [], title: "", layer: "", selected: null, edge: null, view: "network", full: false, cases: true };
+  // picked: the laws whose connections are highlighted, oldest first. A plain click picks one;
+  // Ctrl-click adds another, but only one already highlighted, so the picks form one network
+  var state = { topics: [], title: "", layer: "", picked: [], note: "", edge: null, view: "network", full: false, cases: true };
   var FADE = "#e4e7ec", FADE_BORDER = "#cdd2d9", FADE_TEXT = "#b4bac3", INK = "#1b2a41";
 
   var phoneMQ = window.matchMedia("(max-width: 767.98px)");
@@ -28,6 +30,15 @@ function (el, x) {
   };
 
   function hideHistoric() { return window.wikiHideHistoric ? window.wikiHideHistoric() : false; }
+
+  // line widths (_includes/site.html): a picked line or the selected law's lines are wider,
+  // loose links narrower, and the crowded layered view's lines thinner
+  var sizeLines = window.wikiGraphLines ? window.wikiGraphLines(net, function (id) {
+    var e = ebase[id], loose = e.relation === "related" ? 0.65 : 1;
+    if (id === state.edge) return 1.9;
+    if (isPicked(e.from) || isPicked(e.to)) return 1.4 * loose;
+    return (state.view === "layers" ? 0.6 : 1) * loose;
+  }) : function () {};
 
   // a node is off the canvas when the current-law switch hides it or court cases are switched off
   function isHidden(n) { return !!((hideHistoric() && n.historic) || (!state.cases && n.kind === "case")); }
@@ -47,33 +58,56 @@ function (el, x) {
   }
   var faded = { background: FADE, border: FADE_BORDER, highlight: { background: FADE, border: INK }, hover: { background: FADE, border: FADE_BORDER } };
 
-  // which nodes count as in view: focus filters, then the selection's neighborhood
+  function isPicked(id) { return state.picked.indexOf(id) >= 0; }
+  function lastPicked() { return state.picked[state.picked.length - 1] || null; }
+
+  // which nodes count as in view: focus filters, then the picked laws and all they connect to
   function neighborhood() {
-    if (!state.selected) return null;
-    return net.getConnectedNodes(state.selected).concat([state.selected]);
+    if (!state.picked.length) return null;
+    var near = {};
+    state.picked.forEach(function (id) {
+      near[id] = true;
+      net.getConnectedNodes(id).forEach(function (other) { near[other] = true; });
+    });
+    return near;
+  }
+  function isLit(id, near) {
+    return isPicked(id) || (matches(base[id]) && !isHidden(base[id]) && (!near || !!near[id]));
+  }
+
+  // the picks still connected to the first one, through each other
+  function linked(ids) {
+    var keep = ids.slice(0, 1), grew = true;
+    while (grew) {
+      grew = false;
+      ids.forEach(function (id) {
+        if (keep.indexOf(id) < 0 && net.getConnectedNodes(id).some(function (o) { return keep.indexOf(o) >= 0; })) {
+          keep.push(id);
+          grew = true;
+        }
+      });
+    }
+    return ids.filter(function (id) { return keep.indexOf(id) >= 0; });
   }
 
   function apply() {
-    var hide = hideHistoric();
     var near = neighborhood();
     nodesDS.update(Object.keys(base).map(function (id) {
-      var n = base[id];
-      var on = matches(n) && (!near || near.indexOf(id) >= 0);
-      if (near && id === state.selected) on = true;
+      var n = base[id], on = isLit(id, near);
       return { id: id, hidden: isHidden(n), color: on ? nodeColor(n.basecolor) : faded,
                font: { color: on ? INK : FADE_TEXT } };
     }));
     edgesDS.update(Object.keys(ebase).map(function (id) {
       var e = ebase[id], a = base[e.from], b = base[e.to];
-      var on = near ? (e.from === state.selected || e.to === state.selected)
+      var on = near ? (isPicked(e.from) || isPicked(e.to))
                     : (!focusActive() || matches(a) || matches(b));
       // in the layered view, thematic links recede so the dependency chains stand out
       if (on && !near && state.view === "layers" && e.relation === "related") on = false;
       if (id === state.edge) on = true;
       return { id: id, hidden: isHidden(a) || isHidden(b),
-               color: { color: on ? e.basecolor : "rgba(205,210,217,0.35)", highlight: e.basecolor, hover: e.basecolor },
-               width: id === state.edge ? 3.4 : (on && near ? 2.6 : 1.6) };
+               color: { color: on ? e.basecolor : "rgba(205,210,217,0.35)", highlight: e.basecolor, hover: e.basecolor } };
     }));
+    sizeLines();
     syncControls();
     showInfo();
     drawTable();
@@ -92,7 +126,7 @@ function (el, x) {
     });
     root.querySelector("#graph-title").value = state.title;
     root.querySelector("#graph-layer").value = state.layer;
-    root.querySelector("#graph-find").value = state.selected || "";
+    root.querySelector("#graph-find").value = lastPicked() || "";
     root.querySelectorAll("[data-view]").forEach(function (b) {
       b.classList.toggle("active", b.getAttribute("data-view") === state.view);
     });
@@ -117,13 +151,13 @@ function (el, x) {
     var casesBox = root.querySelector("#graph-cases");
     if (casesBox) casesBox.addEventListener("change", function () {
       state.cases = casesBox.checked;
-      if (!state.cases && state.selected && base[state.selected].kind === "case") { state.selected = null; net.unselectAll(); }
+      dropHidden();
       if (state.view === "layers") layerLayout();
       apply();
     });
     root.querySelector("#graph-reset").addEventListener("click", function () {
-      state.topics = []; state.title = ""; state.layer = ""; state.selected = null; state.edge = null;
-      net.unselectAll(); apply(); fitView(true);
+      state.topics = []; state.title = ""; state.layer = "";
+      pick([]); fitView(true);
     });
     root.querySelectorAll("[data-view]").forEach(function (b) {
       b.addEventListener("click", function () { setView(b.getAttribute("data-view")); });
@@ -132,23 +166,50 @@ function (el, x) {
   var fullBtn = document.getElementById("graph-full");
   if (fullBtn) fullBtn.addEventListener("click", function () { setFull(!state.full); });
 
-  function select(id, zoom) {
-    state.selected = id && base[id] ? id : null;
+  // show these laws' connections
+  function pick(ids) {
+    state.picked = ids;
     state.edge = null;
-    if (state.selected) {
-      net.selectNodes([state.selected]);
-      if (zoom) net.focus(state.selected, { scale: 0.9, animation: true });
-    } else {
-      net.unselectAll();
-    }
+    state.note = "";
+    if (ids.length) net.selectNodes(ids); else net.unselectAll();
     apply();
   }
 
-  // a tap or click picks a statute, or a line to explain it, or clears both on empty canvas
+  function select(id, zoom) {
+    var ok = id && base[id];
+    pick(ok ? [id] : []);
+    if (ok && zoom) net.focus(id, { scale: 0.9, animation: true });
+  }
+
+  function unpick(id) { pick(linked(state.picked.filter(function (p) { return p !== id; }))); }
+
+  // Ctrl-click: add a highlighted law's connections to those shown, or take a picked law's away
+  function toggle(id) {
+    if (isPicked(id)) return unpick(id);
+    if (!state.picked.length || isLit(id, neighborhood())) return pick(state.picked.concat([id]));
+    pick(state.picked);
+    state.note = "<strong>" + base[id].label + "</strong> isn't linked to what you've picked, so it can't be added. A plain click starts over from it.";
+    showInfo();
+  }
+
+  // picks that a switch has just hidden come off, with any they alone had linked in
+  function dropHidden() {
+    var left = linked(state.picked.filter(function (id) { return !isHidden(base[id]); }));
+    if (left.length !== state.picked.length) pick(left);
+  }
+
+  // A tap or click picks a statute, or a line to explain it, or clears both on empty canvas.
+  // Ctrl (Command on a Mac) adds instead; on a touch screen, so does pressing and holding a
+  // highlighted statute.
   net.on("click", function (p) {
-    if (p.nodes.length) select(p.nodes[0], false);
-    else if (p.edges.length) { state.edge = p.edges[0]; apply(); }
-    else if (state.selected || state.edge) select(null, false);
+    var ev = p.event || {}, src = ev.srcEvent || {};
+    var id = net.getNodeAt(p.pointer.DOM);
+    var held = ev.type === "press" && ev.pointerType === "touch" && state.picked.length && id && !isPicked(id) && isLit(id, neighborhood());
+    var add = src.ctrlKey || src.metaKey || held;
+    if (id) { if (add) toggle(id); else select(id, false); }
+    else if (p.edges.length) { state.edge = p.edges[0]; state.note = ""; apply(); }
+    else if (add) pick(state.picked);
+    else if (state.picked.length || state.edge) select(null, false);
   });
   net.on("doubleClick", function (p) {
     if (p.nodes.length) window.location.href = base[p.nodes[0]].url;
@@ -160,18 +221,32 @@ function (el, x) {
     if (!box) return;
     var e = state.edge && ebase[state.edge];
     var close = "<button type=\"button\" class=\"graph-info-close\" aria-label=\"Close\">&times;</button>";
-    box.classList.toggle("has-selection", !!(state.selected || e));
+    box.classList.toggle("has-selection", !!(state.picked.length || e));
     if (e) {
       var a = base[e.from], b = base[e.to];
       box.innerHTML = close +
-        "<div class=\"graph-info-head\"><span class=\"line-swatch\" style=\"border-color:" + e.basecolor + "\"></span>" +
+        "<div class=\"graph-info-head\"><svg class=\"rel-arrow\" viewBox=\"0 0 54 18\" aria-hidden=\"true\">" +
+        (e.relation === "related"
+          ? "<path d=\"M1 9H53\" stroke=\"" + e.basecolor + "\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/>"
+          : "<path d=\"M1 9H38\" stroke=\"" + e.basecolor + "\" stroke-width=\"4\"/><path d=\"M34 1L53 9L34 17Z\" fill=\"" + e.basecolor + "\"/>") +
+        "</svg>" +
         "<strong>" + a.label + " " + e.relation_label + " " + b.label + "</strong></div>" +
         "<p>" + e.note + "</p>" +
         "<p class=\"graph-info-links\">Open <a href=\"" + a.url + "\">" + a.label + "</a> or <a href=\"" + b.url + "\">" + b.label + "</a></p>";
-    } else if (state.selected) {
-      var n = base[state.selected];
-      var count = net.getConnectedEdges(state.selected).length;
-      box.innerHTML = close +
+    } else if (state.picked.length) {
+      var n = base[lastPicked()];
+      var count = net.getConnectedEdges(n.id).length;
+      var touch = window.matchMedia("(hover: none)").matches, mac = /Mac/.test(navigator.platform);
+      // with more than one law picked, list them, each with a button to take it off
+      var several = state.picked.length < 2 ? "" :
+        "<p class=\"graph-picks-label\">Showing the connections of:</p><div class=\"graph-picks\">" +
+        state.picked.map(function (id) {
+          return "<button type=\"button\" class=\"graph-pick-chip\" data-unpick=\"" + id + "\" title=\"Take this one off\">" +
+            "<span class=\"swatch\" style=\"background:" + base[id].basecolor + "\"></span>" + base[id].label + " <span aria-hidden=\"true\">&times;</span></button>";
+        }).join("") + "</div>";
+      var hint = state.note ||
+        (touch ? "Press and hold" : mac ? "Hold Command and click" : "Hold Ctrl and click") + " another highlighted law to add its connections to the ones shown.";
+      box.innerHTML = close + several +
         "<div class=\"graph-info-head\"><span class=\"swatch\" style=\"background:" + n.basecolor + "\"></span>" +
         "<strong>" + n.fulltitle + "</strong></div>" +
         "<div class=\"graph-info-meta\">" + n.year + " · " + n.status_label + " · " + n.layer_label + " · " + n.topic_label + "</div>" +
@@ -179,14 +254,28 @@ function (el, x) {
         "<p class=\"graph-info-links\"><a href=\"" + n.url + "\">" + (n.kind === "case" ? "Open the case page" : "Open the wiki page") + "</a>" +
         (n.official ? " · <a href=\"" + n.official + "\" target=\"_blank\" rel=\"noopener\">" +
           (n.kind === "case" ? "Read the opinion" : "Read the official text") + "</a>" : "") +
-        " · " + count + " connection" + (count === 1 ? "" : "s") + "</p>";
+        " · " + count + " connection" + (count === 1 ? "" : "s") + "</p>" +
+        "<p class=\"graph-info-hint" + (state.note ? " is-note" : "") + "\">" + hint + "</p>";
     } else {
       box.innerHTML = "<p class=\"graph-info-empty\">Select a statute to see what it is and to filter the table below to its connections. " +
         "Select a line to see why two statutes are linked. Double-click or double-tap a statute to open its page.</p>";
     }
     var btn = box.querySelector(".graph-info-close");
     if (btn) btn.addEventListener("click", function () { select(null, false); });
+    box.querySelectorAll("[data-unpick]").forEach(function (b) {
+      b.addEventListener("click", function () { unpick(b.getAttribute("data-unpick")); });
+    });
   }
+
+  // The hover popup opens to the right of the pointer; near the window's right or bottom
+  // edge, move it back inside.
+  net.on("showPopup", function () {
+    var tip = Array.prototype.filter.call(canvasBox.children, function (d) { return d.style.position === "fixed"; })[0];
+    if (!tip) return;
+    var r = tip.getBoundingClientRect(), gap = 8;
+    if (r.right > window.innerWidth - gap) tip.style.left = Math.max(gap, r.left - r.width - 20) + "px";
+    if (r.bottom > window.innerHeight - gap) tip.style.top = Math.max(gap, window.innerHeight - gap - r.height) + "px";
+  });
 
   // sizing: desktop, phone, and full screen ----------------------------------------
   var DESKTOP_H = el.style.height || "760px";
@@ -340,7 +429,7 @@ function (el, x) {
       var f = base[data[4]], t = base[data[5]];
       if (!f || !t) return true;
       if (isHidden(f) || isHidden(t)) return false;
-      if (state.selected) return data[4] === state.selected || data[5] === state.selected;
+      if (state.picked.length) return isPicked(data[4]) || isPicked(data[5]);
       if (focusActive()) return matches(f) || matches(t);
       return true;
     });
@@ -354,10 +443,12 @@ function (el, x) {
     var label = document.getElementById("conn-status");
     if (!label) return;
     var shown = api.page.info().recordsDisplay, total = api.page.info().recordsTotal;
-    var what = state.selected ? "connections of " + base[state.selected].label
+    var names = state.picked.map(function (id) { return base[id].label; });
+    var what = names.length > 3 ? "connections of " + names.length + " picked laws"
+             : names.length ? "connections of " + names.join(names.length > 2 ? ", " : " and ").replace(/, ([^,]*)$/, ", and $1")
              : focusActive() ? "connections touching the focused statutes" : "all connections";
     label.innerHTML = "Showing " + shown + " of " + total + " (" + what + ")" +
-      (state.selected || focusActive() ? " <button type=\"button\" class=\"link-button\" id=\"conn-clear\">Show all</button>" : "");
+      (names.length || focusActive() ? " <button type=\"button\" class=\"link-button\" id=\"conn-clear\">Show all</button>" : "");
     var clear = document.getElementById("conn-clear");
     if (clear) clear.addEventListener("click", function () { root.querySelector("#graph-reset").click(); });
   }
@@ -366,6 +457,7 @@ function (el, x) {
   if (window.jQuery) window.jQuery(document).on("init.dt", function () { drawTable(); });
 
   document.addEventListener("wiki:historic", function () {
+    dropHidden();
     apply();
     if (state.view === "layers") { layerLayout(); fitView(true); }
   });

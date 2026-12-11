@@ -42,6 +42,8 @@ Repealed by the National Defense Authorization Act for Fiscal Year 2026 (Pub. L.
 
 ## Changes by later laws
 
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/8791?link-type=html) list them all.
+
 ::: {.change}
 [2019]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2020 NDAA](../ndaa-history.qmd#fy2020), secs. 7401-7438 ([133 Stat. 2291](https://www.govinfo.gov/link/statute/133/2291 "Enacted text on GovInfo, at the page where the section begins"))
 
@@ -95,9 +97,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-triangle"></span>Repealed or superseded</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b5403a;border-top-style:solid"></span>repeals &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#5c6670;border-top-style:solid"></span>enacted in &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#db3240" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#db3240"/></svg>repeals</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"caesar-2019","label":"Caesar Act","color":"#328173","shape":"triangleDown","size":24,"focal":true,"historic":true,"url":"caesar-2019.html","title":"<b>Caesar Syria Civilian Protection Act of 2019<\/b><br>2019 | Repealed | Specific authorization"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"caesar-2019","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#5c6670","title":"Caesar Act <b>enacted in<\/b> NDAA (annual)<br>Title LXXIV of the FY2020 NDAA."},{"from":"ndaa-annual","to":"caesar-2019","arrows":"to","dashes":false,"color":"#b5403a","title":"NDAA (annual) <b>repeals<\/b> Caesar Act<br>Repealed by the FY2026 NDAA."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"caesar-2019","label":"Caesar Act","color":"#328173","shape":"triangleDown","size":24,"focal":true,"historic":true,"url":"caesar-2019.html","title":"<b>Caesar Syria Civilian Protection Act of 2019<\/b><br>2019 | Repealed | Specific authorization"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"caesar-2019","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#7512b7","title":"Caesar Act <b>enacted in<\/b> NDAA (annual)<br>Title LXXIV of the FY2020 NDAA."},{"from":"ndaa-annual","to":"caesar-2019","arrows":"to","dashes":false,"color":"#db3240","title":"NDAA (annual) <b>repeals<\/b> Caesar Act<br>Repealed by the FY2026 NDAA."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

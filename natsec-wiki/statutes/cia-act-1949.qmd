@@ -36,11 +36,69 @@ In force as amended.
 
 [Last checked November 10, 2026.]{.checked}
 
+## Changes by later laws
+
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3501?link-type=html) list them all.
+
+::: {.change}
+[1989]{.change-year} [Amended]{.change-action .action-amended} by the Intelligence Authorization Act, Fiscal Year 1990 (Pub. L. 101-193), sec. 801 ([103 Stat. 1711](https://www.govinfo.gov/link/statute/103/1711 "Enacted text on GovInfo, at the page where the section begins"))
+
+Created an independent Inspector General for the CIA, appointed by the President with the Senate's consent, by rewriting section 17. A 1988 law had only required the Director to report to the intelligence committees on the agency's own inspector general.
+
+:::
+
+::: {.change}
+[1996]{.change-year} [Amended]{.change-action .action-amended} by the Intelligence Authorization Act for Fiscal Year 1997 (Pub. L. 104-293), sec. 813 ([110 Stat. 3483](https://www.govinfo.gov/link/statute/110/3483 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ293/html/PLAW-104publ293.htm#:~:text=Page%20110%20STAT.%203483 "GovInfo web page, opened where the section begins"))
+
+Added section 20, which makes the CIA's General Counsel a presidential appointee confirmed by the Senate.
+
+:::
+
+::: {.change}
+[2004]{.change-year} [Amended]{.change-action .action-amended} by the [IRTPA](irtpa-2004.qmd), secs. 1071-1072 ([118 Stat. 3690](https://www.govinfo.gov/link/statute/118/3690 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-108publ458/html/PLAW-108publ458.htm#:~:text=Page%20118%20STAT.%203690 "GovInfo web page, opened where the section begins"))
+
+Fitted the 1949 act to the new Director of National Intelligence. Section 6, which lets the CIA withhold information about its organization and staff, now rests on the Director of National Intelligence's duty to protect sources and methods.
+
+:::
+
+::: {.change}
+[2021]{.change-year} [Amended]{.change-action .action-amended} by the HAVANA Act of 2021 (Pub. L. 117-46), sec. 2 ([135 Stat. 391](https://www.govinfo.gov/link/statute/135/391 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ46/html/PLAW-117publ46.htm#:~:text=Page%20135%20STAT.%20391 "GovInfo web page, opened where the section begins"))
+
+Let the Director pay employees, their dependents, and others for qualifying brain injuries, in response to the incidents known as Havana syndrome.
+
+:::
+
+::: {.change}
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 6415 ([136 Stat. 3528](https://www.govinfo.gov/link/statute/136/3528 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203528 "GovInfo web page, opened where the section begins"))
+
+Added a check on the CIA's unusual spending power: the Director must notify the intelligence committees and defense appropriators within 30 days of a novel and significant expenditure under section 8.
+
+[How it got in:]{.change-label} [Senate bill](../ndaa.qmd#routes). Part of the fiscal 2023 intelligence authorization, which the Senate amendment carried as a division. The House bill had no similar division. ([explanatory statement](https://www.govinfo.gov/app/details/CREC-2022-12-08/CREC-2022-12-08-pt3-PgH9425-2))
+
+:::
+
+::: {.change}
+[2023]{.change-year} [Amended]{.change-action .action-amended} by the [FY2024 NDAA](../ndaa-history.qmd#fy2024), sec. 7339 ([137 Stat. 1051](https://www.govinfo.gov/link/statute/137/1051 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-118publ31/html/PLAW-118publ31.htm#:~:text=Page%20137%20STAT.%201051 "GovInfo web page, opened where the section begins"))
+
+Added sections 30 to 32, which require the CIA to set policies on sexual assault and sexual harassment, take and investigate reports, and appoint a special victim investigator.
+
+[How it got in:]{.change-label} Senate bill. Part of the fiscal 2024 intelligence authorization, which the Senate amendment carried as a division. The House bill had no similar division; the House receded. ([explanatory statement](https://www.govinfo.gov/app/details/CRPT-118hrpt301))
+
+:::
+
+::: {.change}
+[2025]{.change-year} [Amended]{.change-action .action-amended} by the [Intelligence Authorization (FY2026)](iaa-2026.qmd), secs. 6501 and 6502 ([139 Stat. 1619](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=903 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201619 "GovInfo web page, opened where the section begins"))
+
+Required the Director to define in writing the novel and significant spending the CIA must report to Congress, and let CIA security officers act against drones that threaten agency sites in the United States.
+
+:::
+
 ## Where it sits
 
 - **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 27 statutes) and [The power of the purse](index.html?topic=purse) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Security Act](nsa-1947.qmd).
+- **Built upon by.** [IRTPA](irtpa-2004.qmd), [NDAA (annual)](ndaa-annual.qmd), [Intelligence Authorization (FY2026)](iaa-2026.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 2: Building the national security state, 1947 to 1958](../study/units/national-security-state.qmd) (core reading); [Unit 4: The power of the purse](../study/units/purse.qmd) (further reading); [Unit 6: Intelligence and its oversight](../study/units/intelligence-oversight.qmd) (core reading).
@@ -52,6 +110,9 @@ In force as amended.
 |---|---|---|
 | relies on | [National Security Act](nsa-1947.qmd){.subj} | Supplies administrative and fiscal authorities for the agency created in 1947. |
 | constrained by | [Boland Amendments](boland-1982.qmd){.subj} | Barred CIA funds, among others, from supporting military or paramilitary operations in Nicaragua. |
+| amended by | [IRTPA](irtpa-2004.qmd){.subj} | The CIA's power to withhold information about itself now rests on the Director of National Intelligence's duty to protect sources and methods. |
+| amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | The fiscal 2023 and 2024 acts carried intelligence bills that added notice of unusual spending and rules on sexual assault reports. |
+| amended by | [Intelligence Authorization (FY2026)](iaa-2026.qmd){.subj} | Required a definition of the unusual spending the CIA must report, and let it counter drones at its sites. |
 
 ## Knowledge graph
 
@@ -63,9 +124,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#2e7d6b;border-top-style:solid"></span>relies on &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#6b4c8a;border-top-style:solid"></span>constrains &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#e850c4" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#e850c4"/></svg>constrains</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cia-act-1949","label":"CIA Act","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"cia-act-1949.html","title":"<b>Central Intelligence Agency Act of 1949<\/b><br>1949 | In force | Framework statute"},{"id":"nsa-1947","label":"National Security Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"nsa-1947.html","title":"<b>National Security Act of 1947<\/b><br>1947 | In force | Framework statute"},{"id":"boland-1982","label":"Boland Amendments","color":"#617209","shape":"square","size":14,"focal":false,"historic":false,"url":"boland-1982.html","title":"<b>Boland Amendments<\/b><br>1982 | Lapsed | Targeted provision"}],"edges":[{"from":"cia-act-1949","to":"nsa-1947","arrows":"to","dashes":false,"color":"#2e7d6b","title":"CIA Act <b>relies on<\/b> National Security Act<br>Supplies administrative and fiscal authorities for the agency created in 1947."},{"from":"boland-1982","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#6b4c8a","title":"Boland Amendments <b>constrains<\/b> CIA Act<br>Barred CIA funds, among others, from supporting military or paramilitary operations in Nicaragua."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cia-act-1949","label":"CIA Act","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"cia-act-1949.html","title":"<b>Central Intelligence Agency Act of 1949<\/b><br>1949 | In force | Framework statute"},{"id":"nsa-1947","label":"National Security Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"nsa-1947.html","title":"<b>National Security Act of 1947<\/b><br>1947 | In force | Framework statute"},{"id":"boland-1982","label":"Boland Amendments","color":"#617209","shape":"square","size":14,"focal":false,"historic":false,"url":"boland-1982.html","title":"<b>Boland Amendments<\/b><br>1982 | Lapsed | Targeted provision"},{"id":"irtpa-2004","label":"IRTPA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"irtpa-2004.html","title":"<b>Intelligence Reform and Terrorism Prevention Act of 2004<\/b><br>2004 | In force | Framework statute"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"iaa-2026","label":"Intelligence Authorization (FY2026)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"iaa-2026.html","title":"<b>Intelligence Authorization Act for Fiscal Year 2026<\/b><br>2025 | In force | Specific authorization"}],"edges":[{"from":"cia-act-1949","to":"nsa-1947","arrows":"to","dashes":false,"color":"#208042","title":"CIA Act <b>relies on<\/b> National Security Act<br>Supplies administrative and fiscal authorities for the agency created in 1947."},{"from":"irtpa-2004","to":"nsa-1947","arrows":"to","dashes":false,"color":"#3363f2","title":"IRTPA <b>amends<\/b> National Security Act<br>Created the Director of National Intelligence within the National Security Act framework."},{"from":"boland-1982","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#e850c4","title":"Boland Amendments <b>constrains<\/b> CIA Act<br>Barred CIA funds, among others, from supporting military or paramilitary operations in Nicaragua."},{"from":"iaa-2026","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#7512b7","title":"Intelligence Authorization (FY2026) <b>enacted in<\/b> NDAA (annual)<br>Division F of the FY2026 NDAA."},{"from":"iaa-2026","to":"nsa-1947","arrows":"to","dashes":false,"color":"#3363f2","title":"Intelligence Authorization (FY2026) <b>amends<\/b> National Security Act<br>Title LXIV trimmed the Office of the Director of National Intelligence."},{"from":"iaa-2026","to":"irtpa-2004","arrows":"","dashes":true,"color":"#a3abb5","title":"Intelligence Authorization (FY2026) <b>related to<\/b> IRTPA<br>Ended the counterproliferation center and the Director's power to create intelligence centers, both from IRTPA secs. 1022 and 1023."},{"from":"irtpa-2004","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#3363f2","title":"IRTPA <b>amends<\/b> CIA Act<br>The CIA's power to withhold information about itself now rests on the Director of National Intelligence's duty to protect sources and methods."},{"from":"ndaa-annual","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> CIA Act<br>The fiscal 2023 and 2024 acts carried intelligence bills that added notice of unusual spending and rules on sexual assault reports."},{"from":"iaa-2026","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#3363f2","title":"Intelligence Authorization (FY2026) <b>amends<\/b> CIA Act<br>Required a definition of the unusual spending the CIA must report, and let it counter drones at its sites."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

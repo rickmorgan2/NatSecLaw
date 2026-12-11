@@ -38,6 +38,33 @@ In force and contested. In July 2025 Congress enacted a rescission bill the Pres
 
 [Last checked December 9, 2026.]{.checked}
 
+## Changes by later laws
+
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/2/683?link-type=html) list them all.
+
+::: {.change}
+[1987]{.change-year} [Amended]{.change-action .action-amended} by the Balanced Budget and Emergency Deficit Control Reaffirmation Act of 1987 (Pub. L. 100-119), secs. 206-207 ([101 Stat. 785](https://www.govinfo.gov/link/statute/101/785 "Enacted text on GovInfo, at the page where the section begins"))
+
+Limited deferrals to three purposes: providing for contingencies, achieving savings from changed requirements or greater efficiency, and doing what another law specifically provides. Before, a deferral for any reason stood unless either chamber voted to disapprove it. Funds released after a rescission proposal fails may not be proposed for rescission again.
+
+:::
+
+::: {.change}
+[1996]{.change-year} [Amended]{.change-action .action-amended} by the Line Item Veto Act (Pub. L. 104-130), sec. 2 ([110 Stat. 1200](https://www.govinfo.gov/link/statute/110/1200 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ130/html/PLAW-104publ130.htm#:~:text=Page%20110%20STAT.%201200 "GovInfo web page, opened where the section begins"))
+
+Added a Part C letting the President cancel individual spending items and certain tax breaks in a newly signed law, unless Congress passed another law to restore them. The Supreme Court held it unconstitutional in Clinton v. City of New York (1998), and it expired at the start of 2005.
+
+:::
+
+## Changes it made to other laws
+
+::: {.change data-statute="antideficiency"}
+[1974]{.change-year} [Amended]{.change-action .action-amended} [Antideficiency Act](antideficiency.qmd), by sec. 1002 (88 Stat. 332)
+
+Closed a route to impoundment. Since 1950 the executive branch had been able to hold funds in reserve because of "other developments" after Congress provided them. The 1974 act allows reserves only for contingencies, for savings, or as another law provides, and requires reporting them to Congress.
+
+:::
+
 ## In the courts
 
 - [Train v. New York](../cases/train-v-ny-1975.qmd) (1975). Decided under the earlier water pollution statute, the case is the judicial counterpart to the act Congress passed while it was pending.
@@ -67,9 +94,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-diamond"></span>Supreme Court case</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span> <span class="legend-item"><span class="line" style="border-color:#1b2a41;border-top-style:solid"></span>ruled on &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#1b2a41" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#1b2a41"/></svg>ruled on</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"impoundment-1974","label":"Impoundment Control Act","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"impoundment-1974.html","title":"<b>Impoundment Control Act of 1974<\/b><br>1974 | In force | Framework statute"},{"id":"antideficiency","label":"Antideficiency Act","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"antideficiency.html","title":"<b>Antideficiency Act<\/b><br>1905 | In force | Framework statute"},{"id":"sfops-approps-annual","label":"State-foreign ops appropriations","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sfops-approps-annual.html","title":"<b>State, Foreign Operations, and Related Programs Appropriations Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"train-v-ny-1975","label":"Train v. New York","color":"#617209","shape":"diamond","size":14,"focal":false,"historic":false,"url":"../cases/train-v-ny-1975.html","title":"<b>Train v. City of New York<\/b><br>420 U.S. 35 (1975)"}],"edges":[{"from":"impoundment-1974","to":"antideficiency","arrows":"","dashes":true,"color":"#b4bac1","title":"Impoundment Control Act <b>related to<\/b> Antideficiency Act<br>Reserves set aside when funds are apportioned under the Antideficiency Act must be reported under the Impoundment Control Act."},{"from":"impoundment-1974","to":"sfops-approps-annual","arrows":"","dashes":true,"color":"#b4bac1","title":"Impoundment Control Act <b>related to<\/b> State-foreign ops appropriations<br>The 2025 rescission proposals, enacted and pocket, fell mainly on foreign assistance funded in this act."},{"from":"train-v-ny-1975","to":"impoundment-1974","arrows":"to","dashes":false,"color":"#1b2a41","title":"Train v. New York <b>ruled on<\/b> Impoundment Control Act<br>Decided under the earlier water pollution statute, the case is the judicial counterpart to the act Congress passed while it was pending."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"impoundment-1974","label":"Impoundment Control Act","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"impoundment-1974.html","title":"<b>Impoundment Control Act of 1974<\/b><br>1974 | In force | Framework statute"},{"id":"antideficiency","label":"Antideficiency Act","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"antideficiency.html","title":"<b>Antideficiency Act<\/b><br>1905 | In force | Framework statute"},{"id":"sfops-approps-annual","label":"State-foreign ops appropriations","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sfops-approps-annual.html","title":"<b>State, Foreign Operations, and Related Programs Appropriations Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"train-v-ny-1975","label":"Train v. New York","color":"#617209","shape":"diamond","size":14,"focal":false,"historic":false,"url":"../cases/train-v-ny-1975.html","title":"<b>Train v. City of New York<\/b><br>420 U.S. 35 (1975)"}],"edges":[{"from":"impoundment-1974","to":"antideficiency","arrows":"","dashes":true,"color":"#a3abb5","title":"Impoundment Control Act <b>related to<\/b> Antideficiency Act<br>Reserves set aside when funds are apportioned under the Antideficiency Act must be reported under the Impoundment Control Act."},{"from":"impoundment-1974","to":"sfops-approps-annual","arrows":"","dashes":true,"color":"#a3abb5","title":"Impoundment Control Act <b>related to<\/b> State-foreign ops appropriations<br>The 2025 rescission proposals, enacted and pocket, fell mainly on foreign assistance funded in this act."},{"from":"train-v-ny-1975","to":"impoundment-1974","arrows":"to","dashes":false,"color":"#1b2a41","title":"Train v. New York <b>ruled on<\/b> Impoundment Control Act<br>Decided under the earlier water pollution statute, the case is the judicial counterpart to the act Congress passed while it was pending."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

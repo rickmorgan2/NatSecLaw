@@ -14,7 +14,7 @@ cite: Pub. L. 96-456; 94 Stat. 2025; 18 U.S.C. App. 3
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 96-456, 94 Stat. 2025](https://www.govinfo.gov/link/statute/94/2025 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1439/pdf/COMPS-1439.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [18 U.S.C. App. 3]{.cite}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 96-456, 94 Stat. 2025](https://www.govinfo.gov/link/statute/94/2025 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1439/pdf/COMPS-1439.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [18 U.S.C. App. 3](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-app-classifie.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -36,6 +36,17 @@ It is procedural and creates no new secrecy privilege, but it is what makes pros
 In force.
 
 [Last checked November 10, 2026.]{.checked}
+
+## Changes by later laws
+
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-app-classifie.htm) list them all.
+
+::: {.change}
+[2000]{.change-year} [Amended]{.change-action .action-amended} by the Intelligence Authorization Act for Fiscal Year 2001 (Pub. L. 106-567), sec. 607 ([114 Stat. 2855](https://www.govinfo.gov/link/statute/114/2855 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-106publ567/html/PLAW-106publ567.htm#:~:text=Page%20114%20STAT.%202855 "GovInfo web page, opened where the section begins"))
+
+Added section 9A: prosecutors must brief the agency whose classified information is involved as soon as a prosecution looks possible, and keep it informed as the case proceeds.
+
+:::
 
 ## Where it sits
 
@@ -61,16 +72,16 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cipa-1980","label":"CIPA","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"cipa-1980.html","title":"<b>Classified Information Procedures Act<\/b><br>1980 | In force | Framework statute"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"eo-13526","label":"EO 13526 (classification)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"eo-13526.html","title":"<b>Executive Order 13526, Classified National Security Information<\/b><br>2009 | In force | Executive order"}],"edges":[{"from":"cipa-1980","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"CIPA <b>related to<\/b> Espionage Act<br>CIPA procedures make Espionage Act prosecutions workable."},{"from":"eo-13526","to":"espionage-1917","arrows":"","dashes":true,"color":"#b4bac1","title":"EO 13526 (classification) <b>related to<\/b> Espionage Act<br>The order decides what is classified; the act punishes mishandling national defense information, a separate term."},{"from":"eo-13526","to":"cipa-1980","arrows":"","dashes":true,"color":"#b4bac1","title":"EO 13526 (classification) <b>related to<\/b> CIPA<br>CIPA's trial procedures protect information classified under an executive order, a statute, or a regulation."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cipa-1980","label":"CIPA","color":"#2c5dae","shape":"dot","size":24,"focal":true,"historic":false,"url":"cipa-1980.html","title":"<b>Classified Information Procedures Act<\/b><br>1980 | In force | Framework statute"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"eo-13526","label":"EO 13526 (classification)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"eo-13526.html","title":"<b>Executive Order 13526, Classified National Security Information<\/b><br>2009 | In force | Executive order"}],"edges":[{"from":"cipa-1980","to":"espionage-1917","arrows":"","dashes":true,"color":"#a3abb5","title":"CIPA <b>related to<\/b> Espionage Act<br>CIPA procedures make Espionage Act prosecutions workable."},{"from":"eo-13526","to":"espionage-1917","arrows":"","dashes":true,"color":"#a3abb5","title":"EO 13526 (classification) <b>related to<\/b> Espionage Act<br>The order decides what is classified; the act punishes mishandling national defense information, a separate term."},{"from":"eo-13526","to":"cipa-1980","arrows":"","dashes":true,"color":"#a3abb5","title":"EO 13526 (classification) <b>related to<\/b> CIPA<br>CIPA's trial procedures protect information classified under an executive order, a statute, or a regulation."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```
 
 ## Sources
 
-The enacted text (GovInfo, official) is linked at the top of the page.
+The enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.
 
 
 Tags: classified information, criminal procedure, graymail

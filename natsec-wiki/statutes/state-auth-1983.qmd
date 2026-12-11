@@ -36,6 +36,10 @@ Its authorizations of appropriations are long spent; Sec. 1013 and the National 
 
 [Last checked December 10, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/1546a?link-type=html) list every amendment.
+
 ## Changes it made to other laws
 
 ::: {.change data-statute="wpr-1973"}
@@ -70,9 +74,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#9c1f43"></span>Use of force</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"state-auth-1983","label":"State Dept. Authorization (1983)","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"state-auth-1983.html","title":"<b>Department of State Authorization Act, Fiscal Years 1984 and 1985<\/b><br>1983 | In force | Specific authorization"},{"id":"wpr-1973","label":"War Powers Resolution","color":"#9c1f43","shape":"dot","size":14,"focal":false,"historic":false,"url":"wpr-1973.html","title":"<b>War Powers Resolution<\/b><br>1973 | In force | Framework statute"}],"edges":[{"from":"state-auth-1983","to":"wpr-1973","arrows":"to","dashes":false,"color":"#3b5b92","title":"State Dept. Authorization (1983) <b>amends<\/b> War Powers Resolution<br>Sec. 1013 gave joint resolutions requiring withdrawal of forces expedited procedures (50 U.S.C. 1546a)."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"state-auth-1983","label":"State Dept. Authorization (1983)","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"state-auth-1983.html","title":"<b>Department of State Authorization Act, Fiscal Years 1984 and 1985<\/b><br>1983 | In force | Specific authorization"},{"id":"wpr-1973","label":"War Powers Resolution","color":"#9c1f43","shape":"dot","size":14,"focal":false,"historic":false,"url":"wpr-1973.html","title":"<b>War Powers Resolution<\/b><br>1973 | In force | Framework statute"}],"edges":[{"from":"state-auth-1983","to":"wpr-1973","arrows":"to","dashes":false,"color":"#3363f2","title":"State Dept. Authorization (1983) <b>amends<\/b> War Powers Resolution<br>Sec. 1013 gave joint resolutions requiring withdrawal of forces expedited procedures (50 U.S.C. 1546a)."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

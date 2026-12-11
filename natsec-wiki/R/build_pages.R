@@ -35,12 +35,14 @@ fund_acts  <- purrr::compact(fund_acts)
 fund_ok    <- purrr::map_lgl(fund_acts, \(x) any(edges$from == x[["id"]] & edges$to == x[["act"]] & edges$relation == "funded_by"))
 
 # changes: NDAA records need an act; superseded and repealed laws need the law that did it;
-# every record needs an edge between the two laws, except a code title page restating it
-is_ndaa    <- changes$by == "ndaa-annual"
+# every record needs an edge between the two laws, except a code title page restating it or
+# a changing law that has no page
+is_ndaa    <- changes$by %in% "ndaa-annual"
+no_page    <- is.na(changes$by)
 gone       <- statutes$id[statutes$status %in% c("superseded", "repealed")]
 gone_named <- changes$statute[changes$action %in% c("superseded", "repealed")]
 pair_ok    <- purrr::pmap_lgl(list(changes$by, changes$statute, changes$by_layer), \(b, t, layer)
-  identical(layer, "code") || any((edges$from == b & edges$to == t) | (edges$from == t & edges$to == b)))
+  is.na(b) || identical(layer, "code") || any((edges$from == b & edges$to == t) | (edges$from == t & edges$to == b)))
 if (!all(gone %in% gone_named)) message("No superseding or repealing record for: ", paste(setdiff(gone, gone_named), collapse = ", "))
 if (!all(pair_ok)) message("Changes without an edge: ", paste(changes$by[!pair_ok], "->", changes$statute[!pair_ok], collapse = "; "))
 
@@ -51,6 +53,7 @@ cited <- stringr::str_extract_all(paste(statutes$status_note, statutes$summary, 
                                   "Pub[.] L[.] [0-9]+-[0-9]+") |> unlist() |> unique()
 not_in_wiki <- setdiff(sub("Pub[.] L[.] ", "", cited), c(statutes$public_law, acts$public_law))
 if (length(not_in_wiki)) message("Public laws cited in entries but not in the wiki: ", paste(sort(not_in_wiki), collapse = ", "))
+if (any(no_page)) message(dplyr::n_distinct(changes$law[no_page]), " laws in changes.yml have no page of their own (records with `law` in place of `by`).")
 
 stopifnot(
   "duplicate statute ids"         = !anyDuplicated(statutes$id),
@@ -90,7 +93,12 @@ stopifnot(
     all(is.na(changes$signing) == is.na(changes$signing_url)),
   "duplicate fiscal year in ndaa_acts.yml" = !anyDuplicated(acts$fy),
   "change to an unknown statute"  = all(changes$statute %in% statutes$id),
-  "change by an unknown law"      = all(changes$by %in% statutes$id),
+  "change by an unknown law"      = all(changes$by[!no_page] %in% statutes$id),
+  "change needs a wiki id (by) or the law's name (law), not both" = all(no_page != is.na(changes$law)),
+  "change by a law with no page needs its date and a public law number or Statutes at Large cite" =
+    all(!is.na(changes$date[no_page]) & (!is.na(changes$law_no[no_page]) | !is.na(changes$stat[no_page]))),
+  "change names a law that has a page; use its wiki id" = 
+    !any(stats::na.omit(changes$law_no) %in% c(statutes$public_law[statutes$layer != "provision"], acts$public_law)),
   "unknown action in changes.yml" = all(changes$action %in% names(change_actions)),
   "NDAA change without a fiscal year in ndaa_acts.yml" = all(changes$fy[is_ndaa] %in% acts$fy),
   "fiscal year or route on a change that is not an NDAA" = all(is.na(changes$fy[!is_ndaa]) & is.na(changes$route[!is_ndaa])),
@@ -207,11 +215,7 @@ statute_graph_md <- function(id) {
                   collapse = " "), "</div>"),
     paste0("<div><strong>Status (shape)</strong>",
            paste0(item(paste0("<span class=\"shape ", css[used], "\"></span>"), shapes[used]), collapse = " "), "</div>"),
-    if (length(rels)) paste0("<div><strong>Relationship (line)</strong>",
-           paste0(item(paste0("<span class=\"line\" style=\"border-color:", relation_colors[rels],
-                              ";border-top-style:", ifelse(rels == "related", "dashed", "solid"), "\"></span>"),
-                       ifelse(rels == "related", relation_labels[rels], paste0(relation_labels[rels], " &rarr;"))),
-                  collapse = " "), "</div>"),
+    if (length(rels)) paste0("<div><strong>Relationship (arrow)</strong>", relation_key(rels), "</div>"),
     "</div>",
     paste0("<script type=\"application/json\" id=\"statute-graph-data\">", json, "</script>"),
     "<script src=\"../assets/vis/vis-network.min.js\"></script>",
@@ -342,6 +346,8 @@ sec_word <- function(x) {
 # the changing law, linked from a statute page; an NDAA links to its act on the NDAA page
 law_link <- function(r, article = FALSE) {
   the <- if (article) "the " else ""
+  # a law with no page is named in full, with its number
+  if (is.na(r$by)) return(paste0(the, r$law, if (!is.na(r$law_no)) paste0(" (Pub. L. ", r$law_no, ")")))
   if (r$by == "ndaa-annual") return(paste0(the, "[FY", r$fy, " NDAA](../ndaa-history.qmd#fy", r$fy, ")"))
   if (identical(r$by_layer, "code")) return(paste0(the, r$by_year, " enactment of [", r$by_short, "](", r$by, ".qmd)"))
   paste0(the, "[", r$by_short, "](", r$by, ".qmd)")
@@ -356,13 +362,16 @@ link_once <- function(text, url, seen, tip = NULL) {
   paste0("[", text, "](", url, if (length(tip)) paste0(" \"", tip, "\""), ")")
 }
 
-# "sec. 1203 (130 Stat. 2474, readable text)", linked to the page where the section begins
+# "sec. 1203 (130 Stat. 2474, readable text)", linked to the page where the section begins;
+# for a change made by a whole law, just the page
 section_md <- function(r, seen) {
+  spot <- if (is.na(r$section)) "law" else "section"
   text <- if (!is.na(r$text_link) && !r$text_link %in% seen$urls)
-    paste0(", ", link_once("readable text", r$text_link, seen, "GovInfo web page, opened where the section begins"))
-  pg <- if (!is.na(r$stat)) paste0("(", link_once(r$stat, r$stat_link, seen,
-                                                  "Enacted text on GovInfo, at the page where the section begins"), text, ")")
-  paste(c(if (!is.na(r$section)) paste0(sec_word(r$section), r$section), pg), collapse = " ")
+    paste0(", ", link_once("readable text", r$text_link, seen, paste0("GovInfo web page, opened where the ", spot, " begins")))
+  pg <- if (!is.na(r$stat)) paste0(link_once(r$stat, r$stat_link, seen,
+                                             paste0("Enacted text on GovInfo, at the page where the ", spot, " begins")), text)
+  if (is.na(r$section)) return(if (length(pg)) pg else "")
+  paste(c(paste0(sec_word(r$section), r$section), if (length(pg)) paste0("(", pg, ")")), collapse = " ")
 }
 
 # one change as a card: year, action, the law and section, what changed, and for an
@@ -374,7 +383,7 @@ change_md <- function(r, seen, side = "target") {
             purrr::discard(\(x) !nzchar(x)), collapse = ", ")
   } else {
     paste(c(paste0(badge, " [", short_of[[r$statute]], "](", r$statute, ".qmd)"), section_md(r, seen)) |>
-            purrr::discard(\(x) !nzchar(x)), collapse = ", by ")
+            purrr::discard(\(x) !nzchar(x)), collapse = if (is.na(r$section)) ", " else ", by ")
   }
   statement <- if (!is.na(r$statement_url)) {
     s_link <- link_once("explanatory statement", r$statement_url, seen)
@@ -389,23 +398,35 @@ change_md <- function(r, seen, side = "target") {
   c(open, head, "", link_wiki(r$what, statutes), "", if (length(route)) c(route, ""), if (length(signing)) c(signing, ""), ":::", "")
 }
 
-# later laws that changed this statute, oldest first
-changes_md <- function(s, seen) {
+# later laws that changed this statute, oldest first, under a line saying the list is partial
+changes_md <- function(s, l, seen) {
   rows <- changes |> dplyr::filter(statute == s$id)
-  if (!nrow(rows)) return(character(0))
-  c("## Changes by later laws", "", unlist(purrr::map(seq_len(nrow(rows)), \(i) change_md(rows[i, ], seen))))
+  scope <- changes_scope(s, l, nrow(rows))
+  if (!nrow(rows) && !length(scope)) return(character(0))
+  c("## Changes by later laws", "", if (length(scope)) c(scope, ""),
+    unlist(purrr::map(seq_len(nrow(rows)), \(i) change_md(rows[i, ], seen))))
+}
+
+# what the list leaves out, and where GovInfo lists every amendment: the notes after each
+# section of the Code. Orders, the Constitution, Code titles, and the annual series have none
+changes_scope <- function(s, l, n) {
+  if (s$is_order || s$layer %in% c("constitution", "code") || grepl("-annual$", s$id)) return(NULL)
+  notes <- if (!is.na(l$code_link)) paste0("notes after each section in [GovInfo's U.S. Code](", l$code_link, ")")
+  if (n) paste0(if (n == 1) "This is the main change" else "These are the main changes", ", not every amendment.",
+                if (length(notes)) paste0(" The ", notes, " list them all."))
+  else if (length(notes)) paste0("No major changes are recorded here. The ", notes, " list every amendment.")
 }
 
 # what this law changed in other statutes; the NDAA's own page points to the NDAA page
 changes_made_md <- function(s, seen) {
   if (s$id == "ndaa-annual") {
-    n <- sum(changes$by == "ndaa-annual")
+    n <- sum(is_ndaa)
     return(c("## Changes it made to other laws", "",
              paste0("This wiki records ", n, " changes that defense authorization acts made to its entries, ",
                     "each with the section, what it did, and how it got into the act. They are listed by act on ",
                     "[What each NDAA changed](../ndaa-history.qmd) and on each entry's page."), ""))
   }
-  rows <- changes |> dplyr::filter(by == s$id)
+  rows <- changes |> dplyr::filter(by %in% s$id)
   if (!nrow(rows)) return(character(0))
   c("## Changes it made to other laws", "", unlist(purrr::map(seq_len(nrow(rows)), \(i) change_md(rows[i, ], seen, "source"))))
 }
@@ -515,7 +536,7 @@ page_md <- function(s, l) {
 
   # link each document once: the bar's links first, then change cards, then sources
   seen <- new_seen(c(l$enact_link, l$code_link, l$texts[[1]]$url))
-  changes_part <- c(changes_md(s, seen), changes_made_md(s, seen))
+  changes_part <- c(changes_md(s, l, seen), changes_made_md(s, seen))
   sources_part <- sources_md(s, l, seen)
 
   c(

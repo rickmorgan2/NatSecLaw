@@ -38,6 +38,10 @@ In force as amended.
 
 [Last checked December 10, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/8511?link-type=html) list every amendment.
+
 ## Changes it made to other laws
 
 ::: {.change data-statute="iran-sanctions-1996"}
@@ -47,11 +51,18 @@ Rewrote Sec. 5(a) so that sanctions reach not only investment in Iran's petroleu
 
 :::
 
+::: {.change data-statute="unpa-1945"}
+[2010]{.change-year} [Amended]{.change-action .action-amended} [UN Participation Act](unpa-1945.qmd), by sec. 107 ([124 Stat. 1337](https://www.govinfo.gov/link/statute/124/1337 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-111publ195/html/PLAW-111publ195.htm#:~:text=Page%20124%20STAT.%201337 "GovInfo web page, opened where the section begins"))
+
+Raised the criminal penalties for violating sanctions orders issued under section 5 to fines of up to $1 million and up to 20 years in prison, from $10,000 and 10 years.
+
+:::
+
 ## Where it sits
 
 - **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Builds on.** [Iran Sanctions Act](iran-sanctions-1996.qmd).
+- **Builds on.** [Iran Sanctions Act](iran-sanctions-1996.qmd), [UN Participation Act](unpa-1945.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (further reading).
@@ -61,6 +72,7 @@ Rewrote Sec. 5(a) so that sanctions reach not only investment in Iran's petroleu
 | This statute | Other statute | Note |
 |---|---|---|
 | amends | [Iran Sanctions Act](iran-sanctions-1996.qmd){.subj} | Sec. 102 extended the act to refined petroleum and required at least three sanctions per violation. |
+| amends | [UN Participation Act](unpa-1945.qmd){.subj} | Raised the penalties for violating U.N. sanctions orders issued under Sec. 5. |
 
 ## Knowledge graph
 
@@ -70,11 +82,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#9c1f43"></span>Use of force</span> <span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cisada-2010","label":"CISADA","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"cisada-2010.html","title":"<b>Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010<\/b><br>2010 | In force | Specific authorization"},{"id":"iran-sanctions-1996","label":"Iran Sanctions Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"iran-sanctions-1996.html","title":"<b>Iran Sanctions Act of 1996<\/b><br>1996 | In force | Specific authorization"}],"edges":[{"from":"cisada-2010","to":"iran-sanctions-1996","arrows":"to","dashes":false,"color":"#3b5b92","title":"CISADA <b>amends<\/b> Iran Sanctions Act<br>Sec. 102 extended the act to refined petroleum and required at least three sanctions per violation."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cisada-2010","label":"CISADA","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"cisada-2010.html","title":"<b>Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010<\/b><br>2010 | In force | Specific authorization"},{"id":"iran-sanctions-1996","label":"Iran Sanctions Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"iran-sanctions-1996.html","title":"<b>Iran Sanctions Act of 1996<\/b><br>1996 | In force | Specific authorization"},{"id":"unpa-1945","label":"UN Participation Act","color":"#9c1f43","shape":"dot","size":14,"focal":false,"historic":false,"url":"unpa-1945.html","title":"<b>United Nations Participation Act of 1945<\/b><br>1945 | In force | Framework statute"}],"edges":[{"from":"cisada-2010","to":"iran-sanctions-1996","arrows":"to","dashes":false,"color":"#3363f2","title":"CISADA <b>amends<\/b> Iran Sanctions Act<br>Sec. 102 extended the act to refined petroleum and required at least three sanctions per violation."},{"from":"cisada-2010","to":"unpa-1945","arrows":"to","dashes":false,"color":"#3363f2","title":"CISADA <b>amends<\/b> UN Participation Act<br>Raised the penalties for violating U.N. sanctions orders issued under Sec. 5."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

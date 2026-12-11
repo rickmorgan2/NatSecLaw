@@ -36,6 +36,10 @@ In force. The Millennium Challenge Corporation continues to operate. A 2025 revi
 
 [Last checked December 9, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/7701?link-type=html) list every amendment.
+
 ## Where it sits
 
 - **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
@@ -60,9 +64,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"millennium-challenge-2003","label":"Millennium Challenge Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"millennium-challenge-2003.html","title":"<b>Millennium Challenge Act of 2003<\/b><br>2004 | In force | Specific authorization"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"}],"edges":[{"from":"millennium-challenge-2003","to":"faa-1961","arrows":"","dashes":true,"color":"#b4bac1","title":"Millennium Challenge Act <b>related to<\/b> Foreign Assistance Act<br>Designed as a selective alternative to traditional Foreign Assistance Act programs."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"millennium-challenge-2003","label":"Millennium Challenge Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"millennium-challenge-2003.html","title":"<b>Millennium Challenge Act of 2003<\/b><br>2004 | In force | Specific authorization"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"}],"edges":[{"from":"millennium-challenge-2003","to":"faa-1961","arrows":"","dashes":true,"color":"#a3abb5","title":"Millennium Challenge Act <b>related to<\/b> Foreign Assistance Act<br>Designed as a selective alternative to traditional Foreign Assistance Act programs."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

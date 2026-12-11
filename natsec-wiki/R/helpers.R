@@ -116,12 +116,26 @@ relation_inverse <- c(
   related = "related to", ruled_on = "decided in"
 )
 
+# one bright color for each relationship, so thin lines are easy to tell apart. Check any change
+# with the data-viz palette validator (--pairs all); these eight hues pass, and court rulings
+# and loose links take the two neutrals
 relation_colors <- c(
-  amends = "#3b5b92", repeals = "#b5403a", succeeds = "#b07a1e",
-  relies_on = "#2e7d6b", constrains = "#6b4c8a",
-  enacted_in = "#5c6670", part_of = "#8a6d3b", funded_by = "#5f7d2b",
-  related = "#b4bac1", ruled_on = "#1b2a41"
+  amends = "#3363f2", repeals = "#db3240", succeeds = "#cf811a",
+  relies_on = "#208042", constrains = "#e850c4",
+  enacted_in = "#7512b7", part_of = "#0191b2", funded_by = "#834400",
+  related = "#a3abb5", ruled_on = "#1b2a41"
 )
+
+# the legend entries for these relationships: an arrow drawn as the graph draws it, then its name
+relation_key <- function(rels) {
+  arrow <- purrr::map_chr(rels, \(r) paste0(
+    "<svg class=\"rel-arrow\" viewBox=\"0 0 54 18\" aria-hidden=\"true\">",
+    if (r == "related") paste0("<path d=\"M1 9H53\" stroke=\"", relation_colors[[r]], "\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/>")
+    else paste0("<path d=\"M1 9H38\" stroke=\"", relation_colors[[r]], "\" stroke-width=\"4\"/>",
+                "<path d=\"M34 1L53 9L34 17Z\" fill=\"", relation_colors[[r]], "\"/>"),
+    "</svg>"))
+  paste0("<span class=\"legend-item\">", arrow, relation_labels[rels], "</span>", collapse = " ")
+}
 
 # relations that express dependence of one law on another, used for "builds on"
 dependency_relations <- c("relies_on", "amends", "enacted_in", "succeeds", "part_of", "funded_by")
@@ -373,12 +387,15 @@ load_ndaa_acts <- function(path = "data/ndaa_acts.yml") {
     dplyr::arrange(fy)
 }
 
-# one row per change, dated by the NDAA's enactment or else the changing law's
+# one row per change, dated by the NDAA's enactment or else the changing law's. The changing
+# law is an entry here (`by`) or, if it has no page, is named in the record (`law`)
 load_changes <- function(path = "data/changes.yml", statutes = load_statutes(), acts = load_ndaa_acts()) {
   recs <- yaml::read_yaml(path)
   tibble::tibble(
     statute    = chr_field(recs, "statute"),
     by         = chr_field(recs, "by"),
+    law        = chr_field(recs, "law"),
+    law_no     = chr_field(recs, "public_law"),
     fy         = suppressWarnings(as.integer(chr_field(recs, "fy"))),
     section    = chr_field(recs, "section"),
     stat       = chr_field(recs, "stat"),
@@ -393,13 +410,13 @@ load_changes <- function(path = "data/changes.yml", statutes = load_statutes(), 
     dplyr::left_join(dplyr::select(acts, fy, act_enacted = enacted, act_law = public_law, statement_url),
                      by = "fy", na_matches = "never") |>
     dplyr::left_join(dplyr::select(statutes, by = id, by_enacted = enacted, by_year = year, by_short = short,
-                                   by_layer = layer, by_law = public_law), by = "by") |>
+                                   by_layer = layer, by_law = public_law), by = "by", na_matches = "never") |>
     dplyr::mutate(
       date      = dplyr::coalesce(date, act_enacted, by_enacted),
       year      = dplyr::coalesce(as.integer(substr(date, 1, 4)), by_year),
       stat_link = stat_url(stat),
       # the same page as readable text, for changes made since 1995
-      text_link = dplyr::if_else(is.na(stat), NA_character_, plaw_text_url(dplyr::coalesce(act_law, by_law), stat))
+      text_link = dplyr::if_else(is.na(stat), NA_character_, plaw_text_url(dplyr::coalesce(act_law, by_law, law_no), stat))
     ) |>
     dplyr::arrange(year, date, fy)
 }
@@ -438,7 +455,7 @@ stat_pdfs <- tibble::tribble(
 plaw_text_url <- function(public_law, stat = NA_character_) {
   parts <- stringr::str_split_fixed(dplyr::coalesce(public_law, ""), "-", 2)
   congress <- suppressWarnings(as.integer(parts[, 1]))
-  page <- stringr::str_match(dplyr::coalesce(stat, ""), "^(\\d+) Stat\\. ([0-9-]+)")
+  page <- stringr::str_match(dplyr::coalesce(stat, ""), "^(\\d+) Stat\\. ([0-9A-Z-]+)")
   name <- paste0("PLAW-", parts[, 1], "publ", parts[, 2])
   jump <- dplyr::if_else(is.na(page[, 1]), "",
                          paste0("#:~:text=Page%20", page[, 2], "%20STAT.%20", gsub("-", "%2D", page[, 3])))
@@ -471,7 +488,7 @@ readable_text <- function(id, public_law, stat, text_links) {
 # service needs a numeric volume and the law's first page, so cites like
 # "70A Stat. 1" or "112 Stat. 2681-761" fall back to the volume's page.
 stat_url <- function(stat) {
-  m <- stringr::str_match(dplyr::coalesce(stat, ""), "^(\\d+A?) Stat\\. ([0-9-]+)")
+  m <- stringr::str_match(dplyr::coalesce(stat, ""), "^(\\d+A?) Stat\\. ([0-9A-Z-]+)")
   vol <- m[, 2]
   page <- m[, 3]
   n_page <- suppressWarnings(as.integer(page))
@@ -497,6 +514,8 @@ usc_target <- function(usc, usc_path) {
 usc_url <- function(target) {
   dplyr::case_when(
     is.na(target) ~ NA_character_,
+    # a full link, for sections the link service cannot reach, such as 18 U.S.C. App. 3
+    grepl("^https://", target) ~ target,
     grepl("^\\d+$", target) ~ paste0("https://www.govinfo.gov/app/collection/uscode/2024/title", target),
     .default = paste0("https://www.govinfo.gov/link/uscode/", target, "?link-type=html")
   )
@@ -662,6 +681,14 @@ statute_md <- function(id, short_of, prefix = "statutes/", subject = TRUE) {
 
 # graphs -----------------------------------------------------------------------
 
+# the popup shown on hovering over a node or line, above the panels beside the graph. It
+# ignores the pointer, so it never gets in the way of a click
+graph_tip_style <- paste0(
+  "position: fixed; visibility: hidden; z-index: 1080; pointer-events: none; width: max-content; max-width: 21rem; ",
+  "padding: 0.4rem 0.6rem; font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 0.85rem; line-height: 1.35; ",
+  "color: #1b2a41; background: #ffffff; border: 1px solid #cdd2d9; border-radius: 4px; box-shadow: 0 2px 10px rgba(27, 42, 65, 0.2)"
+)
+
 # a small network of a set of statutes and the edges among them, for unit and lens pages
 # HTML legend for a mini_graph: only the lead topics, statuses and relationships
 # that actually appear among these ids. Print it from a results: asis chunk.
@@ -683,12 +710,7 @@ mini_graph_legend <- function(ids, statutes, edges) {
            if (any(s$historic)) item("<span class=\"shape shape-triangle\"></span>", "Repealed or superseded"),
            "</div>"),
     if (length(rel)) paste0(
-      "<div><strong>Relationship (line)</strong>",
-      paste0(item(paste0("<span class=\"line\" style=\"border-color:", relation_colors[rel],
-                         ";border-top-style:", ifelse(rel == "related", "dashed", "solid"), "\"></span>"),
-                  ifelse(rel == "related", relation_labels[rel], paste0(relation_labels[rel], " &rarr;"))),
-             collapse = " "),
-      "</div>")
+      "<div><strong>Relationship (arrow)</strong>", relation_key(rel), "</div>")
   )
   paste0("<div class=\"graph-legend mini-legend\">\n", paste(rows, collapse = "\n"),
          "\n<p class=\"legend-note\">Read an arrow as a sentence: the law at the tail amends, relies on ",
@@ -718,12 +740,12 @@ mini_graph <- function(ids, statutes, edges, prefix = "../statutes/", height = "
     )
   visNetwork::visNetwork(nodes, e, width = "100%", height = height) |>
     visNetwork::visNodes(size = 16, font = list(size = 18, color = "#1b2a41", strokeWidth = 4, strokeColor = "#ffffff")) |>
-    visNetwork::visEdges(width = 1.6, smooth = list(type = "continuous")) |>
+    visNetwork::visEdges(width = 2.4, smooth = list(type = "continuous")) |>
     visNetwork::visOptions(highlightNearest = list(enabled = TRUE, degree = 1)) |>
     visNetwork::visPhysics(solver = "forceAtlas2Based", forceAtlas2Based = list(gravitationalConstant = -80),
                            stabilization = list(iterations = 300)) |>
     visNetwork::visLayout(randomSeed = 7) |>
-    visNetwork::visInteraction(tooltipDelay = 120) |>
+    visNetwork::visInteraction(tooltipDelay = 120, tooltipStyle = graph_tip_style) |>
     visNetwork::visEvents(
       doubleClick = "function(p) {
         if (p.nodes.length) { window.location.href = this.body.data.nodes.get(p.nodes[0]).url; }

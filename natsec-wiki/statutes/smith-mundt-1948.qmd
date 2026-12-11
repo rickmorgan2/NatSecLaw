@@ -39,6 +39,29 @@ In force as amended by the Smith-Mundt Modernization Act of 2012 (FY2013 Nationa
 
 ## Changes by later laws
 
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/1431?link-type=html) list them all.
+
+::: {.change}
+[1972]{.change-year} [Amended]{.change-action .action-amended} by the Foreign Relations Authorization Act of 1972 (Pub. L. 92-352), sec. 204 ([86 Stat. 494](https://www.govinfo.gov/link/statute/86/494 "Enacted text on GovInfo, at the page where the section begins"))
+
+Barred spreading material made for foreign audiences within the United States. Reporters, scholars, and members of Congress could still examine it on request.
+
+:::
+
+::: {.change}
+[1985]{.change-year} [Amended]{.change-action .action-amended} by the [Foreign Relations Auth. (1985)](fraa-1985.qmd), sec. 208 ([99 Stat. 431](https://www.govinfo.gov/link/statute/99/431 "Enacted text on GovInfo, at the page where the section begins"))
+
+Tightened the domestic ban: the U.S. Information Agency could not use its funds to influence U.S. public opinion or distribute its program material in the United States.
+
+:::
+
+::: {.change}
+[1998]{.change-year} [Amended]{.change-action .action-amended} by the [Foreign Affairs Reform Act](farra-1998.qmd), secs. 1311-1312 ([112 Stat. 2681-776](https://www.govinfo.gov/app/details/STATUTE-112 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-105publ277/html/PLAW-105publ277.htm#:~:text=Page%20112%20STAT.%202681%2D776 "GovInfo web page, opened where the section begins"))
+
+Abolished the U.S. Information Agency, which had carried out the 1948 act abroad, and moved its work, other than broadcasting, to the State Department.
+
+:::
+
 ::: {.change}
 [2013]{.change-year} [Amended]{.change-action .action-amended} by the [FY2013 NDAA](../ndaa-history.qmd#fy2013), sec. 1078 ([126 Stat. 1957](https://www.govinfo.gov/link/statute/126/1957 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-112publ239/html/PLAW-112publ239.htm#:~:text=Page%20126%20STAT.%201957 "GovInfo web page, opened where the section begins"))
 
@@ -52,7 +75,7 @@ Rewrote Sec. 501 so the State Department and the Broadcasting Board of Governors
 
 - **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
+- **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [Foreign Relations Auth. (1985)](fraa-1985.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 2: Building the national security state, 1947 to 1958](../study/units/national-security-state.qmd) (further reading); [Unit 10: Foreign assistance, fragility, and partners](../study/units/assistance.qmd) (further reading).
@@ -65,6 +88,7 @@ Rewrote Sec. 501 so the State Department and the Broadcasting Board of Governors
 | related to | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | Abolished the U.S. Information Agency and moved public diplomacy into State. |
 | amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | The Smith-Mundt Modernization Act was Sec. 1078 of the FY2013 NDAA. |
 | related to | [FARA](fara-1938.qmd){.subj} | One governs foreign influence inside the United States, the other U.S. influence abroad. |
+| amended by | [Foreign Relations Auth. (1985)](fraa-1985.qmd){.subj} | Barred the U.S. Information Agency from trying to influence U.S. public opinion. |
 
 ## Knowledge graph
 
@@ -76,9 +100,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"state-basic-1956","label":"State Basic Authorities Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-basic-1956.html","title":"<b>State Department Basic Authorities Act of 1956<\/b><br>1956 | In force | Framework statute"},{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"}],"edges":[{"from":"farra-1998","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3b5b92","title":"Foreign Affairs Reform Act <b>amends<\/b> State Basic Authorities Act<br>Restructured the State Department to absorb two independent agencies."},{"from":"farra-1998","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#b4bac1","title":"Foreign Affairs Reform Act <b>related to<\/b> Smith-Mundt Act<br>Abolished the U.S. Information Agency and moved public diplomacy into State."},{"from":"ndaa-annual","to":"smith-mundt-1948","arrows":"to","dashes":false,"color":"#3b5b92","title":"NDAA (annual) <b>amends<\/b> Smith-Mundt Act<br>The Smith-Mundt Modernization Act was Sec. 1078 of the FY2013 NDAA."},{"from":"smith-mundt-1948","to":"state-basic-1956","arrows":"","dashes":true,"color":"#b4bac1","title":"Smith-Mundt Act <b>related to<\/b> State Basic Authorities Act<br>Public diplomacy is carried out within the State Department structure."},{"from":"fara-1938","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#b4bac1","title":"FARA <b>related to<\/b> Smith-Mundt Act<br>One governs foreign influence inside the United States, the other U.S. influence abroad."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"},{"id":"state-basic-1956","label":"State Basic Authorities Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"state-basic-1956.html","title":"<b>State Department Basic Authorities Act of 1956<\/b><br>1956 | In force | Framework statute"},{"id":"farra-1998","label":"Foreign Affairs Reform Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"farra-1998.html","title":"<b>Foreign Affairs Reform and Restructuring Act of 1998<\/b><br>1998 | In force | Framework statute"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"fara-1938","label":"FARA","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"fara-1938.html","title":"<b>Foreign Agents Registration Act of 1938<\/b><br>1938 | In force | Framework statute"},{"id":"fraa-1985","label":"Foreign Relations Auth. (1985)","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"fraa-1985.html","title":"<b>Foreign Relations Authorization Act, Fiscal Years 1986 and 1987<\/b><br>1985 | In force | Specific authorization"}],"edges":[{"from":"farra-1998","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Affairs Reform Act <b>amends<\/b> State Basic Authorities Act<br>Restructured the State Department to absorb two independent agencies."},{"from":"farra-1998","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#a3abb5","title":"Foreign Affairs Reform Act <b>related to<\/b> Smith-Mundt Act<br>Abolished the U.S. Information Agency and moved public diplomacy into State."},{"from":"ndaa-annual","to":"smith-mundt-1948","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Smith-Mundt Act<br>The Smith-Mundt Modernization Act was Sec. 1078 of the FY2013 NDAA."},{"from":"smith-mundt-1948","to":"state-basic-1956","arrows":"","dashes":true,"color":"#a3abb5","title":"Smith-Mundt Act <b>related to<\/b> State Basic Authorities Act<br>Public diplomacy is carried out within the State Department structure."},{"from":"fara-1938","to":"smith-mundt-1948","arrows":"","dashes":true,"color":"#a3abb5","title":"FARA <b>related to<\/b> Smith-Mundt Act<br>One governs foreign influence inside the United States, the other U.S. influence abroad."},{"from":"ndaa-annual","to":"farra-1998","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Foreign Affairs Reform Act<br>The fiscal 2017 act put a chief executive in place of the broadcasting agency's board."},{"from":"ndaa-annual","to":"state-basic-1956","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> State Basic Authorities Act<br>The fiscal 2023 act carried a State Department bill that created the cyberspace bureau."},{"from":"fraa-1985","to":"smith-mundt-1948","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1985) <b>amends<\/b> Smith-Mundt Act<br>Barred the U.S. Information Agency from trying to influence U.S. public opinion."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

@@ -40,6 +40,8 @@ In force. Its authorization of grant financing runs through fiscal 2027; the amo
 
 ## Changes by later laws
 
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/3351?link-type=html) list them all.
+
 ::: {.change}
 [2022]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2023 NDAA](../ndaa-history.qmd#fy2023), secs. 5501-5540 ([136 Stat. 3292](https://www.govinfo.gov/link/statute/136/3292 "Enacted text on GovInfo, at the page where the section begins"))
 
@@ -58,11 +60,25 @@ Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense article
 
 :::
 
+::: {.change data-statute="eda-516"}
+[2022]{.change-year} [Amended]{.change-action .action-amended} [Excess Defense Articles](eda-516.qmd), by sec. 5503 (136 Stat. 3298)
+
+Added Taiwan to the recipients that get priority for excess articles.
+
+:::
+
+::: {.change data-statute="pko-551"}
+[2022]{.change-year} [Amended]{.change-action .action-amended} [Peacekeeping Operations](pko-551.qmd), by sec. 5505(b) (136 Stat. 3298)
+
+Added a separate emergency drawdown under section 552(c) of up to 25 million dollars a year for Taiwan.
+
+:::
+
 ## Where it sits
 
 - **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Builds on.** [NDAA (annual)](ndaa-annual.qmd), [Presidential drawdown (Sec. 506)](pda-506.qmd), [Foreign Military Financing](fmf.qmd).
+- **Builds on.** [NDAA (annual)](ndaa-annual.qmd), [Presidential drawdown (Sec. 506)](pda-506.qmd), [Foreign Military Financing](fmf.qmd), [Excess Defense Articles](eda-516.qmd), [Peacekeeping Operations](pko-551.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (further reading).
@@ -75,6 +91,8 @@ Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense article
 | amends | [Presidential drawdown (Sec. 506)](pda-506.qmd){.subj} | Sec. 5505 added drawdown authority for Taiwan of up to 1 billion dollars a year. |
 | relies on | [Foreign Military Financing](fmf.qmd){.subj} | Finances Taiwan's purchases through Foreign Military Financing grants. |
 | related to | [Taiwan Relations Act](tra-1979.qmd){.subj} | Adds U.S.-financed assistance to the arms sales that carry out the TRA. |
+| amends | [Excess Defense Articles](eda-516.qmd){.subj} | Gave Taiwan priority for excess articles. |
+| amends | [Peacekeeping Operations](pko-551.qmd){.subj} | Added an emergency drawdown for Taiwan under Sec. 552(c). |
 
 ## Knowledge graph
 
@@ -84,11 +102,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#2e7d6b;border-top-style:solid"></span>relies on &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#5c6670;border-top-style:solid"></span>enacted in &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"tera-2022","label":"Taiwan Enhanced Resilience Act","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"tera-2022.html","title":"<b>Taiwan Enhanced Resilience Act<\/b><br>2022 | In force | Specific authorization"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"pda-506","label":"Presidential drawdown (Sec. 506)","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"pda-506.html","title":"<b>Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506)<\/b><br>1961 | In force | Targeted provision"},{"id":"fmf","label":"Foreign Military Financing","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"fmf.html","title":"<b>Foreign Military Financing (Arms Export Control Act, Sec. 23)<\/b><br>1968 | In force | Targeted provision"},{"id":"tra-1979","label":"Taiwan Relations Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"tra-1979.html","title":"<b>Taiwan Relations Act<\/b><br>1979 | In force | Specific authorization"}],"edges":[{"from":"ndaa-annual","to":"tra-1979","arrows":"","dashes":true,"color":"#b4bac1","title":"NDAA (annual) <b>related to<\/b> Taiwan Relations Act<br>The Taiwan Enhanced Resilience Act was part of the FY2023 NDAA."},{"from":"tera-2022","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#5c6670","title":"Taiwan Enhanced Resilience Act <b>enacted in<\/b> NDAA (annual)<br>Subtitle A of Title LV of the FY2023 NDAA."},{"from":"tera-2022","to":"pda-506","arrows":"to","dashes":false,"color":"#3b5b92","title":"Taiwan Enhanced Resilience Act <b>amends<\/b> Presidential drawdown (Sec. 506)<br>Sec. 5505 added drawdown authority for Taiwan of up to 1 billion dollars a year."},{"from":"tera-2022","to":"fmf","arrows":"to","dashes":false,"color":"#2e7d6b","title":"Taiwan Enhanced Resilience Act <b>relies on<\/b> Foreign Military Financing<br>Finances Taiwan's purchases through Foreign Military Financing grants."},{"from":"tera-2022","to":"tra-1979","arrows":"","dashes":true,"color":"#b4bac1","title":"Taiwan Enhanced Resilience Act <b>related to<\/b> Taiwan Relations Act<br>Adds U.S.-financed assistance to the arms sales that carry out the TRA."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"tera-2022","label":"Taiwan Enhanced Resilience Act","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"tera-2022.html","title":"<b>Taiwan Enhanced Resilience Act<\/b><br>2022 | In force | Specific authorization"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"pda-506","label":"Presidential drawdown (Sec. 506)","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"pda-506.html","title":"<b>Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506)<\/b><br>1961 | In force | Targeted provision"},{"id":"fmf","label":"Foreign Military Financing","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"fmf.html","title":"<b>Foreign Military Financing (Arms Export Control Act, Sec. 23)<\/b><br>1968 | In force | Targeted provision"},{"id":"tra-1979","label":"Taiwan Relations Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"tra-1979.html","title":"<b>Taiwan Relations Act<\/b><br>1979 | In force | Specific authorization"},{"id":"eda-516","label":"Excess Defense Articles","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"eda-516.html","title":"<b>Excess Defense Articles (Foreign Assistance Act, Sec. 516)<\/b><br>1986 | In force | Targeted provision"},{"id":"pko-551","label":"Peacekeeping Operations","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"pko-551.html","title":"<b>Peacekeeping Operations (Foreign Assistance Act, Sec. 551)<\/b><br>1978 | In force | Targeted provision"}],"edges":[{"from":"ndaa-annual","to":"tra-1979","arrows":"","dashes":true,"color":"#a3abb5","title":"NDAA (annual) <b>related to<\/b> Taiwan Relations Act<br>The Taiwan Enhanced Resilience Act was part of the FY2023 NDAA."},{"from":"tera-2022","to":"ndaa-annual","arrows":"to","dashes":false,"color":"#7512b7","title":"Taiwan Enhanced Resilience Act <b>enacted in<\/b> NDAA (annual)<br>Subtitle A of Title LV of the FY2023 NDAA."},{"from":"tera-2022","to":"pda-506","arrows":"to","dashes":false,"color":"#3363f2","title":"Taiwan Enhanced Resilience Act <b>amends<\/b> Presidential drawdown (Sec. 506)<br>Sec. 5505 added drawdown authority for Taiwan of up to 1 billion dollars a year."},{"from":"tera-2022","to":"fmf","arrows":"to","dashes":false,"color":"#208042","title":"Taiwan Enhanced Resilience Act <b>relies on<\/b> Foreign Military Financing<br>Finances Taiwan's purchases through Foreign Military Financing grants."},{"from":"tera-2022","to":"tra-1979","arrows":"","dashes":true,"color":"#a3abb5","title":"Taiwan Enhanced Resilience Act <b>related to<\/b> Taiwan Relations Act<br>Adds U.S.-financed assistance to the arms sales that carry out the TRA."},{"from":"tera-2022","to":"eda-516","arrows":"to","dashes":false,"color":"#3363f2","title":"Taiwan Enhanced Resilience Act <b>amends<\/b> Excess Defense Articles<br>Gave Taiwan priority for excess articles."},{"from":"tera-2022","to":"pko-551","arrows":"to","dashes":false,"color":"#3363f2","title":"Taiwan Enhanced Resilience Act <b>amends<\/b> Peacekeeping Operations<br>Added an emergency drawdown for Taiwan under Sec. 552(c)."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

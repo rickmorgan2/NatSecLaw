@@ -35,6 +35,10 @@ Its authorizations of appropriations are long spent; Sec. 801's change to the Na
 
 [Last checked December 10, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/1622?link-type=html) list every amendment.
+
 ## Changes it made to other laws
 
 ::: {.change data-statute="nea-1976"}
@@ -44,11 +48,18 @@ Replaced the concurrent resolution by which Congress could end a national emerge
 
 :::
 
+::: {.change data-statute="smith-mundt-1948"}
+[1985]{.change-year} [Amended]{.change-action .action-amended} [Smith-Mundt Act](smith-mundt-1948.qmd), by sec. 208 ([99 Stat. 431](https://www.govinfo.gov/link/statute/99/431 "Enacted text on GovInfo, at the page where the section begins"))
+
+Tightened the domestic ban: the U.S. Information Agency could not use its funds to influence U.S. public opinion or distribute its program material in the United States.
+
+:::
+
 ## Where it sits
 
 - **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Builds on.** [National Emergencies Act](nea-1976.qmd).
+- **Builds on.** [National Emergencies Act](nea-1976.qmd), [Smith-Mundt Act](smith-mundt-1948.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (further reading).
@@ -58,6 +69,7 @@ Replaced the concurrent resolution by which Congress could end a national emerge
 | This statute | Other statute | Note |
 |---|---|---|
 | amends | [National Emergencies Act](nea-1976.qmd){.subj} | Sec. 801 made national emergencies end by joint resolution instead of concurrent resolution. |
+| amends | [Smith-Mundt Act](smith-mundt-1948.qmd){.subj} | Barred the U.S. Information Agency from trying to influence U.S. public opinion. |
 
 ## Knowledge graph
 
@@ -69,9 +81,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"fraa-1985","label":"Foreign Relations Auth. (1985)","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"fraa-1985.html","title":"<b>Foreign Relations Authorization Act, Fiscal Years 1986 and 1987<\/b><br>1985 | In force | Specific authorization"},{"id":"nea-1976","label":"National Emergencies Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"nea-1976.html","title":"<b>National Emergencies Act<\/b><br>1976 | In force | Framework statute"}],"edges":[{"from":"fraa-1985","to":"nea-1976","arrows":"to","dashes":false,"color":"#3b5b92","title":"Foreign Relations Auth. (1985) <b>amends<\/b> National Emergencies Act<br>Sec. 801 made national emergencies end by joint resolution instead of concurrent resolution."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"fraa-1985","label":"Foreign Relations Auth. (1985)","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"fraa-1985.html","title":"<b>Foreign Relations Authorization Act, Fiscal Years 1986 and 1987<\/b><br>1985 | In force | Specific authorization"},{"id":"nea-1976","label":"National Emergencies Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"nea-1976.html","title":"<b>National Emergencies Act<\/b><br>1976 | In force | Framework statute"},{"id":"smith-mundt-1948","label":"Smith-Mundt Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"smith-mundt-1948.html","title":"<b>U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt)<\/b><br>1948 | In force | Framework statute"}],"edges":[{"from":"fraa-1985","to":"nea-1976","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1985) <b>amends<\/b> National Emergencies Act<br>Sec. 801 made national emergencies end by joint resolution instead of concurrent resolution."},{"from":"fraa-1985","to":"smith-mundt-1948","arrows":"to","dashes":false,"color":"#3363f2","title":"Foreign Relations Auth. (1985) <b>amends<\/b> Smith-Mundt Act<br>Barred the U.S. Information Agency from trying to influence U.S. public opinion."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

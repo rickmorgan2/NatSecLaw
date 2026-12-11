@@ -557,6 +557,32 @@ a.door {
   .graph-info-meta { color: $ink-soft; margin: 0.3rem 0 0.6rem; }
   .graph-info-links { font-family: $font-family-sans-serif; font-size: 0.88rem; }
   .swatch { flex: none; }
+  .graph-info-hint { margin: 0.6rem 0 0; padding-top: 0.5rem; border-top: 1px solid $rule; color: $ink-soft; font-size: 0.88rem; }
+  .graph-info-hint.is-note { color: $ink; }
+  .graph-picks-label { margin: 0 0 0.35rem; font-family: $font-family-sans-serif; font-size: 0.85rem; color: $ink-soft; }
+}
+
+// the laws whose connections are highlighted, when there is more than one
+.graph-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-bottom: 0.7rem;
+}
+
+.graph-pick-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid $rule;
+  border-radius: 999px;
+  background: #ffffff;
+  color: $ink;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  &:hover { background: #eef1f5; }
 }
 
 .graph-info-close {
@@ -573,11 +599,11 @@ a.door {
   &:hover { color: $ink; }
 }
 
-.line-swatch {
-  display: inline-block;
+// an arrow drawn as the graphs draw it, for legends and the picked line
+.rel-arrow {
   flex: none;
-  width: 1.4rem;
-  border-top: 3px solid;
+  width: 3rem;
+  height: 1rem;
   align-self: center;
 }
 
@@ -652,15 +678,18 @@ body.graph-full-open { overflow: hidden; }
   display: grid;
   gap: 0.4rem;
 
+  // the label sits in a column of its own, and a wrapped line of entries starts beside it
   > div {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 0.2rem 0;
+    padding-left: 6.5rem;
   }
 
   strong {
     width: 6.5rem;
+    margin-left: -6.5rem;
     flex: none;
   }
 }
@@ -671,7 +700,8 @@ body.graph-full-open { overflow: hidden; }
   border: 1px solid rgba(0, 0, 0, 0.1);
   border-radius: 6px;
 
-  strong { width: 9.5rem; }
+  > div { padding-left: 10rem; }
+  strong { width: 10rem; margin-left: -10rem; }
 
   .legend-note {
     margin: 0.2rem 0 0;
@@ -718,12 +748,6 @@ body.graph-full-open { overflow: hidden; }
   border-left: 0.45rem solid transparent;
   border-right: 0.45rem solid transparent;
   border-top: 0.8rem solid $ink-soft;
-}
-
-.legend-item .line {
-  display: inline-block;
-  width: 1.6rem;
-  border-top: 3px solid;
 }
 
 // study guide: the authority stack
@@ -1115,8 +1139,8 @@ table.dataTable a {
     padding-bottom: calc(0.9rem + env(safe-area-inset-bottom));
   }
 
-  .graph-legend strong { width: 100%; }
-  .mini-legend strong { width: 100%; }
+  .graph-legend > div, .mini-legend > div { padding-left: 0; }
+  .graph-legend strong, .mini-legend strong { width: 100%; margin-left: 0; }
 
   // flashcards: roomier card text, two-by-two buttons
   .fc-card {

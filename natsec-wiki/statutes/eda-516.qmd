@@ -43,11 +43,37 @@ In force. Added to the Foreign Assistance Act by the FY1987 defense authorizatio
 - **Run by.** The Defense Security Cooperation Agency, with State Department approval.
 - **Committees.** House Foreign Affairs and Senate Foreign Relations.
 
+## Changes by later laws
+
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2321j?link-type=html) list them all.
+
+::: {.change}
+[1996]{.change-year} [Amended]{.change-action .action-amended} by the 1996 defense and security assistance amendments (Pub. L. 104-164), sec. 104 ([110 Stat. 1424](https://www.govinfo.gov/link/statute/110/1424 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ164/html/PLAW-104publ164.htm#:~:text=Page%20110%20STAT.%201424 "GovInfo web page, opened where the section begins"))
+
+Rewrote section 516 as a general authority to transfer excess defense articles to any country for which military or counternarcotics aid is justified to Congress. It had been limited mainly to NATO's southern flank and a few other countries.
+
+:::
+
+::: {.change}
+[2014]{.change-year} [Amended]{.change-action .action-amended} by the Naval Vessel Transfer Act of 2013 (Pub. L. 113-276), sec. 202 ([128 Stat. 2990](https://www.govinfo.gov/link/statute/128/2990 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-113publ276/html/PLAW-113publ276.htm#:~:text=Page%20128%20STAT.%202990 "GovInfo web page, opened where the section begins"))
+
+Raised the cap on the value of articles transferred in a year to 500 million dollars, from 425 million.
+
+:::
+
+::: {.change}
+[2022]{.change-year} [Amended]{.change-action .action-amended} by the [Taiwan Enhanced Resilience Act](tera-2022.qmd), sec. 5503 ([136 Stat. 3298](https://www.govinfo.gov/link/statute/136/3298 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203298 "GovInfo web page, opened where the section begins"))
+
+Added Taiwan to the recipients that get priority for excess articles.
+
+:::
+
 ## Where it sits
 
 - **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd).
+- **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (further reading).
@@ -59,6 +85,7 @@ In force. Added to the Foreign Assistance Act by the FY1987 defense authorizatio
 |---|---|---|
 | part of | [Foreign Assistance Act](faa-1961.qmd){.subj} | Sec. 516 of the Foreign Assistance Act, added in 1986. |
 | related to | [Foreign Military Sales](fms.qmd){.subj} | Excess articles may be sold through Foreign Military Sales as well as granted. |
+| amended by | [Taiwan Enhanced Resilience Act](tera-2022.qmd){.subj} | Gave Taiwan priority for excess articles. |
 
 ## Knowledge graph
 
@@ -70,9 +97,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#8a6d3b;border-top-style:solid"></span>part of &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#0191b2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#0191b2"/></svg>part of</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"eda-516","label":"Excess Defense Articles","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"eda-516.html","title":"<b>Excess Defense Articles (Foreign Assistance Act, Sec. 516)<\/b><br>1986 | In force | Targeted provision"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"},{"id":"fms","label":"Foreign Military Sales","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"fms.html","title":"<b>Foreign Military Sales (Arms Export Control Act, Secs. 21-22)<\/b><br>1968 | In force | Targeted provision"}],"edges":[{"from":"eda-516","to":"faa-1961","arrows":"to","dashes":false,"color":"#8a6d3b","title":"Excess Defense Articles <b>part of<\/b> Foreign Assistance Act<br>Sec. 516 of the Foreign Assistance Act, added in 1986."},{"from":"eda-516","to":"fms","arrows":"","dashes":true,"color":"#b4bac1","title":"Excess Defense Articles <b>related to<\/b> Foreign Military Sales<br>Excess articles may be sold through Foreign Military Sales as well as granted."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"eda-516","label":"Excess Defense Articles","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"eda-516.html","title":"<b>Excess Defense Articles (Foreign Assistance Act, Sec. 516)<\/b><br>1986 | In force | Targeted provision"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"},{"id":"fms","label":"Foreign Military Sales","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"fms.html","title":"<b>Foreign Military Sales (Arms Export Control Act, Secs. 21-22)<\/b><br>1968 | In force | Targeted provision"},{"id":"tera-2022","label":"Taiwan Enhanced Resilience Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"tera-2022.html","title":"<b>Taiwan Enhanced Resilience Act<\/b><br>2022 | In force | Specific authorization"}],"edges":[{"from":"eda-516","to":"faa-1961","arrows":"to","dashes":false,"color":"#0191b2","title":"Excess Defense Articles <b>part of<\/b> Foreign Assistance Act<br>Sec. 516 of the Foreign Assistance Act, added in 1986."},{"from":"eda-516","to":"fms","arrows":"","dashes":true,"color":"#a3abb5","title":"Excess Defense Articles <b>related to<\/b> Foreign Military Sales<br>Excess articles may be sold through Foreign Military Sales as well as granted."},{"from":"tera-2022","to":"eda-516","arrows":"to","dashes":false,"color":"#3363f2","title":"Taiwan Enhanced Resilience Act <b>amends<\/b> Excess Defense Articles<br>Gave Taiwan priority for excess articles."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

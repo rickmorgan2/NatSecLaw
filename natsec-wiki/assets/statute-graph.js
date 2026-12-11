@@ -31,12 +31,13 @@
 
     var net = new vis.Network(holder, { nodes: nodes, edges: edges }, {
       nodes: { font: { size: 16, color: "#1b2a41", strokeWidth: 4, strokeColor: "#ffffff" } },
-      edges: { width: 1.6, smooth: { type: "continuous" } },
+      edges: { width: 2.4, smooth: { type: "continuous" } },
       physics: { solver: "forceAtlas2Based", forceAtlas2Based: { gravitationalConstant: -120, springLength: 130 },
                  stabilization: { iterations: 300 } },
       layout: { randomSeed: 7 },
       interaction: { tooltipDelay: 120, hover: true }
     });
+    if (window.wikiGraphLines) window.wikiGraphLines(net);
     net.once("stabilizationIterationsDone", function () {
       net.setOptions({ physics: { enabled: false } });
       net.fit();

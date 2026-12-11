@@ -131,7 +131,9 @@
   usc: "18 U.S.C. 958-962"
   usc_path: "18/960"
   status: in-force
-  status_note: In force as recodified. Prosecutions are rare.
+  status_note: >-
+    In force as recodified: the Neutrality Act of 1818 repealed and reenacted the 1794
+    act, and its offenses are now 18 U.S.C. 958 to 962. Prosecutions are rare.
   summary: >-
     Makes it a crime for private persons to wage war from U.S. territory against
     a country with which the United States is at peace. It was passed to keep

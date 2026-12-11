@@ -37,6 +37,10 @@ In force. Title III lawsuits, suspended by every President for 23 years, have be
 
 [Last checked November 10, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/6021?link-type=html) list every amendment.
+
 ## Where it sits
 
 - **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
@@ -64,9 +68,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#2e7d6b;border-top-style:solid"></span>relies on &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"helms-burton-1996","label":"Helms-Burton Act","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"helms-burton-1996.html","title":"<b>Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996<\/b><br>1996 | In force | Specific authorization"},{"id":"twea-1917","label":"Trading with the Enemy Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"twea-1917.html","title":"<b>Trading with the Enemy Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"}],"edges":[{"from":"helms-burton-1996","to":"twea-1917","arrows":"to","dashes":false,"color":"#2e7d6b","title":"Helms-Burton Act <b>relies on<\/b> Trading with the Enemy Act<br>Codified embargo regulations issued under TWEA."},{"from":"helms-burton-1996","to":"faa-1961","arrows":"to","dashes":false,"color":"#2e7d6b","title":"Helms-Burton Act <b>relies on<\/b> Foreign Assistance Act<br>The embargo also rests on Sec. 620(a) of the Foreign Assistance Act."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"helms-burton-1996","label":"Helms-Burton Act","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"helms-burton-1996.html","title":"<b>Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996<\/b><br>1996 | In force | Specific authorization"},{"id":"twea-1917","label":"Trading with the Enemy Act","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"twea-1917.html","title":"<b>Trading with the Enemy Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"faa-1961","label":"Foreign Assistance Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"faa-1961.html","title":"<b>Foreign Assistance Act of 1961<\/b><br>1961 | In force | Framework statute"}],"edges":[{"from":"helms-burton-1996","to":"twea-1917","arrows":"to","dashes":false,"color":"#208042","title":"Helms-Burton Act <b>relies on<\/b> Trading with the Enemy Act<br>Codified embargo regulations issued under TWEA."},{"from":"helms-burton-1996","to":"faa-1961","arrows":"to","dashes":false,"color":"#208042","title":"Helms-Burton Act <b>relies on<\/b> Foreign Assistance Act<br>The embargo also rests on Sec. 620(a) of the Foreign Assistance Act."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

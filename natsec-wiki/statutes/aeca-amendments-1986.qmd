@@ -36,6 +36,10 @@ In force.
 
 [Last checked December 10, 2026.]{.checked}
 
+## Changes by later laws
+
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2776?link-type=html) list every amendment.
+
 ## Changes it made to other laws
 
 ::: {.change data-statute="aeca-1976"}
@@ -70,9 +74,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#3b5b92;border-top-style:solid"></span>amends &rarr;</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"aeca-amendments-1986","label":"AECA joint resolutions (1986)","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"aeca-amendments-1986.html","title":"<b>An Act to Amend the Arms Export Control Act (1986)<\/b><br>1986 | In force | Targeted provision"},{"id":"aeca-1976","label":"Arms Export Control Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"aeca-1976.html","title":"<b>Arms Export Control Act<\/b><br>1976 | In force | Framework statute"}],"edges":[{"from":"aeca-amendments-1986","to":"aeca-1976","arrows":"to","dashes":false,"color":"#3b5b92","title":"AECA joint resolutions (1986) <b>amends<\/b> Arms Export Control Act<br>Replaced the concurrent resolutions for blocking arms sales and transfers with joint resolutions."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"aeca-amendments-1986","label":"AECA joint resolutions (1986)","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"aeca-amendments-1986.html","title":"<b>An Act to Amend the Arms Export Control Act (1986)<\/b><br>1986 | In force | Targeted provision"},{"id":"aeca-1976","label":"Arms Export Control Act","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"aeca-1976.html","title":"<b>Arms Export Control Act<\/b><br>1976 | In force | Framework statute"}],"edges":[{"from":"aeca-amendments-1986","to":"aeca-1976","arrows":"to","dashes":false,"color":"#3363f2","title":"AECA joint resolutions (1986) <b>amends<\/b> Arms Export Control Act<br>Replaced the concurrent resolutions for blocking arms sales and transfers with joint resolutions."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

@@ -32,9 +32,41 @@ It establishes that the decision to use force abroad belongs to the government a
 
 ## Current status
 
-In force as recodified. Prosecutions are rare.
+In force as recodified: the Neutrality Act of 1818 repealed and reenacted the 1794 act, and its offenses are now 18 U.S.C. 958 to 962. Prosecutions are rare.
 
 [Last checked November 10, 2026.]{.checked}
+
+## Changes by later laws
+
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/18/960?link-type=html) list them all.
+
+::: {.change}
+[1800]{.change-year} [Extended]{.change-action .action-extended} by the Act of April 24, 1800, [2 Stat. 54](https://www.govinfo.gov/link/statute/2/54 "Enacted text on GovInfo, at the page where the law begins")
+
+Made the 1794 act permanent. Congress had passed it for about two years and renewed it once, in 1797.
+
+:::
+
+::: {.change}
+[1818]{.change-year} [Restated]{.change-action .action-restated} by the Neutrality Act of 1818, [3 Stat. 447](https://www.govinfo.gov/link/statute/3/447 "Enacted text on GovInfo, at the page where the law begins")
+
+Repealed the 1794 act (sec. 12) and reenacted its prohibitions in fuller form. They now reached serving or fighting a "colony, district, or people" as well as a state, at a time when Americans were joining the revolts of Spain's colonies.
+
+:::
+
+::: {.change}
+[1917]{.change-year} [Amended]{.change-action .action-amended} by the [Espionage Act](espionage-1917.qmd), Title V ([40 Stat. 221](https://www.govinfo.gov/link/statute/40/221 "Enacted text on GovInfo, at the page where the section begins"))
+
+Strengthened enforcement. It let the President detain armed ships that might be delivered to a warring country and extended the ban on military expeditions to naval ones and to people who pay for or take part in them.
+
+:::
+
+::: {.change}
+[1948]{.change-year} [Restated]{.change-action .action-restated} by the 1948 enactment of Title 18, U.S. Code (Pub. L. 80-772), [62 Stat. 683](https://www.govinfo.gov/link/statute/62/683 "Enacted text on GovInfo, at the page where the law begins")
+
+Restated the neutrality offenses in the new criminal code, as 18 U.S.C. 958 to 962.
+
+:::
 
 ## Where it sits
 
@@ -60,9 +92,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"neutrality-1794","label":"Neutrality Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"neutrality-1794.html","title":"<b>Neutrality Act of 1794<\/b><br>1794 | In force | Framework statute"},{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"}],"edges":[{"from":"logan-1799","to":"neutrality-1794","arrows":"","dashes":true,"color":"#b4bac1","title":"Logan Act <b>related to<\/b> Neutrality Act<br>Companion statutes barring private diplomacy and private warfare."},{"from":"espionage-1917","to":"neutrality-1794","arrows":"","dashes":true,"color":"#b4bac1","title":"Espionage Act <b>related to<\/b> Neutrality Act<br>The 1917 act added to the enforcement of neutrality."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"neutrality-1794","label":"Neutrality Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"neutrality-1794.html","title":"<b>Neutrality Act of 1794<\/b><br>1794 | In force | Framework statute"},{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"}],"edges":[{"from":"logan-1799","to":"neutrality-1794","arrows":"","dashes":true,"color":"#a3abb5","title":"Logan Act <b>related to<\/b> Neutrality Act<br>Companion statutes barring private diplomacy and private warfare."},{"from":"espionage-1917","to":"neutrality-1794","arrows":"","dashes":true,"color":"#a3abb5","title":"Espionage Act <b>related to<\/b> Neutrality Act<br>The 1917 act added to the enforcement of neutrality."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

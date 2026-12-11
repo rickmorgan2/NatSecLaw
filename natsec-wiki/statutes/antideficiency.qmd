@@ -38,6 +38,59 @@ In force. The current text is in Title 31, restated without substantive change i
 
 [Last checked November 24, 2026.]{.checked}
 
+## Changes by later laws
+
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/31/1341?link-type=html) list them all.
+
+::: {.change}
+[1906]{.change-year} [Amended]{.change-action .action-amended} by the urgent deficiencies appropriations act of 1906, sec. 3 ([34 Stat. 49](https://www.govinfo.gov/link/statute/34/49 "Enacted text on GovInfo, at the page where the section begins"))
+
+Tightened the rule that agencies divide their funds over the year. A department head could waive the division only for an extraordinary emergency, in writing, with the reasons reported to Congress.
+
+:::
+
+::: {.change}
+[1950]{.change-year} [Amended]{.change-action .action-amended} by the General Appropriation Act, 1951 (Pub. L. 81-759), sec. 1211 ([64 Stat. 765](https://www.govinfo.gov/link/statute/64/765 "Enacted text on GovInfo, at the page where the section begins"))
+
+Rewrote the law in its modern form. The Budget Bureau, now the Office of Management and Budget, apportions each agency's funds; agencies must set up controls on spending; reserves are allowed for contingencies and savings; and violations must be reported to the President and Congress.
+
+:::
+
+::: {.change}
+[1974]{.change-year} [Amended]{.change-action .action-amended} by the [Impoundment Control Act](impoundment-1974.qmd), sec. 1002 ([88 Stat. 332](https://www.govinfo.gov/link/statute/88/332 "Enacted text on GovInfo, at the page where the section begins"))
+
+Closed a route to impoundment. Since 1950 the executive branch had been able to hold funds in reserve because of "other developments" after Congress provided them. The 1974 act allows reserves only for contingencies, for savings, or as another law provides, and requires reporting them to Congress.
+
+:::
+
+::: {.change}
+[1982]{.change-year} [Restated]{.change-action .action-restated} by the 1982 codification of Title 31, U.S. Code (Pub. L. 97-258), [96 Stat. 877](https://www.govinfo.gov/link/statute/96/877 "Enacted text on GovInfo, at the page where the law begins")
+
+Restated the law without substantive change when Title 31 was enacted as positive law. Its rules are now spread across 31 U.S.C. 1341, 1342, 1349 to 1351, and 1511 to 1519.
+
+:::
+
+::: {.change}
+[1990]{.change-year} [Amended]{.change-action .action-amended} by the Omnibus Budget Reconciliation Act of 1990 (Pub. L. 101-508), sec. 13213 ([104 Stat. 1388-621](https://www.govinfo.gov/app/details/STATUTE-104 "Enacted text on GovInfo, at the page where the section begins"))
+
+Narrowed the emergency exception that lets work continue without an appropriation. It does not cover ongoing, regular functions whose suspension would not imminently threaten human life or property.
+
+:::
+
+::: {.change}
+[2004]{.change-year} [Amended]{.change-action .action-amended} by the Consolidated Appropriations Act, 2005 (Pub. L. 108-447), sec. 1401 ([118 Stat. 3192](https://www.govinfo.gov/link/statute/118/3192 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-108publ447/html/PLAW-108publ447.htm#:~:text=Page%20118%20STAT.%203192 "GovInfo web page, opened where the section begins"))
+
+Required agencies to send the Comptroller General a copy of each violation report when it goes to the President and Congress.
+
+:::
+
+::: {.change}
+[2019]{.change-year} [Amended]{.change-action .action-amended} by the Government Employee Fair Treatment Act of 2019 (Pub. L. 116-1), sec. 2 ([133 Stat. 3](https://www.govinfo.gov/link/statute/133/3 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ1/html/PLAW-116publ1.htm#:~:text=Page%20133%20STAT.%203 "GovInfo web page, opened where the section begins"))
+
+Guaranteed back pay to federal employees furloughed or required to work during a lapse in appropriations that begins on or after December 22, 2018, to be paid as soon as possible after the lapse ends.
+
+:::
+
 ## Where it sits
 
 - **Topic.** [The power of the purse](index.html?topic=purse) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
@@ -65,9 +118,9 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#44505f"></span>Constitution and Code</span> <span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#2e7d6b;border-top-style:solid"></span>relies on &rarr;</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"antideficiency","label":"Antideficiency Act","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"antideficiency.html","title":"<b>Antideficiency Act<\/b><br>1905 | In force | Framework statute"},{"id":"constitution-war-powers","label":"Constitution (war powers)","color":"#44505f","shape":"dot","size":14,"focal":false,"historic":false,"url":"constitution-war-powers.html","title":"<b>U.S. Constitution: War and Foreign Affairs Powers<\/b><br>1788 | In force | Constitution"},{"id":"sec8005-transfer","label":"Sec. 8005 transfers","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sec8005-transfer.html","title":"<b>General Transfer Authority (Defense Appropriations Act, Sec. 8005)<\/b><br>2026 | In force | Targeted provision"},{"id":"impoundment-1974","label":"Impoundment Control Act","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"impoundment-1974.html","title":"<b>Impoundment Control Act of 1974<\/b><br>1974 | In force | Framework statute"}],"edges":[{"from":"sec8005-transfer","to":"antideficiency","arrows":"","dashes":true,"color":"#b4bac1","title":"Sec. 8005 transfers <b>related to<\/b> Antideficiency Act<br>Transfers must still satisfy the purpose and amount rules the Antideficiency Act enforces."},{"from":"impoundment-1974","to":"antideficiency","arrows":"","dashes":true,"color":"#b4bac1","title":"Impoundment Control Act <b>related to<\/b> Antideficiency Act<br>Reserves set aside when funds are apportioned under the Antideficiency Act must be reported under the Impoundment Control Act."},{"from":"antideficiency","to":"constitution-war-powers","arrows":"to","dashes":false,"color":"#2e7d6b","title":"Antideficiency Act <b>relies on<\/b> Constitution (war powers)<br>Enforces the requirement that no money be drawn from the Treasury except under appropriations made by law."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"antideficiency","label":"Antideficiency Act","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"antideficiency.html","title":"<b>Antideficiency Act<\/b><br>1905 | In force | Framework statute"},{"id":"constitution-war-powers","label":"Constitution (war powers)","color":"#44505f","shape":"dot","size":14,"focal":false,"historic":false,"url":"constitution-war-powers.html","title":"<b>U.S. Constitution: War and Foreign Affairs Powers<\/b><br>1788 | In force | Constitution"},{"id":"sec8005-transfer","label":"Sec. 8005 transfers","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sec8005-transfer.html","title":"<b>General Transfer Authority (Defense Appropriations Act, Sec. 8005)<\/b><br>2026 | In force | Targeted provision"},{"id":"impoundment-1974","label":"Impoundment Control Act","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"impoundment-1974.html","title":"<b>Impoundment Control Act of 1974<\/b><br>1974 | In force | Framework statute"}],"edges":[{"from":"sec8005-transfer","to":"antideficiency","arrows":"","dashes":true,"color":"#a3abb5","title":"Sec. 8005 transfers <b>related to<\/b> Antideficiency Act<br>Transfers must still satisfy the purpose and amount rules the Antideficiency Act enforces."},{"from":"impoundment-1974","to":"antideficiency","arrows":"","dashes":true,"color":"#a3abb5","title":"Impoundment Control Act <b>related to<\/b> Antideficiency Act<br>Reserves set aside when funds are apportioned under the Antideficiency Act must be reported under the Impoundment Control Act."},{"from":"antideficiency","to":"constitution-war-powers","arrows":"to","dashes":false,"color":"#208042","title":"Antideficiency Act <b>relies on<\/b> Constitution (war powers)<br>Enforces the requirement that no money be drawn from the Treasury except under appropriations made by law."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```
