@@ -57,7 +57,7 @@ Tightened the domestic ban: the U.S. Information Agency could not use its funds 
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (35 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Emergencies Act](nea-1976.qmd), [Smith-Mundt Act](smith-mundt-1948.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

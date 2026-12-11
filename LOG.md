@@ -4,7 +4,112 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-11
+
+### Five amending laws and six executive orders (committed with this entry; D-028, D-030)
+
+**Task:** Give pages to five of the laws the amendment research had only named, and to six more executive orders.
+
+**What changed**
+- Five statute pages: `omnibus-trade-1988`, `911-act-2007`, `iaa-2010`, `internal-security-1950`, `nppa-1994`. Each was read in the law itself (GovInfo public law text or the Statutes at Large scan) and, for what remains in force, the 2024 U.S. Code notes.
+- Six order pages: `eo-13224`, `eo-13603`, `eo-13637`, `eo-13873`, `eo-14086`, `eo-14117`, from the Federal Register text. Status is from the Federal Register's disposition notes plus the orders that amended each: 13886 (2019) rewrote 13224; 14391 and 14427 (2026) amended 13603; 14383 (2026) amended 13637.
+- `changes.yml`: 7 records that named these laws now use `by`; 11 new ones, including the Exon-Florio and Berman amendments on `dpa-1950`, `ieepa-1977`, and `twea-1917`, and what is left of the 1950 act. One more NDAA record (FY2006 sec. 1053), with its route checked in H. Rept. 109-360.
+- 35 edges; further reading in Units 2, 5, 6, 7, and 11; Who's who links; readable-text links for the six orders; links from the Defense Production Act, Arms Export Control Act, FIRRMA, AEDPA, and EO 12333 pages.
+- Totals: 137 statutes, 9 executive orders, 331 edges, 264 change records (86 from 21 NDAAs, 178 from other laws). 68 changing laws have no page.
+- Checks: every new outside link returned 200. The full check passed: 186 pages, 0 broken links; 17 phone pages, 0 problems.
+
+**Why / decisions**
+- The owner asked for both sets. Order pages follow D-028's test: a law here depends on the order, or no statute covers the subject.
+- `internal-security-1950` is "partly expired" rather than "repealed": two of its crimes and its rewrite of 18 U.S.C. 793 are still law, and "repealed" would hide it from "Current law only".
+- `nppa-1994` shares Pub. L. 103-236 with other titles that have no page, so the build's check that a law with a page is cited by id skips that number.
+
+**What failed**
+- The Federal Register's disposition notes for EO 13224 omit the 2019 order that rewrote its section 1. Read the amending orders; don't rely on the notes alone.
+
+**Open threads**
+- **Not published:** this work is on main, but the live site still shows the December 10 publish. Publish with `Rscript R/deploy.R publish`.
+- **The continuing resolution expires today, December 11, 2026.** Recheck `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`, `dpa-1950`, and `cisa-2015`. Not rechecked this session.
+- FY2027 NDAA: when enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, and update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`.
+- The rest of the watch list in `natsec-wiki/CLAUDE_README.md`, including the nine executive orders.
+- Change records: 31 laws showed none when counted December 10; some, such as CAATSA, CISADA, and the Millennium Challenge Act, have later amendments. FY2026 NDAA secs. 911 and 916 (Goldwater-Nichols) are not recorded.
+- 68 changing laws have no page (D-030). Short-term extensions staying citations is still proposed, not confirmed (D-024).
+- 10 U.S.C. 130f (notice of sensitive military operations): add the FY2014 NDAA to `data/ndaa_acts.yml`, with its explanatory statement, first.
+- Five older Supreme Court opinions are scans; readable text offered, not answered. Signing statements on the other NDAAs have not been checked.
+- COINS Act: Treasury's final rule due about March 13, 2027. GovInfo's Code does not hold 50 U.S.C. 4581-4589 yet.
+- Executive orders not included: 11858 (CFIUS) and 14105 (outbound investment); other candidates in `CLAUDE_README.md`.
+- Owner review on the live site: the new pages, the change cards, the arrow colors, and Ctrl-click.
+- `assets/vis/vis-network.min.js` must be refreshed if the visNetwork package's copy changes (D-027).
+- The statute data files keep their old domain names; renaming them is optional.
+- Foreign affairs and assistance: the entries stay here (D-022); whether a separate wiki still happens is open.
+- Suggested earlier and not decided: tighter statute pages, one data file per statute, splitting `CLAUDE_README.md`, a `tools/` folder for the GovInfo verification scripts, a shared engine for a second wiki, and the "Better know a district" tagline.
+- Unverified: the 1955 Formosa Resolution's repeal in 1974; Boland I's section number; the first enactment of Sec. 7008 and Sec. 8005; the account that funds the Ukraine initiative; Who's who role text.
+- `docs/v1/` (version 1) is still published but not linked; decide whether to keep it.
+- About page author section: waiting on the owner's bio and link, if wanted.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Review the 31 Issues for Congress for balance (owner); review the layer assignments (D-005); spot-check Congress.gov and CRS links by hand.
+- Parked lenses: the items in `parked/members/README.md`.
+- No local server is running.
+
+**Notes for picking this up**
+- The Federal Register API (`federalregister.gov/api/v1`) answers scripts; `raw_text_url` gives an order's full text.
+- uscode.house.gov now answers scripts too, in a "temporary format", and is more current than GovInfo's 2024 Code (it was through Pub. L. 119-154, December 2, 2026). Useful for research; links still go to GovInfo.
+
 ## 2026-12-10
+
+### Main later changes, graph colors, and Ctrl-click (committed in 8648c72, published in a66fdbe; D-030, D-031)
+
+**Task:** Say on each statute page that its list of changes is partial, research the main changes to the laws that showed none, and fix the knowledge graph's arrows, popup, and selection.
+
+**What changed**
+- `changes_scope()` in `R/build_pages.R` opens "Changes by later laws" with a line saying the list covers the main changes, linking GovInfo's U.S. Code. It is on 114 pages; orders, the Constitution, Code titles, and the annual series have none.
+- 112 new records (253 in all, on 94 laws, up from 141 on 72): all 16 framework laws that showed none, and the arms sales, aid, and State Department laws. Each was checked against the GovInfo Code's amendment notes and the law itself, and NDAA routes against the explanatory statements. All 242 new links returned 200.
+- A record may name a changing law that has no page (`law`, `public_law`, `date`). 13 edges.
+- Text fixes found on the way: the Neutrality Act's status note (the 1818 act repealed and reenacted it), the Espionage Act's note on section 798, the Taiwan drawdown on `pda-506`, and a Code link for CIPA (`usc_path` may now be a full URL).
+- Graphs: `relation_colors` has one distinct color per relationship; `wikiGraphLines()` in `_includes/site.html` keeps lines about two pixels wide at any zoom; `relation_key()` draws large legend arrows; the popup style (`graph_tip_style`) sits above the panel; Ctrl-click in `assets/graph.js` adds a highlighted law's connections.
+- Checks: 175 pages, 0 broken links, 17 phone pages, 0 problems. Ctrl-click and the popup were tested with real mouse events, locally and on the live site.
+
+**Why / decisions**
+- The owner asked whether every amendment was covered. GovInfo listed 316 later amendments to 88 measurable sections against 93 recorded; many only renumber, so the goal is the main changes, said plainly (D-030).
+- Arrow colors failed at low zoom mostly because lines were half a pixel wide. The old colors also failed the validator even for full-color vision.
+
+**What failed**
+- `taskkill /IM python.exe` was blocked, rightly, since it would stop every Python process. Find the server by its port and stop that one.
+- Screenshots that capture beyond the window blank the vis.js canvas.
+
+**Open threads**
+- See the newest entry.
+
+### Executive orders, signing statements, and readable text (committed in 0f3f3f9, published in 9f8d047; D-028, D-029)
+
+**Task:** Add a few executive orders and signing statement notes, and a readable copy beside every scanned law.
+
+**What changed**
+- Three order pages (`eo-12333`, `eo-13526`, `eo-13818`) and the `order` layer, with its own band in the layered graph.
+- Signing statement notes on `dta-2005`, `caatsa-2017`, and the FY2012 NDAA record on `aumf-2001` (`signing` field).
+- "Readable text" links: built for laws since 1995, listed in `data/text_links.csv` for older ones; "Enacted (scan)" marks page images. Six laws have only the scan.
+- 16 dead GovInfo links fixed (`stat_pdfs` for Statutes at Large pages the link service cannot open).
+- Glossary entries for enacted text, codified text, executive order, and signing statement.
+
+**Why / decisions**
+- D-028 and D-029. The Federal Register had published 297 orders since January 20, 2025, so a full list would swamp the statutes.
+
+**Open threads**
+- See the newest entry.
+
+### COINS Act, fuller NDAA history and glossary, richer flashcards (committed in 449c81f, published in 6701174)
+
+**Task:** The owner's seven-part list.
+
+**What changed**
+- `coins-2025`, the Comprehensive Outbound Investment National Security Act, with a `dpa-1950` change record.
+- `ndaa-history.qmd`: each act opens with a one-sentence summary (`highlights` in `ndaa_acts.yml`), and each change is a card: the law, what changed, how it got in, and what has happened since.
+- Glossary: every term has a short popup `definition` and a fuller `more` for the glossary page and flashcards.
+- `ndaa.qmd`, "Anatomy of the act": each division is a block with its titles nested inside, plus a "Where to look" table; rows stack on phones.
+- Flashcards: key provisions, why it matters, and where it stands; NDAA terms joined the deck.
+- About page: removed the nonpartisan sentence.
+
+**Open threads**
+- See the newest entry.
 
 ### Ride-along NDAA divisions, statute-page graphs, and graphs that hold still (committed in 34d04bc, published in e34515c; D-020, D-024, D-027)
 

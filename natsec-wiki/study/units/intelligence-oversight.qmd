@@ -112,7 +112,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "iaa-1991", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "eo-12333", "eo-13526", "sec394-cyber-2018", "sec127e-2004", "fara-1938", "iaa-2026")
+unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "iaa-1991", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "eo-12333", "eo-13526", "sec394-cyber-2018", "sec127e-2004", "fara-1938", "iaa-2026", "iaa-2010", "911-act-2007")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -129,6 +129,8 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Section 127e](../../statutes/sec127e-2004.qmd){.subj}: Lets the Secretary of Defense fund foreign forces, irregular forces, groups, or individuals who support or facilitate ongoing U.S. special operations against terrorism.
 - [FARA](../../statutes/fara-1938.qmd){.subj}: A disclosure law. People who act in the United States on behalf of foreign governments, parties, or other foreign principals in political or public relations work must register with the Justice Department and report their activities and payments.
 - [Intelligence Authorization (FY2026)](../../statutes/iaa-2026.qmd){.subj}: Division F of the FY2026 defense authorization. It authorizes appropriations for the intelligence community through a classified schedule and sets intelligence policy for the year.
+- [Intelligence Authorization (FY2010)](../../statutes/iaa-2010.qmd){.subj}: Strengthened oversight of the intelligence agencies, inside and outside the executive branch.
+- [9/11 Commission Act (2007)](../../statutes/911-act-2007.qmd){.subj}: Carried out 9/11 Commission recommendations that the 2004 intelligence reform had left undone.
 
 ## Key terms
 

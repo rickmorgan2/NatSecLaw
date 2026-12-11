@@ -66,7 +66,7 @@ Carried the 1949 design further. It strengthened the Secretary of Defense's auth
 
 ## Where it sits
 
-- **Topic.** [Defense organization](index.html?topic=organization) (18 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Defense organization](index.html?topic=organization) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Security Act](nsa-1947.qmd), [NSA Amendments (1949)](nsa-amendments-1949.qmd).
 - **Built upon by.** [Goldwater-Nichols Act](goldwater-nichols-1986.qmd).

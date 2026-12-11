@@ -58,7 +58,7 @@ Added Sec. 135, congressional review of any agreement with Iran on its nuclear p
 
 ## Where it sits
 
-- **Topic.** [Arms transfers and technology](index.html?topic=arms-technology) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Arms transfers and technology](index.html?topic=arms-technology) (31 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Iran Nuclear Review Act](inara-2015.qmd), [Nuclear Non-Proliferation Act](nnpa-1978.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).

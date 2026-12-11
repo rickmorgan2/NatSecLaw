@@ -63,7 +63,7 @@ Added 10 U.S.C. 12304b: a service secretary may order Selected Reserve units to 
 
 ## Where it sits
 
-- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 14 statutes), [Defense organization](index.html?topic=organization) (18 statutes), and [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 14 statutes), [Defense organization](index.html?topic=organization) (19 statutes), and [Use of force](index.html?topic=use-of-force) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Emergencies Act](nea-1976.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

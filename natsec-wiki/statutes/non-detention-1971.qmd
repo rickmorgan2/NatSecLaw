@@ -23,7 +23,7 @@ One sentence of law: no citizen may be imprisoned or otherwise detained by the U
 ## Key provisions
 
 - Sec. 1 (18 U.S.C. 4001(a)): no citizen shall be imprisoned or otherwise detained by the United States except pursuant to an Act of Congress.
-- Sec. 2: repealed Title II of the Internal Security Act of 1950, the Emergency Detention Act (formerly 50 U.S.C. 811-826).
+- Sec. 2: repealed Title II of the [Internal Security Act](internal-security-1950.qmd) of 1950, the Emergency Detention Act (formerly 50 U.S.C. 811-826).
 
 ## Why it matters
 
@@ -39,13 +39,22 @@ In force.
 
 No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/18/4001?link-type=html) list every amendment.
 
+## Changes it made to other laws
+
+::: {.change data-statute="internal-security-1950"}
+[1971]{.change-year} [Repealed]{.change-action .action-repealed} [Internal Security Act](internal-security-1950.qmd), by sec. 2 ([85 Stat. 348](https://www.govinfo.gov/link/statute/85/348 "Enacted text on GovInfo, at the page where the section begins"))
+
+Repealed Title II, the Emergency Detention Act, and barred detaining citizens except under an Act of Congress.
+
+:::
+
 ## In the courts
 
 - [Hamdi](../cases/hamdi-2004.qmd) (2004). The plurality held that the AUMF is the Act of Congress that 18 U.S.C. 4001(a) requires before a citizen may be detained.
 
 ## Where it sits
 
-- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (35 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 3: Deciding to use force](../study/units/war-powers.qmd) (further reading).
@@ -55,6 +64,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 | This statute | Other statute | Note |
 |---|---|---|
 | related to | [2001 AUMF](aumf-2001.qmd){.subj} | A Hamdi plurality held the AUMF is the Act of Congress Sec. 4001(a) requires for detaining a citizen as an enemy combatant. |
+| repeals | [Internal Security Act](internal-security-1950.qmd){.subj} | Repealed Title II, the Emergency Detention Act. |
 
 ## Knowledge graph
 
@@ -64,11 +74,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#9c1f43"></span>Use of force</span></div>
-<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-diamond"></span>Supreme Court case</span></div>
-<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#1b2a41" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#1b2a41"/></svg>ruled on</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#9c1f43"></span>Use of force</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span> <span class="legend-item"><span class="shape shape-diamond"></span>Supreme Court case</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#db3240" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#db3240"/></svg>repeals</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#1b2a41" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#1b2a41"/></svg>ruled on</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"non-detention-1971","label":"Non-Detention Act","color":"#9c1f43","shape":"dot","size":24,"focal":true,"historic":false,"url":"non-detention-1971.html","title":"<b>Non-Detention Act<\/b><br>1971 | In force | Targeted provision"},{"id":"aumf-2001","label":"2001 AUMF","color":"#9c1f43","shape":"dot","size":14,"focal":false,"historic":false,"url":"aumf-2001.html","title":"<b>Authorization for Use of Military Force (2001)<\/b><br>2001 | In force | Specific authorization"},{"id":"hamdi-2004","label":"Hamdi","color":"#9c1f43","shape":"diamond","size":14,"focal":false,"historic":false,"url":"../cases/hamdi-2004.html","title":"<b>Hamdi v. Rumsfeld<\/b><br>542 U.S. 507 (2004)"}],"edges":[{"from":"non-detention-1971","to":"aumf-2001","arrows":"","dashes":true,"color":"#a3abb5","title":"Non-Detention Act <b>related to<\/b> 2001 AUMF<br>A Hamdi plurality held the AUMF is the Act of Congress Sec. 4001(a) requires for detaining a citizen as an enemy combatant."},{"from":"hamdi-2004","to":"aumf-2001","arrows":"to","dashes":false,"color":"#1b2a41","title":"Hamdi <b>ruled on<\/b> 2001 AUMF<br>Held that the AUMF's authorization of necessary and appropriate force includes detention of enemy combatants captured in Afghanistan for the duration of hostilities."},{"from":"hamdi-2004","to":"non-detention-1971","arrows":"to","dashes":false,"color":"#1b2a41","title":"Hamdi <b>ruled on<\/b> Non-Detention Act<br>The plurality held that the AUMF is the Act of Congress that 18 U.S.C. 4001(a) requires before a citizen may be detained."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"non-detention-1971","label":"Non-Detention Act","color":"#9c1f43","shape":"dot","size":24,"focal":true,"historic":false,"url":"non-detention-1971.html","title":"<b>Non-Detention Act<\/b><br>1971 | In force | Targeted provision"},{"id":"aumf-2001","label":"2001 AUMF","color":"#9c1f43","shape":"dot","size":14,"focal":false,"historic":false,"url":"aumf-2001.html","title":"<b>Authorization for Use of Military Force (2001)<\/b><br>2001 | In force | Specific authorization"},{"id":"internal-security-1950","label":"Internal Security Act","color":"#2c5dae","shape":"square","size":14,"focal":false,"historic":false,"url":"internal-security-1950.html","title":"<b>Internal Security Act of 1950<\/b><br>1950 | Partly expired | Specific authorization"},{"id":"hamdi-2004","label":"Hamdi","color":"#9c1f43","shape":"diamond","size":14,"focal":false,"historic":false,"url":"../cases/hamdi-2004.html","title":"<b>Hamdi v. Rumsfeld<\/b><br>542 U.S. 507 (2004)"}],"edges":[{"from":"non-detention-1971","to":"aumf-2001","arrows":"","dashes":true,"color":"#a3abb5","title":"Non-Detention Act <b>related to<\/b> 2001 AUMF<br>A Hamdi plurality held the AUMF is the Act of Congress Sec. 4001(a) requires for detaining a citizen as an enemy combatant."},{"from":"non-detention-1971","to":"internal-security-1950","arrows":"to","dashes":false,"color":"#db3240","title":"Non-Detention Act <b>repeals<\/b> Internal Security Act<br>Repealed Title II, the Emergency Detention Act."},{"from":"hamdi-2004","to":"aumf-2001","arrows":"to","dashes":false,"color":"#1b2a41","title":"Hamdi <b>ruled on<\/b> 2001 AUMF<br>Held that the AUMF's authorization of necessary and appropriate force includes detention of enemy combatants captured in Afghanistan for the duration of hostilities."},{"from":"hamdi-2004","to":"non-detention-1971","arrows":"to","dashes":false,"color":"#1b2a41","title":"Hamdi <b>ruled on<\/b> Non-Detention Act<br>The plurality held that the AUMF is the Act of Congress that 18 U.S.C. 4001(a) requires before a citizen may be detained."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

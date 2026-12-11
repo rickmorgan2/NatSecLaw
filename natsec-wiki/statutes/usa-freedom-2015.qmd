@@ -62,7 +62,7 @@ Extended the lone wolf surveillance provision, section 6001, from June 1, 2015 t
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (31 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [USA PATRIOT Act](patriot-2001.qmd), [IRTPA](irtpa-2004.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

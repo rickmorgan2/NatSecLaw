@@ -95,7 +95,7 @@ Required the Director to define in writing the novel and significant spending th
 
 ## Where it sits
 
-- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 27 statutes) and [The power of the purse](index.html?topic=purse) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 31 statutes) and [The power of the purse](index.html?topic=purse) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Security Act](nsa-1947.qmd).
 - **Built upon by.** [IRTPA](irtpa-2004.qmd), [NDAA (annual)](ndaa-annual.qmd), [Intelligence Authorization (FY2026)](iaa-2026.qmd).

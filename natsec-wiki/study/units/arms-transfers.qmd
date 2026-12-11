@@ -110,7 +110,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "coins-2025", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978")
+unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "coins-2025", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978", "eo-13637", "eo-13873", "eo-14117", "nppa-1994")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -132,6 +132,10 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Nunn-Lugar Act](../../statutes/nunn-lugar-1991.qmd){.subj}: Authorized the Defense Department to spend its own funds helping the former Soviet republics secure, transport, and dismantle nuclear, chemical, and other weapons after the Soviet collapse.
 - [Section 232 (trade)](../../statutes/sec232-1962.qmd){.subj}: Allows the President to restrict imports that threaten to impair national security. The Commerce Department investigates and reports, and the President then decides whether to impose tariffs, quotas, or negotiated limits.
 - [Nuclear Non-Proliferation Act](../../statutes/nnpa-1978.qmd){.subj}: Tightened U.S. control of nuclear exports to slow the spread of nuclear weapons. It added export criteria and licensing procedures to the Atomic Energy Act, made safeguards on all of a country's peaceful nuclear activities a condition of continued exports, cut off exports to countries that detonate a nuclear device or break safeguards, and rewrote the rules for agreements for cooperation.
+- [EO 13637 (arms exports)](../../statutes/eo-13637.qmd){.subj}: Divides the President's power over arms exports between the State and Defense Departments.
+- [EO 13873 (tech supply chain)](../../statutes/eo-13873.qmd){.subj}: Lets the Commerce Department block Americans from buying or using technology made by a foreign adversary.
+- [EO 14117 (bulk data)](../../statutes/eo-14117.qmd){.subj}: Keeps large sets of Americans' sensitive data out of adversaries' hands. President Biden's 2024 order has the Justice Department bar or restrict deals that would give China and other countries of concern access to bulk data on Americans' health, finances, location, or genes, or to data tied to the U.S. government.
+- [Proliferation Prevention Act](../../statutes/nppa-1994.qmd){.subj}: Sanctions meant to keep nuclear weapons from spreading. It cuts off U.S. government contracts to companies and people who help others acquire a nuclear explosive, bars financing for the same purpose, and toughened the aid cutoffs for countries that test or transfer nuclear weapons.
 
 ## Key terms
 

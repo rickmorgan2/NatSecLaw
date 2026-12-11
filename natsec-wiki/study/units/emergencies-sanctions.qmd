@@ -132,7 +132,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("nea-1976", "ieepa-1977", "twea-1917", "caatsa-2017", "glomag-2016", "iran-sanctions-1996", "inara-2015", "eo-13818", "helms-burton-1996", "caesar-2019", "sec232-1962", "trade-act-1974", "aedpa-1996", "fsia-1976", "jasta-2016", "cisada-2010", "fraa-1985", "sec2808-milcon-1982", "ieepa-enhancement-2007", "isa-extension-2016", "russia-belarus-ntr-2022", "graham-sanctions-2026")
+unit_ids <- c("nea-1976", "ieepa-1977", "twea-1917", "caatsa-2017", "glomag-2016", "iran-sanctions-1996", "inara-2015", "eo-13818", "helms-burton-1996", "caesar-2019", "sec232-1962", "trade-act-1974", "aedpa-1996", "fsia-1976", "jasta-2016", "cisada-2010", "fraa-1985", "sec2808-milcon-1982", "ieepa-enhancement-2007", "isa-extension-2016", "russia-belarus-ntr-2022", "graham-sanctions-2026", "eo-13224", "eo-13603", "omnibus-trade-1988")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -158,6 +158,9 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Iran Sanctions Extension Act](../../statutes/isa-extension-2016.qmd){.subj}: Extended the Iran Sanctions Act of 1996 for ten years, from December 31, 2016 to December 31, 2026.
 - [Russia-Belarus trade act (2022)](../../statutes/russia-belarus-ntr-2022.qmd){.subj}: Ended normal trade relations with Russia and Belarus in April 2022, applying the higher column 2 tariff rates to their goods, and made the Global Magnitsky Act permanent by repealing its sunset.
 - [Graham sanctions act (2026)](../../statutes/graham-sanctions-2026.qmd){.subj}: Requires sanctions on the Russian government and those who support it, duties on Russian goods and on countries that buy Russian oil or gas, and extends the Iran Sanctions Act to 2031.
+- [EO 13224 (terrorism)](../../statutes/eo-13224.qmd){.subj}: The main U.S. sanctions program against terrorists. President Bush's order, signed 12 days after the September 11 attacks, declares a national emergency and freezes the property of people and groups the State or Treasury Department names.
+- [EO 13603 (defense industry)](../../statutes/eo-13603.qmd){.subj}: Decides which agency may use which Defense Production Act power. The act gives its powers to the President; President Obama's 2012 order passes them to the departments, so that Energy handles energy, Health and Human Services handles health resources, and so on.
+- [1988 trade act](../../statutes/omnibus-trade-1988.qmd){.subj}: A broad trade law with lasting national security effects. It first let the President block foreign takeovers of U.S. companies on security grounds, it exempted books, films, and other informational materials from economic sanctions, and it rebuilt the process for retaliating against unfair foreign trade practices.
 
 ## Key terms
 

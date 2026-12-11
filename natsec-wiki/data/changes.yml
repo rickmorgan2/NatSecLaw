@@ -1984,9 +1984,7 @@
     government has classified. A 1951 law (65 Stat. 719) placed it in Title 18 as section 798.
 
 - statute: espionage-1917
-  law: Internal Security Act of 1950
-  public_law: "81-831"
-  date: "1950-09-23"
+  by: internal-security-1950
   section: "18"
   stat: "64 Stat. 1003"
   action: amended
@@ -2166,9 +2164,7 @@
     as a division. The House bill had no similar division; the House receded.
 
 - statute: iaa-1991
-  law: Intelligence Authorization Act for Fiscal Year 2010
-  public_law: "111-259"
-  date: "2010-10-07"
+  by: iaa-2010
   section: "331"
   stat: "124 Stat. 2685"
   action: amended
@@ -2191,9 +2187,7 @@
     becomes public without authorization.
 
 - statute: irtpa-2004
-  law: Implementing Recommendations of the 9/11 Commission Act of 2007
-  public_law: "110-53"
-  date: "2007-08-03"
+  by: 911-act-2007
   section: "801"
   stat: "121 Stat. 352"
   action: amended
@@ -2202,9 +2196,7 @@
     section 1061. The 2004 act had placed it in the Executive Office of the President.
 
 - statute: irtpa-2004
-  law: Intelligence Authorization Act for Fiscal Year 2010
-  public_law: "111-259"
-  date: "2010-10-07"
+  by: iaa-2010
   section: "405"
   stat: "124 Stat. 2709"
   action: amended
@@ -2396,9 +2388,7 @@
     well as answer unfair foreign practices, and set deadlines for acting on complaints.
 
 - statute: trade-act-1974
-  law: Omnibus Trade and Competitiveness Act of 1988
-  public_law: "100-418"
-  date: "1988-08-23"
+  by: omnibus-trade-1988
   section: "1301, 1303, and 1401"
   stat: "102 Stat. 1164"
   action: amended
@@ -2528,9 +2518,7 @@
     acquire chemical or biological weapons.
 
 - statute: aeca-1976
-  law: Nuclear Proliferation Prevention Act of 1994
-  public_law: "103-236"
-  date: "1994-04-30"
+  by: nppa-1994
   section: "826"
   stat: "108 Stat. 515"
   action: amended
@@ -2685,9 +2673,7 @@
     device.
 
 - statute: symington-glenn
-  law: Nuclear Proliferation Prevention Act of 1994
-  public_law: "103-236"
-  date: "1994-04-30"
+  by: nppa-1994
   section: "826"
   stat: "108 Stat. 515"
   action: restated
@@ -3135,3 +3121,120 @@
     Required the Director to define in writing the novel and significant spending the CIA
     must report to Congress, and let CIA security officers act against drones that threaten
     agency sites in the United States.
+
+# The five laws given pages on December 11, 2026 ---------------------------------------------
+
+- statute: dpa-1950
+  by: omnibus-trade-1988
+  section: "5021"
+  stat: "102 Stat. 1425"
+  action: amended
+  what: >-
+    Added Section 721, the Exon-Florio amendment: the President may suspend or prohibit a
+    foreign takeover of a U.S. company on finding credible evidence that the buyer might
+    impair national security and that no other law is adequate. Reviews by the Committee on
+    Foreign Investment in the United States rest on it.
+
+- statute: ieepa-1977
+  by: omnibus-trade-1988
+  section: "2502"
+  stat: "102 Stat. 1371"
+  action: amended
+  what: >-
+    Added the informational materials exception, the Berman amendment: the President may not
+    regulate imports or exports of publications, films, recordings, and similar materials.
+
+- statute: twea-1917
+  by: omnibus-trade-1988
+  section: "2502"
+  stat: "102 Stat. 1371"
+  action: amended
+  what: >-
+    Added the same informational materials exception to Sec. 5(b), and applied it to the
+    embargoes that predated 1977, such as Cuba's.
+
+- statute: hsa-2002
+  by: 911-act-2007
+  section: "101, 511, and 531"
+  stat: "121 Stat. 271"
+  action: amended
+  what: >-
+    Wrote homeland security grants to states and cities into the act, set up federal support
+    for state and local fusion centers, and created the Office of Intelligence and Analysis
+    under a Senate-confirmed Under Secretary.
+
+- statute: nunn-lugar-1991
+  by: 911-act-2007
+  section: "1811"
+  stat: "121 Stat. 492"
+  action: amended
+  what: >-
+    Repealed the conditions on aid: the President no longer has to certify that a recipient
+    is meeting arms control and other commitments (Sec. 211(b) and (c)).
+
+- statute: nsa-1947
+  by: iaa-2010
+  section: "331, 401, and 405"
+  stat: "124 Stat. 2685"
+  action: amended
+  what: >-
+    Tightened Title V's rules for reporting covert action to Congress, let the Director of
+    National Intelligence review agencies' failures, and created the Inspector General of the
+    Intelligence Community (section 103H).
+
+- statute: 911-act-2007
+  by: iaa-2010
+  section: "364"
+  stat: "124 Stat. 2702"
+  action: amended
+  what: >-
+    Widened section 601's budget disclosure. The President must now make public the total
+    requested for the National Intelligence Program, as well as the Director disclosing the
+    total Congress provided.
+
+- statute: internal-security-1950
+  by: non-detention-1971
+  section: "2"
+  stat: "85 Stat. 348"
+  action: repealed
+  what: >-
+    Repealed Title II, the Emergency Detention Act, and barred detaining citizens except under
+    an Act of Congress.
+
+- statute: internal-security-1950
+  law: FRIENDSHIP Act
+  public_law: "103-199"
+  date: "1993-12-17"
+  section: "803"
+  stat: "107 Stat. 2329"
+  action: repealed
+  what: >-
+    Repealed most of Title I, including Communist registration and the Subversive Activities
+    Control Board, after the Cold War. It kept the crime of passing classified information to
+    foreign agents.
+
+- statute: internal-security-1950
+  by: ndaa-annual
+  fy: 2006
+  section: "1053"
+  stat: "119 Stat. 3435"
+  action: amended
+  what: >-
+    Rewrote section 21, the penalty for breaking security rules at defense property, and let
+    senior civilian officials as well as military commanders issue those rules.
+  route: both
+  route_note: >-
+    The House bill (sec. 1043) and the Senate amendment (sec. 1072) both had it; the Senate
+    amendment also would have limited security clearances for mishandling classified
+    information. The Senate receded.
+
+- statute: nppa-1994
+  law: 1996 defense and security assistance amendments
+  public_law: "104-164"
+  date: "1996-07-21"
+  section: "157"
+  stat: "110 Stat. 1440"
+  action: extended
+  what: >-
+    Made the act permanent by repealing its last part, which would have ended its sanctions
+    when the next Foreign Relations Authorization Act passed.

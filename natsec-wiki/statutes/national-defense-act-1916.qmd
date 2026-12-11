@@ -77,7 +77,7 @@ Carried the Dick Act's system forward and rewrote the Guard's federal status: it
 
 ## Where it sits
 
-- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 14 statutes) and [Defense organization](index.html?topic=organization) (18 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The military at home](index.html?topic=military-at-home) (lead topic, 14 statutes) and [Defense organization](index.html?topic=organization) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Militia Act of 1903](dick-act-1903.qmd).
 - **Built upon by.** [National Defense Act of 1920](nda-amendments-1920.qmd), [National Guard Act of 1933](nda-amendments-1933.qmd).

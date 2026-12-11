@@ -177,6 +177,7 @@
     and energy. Its permanent Section 721 is the home of the Committee on Foreign
     Investment in the United States, rewritten by [[firrma-2018|FIRRMA]], and since 2025
     its Title VIII covers U.S. investment going the other way.
+    [[eo-13603|Executive Order 13603]] says which agency may use each power.
   tags: [industrial base, emergency powers, supply chains, sunset, foreign investment]
   sources:
     - label: "CRS IN12484, Reauthorizing the Defense Production Act (updated Feb. 12, 2026)"
@@ -214,6 +215,8 @@
     survived a veto, so its influence runs through informal holds and conditions.
     The act pairs with the [[faa-1961]] on the assistance side, with the [[ecra-2018]] for
     dual-use goods, and is limited by the [[leahy-laws]] and the [[symington-glenn]].
+    [[eo-13637|Executive Order 13637]] divides the President's powers under it between the
+    State and Defense Departments.
   tags: [arms transfers, arms sales, export controls, congressional review, ITAR]
 
 - id: symington-glenn
@@ -358,8 +361,8 @@
     - "Mandatory filings for certain transactions, including those with foreign government involvement."
     - "Filing fees, longer review timelines, and more resources for the committee."
   significance: >-
-    The committee dates to a 1975 executive order and the 1988 Exon-Florio
-    amendment. This act rewrote Section 721 of the [[dpa-1950]] and was enacted with
+    The committee dates to a 1975 executive order, and its power to block deals to the 1988
+    Exon-Florio amendment, part of the [[omnibus-trade-1988]]. This act rewrote Section 721 of the [[dpa-1950]] and was enacted with
     the [[ecra-2018]] in the same title of [[ndaa-annual|the FY2019 NDAA]]. It covers
     money coming in; the [[coins-2025|COINS Act]] of 2025 covers U.S. investment going out.
   tags: [foreign investment, CFIUS, technology, China, critical infrastructure]
@@ -572,3 +575,36 @@
       url: "https://www.govinfo.gov/link/fr/91/67396"
     - label: "Federal Register, Executive Order 14105 (August 9, 2023)"
       url: "https://www.govinfo.gov/link/fr/88/54867"
+
+- id: nppa-1994
+  title: Nuclear Proliferation Prevention Act of 1994
+  short: Proliferation Prevention Act
+  year: 1994
+  enacted: "1994-04-30"
+  topics: [arms-technology]
+  layer: authorizing
+  public_law: "103-236"
+  stat: "108 Stat. 507"
+  usc: "22 U.S.C. 6301 et seq."
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force as Title VIII of the Foreign Relations Authorization Act, Fiscal Years 1994 and
+    1995. It was to end with the next such act, but Congress repealed the end date in 1996.
+  summary: >-
+    Sanctions meant to keep nuclear weapons from spreading. It cuts off U.S. government
+    contracts to companies and people who help others acquire a nuclear explosive, bars
+    financing for the same purpose, and toughened the aid cutoffs for countries that test or
+    transfer nuclear weapons.
+  provisions:
+    - "Sec. 821 (22 U.S.C. 6301): the government may not buy from a U.S. or foreign person whose exports knowingly helped another country, group, or individual acquire bomb material outside international safeguards or a nuclear explosive device."
+    - "Sec. 824 (22 U.S.C. 6303): penalties, including a bar on handling U.S. government funds, for those who finance such efforts."
+    - "Sec. 826: moved the Symington and Glenn amendments into the Arms Export Control Act as sections 101 and 102 and added sanctions on transfers of nuclear weapons, designs, and parts."
+    - "Sec. 822: no arms sales to a country in material breach of its nonproliferation commitments to the United States; helping terrorists get nuclear weapons counts as support for terrorism."
+    - "Sec. 823 (22 U.S.C. 6302): the United States must oppose loans by the World Bank and similar institutions that would help a country get nuclear weapons."
+  significance: >-
+    It is the third layer of U.S. nonproliferation law. The [[nnpa-1978]] controls what the
+    United States itself exports, the [[symington-glenn]] punish countries, and this act adds
+    the companies and banks that help them. Its sanctions on weapon tests, now in the
+    [[aeca-1976]], were imposed on India and Pakistan in 1998.
+  tags: [nonproliferation, nuclear weapons, sanctions, procurement ban, India, Pakistan]

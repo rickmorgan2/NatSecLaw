@@ -63,6 +63,7 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 | [AECA joint resolutions (1986)](aeca-amendments-1986.qmd){.subj} | 1986 | 22 U.S.C. 2753, 2776, 2796b | In force |
 | [Excess Defense Articles](eda-516.qmd){.subj} | 1986 | 22 U.S.C. 2321j | In force |
 | [Nunn-Lugar Act](nunn-lugar-1991.qmd){.subj} | 1991 | 22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq. | In force |
+| [Proliferation Prevention Act](nppa-1994.qmd){.subj} | 1994 | 22 U.S.C. 6301 et seq. | In force |
 | [Helms-Burton Act](helms-burton-1996.qmd){.subj} | 1996 | 22 U.S.C. 6021 et seq. | In force |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1997 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | 1998 | 22 U.S.C. 6501 et seq. | In force |

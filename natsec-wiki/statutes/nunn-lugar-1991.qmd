@@ -39,7 +39,14 @@ The program continues as the Defense Department's Cooperative Threat Reduction p
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2551?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2551?link-type=html) list them all.
+
+::: {.change}
+[2007]{.change-year} [Amended]{.change-action .action-amended} by the [9/11 Commission Act (2007)](911-act-2007.qmd), sec. 1811 ([121 Stat. 492](https://www.govinfo.gov/link/statute/121/492 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ53/html/PLAW-110publ53.htm#:~:text=Page%20121%20STAT.%20492 "GovInfo web page, opened where the section begins"))
+
+Repealed the conditions on aid: the President no longer has to certify that a recipient is meeting arms control and other commitments (Sec. 211(b) and (c)).
+
+:::
 
 ::: {.change}
 [2014]{.change-year} [Restated]{.change-action .action-restated} by the [FY2015 NDAA](../ndaa-history.qmd#fy2015), secs. 1311 and following ([128 Stat. 3595](https://www.govinfo.gov/link/statute/128/3595 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-113publ291/html/PLAW-113publ291.htm#:~:text=Page%20128%20STAT.%203595 "GovInfo web page, opened where the section begins"))
@@ -52,9 +59,9 @@ Enacted the Department of Defense Cooperative Threat Reduction Act (50 U.S.C. 37
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 31 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
+- **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [9/11 Commission Act (2007)](911-act-2007.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd), [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 10: Foreign assistance, fragility, and partners](../study/units/assistance.qmd) (further reading); [Unit 11: Arms transfers, export controls, and investment screening](../study/units/arms-transfers.qmd) (further reading).
@@ -65,6 +72,7 @@ Enacted the Department of Defense Cooperative Threat Reduction Act (50 U.S.C. 37
 |---|---|---|
 | related to | [Symington-Glenn Amendments](symington-glenn.qmd){.subj} | Cooperative and coercive approaches to the same nonproliferation goal. |
 | amended by | [NDAA (annual)](ndaa-annual.qmd){.subj} | Annual funding and conditions; restated in permanent law by the FY2015 NDAA. |
+| amended by | [9/11 Commission Act (2007)](911-act-2007.qmd){.subj} | Repealed the conditions on threat reduction aid. |
 
 ## Knowledge graph
 
@@ -74,11 +82,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"nunn-lugar-1991","label":"Nunn-Lugar Act","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"nunn-lugar-1991.html","title":"<b>Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar)<\/b><br>1991 | In force | Specific authorization"},{"id":"symington-glenn","label":"Symington-Glenn Amendments","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"symington-glenn.html","title":"<b>Symington and Glenn Amendments<\/b><br>1976 | In force | Targeted provision"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"nunn-lugar-1991","to":"symington-glenn","arrows":"","dashes":true,"color":"#a3abb5","title":"Nunn-Lugar Act <b>related to<\/b> Symington-Glenn Amendments<br>Cooperative and coercive approaches to the same nonproliferation goal."},{"from":"ndaa-annual","to":"nunn-lugar-1991","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Nunn-Lugar Act<br>Annual funding and conditions; restated in permanent law by the FY2015 NDAA."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"nunn-lugar-1991","label":"Nunn-Lugar Act","color":"#6690bb","shape":"dot","size":24,"focal":true,"historic":false,"url":"nunn-lugar-1991.html","title":"<b>Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar)<\/b><br>1991 | In force | Specific authorization"},{"id":"symington-glenn","label":"Symington-Glenn Amendments","color":"#6690bb","shape":"dot","size":14,"focal":false,"historic":false,"url":"symington-glenn.html","title":"<b>Symington and Glenn Amendments<\/b><br>1976 | In force | Targeted provision"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"911-act-2007","label":"9/11 Commission Act (2007)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"911-act-2007.html","title":"<b>Implementing Recommendations of the 9/11 Commission Act of 2007<\/b><br>2007 | In force | Specific authorization"}],"edges":[{"from":"nunn-lugar-1991","to":"symington-glenn","arrows":"","dashes":true,"color":"#a3abb5","title":"Nunn-Lugar Act <b>related to<\/b> Symington-Glenn Amendments<br>Cooperative and coercive approaches to the same nonproliferation goal."},{"from":"ndaa-annual","to":"nunn-lugar-1991","arrows":"to","dashes":false,"color":"#3363f2","title":"NDAA (annual) <b>amends<\/b> Nunn-Lugar Act<br>Annual funding and conditions; restated in permanent law by the FY2015 NDAA."},{"from":"911-act-2007","to":"nunn-lugar-1991","arrows":"to","dashes":false,"color":"#3363f2","title":"9/11 Commission Act (2007) <b>amends<\/b> Nunn-Lugar Act<br>Repealed the conditions on threat reduction aid."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

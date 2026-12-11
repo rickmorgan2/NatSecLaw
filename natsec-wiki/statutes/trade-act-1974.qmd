@@ -49,7 +49,7 @@ Rewrote Section 301 so the President could enforce U.S. rights under trade agree
 :::
 
 ::: {.change}
-[1988]{.change-year} [Amended]{.change-action .action-amended} by the Omnibus Trade and Competitiveness Act of 1988 (Pub. L. 100-418), secs. 1301, 1303, and 1401 ([102 Stat. 1164](https://www.govinfo.gov/link/statute/102/1164 "Enacted text on GovInfo, at the page where the section begins"))
+[1988]{.change-year} [Amended]{.change-action .action-amended} by the [1988 trade act](omnibus-trade-1988.qmd), secs. 1301, 1303, and 1401 ([102 Stat. 1164](https://www.govinfo.gov/link/statute/102/1164 "Enacted text on GovInfo, at the page where the section begins"))
 
 Moved Section 301 decisions from the President to the Trade Representative. It also added Special 301, under which the Trade Representative identifies countries that fail to protect U.S. intellectual property, and rewrote Section 201.
 
@@ -78,8 +78,9 @@ Let the President end the Jackson-Vanik amendment's hold on Russia and grant it 
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (35 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
+- **Built upon by.** [1988 trade act](omnibus-trade-1988.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 5: Emergency and economic powers](../study/units/emergencies-sanctions.qmd) (further reading).
 
@@ -89,6 +90,7 @@ Let the President end the Jackson-Vanik amendment's hold on Russia and grant it 
 |---|---|---|
 | related to | [Section 232 (trade)](sec232-1962.qmd){.subj} | Both delegate import restrictions to the President, on different findings. |
 | related to | [IEEPA](ieepa-1977.qmd){.subj} | After Learning Resources, presidential tariffs rest on delegations such as Sections 122 and 301, not IEEPA. |
+| amended by | [1988 trade act](omnibus-trade-1988.qmd){.subj} | Moved Section 301 to the Trade Representative, created Special 301, and rewrote Section 201. |
 
 ## Knowledge graph
 
@@ -99,10 +101,10 @@ This law, every law and court case linked to it, and the links among them. Selec
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span></div>
-<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"trade-act-1974","label":"Trade Act of 1974","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"trade-act-1974.html","title":"<b>Trade Act of 1974<\/b><br>1975 | In force | Framework statute"},{"id":"sec232-1962","label":"Section 232 (trade)","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"sec232-1962.html","title":"<b>Trade Expansion Act of 1962, Section 232<\/b><br>1962 | In force | Targeted provision"},{"id":"ieepa-1977","label":"IEEPA","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"ieepa-1977.html","title":"<b>International Emergency Economic Powers Act<\/b><br>1977 | In force | Framework statute"}],"edges":[{"from":"sec232-1962","to":"ieepa-1977","arrows":"","dashes":true,"color":"#a3abb5","title":"Section 232 (trade) <b>related to<\/b> IEEPA<br>Alternative tariff authority after the 2026 ruling that IEEPA does not authorize tariffs."},{"from":"trade-act-1974","to":"sec232-1962","arrows":"","dashes":true,"color":"#a3abb5","title":"Trade Act of 1974 <b>related to<\/b> Section 232 (trade)<br>Both delegate import restrictions to the President, on different findings."},{"from":"trade-act-1974","to":"ieepa-1977","arrows":"","dashes":true,"color":"#a3abb5","title":"Trade Act of 1974 <b>related to<\/b> IEEPA<br>After Learning Resources, presidential tariffs rest on delegations such as Sections 122 and 301, not IEEPA."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"trade-act-1974","label":"Trade Act of 1974","color":"#328173","shape":"dot","size":24,"focal":true,"historic":false,"url":"trade-act-1974.html","title":"<b>Trade Act of 1974<\/b><br>1975 | In force | Framework statute"},{"id":"sec232-1962","label":"Section 232 (trade)","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"sec232-1962.html","title":"<b>Trade Expansion Act of 1962, Section 232<\/b><br>1962 | In force | Targeted provision"},{"id":"ieepa-1977","label":"IEEPA","color":"#328173","shape":"dot","size":14,"focal":false,"historic":false,"url":"ieepa-1977.html","title":"<b>International Emergency Economic Powers Act<\/b><br>1977 | In force | Framework statute"},{"id":"omnibus-trade-1988","label":"1988 trade act","color":"#328173","shape":"square","size":14,"focal":false,"historic":false,"url":"omnibus-trade-1988.html","title":"<b>Omnibus Trade and Competitiveness Act of 1988<\/b><br>1988 | Partly expired | Specific authorization"}],"edges":[{"from":"sec232-1962","to":"ieepa-1977","arrows":"","dashes":true,"color":"#a3abb5","title":"Section 232 (trade) <b>related to<\/b> IEEPA<br>Alternative tariff authority after the 2026 ruling that IEEPA does not authorize tariffs."},{"from":"trade-act-1974","to":"sec232-1962","arrows":"","dashes":true,"color":"#a3abb5","title":"Trade Act of 1974 <b>related to<\/b> Section 232 (trade)<br>Both delegate import restrictions to the President, on different findings."},{"from":"trade-act-1974","to":"ieepa-1977","arrows":"","dashes":true,"color":"#a3abb5","title":"Trade Act of 1974 <b>related to<\/b> IEEPA<br>After Learning Resources, presidential tariffs rest on delegations such as Sections 122 and 301, not IEEPA."},{"from":"omnibus-trade-1988","to":"trade-act-1974","arrows":"to","dashes":false,"color":"#3363f2","title":"1988 trade act <b>amends<\/b> Trade Act of 1974<br>Moved Section 301 to the Trade Representative, created Special 301, and rewrote Section 201."},{"from":"omnibus-trade-1988","to":"ieepa-1977","arrows":"to","dashes":false,"color":"#3363f2","title":"1988 trade act <b>amends<\/b> IEEPA<br>Added the informational materials exception (Berman amendment)."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

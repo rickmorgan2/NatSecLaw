@@ -97,7 +97,7 @@ Set procedures for planning, starting, and ending activities under the authority
 
 ## Where it sits
 
-- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 21 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (31 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

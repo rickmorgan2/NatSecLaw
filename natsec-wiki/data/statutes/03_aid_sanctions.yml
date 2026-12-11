@@ -697,3 +697,38 @@
     sanctions. It is part of the body of statutory Iran sanctions that includes
     [[caatsa-2017|CAATSA]] and the review procedure of the [[inara-2015]].
   tags: [Iran, secondary sanctions, refined petroleum, financial sanctions]
+
+- id: omnibus-trade-1988
+  title: Omnibus Trade and Competitiveness Act of 1988
+  short: 1988 trade act
+  year: 1988
+  enacted: "1988-08-23"
+  topics: [emergencies, arms-technology]
+  layer: authorizing
+  public_law: "100-418"
+  stat: "102 Stat. 1107"
+  usc: "19 U.S.C. 2901 et seq."
+  checked: "2026-12-11"
+  status: partly-expired
+  status_note: >-
+    Mostly in force, through the laws it amended. Its authority to negotiate trade
+    agreements has expired, and its changes to the Export Administration Act of 1979 ended
+    with that act.
+  summary: >-
+    A broad trade law with lasting national security effects. It first let the President
+    block foreign takeovers of U.S. companies on security grounds, it exempted books, films,
+    and other informational materials from economic sanctions, and it rebuilt the process
+    for retaliating against unfair foreign trade practices.
+  provisions:
+    - "Sec. 5021, the Exon-Florio amendment: added Section 721 to the Defense Production Act, letting the President suspend or prohibit a foreign takeover of a U.S. company that threatens to impair national security. It is the legal basis for reviews by the Committee on Foreign Investment in the United States."
+    - "Sec. 2502, the Berman amendment: the President may not use IEEPA or the Trading with the Enemy Act to regulate imports or exports of publications, films, recordings, and other informational materials."
+    - "Secs. 1301 to 1303 and 1401: moved Section 301 trade decisions to the Trade Representative, created Special 301 for intellectual property, and rewrote Section 201."
+    - "Secs. 2441 to 2447: punished Toshiba Machine of Japan and Kongsberg of Norway for diverting advanced milling machines to the Soviet Union, and set sanctions for later violators of multilateral export controls."
+    - "Secs. 3004 and 3005 (22 U.S.C. 5304-5305): the Treasury Department must consider each year whether countries manipulate their exchange rates, and report to Congress."
+  significance: >-
+    Two of its sections shape work far from trade. Section 721 of the [[dpa-1950]], rewritten
+    by [[firrma-2018|FIRRMA]], is how the government screens foreign investment, and the
+    informational materials exemption sets an outer limit on sanctions under
+    [[ieepa-1977|IEEPA]] and the [[twea-1917]]. Its changes to the [[trade-act-1974]] are the
+    Section 301 process used against foreign trade practices today.
+  tags: [trade, CFIUS, Exon-Florio, informational materials, Section 301, export controls, currency]

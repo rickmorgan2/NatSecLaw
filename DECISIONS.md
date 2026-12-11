@@ -193,7 +193,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-024: Record what later laws did to each entry, with NDAA routes
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. Implemented in `data/changes.yml`, `data/ndaa_acts.yml`, `R/helpers.R` (`load_changes()`, `load_ndaa_acts()`), `R/build_pages.R`, and `ndaa.qmd`; the first 95 records committed in e5385fa, 17 more with the ten laws added afterward. On December 10, 2026 the records were audited for pertinence (rules 2 and 3 under "Changes by later laws" in `CLAUDE_README.md`), and eleven more laws were added under the inclusion rule; 134 records in b09b38e and b89e4d6.
+- **Status:** Accepted. Implemented in `data/changes.yml`, `data/ndaa_acts.yml`, `R/helpers.R` (`load_changes()`, `load_ndaa_acts()`), `R/build_pages.R`, and `ndaa.qmd`; the first 95 records committed in e5385fa, 17 more with the ten laws added afterward. On December 10, 2026 the records were audited for pertinence (rules 2 and 3 under "Changes by later laws" in `CLAUDE_README.md`), and eleven more laws were added under the inclusion rule; 134 records in b09b38e and b89e4d6. D-030 adds records for changing laws that have no page.
 - **Context:** The owner asked that when an NDAA changed a law, the wiki explain what changed and through what pipeline, with links. The owner then set two rules for all laws: a superseded act must say what superseded it, and if an act was changed by later legislation, the wiki must describe the change, name the law, and include that law if it is not already in the wiki.
 - **Decision:**
   - Each change is a record: the changed entry, the changing law, section, Statutes at Large page, action (enacted, amended, extended, codified, restated, repealed, superseded, clarified), and what changed. Statute pages show "Changes by later laws"; the changing law's page shows "Changes it made to other laws."
@@ -230,10 +230,42 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-027: Graphs hold still, and each statute page has its own graph
 
 - **Date:** 2026-12-10
-- **Status:** Accepted. Implemented in `natsec-wiki/assets/graph.js`, `R/helpers.R` (`mini_graph()`), `R/build_pages.R` (`statute_graph_md()`), `assets/statute-graph.js`, `assets/vis/vis-network.min.js`, `styles.scss`, and `_quarto.yml` (resources); not yet committed.
+- **Status:** Accepted. Implemented in `natsec-wiki/assets/graph.js`, `R/helpers.R` (`mini_graph()`), `R/build_pages.R` (`statute_graph_md()`), `assets/statute-graph.js`, `assets/vis/vis-network.min.js`, `styles.scss`, and `_quarto.yml` (resources); committed in 34d04bc. Extended by D-031.
 - **Context:** The owner did not like the knowledge graph moving without input, and asked for each statute's own graph on its page, below "Connections", with a link to the main graph in place of the "See this statute in the knowledge graph" line.
 - **Decision:**
   - Every graph computes its layout once and then turns physics off, so nodes move only when the reader drags them. The main graph also keeps physics off when switching back from the layered view.
   - Each statute page has a "Knowledge graph" section: the law, every law and court case linked to it, and the links among them, with a legend and a link to `graph.html?focus=<id>`. Shapes and colors match the main graph. The site-wide current-law switch hides repealed and superseded laws in it, except the page's own law.
   - The statute graphs are written into each page as JSON and drawn by `assets/statute-graph.js` with a vendored copy of vis-network, rather than by an R chunk per page, which would add several minutes to every render.
 - **Consequences:** `assets/vis/vis-network.min.js` is a copy of the library the visNetwork R package ships (dual Apache 2.0 and MIT licensed); refresh it if the package's copy changes. The main and unit-page graphs still use the R package's own copy.
+
+## D-028: A short list of executive orders; signing statements as notes
+
+- **Date:** 2026-12-10, extended 2026-12-11
+- **Status:** Accepted. `data/statutes/11_executive_orders.yml` and the `order` layer; three orders in 0f3f3f9, six more on December 11, 2026.
+- **Context:** The owner asked whether the wiki should include signing statements and executive orders, then whether the first three orders were the only ones that matter.
+- **Decision:** An order gets a page only if a law here depends on it or no statute covers its subject. Nine have pages: 12333, 13224, 13526, 13603, 13637, 13818, 13873, 14086, and 14117. Signing statements never get pages; one neutral sentence, linked to GovInfo, goes on the law or change it concerns.
+- **Consequences:** Any President can change an order, so all nine are on the watch list. EO 14105 stays out because the COINS Act is taking over its program.
+
+## D-029: Link readable text beside the official copy
+
+- **Date:** 2026-12-10
+- **Status:** Accepted. `data/text_links.csv`, `R/helpers.R` (`plaw_text_url()`, `readable_text()`, `stat_pdfs`); committed in 0f3f3f9.
+- **Context:** Many enacted-text links open scanned pages. The owner asked for an additional, machine-readable link, keeping the original.
+- **Decision:** The bar under the title keeps the official link, marked "scan" where it is one, and adds "Readable text": GovInfo's web text since 1995, or else a listed compilation or transcription. Some of those are not official, so staff should cite the original.
+- **Consequences:** Six laws have only a scan. When GovInfo posts Statutes at Large volumes 139 and 140, drop their rows from `stat_pdfs`.
+
+## D-030: Record the main changes to each law, and say so
+
+- **Date:** 2026-12-10, extended 2026-12-11
+- **Status:** Accepted; committed in 8648c72. The five pages were added December 11, 2026.
+- **Context:** The owner asked whether the wiki had every amendment to every statute. It did not, and the pages did not say so. D-024 says any law that changed an entry becomes an entry; applying it to this research would have added 72 pages, many for omnibus acts that touched one section.
+- **Decision:** Each statute page says it lists the main changes, not every amendment, and links GovInfo's U.S. Code, whose notes list them all. A changing law may be named in a record without a page. The owner chose to add pages for five: the 1988 trade act, the 2007 9/11 Commission act, the FY2010 intelligence authorization, the Internal Security Act of 1950, and the Nuclear Proliferation Prevention Act of 1994.
+- **Consequences:** 68 changing laws are named without pages. A later page means changing its records from `law` to `by`; the build stops if one is missed.
+
+## D-031: One color per relationship, and Ctrl-click to grow the network
+
+- **Date:** 2026-12-10
+- **Status:** Accepted. `R/helpers.R` (`relation_colors`, `relation_key()`, `graph_tip_style`), `_includes/site.html` (`wikiGraphLines()`), `assets/graph.js`; committed in 8648c72.
+- **Context:** The owner could not tell the arrows apart, found the legend arrows too small and the popup hidden behind the panel, and wanted to follow paths by selecting several laws.
+- **Decision:** Each relationship has its own bright color, checked with the data-viz palette validator across all pairs; court rulings are ink and loose links gray. Lines stay about two pixels wide at any zoom. On the main graph, Ctrl-click (Command on a Mac; press and hold on a phone) adds a law's connections to those shown, but only if that law is already highlighted, so the picked laws always form one network.
+- **Consequences:** A new relation needs a color that passes the validator with the rest. Taking a law off also takes off any that only it connected.

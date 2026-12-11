@@ -63,7 +63,7 @@ Added Title VIII (50 U.S.C. 4581 to 4589), which lets the Treasury Department pr
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 26 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 31 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (35 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd), [Defense Production Act](dpa-1950.qmd), [IEEPA](ieepa-1977.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

@@ -92,7 +92,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("fisa-1978", "patriot-2001", "fisa-amendments-2008", "usa-freedom-2015", "risaa-2024", "eo-12333", "cisa-2015", "cisa-act-2018", "hsa-2002", "nsa-1947", "paa-2007", "fisa-reauth-2012", "fisa-reauth-2017")
+unit_ids <- c("fisa-1978", "patriot-2001", "fisa-amendments-2008", "usa-freedom-2015", "risaa-2024", "eo-12333", "cisa-2015", "cisa-act-2018", "hsa-2002", "nsa-1947", "paa-2007", "fisa-reauth-2012", "fisa-reauth-2017", "eo-14086")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -111,6 +111,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Protect America Act](../../statutes/paa-2007.qmd){.subj}: A temporary law that let the Director of National Intelligence and the Attorney General authorize, for up to a year, collection of foreign intelligence about people reasonably believed to be outside the United States, with the help of communications providers and without individual court orders.
 - [FISA reauthorization (2012)](../../statutes/fisa-reauth-2012.qmd){.subj}: Extended Title VII of FISA, including Section 702, for five years, from December 31, 2012 to December 31, 2017, without other changes.
 - [FISA reauthorization (2017)](../../statutes/fisa-reauth-2017.qmd){.subj}: Extended Title VII of FISA, including Section 702, for six years and added rules: querying procedures, a bar on 'abouts' collection without notice to Congress, and more oversight and reporting.
+- [EO 14086 (surveillance limits)](../../statutes/eo-14086.qmd){.subj}: Limits electronic surveillance abroad, for foreigners as well as Americans. President Biden's 2022 order requires signals intelligence to be necessary and proportionate, lists what it may and may not be used for, and lets people in approved countries have a complaint reviewed by a special court in the Justice Department.
 
 ## Key terms
 

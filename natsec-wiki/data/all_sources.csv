@@ -1,4 +1,7 @@
 group,context,type,label,url,official
+Statute,9/11 Commission Act (2007),"Current U.S. Code (GovInfo, official)",6 U.S.C. 1101 et seq.,https://www.govinfo.gov/link/uscode/6/1101?link-type=html,TRUE
+Statute,9/11 Commission Act (2007),"Enacted text (GovInfo, official)",Pub. L. 110-53,https://www.govinfo.gov/link/plaw/110/public/53,TRUE
+Statute,9/11 Commission Act (2007),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-110publ53/html/PLAW-110publ53.htm#:~:text=Page%20121%20STAT.%20266,TRUE
 Statute,Atomic Energy Act,"Current U.S. Code (GovInfo, official)",42 U.S.C. 2011 et seq.,https://www.govinfo.gov/link/uscode/42/2011?link-type=html,TRUE
 Statute,Atomic Energy Act,"Enacted text (GovInfo, official)",68 Stat. 919,https://www.govinfo.gov/link/statute/68/919,TRUE
 Statute,Atomic Energy Act,Readable text,"GovInfo, as amended (PDF)",https://www.govinfo.gov/content/pkg/COMPS-1630/pdf/COMPS-1630.pdf,TRUE
@@ -137,12 +140,33 @@ Statute,Excess Defense Articles,Official government source,"GovInfo, 22 U.S.C. 2
 Statute,EO 12333 (intelligence),Official government source,"Federal Register, Executive Order 13470, the 2008 amendments",https://www.govinfo.gov/link/fr/73/45325,TRUE
 Statute,EO 12333 (intelligence),"Order as issued (GovInfo, official)",46 Fed. Reg. 59941,https://www.govinfo.gov/link/fr/46/59941,TRUE
 Statute,EO 12333 (intelligence),Readable text,"GovInfo, as amended",https://www.govinfo.gov/link/uscode/50/3001?link-type=html#:~:text=Ex.%20Ord.%20No.%2012333.%20United%20States%20Intelligence%20Activities,TRUE
+Statute,EO 13224 (terrorism),Official government source,"Federal Register, Executive Order 13886, the 2019 amendments",https://www.govinfo.gov/link/fr/84/48041,TRUE
+Statute,EO 13224 (terrorism),Official government source,"Federal Register, Continuation of the National Emergency With Respect to Persons Who Commit, Threaten To Commit, or Support Terrorism (September 11, 2026)",https://www.govinfo.gov/link/fr/91/58805,TRUE
+Statute,EO 13224 (terrorism),"Order as issued (GovInfo, official)",66 Fed. Reg. 49079,https://www.govinfo.gov/link/fr/66/49079,TRUE
+Statute,EO 13224 (terrorism),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2001-09-25/html/01-24205.htm,TRUE
 Statute,EO 13526 (classification),Official government source,"National Archives, Information Security Oversight Office, Notice 2026-04 (August 3, 2026)",https://www.archives.gov/files/isoo/notices/isoo-notice-2026-04-agencies-eligible-to-receive-referrals-from-automatic-declassification-at-25-50-and-75-years-update-508.pdf,TRUE
 Statute,EO 13526 (classification),"Order as issued (GovInfo, official)",75 Fed. Reg. 707,https://www.govinfo.gov/link/fr/75/707,TRUE
 Statute,EO 13526 (classification),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2010-01-05/html/E9-31418.htm,TRUE
+Statute,EO 13603 (defense industry),Official government source,"Federal Register, Executive Order 14391 (March 13, 2026)",https://www.govinfo.gov/link/fr/91/13199,TRUE
+Statute,EO 13603 (defense industry),Official government source,"Federal Register, Executive Order 14427 (September 8, 2026)",https://www.govinfo.gov/link/fr/91/58007,TRUE
+Statute,EO 13603 (defense industry),"Order as issued (GovInfo, official)",77 Fed. Reg. 16651,https://www.govinfo.gov/link/fr/77/16651,TRUE
+Statute,EO 13603 (defense industry),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2012-03-22/html/2012-7019.htm,TRUE
+Statute,EO 13637 (arms exports),Official government source,"Federal Register, Executive Order 14383 (February 6, 2026)",https://www.govinfo.gov/link/fr/91/6497,TRUE
+Statute,EO 13637 (arms exports),"Order as issued (GovInfo, official)",78 Fed. Reg. 16129,https://www.govinfo.gov/link/fr/78/16129,TRUE
+Statute,EO 13637 (arms exports),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2013-03-13/html/2013-05967.htm,TRUE
 Statute,EO 13818 (human rights),Official government source,"Federal Register, Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption (November 30, 2026)",https://www.govinfo.gov/link/fr/91/79459,TRUE
 Statute,EO 13818 (human rights),"Order as issued (GovInfo, official)",82 Fed. Reg. 60839,https://www.govinfo.gov/link/fr/82/60839,TRUE
 Statute,EO 13818 (human rights),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2017-12-26/html/2017-27925.htm,TRUE
+Statute,EO 13873 (tech supply chain),Official government source,"Federal Register, Securing the Supply Chain: Connected Vehicles, final rule (January 16, 2025)",https://www.govinfo.gov/link/fr/90/5360,TRUE
+Statute,EO 13873 (tech supply chain),Official government source,"Federal Register, Continuation of the National Emergency With Respect to the Technology Supply Chain (May 11, 2026)",https://www.govinfo.gov/link/fr/91/27181,TRUE
+Statute,EO 13873 (tech supply chain),"Order as issued (GovInfo, official)",84 Fed. Reg. 22689,https://www.govinfo.gov/link/fr/84/22689,TRUE
+Statute,EO 13873 (tech supply chain),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2019-05-17/html/2019-10538.htm,TRUE
+Statute,EO 14086 (surveillance limits),Official government source,"Federal Register, Data Protection Review Court, final rule (October 14, 2022)",https://www.govinfo.gov/link/fr/87/62303,TRUE
+Statute,EO 14086 (surveillance limits),"Order as issued (GovInfo, official)",87 Fed. Reg. 62283,https://www.govinfo.gov/link/fr/87/62283,TRUE
+Statute,EO 14086 (surveillance limits),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2022-10-14/html/2022-22531.htm,TRUE
+Statute,EO 14117 (bulk data),Official government source,"Federal Register, the Justice Department's final rule (January 8, 2025)",https://www.govinfo.gov/link/fr/90/1636,TRUE
+Statute,EO 14117 (bulk data),"Order as issued (GovInfo, official)",89 Fed. Reg. 15421,https://www.govinfo.gov/link/fr/89/15421,TRUE
+Statute,EO 14117 (bulk data),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/FR-2024-03-01/html/2024-04573.htm,TRUE
 Statute,Espionage Act,"Current U.S. Code (GovInfo, official)",18 U.S.C. 792-798,https://www.govinfo.gov/link/uscode/18/793?link-type=html,TRUE
 Statute,Espionage Act,"Enacted text (GovInfo, official)",40 Stat. 217,https://www.govinfo.gov/link/statute/40/217,TRUE
 Statute,Espionage Act,Readable text,18 U.S.C. ch. 37 (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap37.htm,TRUE
@@ -222,6 +246,9 @@ Statute,Homeland Security Act,Readable text,GovInfo web page,https://www.govinfo
 Statute,Hughes-Ryan Amendment,"Enacted text (GovInfo, official)",88 Stat. 1795,https://www.govinfo.gov/link/statute/88/1795,TRUE
 Statute,"Intelligence Authorization Act, FY1991","Current U.S. Code (GovInfo, official)",50 U.S.C. 3091-3093,https://www.govinfo.gov/link/uscode/50/3093?link-type=html,TRUE
 Statute,"Intelligence Authorization Act, FY1991","Enacted text (GovInfo, official)",105 Stat. 429,https://www.govinfo.gov/link/statute/105/429,TRUE
+Statute,Intelligence Authorization (FY2010),"Current U.S. Code (GovInfo, official)","50 U.S.C. 3033, 3093",https://www.govinfo.gov/link/uscode/50/3033?link-type=html,TRUE
+Statute,Intelligence Authorization (FY2010),"Enacted text (GovInfo, official)",Pub. L. 111-259,https://www.govinfo.gov/link/plaw/111/public/259,TRUE
+Statute,Intelligence Authorization (FY2010),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-111publ259/html/PLAW-111publ259.htm#:~:text=Page%20124%20STAT.%202654,TRUE
 Statute,Intelligence Authorization (FY2026),"Current U.S. Code (GovInfo, official)","50 U.S.C. 3024, 3057",https://www.govinfo.gov/link/uscode/50/3024?link-type=html,TRUE
 Statute,Intelligence Authorization (FY2026),"Enacted text (GovInfo, official)",Pub. L. 119-60,https://www.govinfo.gov/link/plaw/119/public/60,TRUE
 Statute,Intelligence Authorization (FY2026),Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201606,TRUE
@@ -254,6 +281,8 @@ Statute,Insurrection Act,"Enacted text (GovInfo, official)",2 Stat. 443,https://
 Statute,Insurrection Act,Readable text,10 U.S.C. ch. 13 (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap13.htm,TRUE
 Statute,Intel Oversight Act,"Current U.S. Code (GovInfo, official)",50 U.S.C. 3091-3093,https://www.govinfo.gov/link/uscode/50/3091?link-type=html,TRUE
 Statute,Intel Oversight Act,"Enacted text (GovInfo, official)",94 Stat. 1975,https://www.govinfo.gov/link/statute/94/1975,TRUE
+Statute,Internal Security Act,"Current U.S. Code (GovInfo, official)","50 U.S.C. 783, 797",https://www.govinfo.gov/link/uscode/50/783?link-type=html,TRUE
+Statute,Internal Security Act,"Enacted text (GovInfo, official)",64 Stat. 987,https://www.govinfo.gov/link/statute/64/987,TRUE
 Statute,Iran Sanctions Act,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1701 note,https://www.govinfo.gov/link/uscode/50/1701?link-type=html,TRUE
 Statute,Iran Sanctions Act,"Enacted text (GovInfo, official)",Pub. L. 104-172,https://www.govinfo.gov/link/plaw/104/public/172,TRUE
 Statute,Iran Sanctions Act,Official government source,"GovInfo, Pub. L. 119-111, Sec. 201 (Lindsey O. Graham Sanctioning Russia and Iran Act of 2026)",https://www.govinfo.gov/link/plaw/119/public/111,TRUE
@@ -313,6 +342,8 @@ Statute,Nuclear Non-Proliferation Act,"Enacted text (GovInfo, official)",92 Stat
 Statute,Nuclear Non-Proliferation Act,Readable text,22 U.S.C. ch. 47 (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap47.htm,TRUE
 Statute,Non-Detention Act,"Current U.S. Code (GovInfo, official)",18 U.S.C. 4001(a),https://www.govinfo.gov/link/uscode/18/4001?link-type=html,TRUE
 Statute,Non-Detention Act,"Enacted text (GovInfo, official)",85 Stat. 347,https://www.govinfo.gov/link/statute/85/347,TRUE
+Statute,Proliferation Prevention Act,"Current U.S. Code (GovInfo, official)",22 U.S.C. 6301 et seq.,https://www.govinfo.gov/link/uscode/22/6301?link-type=html,TRUE
+Statute,Proliferation Prevention Act,"Enacted text (GovInfo, official)",108 Stat. 507,https://www.govinfo.gov/link/statute/108/507,TRUE
 Statute,National Security Act,"Current U.S. Code (GovInfo, official)",50 U.S.C. 3001 et seq.,https://www.govinfo.gov/link/uscode/50/3002?link-type=html,TRUE
 Statute,National Security Act,"Enacted text (GovInfo, official)",61 Stat. 495,https://www.govinfo.gov/link/statute/61/495,TRUE
 Statute,National Security Act,Readable text,"GovInfo, as amended (PDF)",https://www.govinfo.gov/content/pkg/COMPS-1493/pdf/COMPS-1493.pdf,TRUE
@@ -322,6 +353,8 @@ Statute,Nunn-Cohen Amendment,"Current U.S. Code (GovInfo, official)",10 U.S.C. 1
 Statute,Nunn-Cohen Amendment,"Enacted text (GovInfo, official)",100 Stat. 3816,https://www.govinfo.gov/link/statute/100/3816,TRUE
 Statute,Nunn-Lugar Act,"Current U.S. Code (GovInfo, official)",22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq.,https://www.govinfo.gov/link/uscode/22/2551?link-type=html,TRUE
 Statute,Nunn-Lugar Act,"Enacted text (GovInfo, official)",105 Stat. 1691,https://www.govinfo.gov/link/statute/105/1691,TRUE
+Statute,1988 trade act,"Current U.S. Code (GovInfo, official)",19 U.S.C. 2901 et seq.,https://www.govinfo.gov/link/uscode/19/2901?link-type=html,TRUE
+Statute,1988 trade act,"Enacted text (GovInfo, official)",102 Stat. 1107,https://www.govinfo.gov/link/statute/102/1107,TRUE
 Statute,Protect America Act,"Enacted text (GovInfo, official)",Pub. L. 110-55,https://www.govinfo.gov/link/plaw/110/public/55,TRUE
 Statute,Protect America Act,Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-110publ55/html/PLAW-110publ55.htm#:~:text=Page%20121%20STAT.%20552,TRUE
 Statute,USA PATRIOT Act,"Enacted text (GovInfo, official)",Pub. L. 107-56,https://www.govinfo.gov/link/plaw/107/public/56,TRUE

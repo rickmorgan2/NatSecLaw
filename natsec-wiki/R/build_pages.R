@@ -98,7 +98,8 @@ stopifnot(
   "change by a law with no page needs its date and a public law number or Statutes at Large cite" =
     all(!is.na(changes$date[no_page]) & (!is.na(changes$law_no[no_page]) | !is.na(changes$stat[no_page]))),
   "change names a law that has a page; use its wiki id" = 
-    !any(stats::na.omit(changes$law_no) %in% c(statutes$public_law[statutes$layer != "provision"], acts$public_law)),
+    # the 1994 nuclear act is one title of Pub. L. 103-236, whose other titles have no page
+    !any(stats::na.omit(changes$law_no) %in% setdiff(c(statutes$public_law[statutes$layer != "provision"], acts$public_law), "103-236")),
   "unknown action in changes.yml" = all(changes$action %in% names(change_actions)),
   "NDAA change without a fiscal year in ndaa_acts.yml" = all(changes$fy[is_ndaa] %in% acts$fy),
   "fiscal year or route on a change that is not an NDAA" = all(is.na(changes$fy[!is_ndaa]) & is.na(changes$route[!is_ndaa])),

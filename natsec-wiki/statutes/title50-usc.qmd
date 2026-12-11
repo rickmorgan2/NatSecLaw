@@ -48,6 +48,7 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 | [Selective Service Act](selective-service-1948.qmd){.subj} | 1948 | 50 U.S.C. 3801 et seq. | Partly expired |
 | [CIA Act](cia-act-1949.qmd){.subj} | 1949 | 50 U.S.C. 3501-3523 | In force |
 | [Defense Production Act](dpa-1950.qmd){.subj} | 1950 | 50 U.S.C. 4501 et seq. | Partly expired |
+| [Internal Security Act](internal-security-1950.qmd){.subj} | 1950 | 50 U.S.C. 783, 797 | Partly expired |
 | [NDAA (annual)](ndaa-annual.qmd){.subj} | 1961 | Title 10 U.S.C. (various) | In force |
 | [War Powers Resolution](wpr-1973.qmd){.subj} | 1973 | 50 U.S.C. 1541-1550 | In force |
 | [National Emergencies Act](nea-1976.qmd){.subj} | 1976 | 50 U.S.C. 1601-1651 | In force |
@@ -68,6 +69,7 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 | [IEEPA Enhancement Act (2007)](ieepa-enhancement-2007.qmd){.subj} | 2007 | 50 U.S.C. 1705 | In force |
 | [Protect America Act](paa-2007.qmd){.subj} | 2007 | formerly 50 U.S.C. 1805a-1805c | Superseded |
 | [FISA Amendments Act (702)](fisa-amendments-2008.qmd){.subj} | 2008 | 50 U.S.C. 1881-1881g | Lapsed |
+| [Intelligence Authorization (FY2010)](iaa-2010.qmd){.subj} | 2010 | 50 U.S.C. 3033, 3093 | In force |
 | [USA FREEDOM Act](usa-freedom-2015.qmd){.subj} | 2015 | NA | Partly expired |
 | [Iran Sanctions Extension Act](isa-extension-2016.qmd){.subj} | 2016 | 50 U.S.C. 1701 note | Superseded |
 | [Export Control Reform Act](ecra-2018.qmd){.subj} | 2018 | 50 U.S.C. 4801-4852 | In force |
@@ -78,7 +80,7 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (29 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes), [Intelligence and surveillance](index.html?topic=intelligence) (31 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (35 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

@@ -207,7 +207,7 @@
     The Defense Department agency that administers Foreign Military Sales, Foreign
     Military Financing, IMET, excess defense articles, and most Title 10 security
     cooperation programs. Sends major arms sale notifications to Congress.
-  statutes: [fms, fmf, imet, eda-516, aeca-1976, seccoop-2016]
+  statutes: [fms, fmf, imet, eda-516, aeca-1976, seccoop-2016, eo-13637]
   source: {label: "Defense Security Cooperation Agency", url: "https://www.dsca.mil"}
 
 - id: cp-coe
@@ -229,7 +229,7 @@
     assistance policy, including FMF and peacekeeping funds, and on arms transfer
     policy; its Directorate of Defense Trade Controls licenses commercial arms
     exports under the International Traffic in Arms Regulations.
-  statutes: [aeca-1976, fmf, fms, imet, pko-551]
+  statutes: [aeca-1976, fmf, fms, imet, pko-551, eo-13637]
   source: {label: "Directorate of Defense Trade Controls", url: "https://www.pmddtc.state.gov"}
 
 - id: odni
@@ -240,7 +240,7 @@
     Created in 2004 to head the intelligence community, a role the CIA director had
     held. The Director of National Intelligence is the President's principal
     intelligence adviser and builds the national intelligence budget.
-  statutes: [irtpa-2004, nsa-1947, eo-12333]
+  statutes: [irtpa-2004, nsa-1947, eo-12333, eo-14086, iaa-2010]
   source: {label: "GovInfo, 50 U.S.C. 3023", url: "https://www.govinfo.gov/link/uscode/50/3023?link-type=html"}
 
 - id: cia
@@ -272,7 +272,7 @@
   role: >-
     Administers and enforces most U.S. sanctions programs, including those under
     IEEPA, and maintains the Specially Designated Nationals list.
-  statutes: [ieepa-1977, twea-1917, glomag-2016, caatsa-2017, helms-burton-1996, eo-13818]
+  statutes: [ieepa-1977, twea-1917, glomag-2016, caatsa-2017, helms-burton-1996, eo-13818, eo-13224]
   source: {label: "Office of Foreign Assets Control", url: "https://ofac.treasury.gov"}
 
 - id: bis
@@ -283,7 +283,7 @@
     Administers export controls on dual-use and less sensitive military items under
     the Export Control Reform Act, including the Entity List, and conducts Section
     232 investigations.
-  statutes: [ecra-2018, sec232-1962]
+  statutes: [ecra-2018, sec232-1962, eo-13873]
   source: {label: "Bureau of Industry and Security", url: "https://www.bis.gov"}
 
 - id: cfius
@@ -294,7 +294,7 @@
     The interagency committee, chaired by the Treasury Secretary, that reviews
     foreign investments in U.S. businesses and real estate for national security
     risks. FIRRMA widened its reach in 2018.
-  statutes: [dpa-1950, firrma-2018]
+  statutes: [dpa-1950, firrma-2018, omnibus-trade-1988]
   source: {label: "Department of the Treasury, CFIUS", url: "https://home.treasury.gov/policy-issues/international/the-committee-on-foreign-investment-in-the-united-states-cfius"}
 
 - id: dhs
@@ -305,7 +305,7 @@
     Created in 2002 by combining 22 agencies. Leads on border security, critical
     infrastructure protection, and civilian cybersecurity through its Cybersecurity
     and Infrastructure Security Agency.
-  statutes: [hsa-2002, cisa-2015]
+  statutes: [hsa-2002, cisa-2015, 911-act-2007]
   source: {label: "GovInfo, 6 U.S.C. 111", url: "https://www.govinfo.gov/link/uscode/6/111?link-type=html"}
 
 # Courts --------------------------------------------------------------------------------------

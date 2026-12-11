@@ -92,7 +92,7 @@ Remade the Chairman of the Joint Chiefs of Staff, a post the 1949 act created to
 
 ## Where it sits
 
-- **Topic.** [Defense organization](index.html?topic=organization) (18 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Defense organization](index.html?topic=organization) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Security Act](nsa-1947.qmd), [DoD Reorganization Act (1958)](dod-reorg-1958.qmd), [Title 10 U.S.C.](title10-usc.qmd), [NSA Amendments (1949)](nsa-amendments-1949.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

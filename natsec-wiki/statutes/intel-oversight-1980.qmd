@@ -65,7 +65,7 @@ Ended reporting of covert operations to as many as eight committees: each operat
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (27 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (31 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Hughes-Ryan Amendment](hughes-ryan-1974.qmd), [National Security Act](nsa-1947.qmd).
 - **Built upon by.** [Intelligence Authorization Act, FY1991](iaa-1991.qmd).

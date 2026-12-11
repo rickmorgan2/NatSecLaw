@@ -32,7 +32,8 @@
     Statutes leave much of intelligence work to the President, and this order fills the
     space. It rests on the [[nsa-1947]] and the President's constitutional powers, uses the
     covert action rules of the [[iaa-1991]], and leaves electronic surveillance inside the
-    United States to [[fisa-1978|FISA]]. Because it is an order, a President can rewrite it
+    United States to [[fisa-1978|FISA]]. Since 2022 [[eo-14086|Executive Order 14086]] has
+    added privacy limits on signals intelligence. Because it is an order, a President can rewrite it
     without Congress, though the intelligence committees oversee what is done under it
     ([[intel-oversight-1980]]).
   tags: [executive order, intelligence community, U.S. persons, assassination ban, covert action]
@@ -113,3 +114,223 @@
   sources:
     - label: "Federal Register, Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption (November 30, 2026)"
       url: "https://www.govinfo.gov/link/fr/91/79459"
+
+- id: eo-13224
+  title: "Executive Order 13224, Blocking Property and Prohibiting Transactions With Persons Who Commit, Threaten To Commit, or Support Terrorism"
+  short: "EO 13224 (terrorism)"
+  year: 2001
+  enacted: "2001-09-23"
+  topics: [emergencies]
+  layer: order
+  fr: "66 Fed. Reg. 49079"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force as amended, most importantly by Executive Order 13886 in 2019, which rewrote
+    section 1. The President renewed the national emergency it rests on for another year on
+    September 11, 2026 (91 Fed. Reg. 58805).
+  summary: >-
+    The main U.S. sanctions program against terrorists. President Bush's order, signed 12
+    days after the September 11 attacks, declares a national emergency and freezes the
+    property of people and groups the State or Treasury Department names. Those on the list
+    are called Specially Designated Global Terrorists.
+  provisions:
+    - "Sec. 1(a)(ii): the Secretary of State may name foreign persons who have committed or tried to commit terrorism, pose a significant risk of doing so, or trained for it, and leaders of groups already named."
+    - "Sec. 1(a)(iii): the Treasury Secretary may name those who support, act for, are owned by, or lead a person already named."
+    - "Sec. 1(b), added in 2019: the Treasury Secretary may cut a foreign bank off from U.S. accounts for knowingly handling significant transactions for a named person."
+    - "Sec. 2: bars Americans from dealing in blocked property, including by giving money, goods, or services."
+    - "Sec. 3(d): defines terrorism as a violent or dangerous act that appears meant to intimidate a population or to influence or affect a government."
+    - "Sec. 4: closes the IEEPA exception for humanitarian donations to anyone on the list."
+  significance: >-
+    It reaches further than the other terrorism list. Designation as a foreign terrorist
+    organization under the [[aedpa-1996]] covers foreign groups and makes supporting them a
+    crime; this order also covers individuals, companies, and financiers, on findings the
+    executive branch makes alone. It runs on [[ieepa-1977|IEEPA]], an emergency under the
+    [[nea-1976]], and section 5 of the [[unpa-1945]], because the United Nations imposes
+    terrorism sanctions too. Since 2025 the government has also used it against drug cartels
+    (Executive Order 14157).
+  tags: [executive order, sanctions, terrorism, terrorist financing, national emergency, Treasury Department]
+  sources:
+    - label: "Federal Register, Executive Order 13886, the 2019 amendments"
+      url: "https://www.govinfo.gov/link/fr/84/48041"
+    - label: "Federal Register, Continuation of the National Emergency With Respect to Persons Who Commit, Threaten To Commit, or Support Terrorism (September 11, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/58805"
+
+- id: eo-13603
+  title: "Executive Order 13603, National Defense Resources Preparedness"
+  short: "EO 13603 (defense industry)"
+  year: 2012
+  enacted: "2012-03-16"
+  topics: [emergencies, organization]
+  layer: order
+  fr: "77 Fed. Reg. 16651"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force as amended, most recently on March 13 and September 8, 2026 (Executive Orders
+    14391 and 14427), which gave the Interior and Energy Departments more say over energy
+    supplies. Most of the powers it hands out expire when the Defense Production Act's do.
+  summary: >-
+    Decides which agency may use which Defense Production Act power. The act gives its powers
+    to the President; President Obama's 2012 order passes them to the departments, so that
+    Energy handles energy, Health and Human Services handles health resources, and so on.
+  provisions:
+    - "Sec. 201: divides the power to put government orders first and to allocate materials among six departments by subject: Agriculture (food), Energy (with Interior since 2026), Health and Human Services (health), Transportation (civil transportation), Defense (water), and Commerce (everything else)."
+    - "Sec. 202: the power may be used only for programs that Defense, Energy or Interior, or Homeland Security has found in writing to be necessary or appropriate to the national defense."
+    - "Sec. 201(e): controlling how a material is distributed in the civilian market takes a finding the President approves."
+    - "Secs. 301 to 303: agencies that buy for national defense may make loans, guarantee loans, and commit to purchases that expand production."
+    - "Sec. 701: the Defense Production Act Committee, 17 department and agency heads, advises the President and reports to Congress."
+  significance: >-
+    The [[dpa-1950]] tells you what the government can do to private industry; this order tells
+    you who can do it. A request to use the act usually starts with the department named here,
+    so it is the first place to look when an agency says it is invoking the act.
+  tags: [executive order, Defense Production Act, industrial base, priorities and allocations, energy]
+  sources:
+    - label: "Federal Register, Executive Order 14391 (March 13, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/13199"
+    - label: "Federal Register, Executive Order 14427 (September 8, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/58007"
+
+- id: eo-13637
+  title: "Executive Order 13637, Administration of Reformed Export Controls"
+  short: "EO 13637 (arms exports)"
+  year: 2013
+  enacted: "2013-03-08"
+  topics: [arms-technology]
+  layer: order
+  fr: "78 Fed. Reg. 16129"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force as amended on February 6, 2026 by Executive Order 14383, which gave the State
+    Department the job of notifying Congress of government arms sales, a job the order had
+    given the Defense Department.
+  summary: >-
+    Divides the President's power over arms exports between the State and Defense
+    Departments. State decides whether a sale or export should happen, licenses commercial
+    exports, and notifies Congress; Defense carries out government sales and runs the
+    financing.
+  provisions:
+    - "Sec. 2(b): the Secretary of State supervises all arms sales and exports, including whether to sell to a country and how much."
+    - "Sec. 1(c)-(e): the Secretary of Defense runs government sales (Foreign Military Sales) and, consulting State and Treasury, their financing (Foreign Military Financing)."
+    - "Sec. 1(k), rewritten in 2026: the Secretary of State makes the notices of proposed sales that section 36 of the Arms Export Control Act requires."
+    - "Sec. 1(n): the Secretary of State licenses commercial exports of defense articles; changes to the list of controlled items need the Secretary of Defense's agreement. The Attorney General controls permanent imports."
+    - "Sec. 1(p): State monitors how buyers use commercial exports, and Defense how they use government sales."
+  significance: >-
+    The [[aeca-1976]] gives nearly every power to 'the President'; this order says who uses
+    each one, which is why arms sales involve two departments. It explains the split behind
+    [[fms]] and [[fmf]]: the State Department's decision, the Defense Department's execution.
+    The 2026 change is part of an order directing that arms sales be used to expand U.S.
+    defense production.
+  tags: [executive order, arms exports, delegation, State Department, Defense Department, congressional notification]
+  sources:
+    - label: "Federal Register, Executive Order 14383 (February 6, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/6497"
+
+- id: eo-13873
+  title: "Executive Order 13873, Securing the Information and Communications Technology and Services Supply Chain"
+  short: "EO 13873 (tech supply chain)"
+  year: 2019
+  enacted: "2019-05-15"
+  topics: [arms-technology, emergencies]
+  layer: order
+  fr: "84 Fed. Reg. 22689"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. On May 11, 2026 the President continued the national emergency it rests on for
+    another year (91 Fed. Reg. 27181). Executive Order 14117 widened that emergency in 2024.
+  summary: >-
+    Lets the Commerce Department block Americans from buying or using technology made by a
+    foreign adversary. President Trump's 2019 order covers hardware, software, and services
+    for processing or sending information, where a deal poses an undue or unacceptable risk
+    to national security.
+  provisions:
+    - "Sec. 1(a): bars a transaction when the Secretary of Commerce, consulting other departments, finds that the technology comes from a company owned, controlled, or directed by a foreign adversary and that it poses an undue risk of sabotage or of catastrophic harm to infrastructure, or another unacceptable risk to national security."
+    - "Sec. 1(b): Commerce may approve a deal on conditions that reduce the risk."
+    - "Sec. 2(b): Commerce may by rule name adversaries, single out technologies, and license exceptions. Its rules are at 15 CFR Part 791."
+    - "Sec. 3(b): a foreign adversary is a foreign government or person whose long-term pattern or serious instances of conduct harm U.S. national security."
+    - "Sec. 5: yearly intelligence assessments of the threat."
+  significance: >-
+    Earlier tools reach a foreign company's investment ([[firrma-2018|CFIUS]]) or U.S. exports
+    ([[ecra-2018]]); this one reaches what Americans buy and use. It rests on
+    [[ieepa-1977|IEEPA]] and an emergency under the [[nea-1976]]. Commerce used it in 2025 to
+    bar connected cars and car parts tied to China or Russia (90 Fed. Reg. 5360).
+  tags: [executive order, technology, supply chain, China, Commerce Department, national emergency]
+  sources:
+    - label: "Federal Register, Securing the Supply Chain: Connected Vehicles, final rule (January 16, 2025)"
+      url: "https://www.govinfo.gov/link/fr/90/5360"
+    - label: "Federal Register, Continuation of the National Emergency With Respect to the Technology Supply Chain (May 11, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/27181"
+
+- id: eo-14086
+  title: "Executive Order 14086, Enhancing Safeguards for United States Signals Intelligence Activities"
+  short: "EO 14086 (surveillance limits)"
+  year: 2022
+  enacted: "2022-10-07"
+  topics: [intelligence]
+  layer: order
+  fr: "87 Fed. Reg. 62283"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. A search of the Federal Register on December 11, 2026 found no order that amends
+    or revokes it.
+  summary: >-
+    Limits electronic surveillance abroad, for foreigners as well as Americans. President
+    Biden's 2022 order requires signals intelligence to be necessary and proportionate,
+    lists what it may and may not be used for, and lets people in approved countries have a
+    complaint reviewed by a special court in the Justice Department.
+  provisions:
+    - "Sec. 2(a): collection must be necessary to advance a validated intelligence priority and proportionate to it, taking account of everyone's privacy, whatever their nationality."
+    - "Sec. 2(b): 12 permitted purposes, such as understanding foreign governments, countering terrorism, and stopping weapons proliferation. Never allowed: suppressing dissent, disadvantaging people for their race, gender, sexual orientation, or religion, or helping U.S. companies compete."
+    - "Sec. 2(c)(ii): bulk collection only when targeted collection will not do, and only for a shorter list of purposes."
+    - "Sec. 2(c)(iii): information about foreigners may be kept and shared only where comparable information about Americans could be."
+    - "Sec. 3: complaints sent by approved foreign governments go to the Civil Liberties Protection Officer in the Office of the Director of National Intelligence, then to the Data Protection Review Court, whose decisions bind the agencies."
+  significance: >-
+    It answered a European court's objection that U.S. surveillance law gave foreigners no
+    protection, so that companies could again move Europeans' personal data to the United
+    States. It adds to [[eo-12333]] and to the [[fisa-amendments-2008|FISA Section 702]]
+    rules rather than replacing them, and a President could revoke it. The complaint process
+    depends on the privacy board the [[911-act-2007|9/11 Commission Act]] made independent,
+    which the order asks to review it.
+  tags: [executive order, signals intelligence, privacy, Europe, data transfers, redress]
+  sources:
+    - label: "Federal Register, Data Protection Review Court, final rule (October 14, 2022)"
+      url: "https://www.govinfo.gov/link/fr/87/62303"
+
+- id: eo-14117
+  title: "Executive Order 14117, Preventing Access to Americans' Bulk Sensitive Personal Data and United States Government-Related Data by Countries of Concern"
+  short: "EO 14117 (bulk data)"
+  year: 2024
+  enacted: "2024-02-28"
+  topics: [arms-technology, emergencies]
+  layer: order
+  fr: "89 Fed. Reg. 15421"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force. The Justice Department's rule carrying it out, 28 CFR Part 202, took effect on
+    April 8, 2025 (90 Fed. Reg. 1636). It rests on the national emergency declared in
+    Executive Order 13873, last continued on May 11, 2026.
+  summary: >-
+    Keeps large sets of Americans' sensitive data out of adversaries' hands. President Biden's
+    2024 order has the Justice Department bar or restrict deals that would give China and
+    other countries of concern access to bulk data on Americans' health, finances, location,
+    or genes, or to data tied to the U.S. government.
+  provisions:
+    - "Sec. 2(a): the Attorney General issues rules barring or restricting classes of transactions that let countries of concern, or people and companies under their control, get the data."
+    - "Sec. 2(c): some deals are prohibited outright; others are allowed if they meet security requirements set by the Cybersecurity and Infrastructure Security Agency."
+    - "Sec. 2(a)(v): ordinary financial services, and transfers that federal law requires, are excluded."
+    - "Sec. 2(g): the rules may not require data in general to be stored in the United States."
+    - "Sec. 3: puts reviews of undersea cables with ties to countries of concern first in line."
+    - "Under the 2025 rule, the countries of concern are China (with Hong Kong and Macau), Cuba, Iran, North Korea, Russia, and Venezuela."
+  significance: >-
+    It treats personal data as a national security asset. It builds on [[eo-13873]], using
+    [[ieepa-1977|IEEPA]] to widen that order's emergency, and fills a gap left by
+    [[firrma-2018|CFIUS]], which can stop a foreign company from buying an American one for its
+    data but not from simply buying the data.
+  tags: [executive order, personal data, China, Justice Department, national emergency, privacy]
+  sources:
+    - label: "Federal Register, the Justice Department's final rule (January 8, 2025)"
+      url: "https://www.govinfo.gov/link/fr/90/1636"

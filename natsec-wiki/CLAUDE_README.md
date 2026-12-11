@@ -130,7 +130,7 @@ Every statute needs at least one of `public_law`, `stat`, `usc`, or `usc_path` s
 | `framework` | Standing laws that create institutions or general procedures other laws plug into (NSA 1947, WPR, NEA, IEEPA, FISA, FAA, AECA). |
 | `authorizing` | Laws aimed at a particular conflict, country, program, or problem, usually working through a framework statute (AUMFs, country sanctions acts, program statutes, the NDAA and the two annual appropriations series). |
 | `provision` | Single sections that grant a narrow authority, impose a condition, or require a report (127e, 2808, Leahy, the civilian harm sections, program authorities such as FMF and IMET, recurring appropriations provisions such as Sec. 7008). |
-| `order` | Executive orders. A short list: only where a law here depends on the order, or no statute covers the subject. They live in `data/statutes/11_executive_orders.yml` and use the statute schema with `fr` in place of `public_law` and `stat`; their pages say they are not statutes, and the counts on the site leave them out of "statutes". |
+| `order` | Executive orders. A short list: only where a law here depends on the order, or no statute covers the subject. Nine so far. They live in `data/statutes/11_executive_orders.yml` and use the statute schema with `fr` in place of `public_law` and `stat`; their pages say they are not statutes, and the counts on the site leave them out of "statutes". |
 | `code` | The four U.S. Code title overview pages. |
 
 ## Official links
@@ -177,7 +177,7 @@ Rules, enforced by the build where they can be:
 1. A superseded or repealed entry needs a `superseded` or `repealed` record naming the law that did it; the notice at the top of its page names that law.
 2. A record must say what matters about the later law for this entry, not only the narrowest textual change. Lead with the main effect, then the sections. When the later law's main effect came through provisions that had moved elsewhere, say so: the defense organization provisions of the National Security Act moved into Title 10 in 1956 and 1962, so the Goldwater-Nichols record on that page explains the Title 10 rewrite before its two changes to the 1947 act. The text shows on both laws' pages, so name the acts rather than writing "this act". Avoid records that say only "revised the requirements"; read the section and say what it did.
 3. Where an entry's status note or provisions say it was amended or extended by a later law, there should be a record for it, so the cards and the status note tell the same story.
-4. If an entry was changed by a later law, describe the change and name the law in a record, and add that law as an entry if it is not one already (the owner's rule, D-024). The December 10, 2026 research on the framework, arms, and aid laws recorded 72 laws by name only, in `law` records, rather than add 72 pages; which of them get pages is the owner's decision. NDAAs are covered by `ndaa-annual` and the acts in `ndaa_acts.yml`. The build lists public laws cited in entry text that are not entries; treat that list as a to-do list. Short-term extensions may stay cited in the status note.
+4. If an entry was changed by a later law, describe the change and name the law in a record, and add that law as an entry if it is not one already (the owner's rule, D-024). The December 10, 2026 research on the framework, arms, and aid laws recorded 72 laws by name only, in `law` records, rather than add 72 pages (D-030). The owner had five of them added as pages on December 11; 68 remain named only. NDAAs are covered by `ndaa-annual` and the acts in `ndaa_acts.yml`. The build lists public laws cited in entry text that are not entries; treat that list as a to-do list. Short-term extensions may stay cited in the status note.
 5. Every record with a `by` needs an edge between it and `statute` in `edges.csv`, except a code title page that restated the law.
 6. Verify each NDAA record against the act's GovInfo text (section and Stat page) and the explanatory statement's entry for the section (route). The statement is a conference report (CRPT) in some years and a Congressional Record insertion (CREC) in others; `ndaa_acts.yml` links each one.
 7. Verify every other record too. The amendment notes in GovInfo's U.S. Code say what each law changed and cite its section and page; the law itself (GovInfo's public law text since 1995, the Statutes at Large PDF before, whose text `pdftotext` can read) confirms it. Read both before writing `what`. GovInfo's Code stops at the 2024 edition, so check newer acts directly.
@@ -281,7 +281,7 @@ The entries whose status notes end with "Check current status." are on the publi
 - `ndaa-annual`: FY2027 compromise text released December 8, 2026, not yet voted on. When it is enacted, add the act to `data/ndaa_acts.yml` and its changes to wiki entries to `data/changes.yml` (with routes from its explanatory statement), update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`, and update `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
 - `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 9. Senators were weighing year-end legislation as a vehicle.
 - `coins-2025` (added December 10, 2026): Treasury's proposed outbound investment rules were published October 26, 2026 (91 Fed. Reg. 67396) and comments closed December 7; no final rule as of December 10. The act calls for rules by about March 13, 2027. When they issue, update the status note and the Venezuela line in the provisions, and check whether GovInfo's Code has 50 U.S.C. 4581 to 4589 yet.
-- `eo-12333`, `eo-13526`, `eo-13818` (added December 10, 2026): search the Federal Register for orders that amend or revoke them. The emergency behind `eo-13818` runs to December 20, 2027 unless renewed.
+- The nine executive orders (`eo-12333`, `eo-13224`, `eo-13526`, `eo-13603`, `eo-13637`, `eo-13818`, `eo-13873`, `eo-14086`, `eo-14117`; all in force December 11, 2026): search the Federal Register for orders that amend or revoke them. Three rest on emergencies renewed each year: 13224 in September, 13818 in December, and 13873 (with 14117) in May. The emergency behind `eo-13818` runs to December 20, 2027 unless renewed.
 - `selective-service-1948`: automatic registration under Sec. 535 of Pub. L. 119-60 takes effect December 18, 2026 (checked against GovInfo). Confirm the final implementing rule.
 - `wpr-1973`: H. Con. Res. 86 (Iran) adopted by both chambers June 23, 2026 (enrolled text on GovInfo); later joint resolutions failed in the Senate. Watch for how the executive branch responds and any further votes.
 - `impoundment-1974`: second pocket rescission (about 810 million dollars) sent September 2026; GAO called it unlawful. Watch litigation.
@@ -302,13 +302,14 @@ Resolved December 9, 2026: `iran-sanctions-1996`, extended to December 31, 2031 
 
 Laws that changed an entry but are not yet entries (rule 2 under "Changes by later laws"; the build prints the public-law part of this list on every render). Add each as an entry with a changes.yml record, or decide it stays a citation. Ten were added December 9, 2026 (the Global Magnitsky sunset repeal, the 2016 and 2026 Iran Sanctions Act extensions, the 2007 IEEPA penalties act, the Protect America Act, the 2012 and 2017 Section 702 reauthorizations, the Nuclear Non-Proliferation Act of 1978, and the 1920 and 1933 National Defense Act amendments). Eleven more were added December 10, 2026, each checked against GovInfo: the Non-Detention Act, Title 32 Sec. 502(f), the 1983 State Department authorization (War Powers expedited procedures and the National Endowment for Democracy), the 1985 Foreign Relations Authorization Act (emergencies end by joint resolution), the 1986 arms export joint resolution amendment, the Trade Act of 1974, the Foreign Sovereign Immunities Act, JASTA, CISADA, the CISA Act of 2018, and the Taiwan Enhanced Resilience Act. The COINS Act (`coins-2025`) was added later that day. Still open:
 
-- The 72 laws named in `law` records in `changes.yml`, which changed an entry but have no page. Strongest candidates for pages: the Omnibus Trade and Competitiveness Act of 1988 (it also began CFIUS's power to block deals), the Implementing Recommendations of the 9/11 Commission Act of 2007, the Intelligence Authorization Act for Fiscal Year 2010, the Internal Security Act of 1950, and the Nuclear Proliferation Prevention Act of 1994.
+- The 68 laws named in `law` records in `changes.yml`, which changed an entry but have no page. The five strongest were added December 11, 2026 (`omnibus-trade-1988`, `911-act-2007`, `iaa-2010`, `internal-security-1950`, `nppa-1994`). `nppa-1994` is one title of Pub. L. 103-236, so the build's check for laws that should use `by` skips that number.
+- 31 laws showed no recorded change when last counted (December 10, 2026); a few, such as `caatsa-2017`, `cisada-2010`, and `millennium-challenge-2003`, have later amendments worth recording.
 - Pub. L. 87-651 (1962), which moved the Defense Department organization provisions from the National Security Act into Title 10, is cited in the `nsa-1947` record that uses the Title 10 page as the changing law. It can stay a citation.
 - FY2026 NDAA sections that bear on `goldwater-nichols-1986`, with no record yet: sec. 911 (removal of members of the Joint Chiefs and combatant commanders) and sec. 916 (limit on consolidating geographic combatant commands). Read both before recording them.
 - Continuing resolutions that extended the DPA and CISA 2015 (Pub. L. 119-103 and earlier); a continuing resolutions series entry may be the right home.
 - Cited for context, not changes: Pub. L. 119-28 (Rescissions Act of 2025), and the appropriations acts Pub. L. 81-434, 87-329, and 97-377.
 
-Court cases: Trump v. Hawaii (2018; needs an Immigration and Nationality Act entry), Trump v. Illinois (2025, emergency docket), Department of the Navy v. Egan (1988), New York Times Co. v. United States (1971), Haig v. Agee (1981), Ex parte Quirin (1942), Korematsu v. United States (1944). Executive orders not yet included: 14105 (outbound investment), left out because the COINS Act is taking over its program and `coins-2025` covers it; 13224 (terrorism sanctions), 13603 (Defense Production Act), 13637 (arms exports and sales), 13873 and 14117 (foreign technology and bulk data), and 14086 (signals intelligence), all in force on December 10, 2026 per the Federal Register; 11858 (CFIUS; status not checked); and the 2026 arms transfer order (14383). The Federal Register's API (federalregister.gov/api/v1) answers scripts, and its `disposition_notes` field says what revoked or amended an order. DoDI 3000.17 remains a citation. Signing statements on the other NDAAs have not been checked.
+Court cases: Trump v. Hawaii (2018; needs an Immigration and Nationality Act entry), Trump v. Illinois (2025, emergency docket), Department of the Navy v. Egan (1988), New York Times Co. v. United States (1971), Haig v. Agee (1981), Ex parte Quirin (1942), Korematsu v. United States (1944). Executive orders not yet included: 14105 (outbound investment), left out because the COINS Act is taking over its program and `coins-2025` covers it; 11858 (CFIUS; status not checked); and the 2026 arms transfer order (14383), covered on `eo-13637`. The Federal Register's API (federalregister.gov/api/v1) answers scripts, and its `disposition_notes` field says what revoked or amended an order. DoDI 3000.17 remains a citation. Signing statements on the other NDAAs have not been checked.
 
 Statutes:
 Electronic Communications Privacy Act; Intelligence Identities Protection Act; 10 U.S.C. 130f (sensitive military operations notice; enacted by the FY2014 NDAA, which needs adding to `ndaa_acts.yml` with its explanatory statement first); the irregular warfare authority that began as Section 1202 of the FY2018 NDAA; BUILD Act (DFC), reauthorized through 2031 by title LXXXVII of the FY2026 NDAA; PEPFAR; Neutrality Acts of the 1930s; Arms Control and Disarmament Act; Titles 6 and 18 overview pages; Sergei Magnitsky Act of 2012; Hong Kong and Uyghur human rights acts; North Korea and Venezuela sanctions statutes; Foreign Assistance Act Sec. 620I (humanitarian aid conditions on security assistance); African Growth and Opportunity Act.
@@ -384,11 +385,14 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `nea-1976` | National Emergencies Act | 1976 | framework | in-force | use-of-force | 50 |
 | `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force |  | 50 |
 | `sec2808-milcon-1982` | Emergency Military Construction Authority (10 U.S.C. 2808) | 1982 | provision | in-force | purse, organization | 10 |
+| `omnibus-trade-1988` | Omnibus Trade and Competitiveness Act of 1988 | 1988 | authorizing | partly-expired | arms-technology | 19 |
 | `aedpa-1996` | Antiterrorism and Effective Death Penalty Act of 1996 | 1996 | authorizing | in-force |  | 8, 18 |
 | `helms-burton-1996` | Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996 | 1996 | authorizing | in-force |  | 22 |
 | `iran-sanctions-1996` | Iran Sanctions Act of 1996 | 1996 | authorizing | in-force |  | 50 |
+| `eo-13224` | Executive Order 13224, Blocking Property and Prohibiting Transactions With Persons Who Commit, Threaten To Commit, or Support Terrorism | 2001 | order | in-force |  |  |
 | `ieepa-enhancement-2007` | International Emergency Economic Powers Enhancement Act | 2007 | provision | in-force |  | 50 |
 | `cisada-2010` | Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010 | 2010 | authorizing | in-force |  | 22 |
+| `eo-13603` | Executive Order 13603, National Defense Resources Preparedness | 2012 | order | in-force | organization |  |
 | `inara-2015` | Iran Nuclear Agreement Review Act of 2015 | 2015 | authorizing | in-force | arms-technology | 42 |
 | `glomag-2016` | Global Magnitsky Human Rights Accountability Act | 2016 | authorizing | in-force |  | 22 |
 | `isa-extension-2016` | Iran Sanctions Extension Act | 2016 | provision | superseded |  | 50 |
@@ -405,6 +409,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `espionage-1917` | Espionage Act of 1917 | 1917 | framework | in-force |  | 18 |
 | `fara-1938` | Foreign Agents Registration Act of 1938 | 1938 | framework | in-force | diplomacy-aid | 22 |
 | `cia-act-1949` | Central Intelligence Agency Act of 1949 | 1949 | framework | in-force | purse | 50 |
+| `internal-security-1950` | Internal Security Act of 1950 | 1950 | authorizing | partly-expired | emergencies | 50 |
 | `hughes-ryan-1974` | Hughes-Ryan Amendment | 1974 | provision | superseded |  | 22 |
 | `fisa-1978` | Foreign Intelligence Surveillance Act of 1978 | 1978 | framework | partly-expired |  | 50 |
 | `cipa-1980` | Classified Information Procedures Act | 1980 | framework | in-force |  | 18 |
@@ -414,14 +419,17 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `patriot-2001` | USA PATRIOT Act | 2001 | authorizing | partly-expired | emergencies | 18, 31, 50 |
 | `hsa-2002` | Homeland Security Act of 2002 | 2002 | framework | in-force |  | 6 |
 | `irtpa-2004` | Intelligence Reform and Terrorism Prevention Act of 2004 | 2004 | framework | in-force |  | 50 |
+| `911-act-2007` | Implementing Recommendations of the 9/11 Commission Act of 2007 | 2007 | authorizing | in-force |  | 6 |
 | `paa-2007` | Protect America Act of 2007 | 2007 | authorizing | superseded |  | 50 |
 | `fisa-amendments-2008` | FISA Amendments Act of 2008 | 2008 | authorizing | lapsed |  | 50 |
 | `eo-13526` | Executive Order 13526, Classified National Security Information | 2009 | order | in-force |  |  |
+| `iaa-2010` | Intelligence Authorization Act for Fiscal Year 2010 | 2010 | authorizing | in-force |  | 50 |
 | `fisa-reauth-2012` | FISA Amendments Act Reauthorization Act of 2012 | 2012 | provision | superseded |  |  |
 | `cisa-2015` | Cybersecurity Information Sharing Act of 2015 | 2015 | authorizing | partly-expired |  | 6 |
 | `usa-freedom-2015` | USA FREEDOM Act of 2015 | 2015 | authorizing | partly-expired |  | 50 |
 | `cisa-act-2018` | Cybersecurity and Infrastructure Security Agency Act of 2018 | 2018 | authorizing | in-force |  | 6 |
 | `fisa-reauth-2017` | FISA Amendments Reauthorization Act of 2017 | 2018 | authorizing | partly-expired |  |  |
+| `eo-14086` | Executive Order 14086, Enhancing Safeguards for United States Signals Intelligence Activities | 2022 | order | in-force |  |  |
 | `risaa-2024` | Reforming Intelligence and Securing America Act | 2024 | authorizing | lapsed |  | 50 |
 | `iaa-2026` | Intelligence Authorization Act for Fiscal Year 2026 | 2025 | authorizing | in-force |  | 50 |
 
@@ -486,10 +494,14 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `aeca-amendments-1986` | An Act to Amend the Arms Export Control Act (1986) | 1986 | provision | in-force |  | 22 |
 | `eda-516` | Excess Defense Articles (Foreign Assistance Act, Sec. 516) | 1986 | provision | in-force | diplomacy-aid | 22 |
 | `nunn-lugar-1991` | Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar) | 1991 | authorizing | in-force | diplomacy-aid | 22, 50 |
+| `nppa-1994` | Nuclear Proliferation Prevention Act of 1994 | 1994 | authorizing | in-force |  | 22 |
+| `eo-13637` | Executive Order 13637, Administration of Reformed Export Controls | 2013 | order | in-force |  |  |
 | `usai-2016` | Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250) | 2015 | provision | in-force | diplomacy-aid | 10 |
 | `ecra-2018` | Export Control Reform Act of 2018 | 2018 | framework | in-force |  | 50 |
 | `firrma-2018` | Foreign Investment Risk Review Modernization Act of 2018 | 2018 | framework | in-force | emergencies | 50 |
+| `eo-13873` | Executive Order 13873, Securing the Information and Communications Technology and Services Supply Chain | 2019 | order | in-force | emergencies |  |
 | `tera-2022` | Taiwan Enhanced Resilience Act | 2022 | authorizing | in-force | diplomacy-aid | 22 |
+| `eo-14117` | Executive Order 14117, Preventing Access to Americans' Bulk Sensitive Personal Data and United States Government-Related Data by Countries of Concern | 2024 | order | in-force | emergencies |  |
 | `coins-2025` | Comprehensive Outbound Investment National Security Act of 2025 | 2025 | framework | in-force | emergencies | 50 |
 
 ### Civilian harm and protection (`civilian-harm`)
@@ -519,4 +531,4 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations, diplomacy-aid | constitution-war-powers |
 | `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies | ieepa-1977 |
 
-Totals: 132 statutes, 3 executive orders, 296 edges, 12 court cases, 28 Who's who entries, 253 change records (85 from 21 NDAAs, 168 from other laws), 83 study notes.
+Totals: 137 statutes, 9 executive orders, 331 edges, 12 court cases, 28 Who's who entries, 264 change records (86 from 21 NDAAs, 178 from other laws), 83 study notes.

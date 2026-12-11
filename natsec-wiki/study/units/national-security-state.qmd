@@ -100,7 +100,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("nsa-1947", "nsa-amendments-1949", "cia-act-1949", "dod-reorg-1958", "ucmj-1950", "dpa-1950", "selective-service-1948", "smith-mundt-1948", "lend-lease-1941", "mdaa-1949", "mutual-security-1951", "msa-1954", "aea-1954")
+unit_ids <- c("nsa-1947", "nsa-amendments-1949", "cia-act-1949", "dod-reorg-1958", "ucmj-1950", "dpa-1950", "selective-service-1948", "smith-mundt-1948", "lend-lease-1941", "mdaa-1949", "mutual-security-1951", "msa-1954", "aea-1954", "internal-security-1950")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -117,6 +117,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Mutual Security Act](../../statutes/mutual-security-1951.qmd){.subj}: Merged the Marshall Plan's economic aid, military assistance to allies, and technical assistance into one program under one agency, with the stated purpose of strengthening the free world against Soviet power.
 - [Mutual Security Act of 1954](../../statutes/msa-1954.qmd){.subj}: Consolidated the postwar foreign aid statutes, including the Mutual Defense Assistance Act of 1949 and the mutual security acts of 1951 to 1953, into one act covering military assistance, development assistance, and technical cooperation.
 - [Atomic Energy Act](../../statutes/aea-1954.qmd){.subj}: The governing law for both civilian and military uses of nuclear material in the United States.
+- [Internal Security Act](../../statutes/internal-security-1950.qmd){.subj}: An early Cold War law, enacted over President Truman's veto, that required Communist organizations to register with the government and allowed detention without trial of suspected spies and saboteurs in an emergency.
 
 ## Key terms
 

@@ -664,3 +664,105 @@
     reversed two creations of the [[irtpa-2004]]: the counterproliferation center and the
     Director's power to set up new national intelligence centers.
   tags: [intelligence authorization, Director of National Intelligence, oversight]
+
+- id: internal-security-1950
+  title: Internal Security Act of 1950
+  short: Internal Security Act
+  year: 1950
+  enacted: "1950-09-23"
+  topics: [intelligence, emergencies]
+  layer: authorizing
+  public_law: "81-831"
+  stat: "64 Stat. 987"
+  usc: "50 U.S.C. 783, 797"
+  checked: "2026-12-11"
+  status: partly-expired
+  status_note: >-
+    Mostly repealed. Congress repealed its emergency detention title in 1971 and most of its
+    Communist registration title in 1993. What remains in force is the crime of passing
+    classified information to a foreign government's agents (50 U.S.C. 783), a penalty for
+    breaking security rules at defense sites (50 U.S.C. 797), and the changes it made to
+    other laws, including the Espionage Act.
+  summary: >-
+    An early Cold War law, enacted over President Truman's veto, that required Communist
+    organizations to register with the government and allowed detention without trial of
+    suspected spies and saboteurs in an emergency. Most of it is gone, but its rewrite of the
+    Espionage Act still governs cases over national defense information.
+  provisions:
+    - "Title I, the Subversive Activities Control Act: Communist organizations had to register with the Attorney General, and a Subversive Activities Control Board decided which organizations those were. Repealed in 1993."
+    - "Sec. 4 (50 U.S.C. 783), in force: a federal employee may not give classified information to someone known to be, or reasonably believed to be, an agent of a foreign government, and such an agent may not receive it."
+    - "Sec. 18: rewrote 18 U.S.C. 793 in its present form, with separate offenses for people who hold defense information lawfully and those who do not."
+    - "Sec. 21 (50 U.S.C. 797), in force: a penalty for violating security rules at defense property."
+    - "Title II, the Emergency Detention Act: on an invasion, a declared war, or an insurrection in aid of a foreign enemy, the President could declare an internal security emergency and detain people likely to commit espionage or sabotage. Never used, and repealed in 1971."
+  significance: >-
+    It is the high-water mark of Cold War internal security law. Its detention title led
+    Congress to pass the [[non-detention-1971]], which bars detaining citizens without an Act
+    of Congress, and the Supreme Court struck down several of its restrictions on Communist
+    Party members in the 1960s. Its lasting effect is on the [[espionage-1917]]: the
+    provisions charged in leak and mishandling cases were written here.
+  tags: [internal security, Cold War, Communist Party, detention, espionage, classified information]
+
+- id: 911-act-2007
+  title: Implementing Recommendations of the 9/11 Commission Act of 2007
+  short: 9/11 Commission Act (2007)
+  year: 2007
+  enacted: "2007-08-03"
+  topics: [intelligence]
+  layer: authorizing
+  public_law: "110-53"
+  stat: "121 Stat. 266"
+  usc: "6 U.S.C. 1101 et seq."
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force as amended, mostly through the laws it changed.
+  summary: >-
+    Carried out 9/11 Commission recommendations that the 2004 intelligence reform had left
+    undone. It made the government's privacy and civil liberties board independent, required
+    the total spent on national intelligence to be made public, built up information sharing
+    with states and cities, and tightened screening of travelers and cargo.
+  provisions:
+    - "Sec. 601 (50 U.S.C. 3306): the Director of National Intelligence must disclose the total amount Congress provides for the National Intelligence Program each year."
+    - "Secs. 801 and 803: made the Privacy and Civil Liberties Oversight Board an independent agency, and required senior privacy and civil liberties officers at the main security agencies."
+    - "Secs. 511 and 531: set up federal support for state and local fusion centers, and put the Department of Homeland Security's intelligence office under a Senate-confirmed Under Secretary."
+    - "Sec. 711: tightened the visa waiver program, including an electronic travel authorization for visitors who do not need a visa."
+    - "Secs. 1602 and 1701: all cargo on passenger aircraft must be screened, and all U.S.-bound ship containers scanned abroad, a deadline the Secretary of Homeland Security may extend two years at a time."
+    - "Secs. 1811 and 1841: lifted conditions on Nunn-Lugar aid, and created a White House coordinator for preventing the spread of weapons of mass destruction."
+  significance: >-
+    It finishes the work of the [[irtpa-2004]], which created the Director of National
+    Intelligence but left the privacy board inside the White House. It also amended the
+    [[hsa-2002]] throughout, and the yearly disclosure it required is the main public fact
+    about the size of the intelligence budget.
+  tags: [9/11 Commission, privacy board, intelligence budget, fusion centers, visa waiver, cargo screening]
+
+- id: iaa-2010
+  title: Intelligence Authorization Act for Fiscal Year 2010
+  short: Intelligence Authorization (FY2010)
+  year: 2010
+  enacted: "2010-10-07"
+  topics: [intelligence]
+  layer: authorizing
+  public_law: "111-259"
+  stat: "124 Stat. 2654"
+  usc: "50 U.S.C. 3033, 3093"
+  checked: "2026-12-11"
+  status: in-force
+  status_note: >-
+    In force through the laws it amended, chiefly the National Security Act of 1947.
+  summary: >-
+    Strengthened oversight of the intelligence agencies, inside and outside the executive
+    branch. It tightened the rules for telling Congress about covert action, created an
+    Inspector General for the whole intelligence community, and made the President's yearly
+    intelligence budget request public.
+  provisions:
+    - "Sec. 331: when only congressional leaders are told of a covert action, the President must explain why in writing and revisit the limit every 180 days; notices must be written, and the committees are entitled to the legal basis for an activity."
+    - "Sec. 405 (50 U.S.C. 3033): created the Inspector General of the Intelligence Community, confirmed by the Senate, with a path for employees to report urgent concerns to Congress."
+    - "Sec. 364: the President must disclose the total requested for the National Intelligence Program when the budget goes to Congress, unless doing so would damage national security."
+    - "Sec. 348: the Director of National Intelligence must issue a directive on the Government Accountability Office's access to intelligence agencies' information."
+    - "Secs. 323 and 324: reports to Congress on major intelligence systems, with limits when costs grow by 25 percent or more."
+    - "Secs. 401 and 433: the Director may review an agency's failures, and the National Security Agency must have a director of compliance."
+  significance: >-
+    It is the last major revision of the covert action rules in the [[iaa-1991]], and it
+    filled out the office created by the [[irtpa-2004]]. Section 331 followed disputes over
+    covert action notices limited to eight congressional leaders.
+  tags: [intelligence oversight, covert action, inspector general, intelligence budget, GAO]
