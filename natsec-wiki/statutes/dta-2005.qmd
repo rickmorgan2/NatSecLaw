@@ -41,7 +41,7 @@ In force as amended. Its limits on habeas review were narrowed by the Supreme Co
 
 Signing these provisions as part of the fiscal 2006 defense appropriations act on December 30, 2005, President Bush wrote that the executive branch would read them consistently with the President's constitutional authority as Commander in Chief, and would read Sec. 1005 to close the courts to pending habeas cases. The Supreme Court rejected the second reading in [Hamdan](../cases/hamdan-2006.qmd). ([Read the statement](https://www.govinfo.gov/content/pkg/WCPD-2006-01-02/html/WCPD-2006-01-02-Pg1918.htm).)
 
-A signing statement gives the President's view of a law. It is not part of the law.
+A signing statement gives the President's view of a law. It is not part of the law. See [what these statements do](../orders-statements.qmd#signing-statements).
 
 ## Changes by later laws
 

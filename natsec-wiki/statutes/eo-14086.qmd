@@ -20,7 +20,7 @@ cite: 87 Fed. Reg. 62283
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 Limits electronic surveillance abroad, for foreigners as well as Americans. President Biden's 2022 order requires signals intelligence to be necessary and proportionate, lists what it may and may not be used for, and lets people in approved countries have a complaint reviewed by a special court in the Justice Department.

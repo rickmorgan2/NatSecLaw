@@ -19,7 +19,7 @@ cite: 75 Fed. Reg. 707
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 Sets the rules for classifying, protecting, and declassifying national security information. President Obama's 2009 order defines the three levels, Top Secret, Secret, and Confidential, limits who may classify and why, and declassifies most records of historical value after 25 years. No statute does this for information in general.

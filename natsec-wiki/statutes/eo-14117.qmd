@@ -20,7 +20,7 @@ cite: 89 Fed. Reg. 15421
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 Keeps large sets of Americans' sensitive data out of adversaries' hands. President Biden's 2024 order has the Justice Department bar or restrict deals that would give China and other countries of concern access to bulk data on Americans' health, finances, location, or genes, or to data tied to the U.S. government.

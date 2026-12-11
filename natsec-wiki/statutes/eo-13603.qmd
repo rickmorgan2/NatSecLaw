@@ -19,7 +19,7 @@ cite: 77 Fed. Reg. 16651
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 Decides which agency may use which Defense Production Act power. The act gives its powers to the President; President Obama's 2012 order passes them to the departments, so that Energy handles energy, Health and Human Services handles health resources, and so on.

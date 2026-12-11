@@ -19,6 +19,7 @@ The readings move from the text to its first uses. The clauses come first, then 
 - Name the constitutional clauses that divide war and foreign affairs powers.
 - Explain why formal declarations of war stopped after 1942.
 - Distinguish an enacted statute from its place in the U.S. Code.
+- Explain how executive orders and signing statements relate to the laws.
 
 ## Reading path
 
@@ -126,6 +127,8 @@ Bars private citizens from corresponding with a foreign government, without auth
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-1.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="zivotofsky-2015"> I have read this</label>
 :::
 
+Also read: [Executive orders and signing statements](../../orders-statements.qmd).
+
 ## How they connect
 
 Core and further readings with the relationships recorded between them. Select a statute to highlight its links and get a link to its page; select a line to see why the two laws connect.
@@ -217,6 +220,18 @@ The [Alien Enemies Act](../../statutes/alien-enemies-1798.qmd). It applies durin
 ## 4. Why does it matter whether a U.S. Code title is positive law?
 
 In a positive law title, such as [Title 10](../../statutes/title10-usc.qmd), the Code text is the law itself. In a non-positive title such as [Title 50](../../statutes/title50-usc.qmd), the Code is only evidence of the law, and the enacted text in the Statutes at Large controls if they differ.
+:::
+
+::: {.callout-tip collapse="true" icon="false"}
+## 5. Does a law depend on an executive order, or the order on the law?
+
+The order depends on the law. A President can order only what the Constitution or a statute allows, as [Youngstown](../../cases/youngstown-1952.qmd) shows. [Executive Order 13603](../../statutes/eo-13603.qmd), for example, hands out powers that the [Defense Production Act](../../statutes/dpa-1950.qmd) gives the President; without the act, those powers would not exist.
+:::
+
+::: {.callout-tip collapse="true" icon="false"}
+## 6. A President signs a bill but issues a statement objecting to one section. Is that section law?
+
+Yes. The President can sign a bill or return it, not sign part of it, and a signing statement cannot change it. The statement does show which section the agencies may read narrowly or not carry out, as with the [Detainee Treatment Act](../../statutes/dta-2005.qmd).
 :::
 
 ::: {.unit-nav}

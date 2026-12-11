@@ -6,6 +6,49 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-11
 
+### Executive orders and signing statements explained (committed with this entry; D-028)
+
+**Task:** Correct the wiki's claim that laws depend on executive orders, then explain how orders and signing statements relate to the laws.
+
+**What changed**
+- Wording fixed on the home, Statutes, and About pages, the glossary, and the `order` layer's description (f8100e1, published in d7d0438). The graph's links already ran from order to law.
+- New page `orders-statements.qmd`, in the Reference menu: laws, orders, and signing statements compared; the three jobs the nine orders do; what Congress and the courts can do about an order; how to read one; and how much signing statements matter. Its list of statements comes from the `signing` fields, so it grows with them.
+- Links to it from order pages, signing statement sections, Units 1 and 5, the NDAA page, the study guide, and About. Unit 1 gained an objective and two review questions.
+- Checked against: the U.S. Code and Statutes at Large on GovInfo; the orders' text (13491, 13492, 13823, and eight of the nine with pages); Hamdan, Clinton v. City of New York, and Zivotofsky in the U.S. Reports; the 2002 signing statement; GAO B-308603; the Justice Department's 1993 and 2000 opinions; and CRS RL33667. All 16 outside links returned 200.
+- Build: 137 statute pages, 9 executive order pages, 12 case pages, 12 study units, 331 edges, 558 source links (493 official). Links: 187 pages, 0 broken. Phone: 18 pages, 0 problems. The new pages were rendered one at a time; the next publish runs the full render.
+
+**Why / decisions**
+- The owner pointed out that laws don't depend on orders. D-028's test for which orders get a page had the same error and is reworded.
+
+**Open threads**
+- **Not published:** the new page is on main; the live site shows only the wording fix. Publish with `Rscript R/deploy.R publish`.
+- The owner asked whether the wiki should track how NDAA signing-statement objections were carried out. Not decided.
+- **The continuing resolution expires today, December 11, 2026.** Recheck `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`, `dpa-1950`, and `cisa-2015`. Not rechecked this session.
+- FY2027 NDAA: when enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, and update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`.
+- The rest of the watch list in `natsec-wiki/CLAUDE_README.md`, including the nine executive orders.
+- Change records: 31 laws showed none when counted December 10; some, such as CAATSA, CISADA, and the Millennium Challenge Act, have later amendments. FY2026 NDAA secs. 911 and 916 (Goldwater-Nichols) are not recorded.
+- 68 changing laws have no page (D-030). Short-term extensions staying citations is still proposed, not confirmed (D-024).
+- 10 U.S.C. 130f (notice of sensitive military operations): add the FY2014 NDAA to `data/ndaa_acts.yml`, with its explanatory statement, first.
+- Five older Supreme Court opinions are scans; readable text offered, not answered. Signing statements on the other NDAAs have not been checked.
+- COINS Act: Treasury's final rule due about March 13, 2027. GovInfo's Code does not hold 50 U.S.C. 4581-4589 yet.
+- Executive orders not included: 11858 (CFIUS) and 14105 (outbound investment); other candidates in `CLAUDE_README.md`.
+- Owner review on the live site: the five laws and six orders added today, the change cards, the arrow colors, and Ctrl-click.
+- `assets/vis/vis-network.min.js` must be refreshed if the visNetwork package's copy changes (D-027).
+- The statute data files keep their old domain names; renaming them is optional.
+- Foreign affairs and assistance: the entries stay here (D-022); whether a separate wiki still happens is open.
+- Suggested earlier and not decided: tighter statute pages, one data file per statute, splitting `CLAUDE_README.md`, a `tools/` folder for the GovInfo verification scripts, a shared engine for a second wiki, and the "Better know a district" tagline.
+- Unverified: the 1955 Formosa Resolution's repeal in 1974; Boland I's section number; the first enactment of Sec. 7008 and Sec. 8005; the account that funds the Ukraine initiative; Who's who role text.
+- `docs/v1/` (version 1) is still published but not linked; decide whether to keep it.
+- About page author section: waiting on the owner's bio and link, if wanted.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Review the 31 Issues for Congress for balance (owner); review the layer assignments (D-005); spot-check Congress.gov and CRS links by hand.
+- Parked lenses: the items in `parked/members/README.md`.
+- No local server is running.
+
+**Notes for picking this up**
+- GAO's site refuses scripts, but GovInfo holds GAO reports through 2008 (`GAOREPORTS` collection).
+- The Federal Register API limits bursts of requests (429); GovInfo's `FR-<date>` pages have the same text.
+
 ### Five amending laws and six executive orders (committed in ab54db8, published in 742f636; D-028, D-030)
 
 **Task:** Give pages to five of the laws the amendment research had only named, and to six more executive orders.

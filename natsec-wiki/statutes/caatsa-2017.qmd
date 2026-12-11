@@ -41,7 +41,7 @@ In force.
 
 Signing the act on August 2, 2017, President Trump wrote that parts of Sec. 216 conflict with [INS v. Chadha](../cases/chadha-1983.qmd), because they let Congress extend the review period without passing a law, but expected to honor the waiting periods. ([Read the statement](https://www.govinfo.gov/content/pkg/DCPD-201700559/html/DCPD-201700559.htm).)
 
-A signing statement gives the President's view of a law. It is not part of the law.
+A signing statement gives the President's view of a law. It is not part of the law. See [what these statements do](../orders-statements.qmd#signing-statements).
 
 ## Changes by later laws
 

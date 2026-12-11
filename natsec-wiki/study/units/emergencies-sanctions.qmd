@@ -126,6 +126,8 @@ Gives Congress a defined period to review any nuclear agreement with Iran before
 [Read it: [opinion](https://www.govinfo.gov/content/pkg/USREPORTS-561/pdf/USREPORTS-561-1.pdf)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="hlp-2010"> I have read this</label>
 :::
 
+Also read: [Executive orders and signing statements](../../orders-statements.qmd).
+
 ## How they connect
 
 Core and further readings with the relationships recorded between them. Select a statute to highlight its links and get a link to its page; select a line to see why the two laws connect.

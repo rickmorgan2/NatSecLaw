@@ -35,6 +35,7 @@
     - Name the constitutional clauses that divide war and foreign affairs powers.
     - Explain why formal declarations of war stopped after 1942.
     - Distinguish an enacted statute from its place in the U.S. Code.
+    - Explain how executive orders and signing statements relate to the laws.
   core: [constitution-war-powers, declarations-of-war, militia-acts-1792, neutrality-1794, alien-enemies-1798, logan-1799]
   notes:
     constitution-war-powers: >-
@@ -64,6 +65,7 @@
       with the United States, or to defeat U.S. measures.
   further: [title10-usc, title50-usc, title22-usc, title32-usc]
   cases: [curtiss-wright-1936, youngstown-1952, chadha-1983, zivotofsky-2015]
+  pages: [{label: "Executive orders and signing statements", href: "../../orders-statements.qmd"}]
   terms:
     - term: Positive law title
       definition: >-
@@ -145,6 +147,10 @@
       a: The [[alien-enemies-1798]]. It applies during a declared war or an invasion or predatory incursion by a foreign nation or government, and lets the President detain, restrict, and remove nationals of the hostile country.
     - q: Why does it matter whether a U.S. Code title is positive law?
       a: In a positive law title, such as [[title10-usc|Title 10]], the Code text is the law itself. In a non-positive title such as [[title50-usc|Title 50]], the Code is only evidence of the law, and the enacted text in the Statutes at Large controls if they differ.
+    - q: Does a law depend on an executive order, or the order on the law?
+      a: The order depends on the law. A President can order only what the Constitution or a statute allows, as [[youngstown-1952]] shows. [[eo-13603|Executive Order 13603]], for example, hands out powers that the [[dpa-1950]] gives the President; without the act, those powers would not exist.
+    - q: A President signs a bill but issues a statement objecting to one section. Is that section law?
+      a: Yes. The President can sign a bill or return it, not sign part of it, and a signing statement cannot change it. The statement does show which section the agencies may read narrowly or not carry out, as with the [[dta-2005]].
   issues:
     - q: "Should Congress return to formal declarations of war, or keep relying on authorizations for use of force?"
       context: "Congress has not declared war since 1942 ([[declarations-of-war]]); statutory authorizations now do that work."
@@ -616,6 +622,7 @@
       certified every 90 days. Compare CAATSA's review procedure for Russia.
   further: [eo-13818, helms-burton-1996, caesar-2019, sec232-1962, trade-act-1974, aedpa-1996, fsia-1976, jasta-2016, cisada-2010, fraa-1985, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026, eo-13224, eo-13603, omnibus-trade-1988]
   cases: [dames-moore-1981, learning-resources-2026, hlp-2010]
+  pages: [{label: "Executive orders and signing statements", href: "../../orders-statements.qmd"}]
   terms:
     - term: National emergency
       definition: >-

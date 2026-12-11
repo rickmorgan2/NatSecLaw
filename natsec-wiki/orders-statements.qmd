@@ -1,0 +1,115 @@
+---
+title: "Executive orders and signing statements"
+subtitle: "How Presidents carry out the laws in this wiki, and why neither document can change one."
+toc: true
+---
+
+```{r}
+source("R/helpers.R")
+statutes <- load_statutes()
+changes  <- load_changes(statutes = statutes)
+```
+
+The law comes first. An **executive order** is the President's written direction to the executive branch. It needs a power to act on, and that power comes from a law or the Constitution. A **signing statement** is the President's written comment on a bill at signing. It has no legal force of its own. Neither one can change a law.
+
+| | Law | Executive order | Signing statement |
+|---|---|---|---|
+| Who makes it | Congress, usually with the President's signature | The President | The President |
+| Where its power comes from | The Constitution | A law, or the President's own constitutional powers | Nowhere: it is a comment |
+| Whom it binds | Everyone it covers | The executive branch; other people only where a law makes them obey | No one, though it tells agencies how the President reads the law |
+| Who can undo it | Congress, with a new law; the courts, if it violates the Constitution | A later President; Congress, with a law; the courts, if nothing authorizes it | No one needs to: the law is the same with or without it |
+| Where to find it | U.S. Code and Statutes at Large | Federal Register | Compilation of Presidential Documents |
+
+## Orders rest on laws
+
+A law does not depend on an executive order. The order depends on the law.
+
+Most orders say so in the first sentence: "By the authority vested in me as President by the Constitution and the laws of the United States of America, including ...". The laws named after "including" are the ones to read. An order backed by one of them is binding. An order with nothing behind it is not: in [Youngstown](cases/youngstown-1952.qmd) (1952), the Supreme Court threw out an order seizing the nation's steel mills because neither a law nor the Constitution allowed it.
+
+Justice Jackson's opinion in that case is still the test. A President is strongest when Congress has authorized the action, on uncertain ground when Congress has said nothing, and weakest when Congress has said no.
+
+### What orders do
+
+The nine orders with pages here do three jobs:
+
+| Job | How it works | Orders |
+|---|---|---|
+| Use a power | A law lets the President act when certain conditions are met, and the order acts. | [13224](statutes/eo-13224.qmd) (terrorism), [13818](statutes/eo-13818.qmd) (human rights), [13873](statutes/eo-13873.qmd) (technology), and [14117](statutes/eo-14117.qmd) (personal data), all under [IEEPA](statutes/ieepa-1977.qmd) |
+| Hand out powers | A law gives its powers to "the President", and the order says which department uses each one. A law from 1951 allows this ([3 U.S.C. 301](https://www.govinfo.gov/link/uscode/3/301)). | [13603](statutes/eo-13603.qmd), for the [Defense Production Act](statutes/dpa-1950.qmd); [13637](statutes/eo-13637.qmd), for the [Arms Export Control Act](statutes/aeca-1976.qmd) |
+| Fill a gap | Congress has left most of a subject alone, and the order sets the rules, mostly under the President's own powers. | [12333](statutes/eo-12333.qmd) (intelligence agencies), [13526](statutes/eo-13526.qmd) (classified information), [14086](statutes/eo-14086.qmd) (limits on surveillance) |
+
+Congress can fill those gaps itself, and sometimes has. [FISA](statutes/fisa-1978.qmd) put foreign intelligence surveillance inside the United States under court supervision, and the [Atomic Energy Act](statutes/aea-1954.qmd) classifies nuclear weapons information by law.
+
+### When a law mentions orders
+
+Some laws count on orders being issued, but the force still comes from the law:
+
+- **A law can call for one.** The [National Security Act](statutes/nsa-1947.qmd) tells the President to set rules, by order or regulation, for access to classified information (sec. 801, [50 U.S.C. 3161](https://www.govinfo.gov/link/uscode/50/3161)). The [National Emergencies Act](statutes/nea-1976.qmd) makes the President name, in the declaration or in an order, each law whose emergency powers will be used ([50 U.S.C. 1631](https://www.govinfo.gov/link/uscode/50/1631)).
+- **A law can punish breaking one.** IEEPA makes it illegal to violate an order issued under it, with up to 20 years in prison for doing so willfully ([50 U.S.C. 1705](https://www.govinfo.gov/link/uscode/50/1705)). That is why sanctions orders bind banks, companies, and private citizens, while most orders bind only the government.
+- **A law can borrow one's terms.** The [Classified Information Procedures Act](statutes/cipa-1980.qmd) protects information that has been classified under an executive order.
+
+## What Congress and the courts can do
+
+A President can revoke any earlier President's order without asking Congress. Congress has slower tools:
+
+- **Write it into law.** Then a later President cannot simply revoke it. In 2017 [CAATSA](statutes/caatsa-2017.qmd) did this with the sanctions in six executive orders, four on Ukraine and two on cyberattacks (sec. 222). The [COINS Act](statutes/coins-2025.qmd) of 2025 does it with limits on U.S. investment in Chinese technology that began as an order.
+- **Pass a law against it.** A law beats an order. But the President can veto the bill, so in practice this usually takes two-thirds of both chambers.
+- **Withhold the money.** In January 2009 President Obama ordered the detention facilities at Guantanamo closed within a year ([EO 13492](https://www.govinfo.gov/link/fr/74/4897)). Congress soon barred spending to release detainees into the United States, and for fiscal 2011 barred using defense funds to move them there at all ([Pub. L. 111-383, sec. 1032](https://www.govinfo.gov/content/pkg/PLAW-111publ383/html/PLAW-111publ383.htm)). The facilities were still open in 2018, when President Trump revoked the instruction to close them ([EO 13823](https://www.govinfo.gov/link/fr/83/4831)).
+- **End the emergency.** Orders under IEEPA need a national emergency. The [National Emergencies Act](statutes/nea-1976.qmd) lets Congress end one by joint resolution, which the President can also veto.
+
+Courts ask whether the order has a power behind it. They upheld the orders that carried out the 1981 deal freeing American hostages in Iran ([Dames & Moore](cases/dames-moore-1981.qmd)). They rejected military trials created by a presidential order ([Hamdan](cases/hamdan-2006.qmd), 2006) and tariffs imposed by order under IEEPA ([Learning Resources](cases/learning-resources-2026.qmd), 2026).
+
+## How to read an order
+
+1. **Start with the authority clause.** It names the laws the order uses. Check that they say what the order needs.
+2. **Find who gets the job.** Look for "the Secretary of". "In consultation with" another department means asking it; "with the concurrence of" means getting its agreement.
+3. **Read the last section.** Most orders end by saying they do not "create any right or benefit" that can be enforced in court, so people cannot sue just because an agency ignored the order.
+4. **Check that it is still in force.** The status line on each order's page here gives the date it was checked.
+
+Other presidential documents work the same way. The [Insurrection Act](statutes/insurrection-1807.qmd) calls for a proclamation, emergency [drawdowns](statutes/pda-506.qmd) of weapons for other countries go out by memorandum, and Presidents set much national security policy in directives, some of them classified. The Justice Department's view is that the substance matters, not the label ([2000 opinion](https://www.justice.gov/olc/opinion/legal-effectiveness-presidential-directive-compared-executive-order)).
+
+## Signing statements
+
+A President cannot sign part of a bill. The Constitution's choices are to sign all of it or send it back (Article I, section 7), and in 1998 the Supreme Court struck down a law that let the President cancel individual items ([Clinton v. City of New York](https://www.govinfo.gov/content/pkg/USREPORTS-524/pdf/USREPORTS-524-417.pdf)). So a President who likes most of a bill and objects to the rest often signs it and says so in writing.
+
+Many statements only praise the bill. The ones to read object to particular sections. In national security law they tend to make one of three claims:
+
+| Claim | What it sounds like | Example |
+|---|---|---|
+| The section limits the Commander in Chief. | The executive branch will read it "in a manner consistent with" the President's powers. | [Detainee Treatment Act](statutes/dta-2005.qmd), 2005 |
+| The section directs diplomacy. | The executive branch will treat it as "advisory", so "shall" becomes "should". | [Foreign Relations Authorization Act for fiscal 2003](https://www.govinfo.gov/content/pkg/WCPD-2002-10-07/html/WCPD-2002-10-07-Pg1658-2.htm), on negotiations and votes in international organizations |
+| The section lets Congress block or delay an action without passing a law. | It conflicts with [Chadha](cases/chadha-1983.qmd). | [CAATSA](statutes/caatsa-2017.qmd), 2017 |
+
+### Do they matter?
+
+**In agencies, sometimes.** The Government Accountability Office checked 19 provisions that President Bush had objected to in the fiscal 2006 spending laws. Agencies carried out ten as written and did not carry out six; three had not come up. GAO could not say that the statements were the reason ([B-308603](https://www.govinfo.gov/content/pkg/GAOREPORTS-B-308603/html/GAOREPORTS-B-308603.htm), 2007).
+
+**In court, rarely.** GAO found that courts seldom cite signing statements and almost never rely on them. Two Supreme Court cases here show the range:
+
+- In [Hamdan](cases/hamdan-2006.qmd), the Court read the Detainee Treatment Act the opposite way from President Bush's statement. A dissent complained that the majority had ignored the statement.
+- In [Zivotofsky](cases/zivotofsky-2015.qmd), the Court struck down a section on Jerusalem that President Bush had objected to on signing it in 2002. It relied on the Constitution, not the statement.
+
+**As a practice, they are debated.** The American Bar Association has called statements that claim a right to disregard part of a law "contrary to the rule of law". The Justice Department has defended the practice as generally legitimate ([1993 opinion](https://www.justice.gov/olc/opinion/legal-significance-presidential-signing-statements)), and President Obama wrote that it can be abused but has a place when the constitutional objection is well founded ([2009 memorandum](https://www.govinfo.gov/link/fr/74/10669)). The Congressional Research Service found no legal problem with issuing a statement; what matters is whether the administration then carries out the law ([RL33667](https://www.everycrsreport.com/reports/RL33667.html)).
+
+### What to do with one
+
+- **Look for it** when a bill touches the President's powers. GovInfo's [Compilation of Presidential Documents](https://www.govinfo.gov/app/collection/cpd) has them.
+- **Use it as a list of questions.** For each section the President objected to, ask the agency in writing whether it is carrying out the section as written.
+- **Know the reporting law.** When the Justice Department or another agency adopts a policy of not enforcing a law because it considers the law unconstitutional, it must report that to Congress within 30 days ([28 U.S.C. 530D](https://www.govinfo.gov/link/uscode/28/530D)).
+- **Cite the law, not the statement.** The statement tells you what the President thinks. The law is what Congress passed.
+
+### Statements noted in this wiki
+
+```{r}
+#| results: asis
+short_of <- stats::setNames(statutes$short, statutes$id)
+from_laws <- statutes[lengths(statutes$signing) > 0, ] |>
+  dplyr::transmute(year, head = statute_md(id, short_of),
+                   text = purrr::map_chr(signing, "text"), url = purrr::map_chr(signing, "url"))
+from_changes <- changes[!is.na(changes$signing), ] |>
+  dplyr::transmute(year, text = signing, url = signing_url,
+                   head = paste0(statute_md(statute, short_of), ", on ",
+                                 ifelse(is.na(fy), "a later change", paste0("sec. ", section, " of the [FY", fy, " NDAA](ndaa-history.qmd#fy", fy, ")"))))
+notes <- dplyr::bind_rows(from_laws, from_changes) |> dplyr::arrange(year)
+cat(paste0("- ", notes$head, ". ", link_wiki(notes$text, statutes, prefix = "statutes/"), " ([Read it](", notes$url, ").)"), sep = "\n")
+```

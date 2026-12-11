@@ -106,7 +106,7 @@ In practice the two bills are written in parallel, and they often disagree on am
   - **Fiscal 2008.** President Bush vetoed H.R. 1585. Congress passed a revised bill, H.R. 4986, which became Pub. L. 110-181 on January 28, 2008.
   - **Fiscal 2016.** President Obama vetoed H.R. 1735. Congress passed a revised bill, S. 1356, which became Pub. L. 114-92 on November 25, 2015.
   - **Fiscal 2021.** President Trump vetoed H.R. 6395. Both chambers voted to override, and it became Pub. L. 116-283 on January 1, 2021.
-- Presidents sometimes issue signing statements objecting to specific provisions on constitutional grounds.
+- Presidents sometimes issue [signing statements](orders-statements.qmd#signing-statements) objecting to specific provisions on constitutional grounds.
 :::
 
 ::: {.stage}

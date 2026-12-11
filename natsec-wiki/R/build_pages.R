@@ -321,7 +321,8 @@ signing_md <- function(s) {
     "",
     paste0(link_wiki(g$text, statutes), " ([Read the statement](", g$url, ").)"),
     "",
-    "A signing statement gives the President's view of a law. It is not part of the law.",
+    paste0("A signing statement gives the President's view of a law. It is not part of the law. See ",
+           "[what these statements do](../orders-statements.qmd#signing-statements)."),
     ""
   )
 }
@@ -529,8 +530,9 @@ page_md <- function(s, l) {
   # an order is not a statute, so say what it is
   order_note <- if (s$is_order) c(
     "::: {.callout-note appearance=\"simple\" icon=\"false\"}",
-    paste0("This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes ",
-           "it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress."),
+    paste0("This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute ",
+           "grants; it binds the executive branch, and a later President can change or revoke it without Congress. See ",
+           "[how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws)."),
     ":::",
     ""
   )

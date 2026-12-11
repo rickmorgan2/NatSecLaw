@@ -55,7 +55,7 @@ A GitHub Pages site is public even when it is built from a private repository, u
 | `statutes/*.qmd`, `cases/*.qmd`, `study/units/*.qmd` | Generated pages. Do not edit by hand. |
 | `parked/members/` | The Crow and Jacobs member lenses, off the site for now (D-017); see its README to restore them. |
 | `study/index.qmd`, `study/flashcards.qmd`, `study/timeline.qmd`, `study/glossary.qmd` | Study guide pages. |
-| `index.qmd`, `graph.qmd`, `title10-title50.qmd`, `sources.qmd`, `manifest.qmd`, `about.qmd` | Top-level pages. |
+| `index.qmd`, `graph.qmd`, `title10-title50.qmd`, `orders-statements.qmd`, `sources.qmd`, `manifest.qmd`, `about.qmd` | Top-level pages. |
 | `docs/` | Generated site, ignored by git. `publish` copies it to the `gh-pages` branch, which GitHub Pages serves. |
 | `styles.scss` | Theme. Domain colors here must match `R/helpers.R`. |
 | `CLAUDE_README.md` | Context file for working on the project in a Claude session. |

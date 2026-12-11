@@ -243,7 +243,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 - **Date:** 2026-12-10, extended 2026-12-11
 - **Status:** Accepted. `data/statutes/11_executive_orders.yml` and the `order` layer; three orders in 0f3f3f9, six more on December 11, 2026.
 - **Context:** The owner asked whether the wiki should include signing statements and executive orders, then whether the first three orders were the only ones that matter.
-- **Decision:** An order gets a page only if it carries out a law here or covers a subject no statute does. (First worded as "a law here depends on it", which the owner pointed out is backwards: orders draw their power from the laws.) Nine have pages: 12333, 13224, 13526, 13603, 13637, 13818, 13873, 14086, and 14117. Signing statements never get pages; one neutral sentence, linked to GovInfo, goes on the law or change it concerns.
+- **Decision:** An order gets a page only if it carries out a law here or covers a subject no statute does. (First worded as "a law here depends on it", which the owner pointed out is backwards: orders draw their power from the laws.) Nine have pages: 12333, 13224, 13526, 13603, 13637, 13818, 13873, 14086, and 14117. Signing statements never get pages; one neutral sentence, linked to GovInfo, goes on the law or change it concerns. One page, `orders-statements.qmd`, explains how both relate to the laws.
 - **Consequences:** Any President can change an order, so all nine are on the watch list. EO 14105 stays out because the COINS Act is taking over its program.
 
 ## D-029: Link readable text beside the official copy

@@ -56,6 +56,8 @@ website:
             href: whos-who.qmd
           - text: "Title 10 and Title 50"
             href: title10-title50.qmd
+          - text: "Executive orders and signing statements"
+            href: orders-statements.qmd
           - text: "Laws in flux"
             href: in-flux.qmd
           - text: "Glossary"
@@ -72,7 +74,7 @@ website:
             href: manifest.qmd
   # one block across the page (styles.scss hides the empty center and right slots)
   page-footer:
-    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE). U.S. government works are public domain. Last updated December 10, 2026."
+    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE). U.S. government works are public domain. Last updated December 11, 2026."
 
 format:
   html:

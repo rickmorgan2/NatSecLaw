@@ -20,7 +20,7 @@ cite: 84 Fed. Reg. 22689
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 Lets the Commerce Department block Americans from buying or using technology made by a foreign adversary. President Trump's 2019 order covers hardware, software, and services for processing or sending information, where a deal poses an undue or unacceptable risk to national security.

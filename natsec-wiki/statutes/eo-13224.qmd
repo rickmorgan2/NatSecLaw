@@ -20,7 +20,7 @@ cite: 66 Fed. Reg. 49079
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 The main U.S. sanctions program against terrorists. President Bush's order, signed 12 days after the September 11 attacks, declares a national emergency and freezes the property of people and groups the State or Treasury Department names. Those on the list are called Specially Designated Global Terrorists.

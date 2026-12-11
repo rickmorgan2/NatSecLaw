@@ -19,7 +19,7 @@ cite: 46 Fed. Reg. 59941
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 The basic rulebook for the intelligence agencies. President Reagan's order assigns each agency its role, limits how agencies may collect and keep information about Americans, and bans assassination. It governs the intelligence collection that FISA does not, including much of the collection abroad.

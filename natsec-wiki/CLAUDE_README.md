@@ -65,7 +65,7 @@ statutes/*.qmd              GENERATED, never edit; statutes/index.qmd is the fil
 study/units/*.qmd           GENERATED from units.yml
 cases/*.qmd                 GENERATED from cases.yml, including cases/index.qmd
 data/manifest_*.csv, data/all_sources.csv   GENERATED (manifest_cases.csv lists the cases)
-index.qmd (home: section cards and what each topic covers) graph.qmd ndaa.qmd ndaa-history.qmd in-flux.qmd title10-title50.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
+index.qmd (home: section cards and what each topic covers) graph.qmd ndaa.qmd ndaa-history.qmd in-flux.qmd title10-title50.qmd orders-statements.qmd whos-who.qmd sources.qmd manifest.qmd about.qmd   top-level pages
 study/index.qmd flashcards.qmd timeline.qmd glossary.qmd                     study pages
 docs/                       GENERATED site; ignored by git, published to the gh-pages branch by `deploy.R publish`
 styles.scss                 theme; topic colors must match R/helpers.R
@@ -130,7 +130,7 @@ Every statute needs at least one of `public_law`, `stat`, `usc`, or `usc_path` s
 | `framework` | Standing laws that create institutions or general procedures other laws plug into (NSA 1947, WPR, NEA, IEEPA, FISA, FAA, AECA). |
 | `authorizing` | Laws aimed at a particular conflict, country, program, or problem, usually working through a framework statute (AUMFs, country sanctions acts, program statutes, the NDAA and the two annual appropriations series). |
 | `provision` | Single sections that grant a narrow authority, impose a condition, or require a report (127e, 2808, Leahy, the civilian harm sections, program authorities such as FMF and IMET, recurring appropriations provisions such as Sec. 7008). |
-| `order` | Executive orders. A short list: only those that carry out a law here, or cover a subject no statute does. Never write that a law depends on an order; an order draws its power from the Constitution or a statute. Nine so far. They live in `data/statutes/11_executive_orders.yml` and use the statute schema with `fr` in place of `public_law` and `stat`; their pages say they are not statutes, and the counts on the site leave them out of "statutes". |
+| `order` | Executive orders. A short list: only those that carry out a law here, or cover a subject no statute does. Never write that a law depends on an order; an order draws its power from the Constitution or a statute. A new order also goes in the table on `orders-statements.qmd`. Nine so far. They live in `data/statutes/11_executive_orders.yml` and use the statute schema with `fr` in place of `public_law` and `stat`; their pages say they are not statutes, and the counts on the site leave them out of "statutes". |
 | `code` | The four U.S. Code title overview pages. |
 
 ## Official links

@@ -19,7 +19,7 @@ cite: 78 Fed. Reg. 16129
 ::::
 
 ::: {.callout-note appearance="simple" icon="false"}
-This is an executive order, not a statute. The President issued it under powers the Constitution and the statutes it cites provide; it binds the executive branch, and a later President can change or revoke it without Congress.
+This is an executive order, not a statute. The President issued it under powers that the Constitution or a statute grants; it binds the executive branch, and a later President can change or revoke it without Congress. See [how orders relate to laws](../orders-statements.qmd#orders-rest-on-laws).
 :::
 
 Divides the President's power over arms exports between the State and Defense Departments. State decides whether a sale or export should happen, licenses commercial exports, and notifies Congress; Defense carries out government sales and runs the financing.
