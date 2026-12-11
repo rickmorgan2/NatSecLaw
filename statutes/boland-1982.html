@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0a31d070bc981e9b10eab9d56b764dfa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-533eb63f3839b5d5cb62947ddc5db77d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -298,9 +298,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#6b4c8a;border-top-style:solid"></span>constrains →</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewbox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#e850c4" stroke-width="4"></path><path d="M34 1L53 9L34 17Z" fill="#e850c4"></path></svg>constrains</span> <span class="legend-item"><svg class="rel-arrow" viewbox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"></path></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"boland-1982","label":"Boland Amendments","color":"#617209","shape":"square","size":24,"focal":true,"historic":false,"url":"boland-1982.html","title":"<b>Boland Amendments<\/b><br>1982 | Lapsed | Targeted provision"},{"id":"cia-act-1949","label":"CIA Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cia-act-1949.html","title":"<b>Central Intelligence Agency Act of 1949<\/b><br>1949 | In force | Framework statute"},{"id":"intel-oversight-1980","label":"Intel Oversight Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"intel-oversight-1980.html","title":"<b>Intelligence Oversight Act of 1980<\/b><br>1980 | In force | Framework statute"}],"edges":[{"from":"boland-1982","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#6b4c8a","title":"Boland Amendments <b>constrains<\/b> CIA Act<br>Barred CIA funds, among others, from supporting military or paramilitary operations in Nicaragua."},{"from":"boland-1982","to":"intel-oversight-1980","arrows":"","dashes":true,"color":"#b4bac1","title":"Boland Amendments <b>related to<\/b> Intel Oversight Act<br>Iran-Contra grew out of efforts to support the Contras despite Boland and led to the 1991 covert action reforms."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"boland-1982","label":"Boland Amendments","color":"#617209","shape":"square","size":24,"focal":true,"historic":false,"url":"boland-1982.html","title":"<b>Boland Amendments<\/b><br>1982 | Lapsed | Targeted provision"},{"id":"cia-act-1949","label":"CIA Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cia-act-1949.html","title":"<b>Central Intelligence Agency Act of 1949<\/b><br>1949 | In force | Framework statute"},{"id":"intel-oversight-1980","label":"Intel Oversight Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"intel-oversight-1980.html","title":"<b>Intelligence Oversight Act of 1980<\/b><br>1980 | In force | Framework statute"}],"edges":[{"from":"boland-1982","to":"cia-act-1949","arrows":"to","dashes":false,"color":"#e850c4","title":"Boland Amendments <b>constrains<\/b> CIA Act<br>Barred CIA funds, among others, from supporting military or paramilitary operations in Nicaragua."},{"from":"boland-1982","to":"intel-oversight-1980","arrows":"","dashes":true,"color":"#a3abb5","title":"Boland Amendments <b>related to<\/b> Intel Oversight Act<br>Iran-Contra grew out of efforts to support the Contras despite Boland and led to the 1991 covert action reforms."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 </section>
@@ -465,6 +465,44 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
 
 
 
+  // vis.js scales lines with the view, so zoomed out they shrink to hairlines whose colors
+
+  // can't be told apart. This keeps them near two pixels wide on screen; arrowheads grow with
+
+  // their line. factor(id) can make some lines wider or narrower. Returns a function that
+
+  // reapplies the widths after the lines' data changes.
+
+  window.wikiGraphLines = function (net, factor) {
+
+    var drawn = 0;
+
+    function set(force) {
+
+      var w = Math.min(6, Math.max(2.2, 1.7 / net.getScale()));
+
+      if (!force && Math.abs(w - drawn) < 0.1) return;
+
+      drawn = w;
+
+      Object.keys(net.body.edges).forEach(function (id) {
+
+        var e = net.body.edges[id];
+
+        e.options.width = w * (factor ? factor(id) : e.options.dashes ? 0.6 : 1);
+
+      });
+
+    }
+
+    net.on("beforeDrawing", function () { set(false); });
+
+    return function () { set(true); net.redraw(); };
+
+  };
+
+
+
   // graphs built with mini_graph or the lens graph: hide repealed and superseded nodes,
 
   // and caption what was picked, since a phone cannot hover or double-click easily
@@ -476,6 +514,8 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
     var net = inner && inner.chart;
 
     if (!net) return;
+
+    window.wikiGraphLines(net);
 
     function update() {
 

@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0a31d070bc981e9b10eab9d56b764dfa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-533eb63f3839b5d5cb62947ddc5db77d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -199,6 +199,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#key-provisions" id="toc-key-provisions" class="nav-link active" data-scroll-target="#key-provisions">Key provisions</a></li>
   <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link" data-scroll-target="#why-it-matters">Why it matters</a></li>
   <li><a href="#current-status" id="toc-current-status" class="nav-link" data-scroll-target="#current-status">Current status</a></li>
+  <li><a href="#changes-by-later-laws" id="toc-changes-by-later-laws" class="nav-link" data-scroll-target="#changes-by-later-laws">Changes by later laws</a></li>
   <li><a href="#where-it-sits" id="toc-where-it-sits" class="nav-link" data-scroll-target="#where-it-sits">Where it sits</a></li>
   <li><a href="#connections" id="toc-connections" class="nav-link" data-scroll-target="#connections">Connections</a></li>
   <li><a href="#knowledge-graph" id="toc-knowledge-graph" class="nav-link" data-scroll-target="#knowledge-graph">Knowledge graph</a></li>
@@ -256,6 +257,10 @@ ul.task-list li input[type="checkbox"] {
 <p>In force. Restated in 1943 and codified in Title 10 in 1956. It does not cover harm caused by combat, which is why Congress later created a separate ex gratia authority.</p>
 <p><span class="checked">Last checked November 10, 2026.</span></p>
 </section>
+<section id="changes-by-later-laws" class="level2">
+<h2 class="anchored" data-anchor-id="changes-by-later-laws">Changes by later laws</h2>
+<p>No major changes are recorded here. The notes after each section in <a href="https://www.govinfo.gov/link/uscode/10/2734?link-type=html">GovInfo’s U.S. Code</a> list every amendment.</p>
+</section>
 <section id="where-it-sits" class="level2">
 <h2 class="anchored" data-anchor-id="where-it-sits">Where it sits</h2>
 <ul>
@@ -293,9 +298,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#c54864"></span>Civilian harm</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewbox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"></path></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"foreign-claims-1942","label":"Foreign Claims Act","color":"#c54864","shape":"dot","size":24,"focal":true,"historic":false,"url":"foreign-claims-1942.html","title":"<b>Foreign Claims Act<\/b><br>1942 | In force | Targeted provision"},{"id":"ex-gratia-2019","label":"Ex Gratia Payments","color":"#c54864","shape":"dot","size":14,"focal":false,"historic":false,"url":"ex-gratia-2019.html","title":"<b>Ex Gratia Payments for Civilian Harm (FY2020 NDAA Sec. 1213)<\/b><br>2019 | In force | Targeted provision"}],"edges":[{"from":"ex-gratia-2019","to":"foreign-claims-1942","arrows":"","dashes":true,"color":"#b4bac1","title":"Ex Gratia Payments <b>related to<\/b> Foreign Claims Act<br>Ex gratia payments are available only where harm is not compensable under the Foreign Claims Act, which excludes combat."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"foreign-claims-1942","label":"Foreign Claims Act","color":"#c54864","shape":"dot","size":24,"focal":true,"historic":false,"url":"foreign-claims-1942.html","title":"<b>Foreign Claims Act<\/b><br>1942 | In force | Targeted provision"},{"id":"ex-gratia-2019","label":"Ex Gratia Payments","color":"#c54864","shape":"dot","size":14,"focal":false,"historic":false,"url":"ex-gratia-2019.html","title":"<b>Ex Gratia Payments for Civilian Harm (FY2020 NDAA Sec. 1213)<\/b><br>2019 | In force | Targeted provision"}],"edges":[{"from":"ex-gratia-2019","to":"foreign-claims-1942","arrows":"","dashes":true,"color":"#a3abb5","title":"Ex Gratia Payments <b>related to<\/b> Foreign Claims Act<br>Ex gratia payments are available only where harm is not compensable under the Foreign Claims Act, which excludes combat."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 </section>
@@ -460,6 +465,44 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
 
 
 
+  // vis.js scales lines with the view, so zoomed out they shrink to hairlines whose colors
+
+  // can't be told apart. This keeps them near two pixels wide on screen; arrowheads grow with
+
+  // their line. factor(id) can make some lines wider or narrower. Returns a function that
+
+  // reapplies the widths after the lines' data changes.
+
+  window.wikiGraphLines = function (net, factor) {
+
+    var drawn = 0;
+
+    function set(force) {
+
+      var w = Math.min(6, Math.max(2.2, 1.7 / net.getScale()));
+
+      if (!force && Math.abs(w - drawn) < 0.1) return;
+
+      drawn = w;
+
+      Object.keys(net.body.edges).forEach(function (id) {
+
+        var e = net.body.edges[id];
+
+        e.options.width = w * (factor ? factor(id) : e.options.dashes ? 0.6 : 1);
+
+      });
+
+    }
+
+    net.on("beforeDrawing", function () { set(false); });
+
+    return function () { set(true); net.redraw(); };
+
+  };
+
+
+
   // graphs built with mini_graph or the lens graph: hide repealed and superseded nodes,
 
   // and caption what was picked, since a phone cannot hover or double-click easily
@@ -471,6 +514,8 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
     var net = inner && inner.chart;
 
     if (!net) return;
+
+    window.wikiGraphLines(net);
 
     function update() {
 

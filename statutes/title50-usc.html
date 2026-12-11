@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0a31d070bc981e9b10eab9d56b764dfa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-533eb63f3839b5d5cb62947ddc5db77d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -513,9 +513,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#44505f"></span>Constitution and Code</span> <span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewbox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"></path></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"title50-usc","label":"Title 50 U.S.C.","color":"#44505f","shape":"dot","size":24,"focal":true,"historic":false,"url":"title50-usc.html","title":"<b>Title 50, U.S. Code: War and National Defense<\/b><br>1926 | In force | Code title overview"},{"id":"title10-usc","label":"Title 10 U.S.C.","color":"#44505f","shape":"dot","size":14,"focal":false,"historic":false,"url":"title10-usc.html","title":"<b>Title 10, U.S. Code: Armed Forces<\/b><br>1956 | In force | Code title overview"},{"id":"nsa-1947","label":"National Security Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"nsa-1947.html","title":"<b>National Security Act of 1947<\/b><br>1947 | In force | Framework statute"}],"edges":[{"from":"title50-usc","to":"title10-usc","arrows":"","dashes":true,"color":"#b4bac1","title":"Title 50 U.S.C. <b>related to<\/b> Title 10 U.S.C.<br>The divide between intelligence and military authorities; see the Title 10 and Title 50 page."},{"from":"nsa-1947","to":"title50-usc","arrows":"","dashes":true,"color":"#b4bac1","title":"National Security Act <b>related to<\/b> Title 50 U.S.C.<br>The National Security Act is the core of Title 50's intelligence chapters."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"title50-usc","label":"Title 50 U.S.C.","color":"#44505f","shape":"dot","size":24,"focal":true,"historic":false,"url":"title50-usc.html","title":"<b>Title 50, U.S. Code: War and National Defense<\/b><br>1926 | In force | Code title overview"},{"id":"title10-usc","label":"Title 10 U.S.C.","color":"#44505f","shape":"dot","size":14,"focal":false,"historic":false,"url":"title10-usc.html","title":"<b>Title 10, U.S. Code: Armed Forces<\/b><br>1956 | In force | Code title overview"},{"id":"nsa-1947","label":"National Security Act","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"nsa-1947.html","title":"<b>National Security Act of 1947<\/b><br>1947 | In force | Framework statute"}],"edges":[{"from":"title50-usc","to":"title10-usc","arrows":"","dashes":true,"color":"#a3abb5","title":"Title 50 U.S.C. <b>related to<\/b> Title 10 U.S.C.<br>The divide between intelligence and military authorities; see the Title 10 and Title 50 page."},{"from":"nsa-1947","to":"title50-usc","arrows":"","dashes":true,"color":"#a3abb5","title":"National Security Act <b>related to<\/b> Title 50 U.S.C.<br>The National Security Act is the core of Title 50's intelligence chapters."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 </section>
@@ -680,6 +680,44 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
 
 
 
+  // vis.js scales lines with the view, so zoomed out they shrink to hairlines whose colors
+
+  // can't be told apart. This keeps them near two pixels wide on screen; arrowheads grow with
+
+  // their line. factor(id) can make some lines wider or narrower. Returns a function that
+
+  // reapplies the widths after the lines' data changes.
+
+  window.wikiGraphLines = function (net, factor) {
+
+    var drawn = 0;
+
+    function set(force) {
+
+      var w = Math.min(6, Math.max(2.2, 1.7 / net.getScale()));
+
+      if (!force && Math.abs(w - drawn) < 0.1) return;
+
+      drawn = w;
+
+      Object.keys(net.body.edges).forEach(function (id) {
+
+        var e = net.body.edges[id];
+
+        e.options.width = w * (factor ? factor(id) : e.options.dashes ? 0.6 : 1);
+
+      });
+
+    }
+
+    net.on("beforeDrawing", function () { set(false); });
+
+    return function () { set(true); net.redraw(); };
+
+  };
+
+
+
   // graphs built with mini_graph or the lens graph: hide repealed and superseded nodes,
 
   // and caption what was picked, since a phone cannot hover or double-click easily
@@ -691,6 +729,8 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
     var net = inner && inner.chart;
 
     if (!net) return;
+
+    window.wikiGraphLines(net);
 
     function update() {
 

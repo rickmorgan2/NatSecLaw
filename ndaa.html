@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0a31d070bc981e9b10eab9d56b764dfa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-533eb63f3839b5d5cb62947ddc5db77d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -903,6 +903,44 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
 
 
 
+  // vis.js scales lines with the view, so zoomed out they shrink to hairlines whose colors
+
+  // can't be told apart. This keeps them near two pixels wide on screen; arrowheads grow with
+
+  // their line. factor(id) can make some lines wider or narrower. Returns a function that
+
+  // reapplies the widths after the lines' data changes.
+
+  window.wikiGraphLines = function (net, factor) {
+
+    var drawn = 0;
+
+    function set(force) {
+
+      var w = Math.min(6, Math.max(2.2, 1.7 / net.getScale()));
+
+      if (!force && Math.abs(w - drawn) < 0.1) return;
+
+      drawn = w;
+
+      Object.keys(net.body.edges).forEach(function (id) {
+
+        var e = net.body.edges[id];
+
+        e.options.width = w * (factor ? factor(id) : e.options.dashes ? 0.6 : 1);
+
+      });
+
+    }
+
+    net.on("beforeDrawing", function () { set(false); });
+
+    return function () { set(true); net.redraw(); };
+
+  };
+
+
+
   // graphs built with mini_graph or the lens graph: hide repealed and superseded nodes,
 
   // and caption what was picked, since a phone cannot hover or double-click easily
@@ -914,6 +952,8 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
     var net = inner && inner.chart;
 
     if (!net) return;
+
+    window.wikiGraphLines(net);
 
     function update() {
 

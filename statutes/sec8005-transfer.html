@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0a31d070bc981e9b10eab9d56b764dfa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-533eb63f3839b5d5cb62947ddc5db77d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -305,9 +305,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="graph-legend mini-legend">
 <div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#713408"></span>Military at home</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (line)</strong><span class="legend-item"><span class="line" style="border-color:#8a6d3b;border-top-style:solid"></span>part of →</span> <span class="legend-item"><span class="line" style="border-color:#b4bac1;border-top-style:dashed"></span>related to</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewbox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#0191b2" stroke-width="4"></path><path d="M34 1L53 9L34 17Z" fill="#0191b2"></path></svg>part of</span> <span class="legend-item"><svg class="rel-arrow" viewbox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"></path></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"sec8005-transfer","label":"Sec. 8005 transfers","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"sec8005-transfer.html","title":"<b>General Transfer Authority (Defense Appropriations Act, Sec. 8005)<\/b><br>2026 | In force | Targeted provision"},{"id":"defense-approps-annual","label":"Defense appropriations (annual)","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"defense-approps-annual.html","title":"<b>Department of Defense Appropriations Act (annual series)<\/b><br>1949 | In force | Specific authorization"},{"id":"sec284-counterdrug-1990","label":"Section 284 (counterdrug)","color":"#713408","shape":"dot","size":14,"focal":false,"historic":false,"url":"sec284-counterdrug-1990.html","title":"<b>Defense Support for Counterdrug Activities (10 U.S.C. 284)<\/b><br>1990 | In force | Targeted provision"},{"id":"antideficiency","label":"Antideficiency Act","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"antideficiency.html","title":"<b>Antideficiency Act<\/b><br>1905 | In force | Framework statute"}],"edges":[{"from":"sec8005-transfer","to":"defense-approps-annual","arrows":"to","dashes":false,"color":"#8a6d3b","title":"Sec. 8005 transfers <b>part of<\/b> Defense appropriations (annual)<br>A general provision re-enacted in each year's Defense appropriations act."},{"from":"sec8005-transfer","to":"sec284-counterdrug-1990","arrows":"","dashes":true,"color":"#b4bac1","title":"Sec. 8005 transfers <b>related to<\/b> Section 284 (counterdrug)<br>In 2019 general transfer authority moved funds into counterdrug accounts for border barrier construction under Sec. 284."},{"from":"sec8005-transfer","to":"antideficiency","arrows":"","dashes":true,"color":"#b4bac1","title":"Sec. 8005 transfers <b>related to<\/b> Antideficiency Act<br>Transfers must still satisfy the purpose and amount rules the Antideficiency Act enforces."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"sec8005-transfer","label":"Sec. 8005 transfers","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"sec8005-transfer.html","title":"<b>General Transfer Authority (Defense Appropriations Act, Sec. 8005)<\/b><br>2026 | In force | Targeted provision"},{"id":"defense-approps-annual","label":"Defense appropriations (annual)","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"defense-approps-annual.html","title":"<b>Department of Defense Appropriations Act (annual series)<\/b><br>1949 | In force | Specific authorization"},{"id":"sec284-counterdrug-1990","label":"Section 284 (counterdrug)","color":"#713408","shape":"dot","size":14,"focal":false,"historic":false,"url":"sec284-counterdrug-1990.html","title":"<b>Defense Support for Counterdrug Activities (10 U.S.C. 284)<\/b><br>1990 | In force | Targeted provision"},{"id":"antideficiency","label":"Antideficiency Act","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"antideficiency.html","title":"<b>Antideficiency Act<\/b><br>1905 | In force | Framework statute"}],"edges":[{"from":"sec8005-transfer","to":"defense-approps-annual","arrows":"to","dashes":false,"color":"#0191b2","title":"Sec. 8005 transfers <b>part of<\/b> Defense appropriations (annual)<br>A general provision re-enacted in each year's Defense appropriations act."},{"from":"sec8005-transfer","to":"sec284-counterdrug-1990","arrows":"","dashes":true,"color":"#a3abb5","title":"Sec. 8005 transfers <b>related to<\/b> Section 284 (counterdrug)<br>In 2019 general transfer authority moved funds into counterdrug accounts for border barrier construction under Sec. 284."},{"from":"sec8005-transfer","to":"antideficiency","arrows":"","dashes":true,"color":"#a3abb5","title":"Sec. 8005 transfers <b>related to<\/b> Antideficiency Act<br>Transfers must still satisfy the purpose and amount rules the Antideficiency Act enforces."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 </section>
@@ -476,6 +476,44 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
 
 
 
+  // vis.js scales lines with the view, so zoomed out they shrink to hairlines whose colors
+
+  // can't be told apart. This keeps them near two pixels wide on screen; arrowheads grow with
+
+  // their line. factor(id) can make some lines wider or narrower. Returns a function that
+
+  // reapplies the widths after the lines' data changes.
+
+  window.wikiGraphLines = function (net, factor) {
+
+    var drawn = 0;
+
+    function set(force) {
+
+      var w = Math.min(6, Math.max(2.2, 1.7 / net.getScale()));
+
+      if (!force && Math.abs(w - drawn) < 0.1) return;
+
+      drawn = w;
+
+      Object.keys(net.body.edges).forEach(function (id) {
+
+        var e = net.body.edges[id];
+
+        e.options.width = w * (factor ? factor(id) : e.options.dashes ? 0.6 : 1);
+
+      });
+
+    }
+
+    net.on("beforeDrawing", function () { set(false); });
+
+    return function () { set(true); net.redraw(); };
+
+  };
+
+
+
   // graphs built with mini_graph or the lens graph: hide repealed and superseded nodes,
 
   // and caption what was picked, since a phone cannot hover or double-click easily
@@ -487,6 +525,8 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
     var net = inner && inner.chart;
 
     if (!net) return;
+
+    window.wikiGraphLines(net);
 
     function update() {
 

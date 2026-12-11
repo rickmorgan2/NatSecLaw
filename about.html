@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0a31d070bc981e9b10eab9d56b764dfa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-533eb63f3839b5d5cb62947ddc5db77d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -244,7 +244,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="reading-a-statute-page" class="level2">
 <h2 class="anchored" data-anchor-id="reading-a-statute-page">Reading a statute page</h2>
-<p>Each page has the same parts. A bar under the title gives the law’s lead topic, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. GovInfo’s copies of laws from before 1995 are scanned pages, marked “scan”, so most laws also have a link to text that is easier to read. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for a few laws, what the President said on signing it; for programs, funding and administration; changes by later laws, each with the changing law and section, the page where it begins, what it did, and, for a defense authorization, the route it took into the act; on a law that changed others, the changes it made; the court cases that interpreted it; where it sits (topics, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; its own knowledge graph of those connections, with a link into the full graph; and its other sources. Court case pages follow the same pattern, with the official opinion linked in the bar.</p>
+<p>Each page has the same parts. A bar under the title gives the law’s lead topic, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. GovInfo’s copies of laws from before 1995 are scanned pages, marked “scan”, so most laws also have a link to text that is easier to read. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for a few laws, what the President said on signing it; for programs, funding and administration; the main changes by later laws, each with the changing law and section, the page where it begins, what it did, and, for a defense authorization, the route it took into the act (GovInfo’s notes after each section of the U.S. Code list every amendment); on a law that changed others, the changes it made; the court cases that interpreted it; where it sits (topics, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; its own knowledge graph of those connections, with a link into the full graph; and its other sources. Court case pages follow the same pattern, with the official opinion linked in the bar.</p>
 <p>A repealed or superseded law’s page names the law that repealed or superseded it, in the notice at the top. Links to repealed and superseded statutes are marked with a dagger (†). Terms with a dotted underline show a definition when you hover over or tap them; all of them are in the <a href="./study/glossary.html">glossary</a>.</p>
 </section>
 <section id="layers" class="level2">
@@ -561,6 +561,44 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
 
 
 
+  // vis.js scales lines with the view, so zoomed out they shrink to hairlines whose colors
+
+  // can't be told apart. This keeps them near two pixels wide on screen; arrowheads grow with
+
+  // their line. factor(id) can make some lines wider or narrower. Returns a function that
+
+  // reapplies the widths after the lines' data changes.
+
+  window.wikiGraphLines = function (net, factor) {
+
+    var drawn = 0;
+
+    function set(force) {
+
+      var w = Math.min(6, Math.max(2.2, 1.7 / net.getScale()));
+
+      if (!force && Math.abs(w - drawn) < 0.1) return;
+
+      drawn = w;
+
+      Object.keys(net.body.edges).forEach(function (id) {
+
+        var e = net.body.edges[id];
+
+        e.options.width = w * (factor ? factor(id) : e.options.dashes ? 0.6 : 1);
+
+      });
+
+    }
+
+    net.on("beforeDrawing", function () { set(false); });
+
+    return function () { set(true); net.redraw(); };
+
+  };
+
+
+
   // graphs built with mini_graph or the lens graph: hide repealed and superseded nodes,
 
   // and caption what was picked, since a phone cannot hover or double-click easily
@@ -572,6 +610,8 @@ window.WIKI_TERMS = [{"t":"Positive law title","a":[],"d":"A U.S. Code title tha
     var net = inner && inner.chart;
 
     if (!net) return;
+
+    window.wikiGraphLines(net);
 
     function update() {
 
