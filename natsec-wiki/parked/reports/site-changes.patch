@@ -1,0 +1,106 @@
+diff --git a/natsec-wiki/R/check_site.R b/natsec-wiki/R/check_site.R
+index d792635..9c57d82 100644
+--- a/natsec-wiki/R/check_site.R
++++ b/natsec-wiki/R/check_site.R
+@@ -64,7 +64,7 @@ check_site <- function(root) {
+   phone_pages <- c("index.html", "graph.html", "statutes/wpr-1973.html", "statutes/eo-12333.html", "statutes/fmf.html",
+                    "cases/youngstown-1952.html", "study/index.html", "study/units/purse.html",
+                    "study/flashcards.html", "study/glossary.html", "whos-who.html", "sources.html",
+-                   "ndaa.html", "ndaa-history.html", "orders-statements.html", "objections.html", "cases/index.html", "statutes/index.html", "in-flux.html")
++                   "ndaa.html", "ndaa-history.html", "orders-statements.html", "objections.html", "ndaa-reports.html", "cases/index.html", "statutes/index.html", "in-flux.html")
+   phone_pages <- phone_pages[file.exists(file.path(docs, phone_pages))]
+   problems <- c(check_links(docs), check_phone(docs, phone_pages))
+   if (length(problems)) {
+diff --git a/natsec-wiki/R/helpers.R b/natsec-wiki/R/helpers.R
+index 4fb563f..d1d984c 100644
+--- a/natsec-wiki/R/helpers.R
++++ b/natsec-wiki/R/helpers.R
+@@ -405,6 +405,43 @@ objection_meaning <- c(
+ 
+ load_objections <- function(path = "data/objections.yml") yaml::read_yaml(path)
+ 
++# Reports to Congress required by an NDAA (pilot: fiscal 2026). Status comes from the deadline,
++# the as-of date and whether a public copy was found; the wiki never says a report is late.
++report_status <- c(
++  "public"   = "Public",
++  "due"      = "Due, nothing public",
++  "not-yet"  = "Not yet due",
++  "event"    = "Depends on an event",
++  "no-date"  = "No date set"
++)
++report_meaning <- c(
++  "public"   = "A copy is public; the link goes to it.",
++  "due"      = "The first deadline has passed and we found no public copy. Most reports to these committees are never made public, so this does not mean the report is late.",
++  "not-yet"  = "The first deadline is still ahead.",
++  "event"    = "The deadline runs from something the government has to do first, such as finishing a study or ending a pilot program.",
++  "no-date"  = "The law sets no deadline, or ties it to something that may not happen."
++)
++load_ndaa_reports <- function(path = "data/ndaa_reports.yml") {
++  y <- yaml::read_yaml(path)
++  as_of <- as.Date(y$as_of)
++  f <- \(k) purrr::map_chr(y$reports, \(r) as.character(r[[k]] %||% NA_character_))
++  d <- tibble::tibble(
++    section = f("section"), page = f("page"), div = f("div"), title = f("title"),
++    group = f("group"), part = f("part"), kind = f("kind"), by = f("by"),
++    due = as.Date(f("due")), after = f("after"), every = f("every"), note = f("note"),
++    link = f("link"), link_text = f("link_text")
++  )
++  d$status <- dplyr::case_when(
++    !is.na(d$link) ~ "public",
++    !is.na(d$due) & d$due <= as_of ~ "due",
++    !is.na(d$due) ~ "not-yet",
++    !is.na(d$after) ~ "event",
++    TRUE ~ "no-date"
++  )
++  attr(d, "meta") <- y[setdiff(names(y), "reports")]
++  d
++}
++
+ # one row per change, dated by the NDAA's enactment or else the changing law's. The changing
+ # law is an entry here (`by`) or, if it has no page, is named in the record (`law`)
+ load_changes <- function(path = "data/changes.yml", statutes = load_statutes(), acts = load_ndaa_acts()) {
+diff --git a/natsec-wiki/_includes/site.html b/natsec-wiki/_includes/site.html
+index 8aea44c..b42fe2e 100644
+--- a/natsec-wiki/_includes/site.html
++++ b/natsec-wiki/_includes/site.html
+@@ -168,7 +168,7 @@
+   }
+ 
+   // glossary popups: underline the first use of each key term on reading pages
+-  var GLOSS_PAGES = /\/(statutes|cases)\/[^\/]+\.html$|\/study\/units\/|\/study\/(index\.html)?$|\/(ndaa|ndaa-history|title10-title50|orders-statements|objections|whos-who)\.html$/;
++  var GLOSS_PAGES = /\/(statutes|cases)\/[^\/]+\.html$|\/study\/units\/|\/study\/(index\.html)?$|\/(ndaa|ndaa-history|title10-title50|orders-statements|objections|ndaa-reports|whos-who)\.html$/;
+   var GLOSS_SKIP = "a, h1, h2, h3, h4, h5, h6, code, pre, button, label, dl, script, style, .cite-bar, .gloss, #title-block-header, .reading-links, .tippy-box, .statute-table, .statute-filters, .cases-table";
+ 
+   function glossary() {
+diff --git a/natsec-wiki/_quarto.yml b/natsec-wiki/_quarto.yml
+index fac676a..6d3d1ef 100644
+--- a/natsec-wiki/_quarto.yml
++++ b/natsec-wiki/_quarto.yml
+@@ -42,6 +42,8 @@ website:
+             href: ndaa.qmd
+           - text: "What each act changed"
+             href: ndaa-history.qmd
++          - text: "Required reports"
++            href: ndaa-reports.qmd
+           - text: "Signing-statement objections"
+             href: objections.qmd
+       - text: "Study guide"
+diff --git a/natsec-wiki/styles.scss b/natsec-wiki/styles.scss
+index f4d6e57..8af914e 100644
+--- a/natsec-wiki/styles.scss
++++ b/natsec-wiki/styles.scss
+@@ -233,6 +233,14 @@ main.content .change p:first-child { font-family: $font-family-sans-serif; }
+ .obj-card-likely-overdue { border-left-color: #9a6a12; }
+ .obj-card-under-way { border-left-color: #3b5b92; }
+ .obj-card-followed { border-left-color: #2f6f4f; }
++// status of a report the NDAA requires (ndaa-reports.qmd)
++.rep-public { background: #2f6f4f; }
++.rep-due { background: #9a6a12; }
++.rep-not-yet { background: #3b5b92; }
++.rep-event, .rep-no-date { background: $ink-soft; }
++.change-action.rep-no-date { background: transparent; color: $ink-soft; border: 1px solid $ink-soft; }
++.rep-by { font-family: $font-family-sans-serif; font-size: 0.78rem; font-weight: 600; color: $ink-soft; }
++.rep-note { font-size: 0.88rem; color: $ink-soft; }
+ .act-cite { font-family: $font-family-sans-serif; font-size: 0.88rem; color: $ink-soft; }
+ .change .change-label { font-family: $font-family-sans-serif; font-size: 0.85rem; font-weight: 600; color: $ink-soft; }
+ .change:has(.action-repealed), .change:has(.action-superseded) { border-left-color: #8c2f39; }

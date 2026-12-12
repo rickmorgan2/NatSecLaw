@@ -6,6 +6,52 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-11
 
+### Signing-statement objections pilot, and a required-reports page parked (pilot committed in 665ef7c, published in 5be6d24; reports parked in this commit; D-032, D-033)
+
+**Task:** Track how NDAA signing-statement objections were carried out (a pilot), then try a page listing every report the NDAA requires, with its status.
+
+**What changed**
+- Objections pilot (D-032): `data/objections.yml` and `objections.qmd`, in the NDAA menu. All 59 sections named in the fiscal 2026 statement, with what each does and when it is due; seven follow-ups (FY2026 secs. 1622 and 364 "likely overdue", 1249 and 1268 "not tested so far", 1032 to 1035 "followed so far", 8521 "under way"; FY2014 sec. 1035 "not carried out"). Signing notes added to `coins-2025`, `cg-auth-2025`, `tera-2022`, `iaa-2026`, `state-auth-2026`, and the FY2018 sec. 1631 record. Checked against the statements on GovInfo, Pub. L. 119-60 and 113-66, the 2014 House hearing, H. Rept. 113-569, and the House and Senate FY2027 bills. Check: 188 pages, 0 broken links; 19 phone pages, 0 problems.
+- The owner then cut "so that staff know what to ask" from the page's opening (83a81fa).
+- Required reports, built and then parked at the owner's request: `natsec-wiki/parked/reports/`, with the data (364 reports in 293 sections of Pub. L. 119-60), the page, the site changes as a patch, the extractor scripts, and a README on restoring it. Never on the site; the working tree is back to 83a81fa.
+
+**Why / decisions**
+- Owner's choices for the reports page: reports only (not briefings, certifications or notices), fiscal 2026 first, and a status worked out from the deadline. It never says "late", because most reports to the defense, intelligence, foreign affairs and spending committees are never made public (Pub. L. 117-263, sec. 7242).
+- "Likely overdue" on the objections page is inferred from the compromise FY2027 bill, which is not law.
+
+**What failed**
+- Fetching gao.gov, NPR, Roll Call and others with a browser user agent was blocked as unauthorized; don't retry it. GovInfo and web search work.
+- A regex pass over the law caught briefings and took deadlines from neighboring sentences; the parked scripts work clause by clause instead. The GPO text has two malformed headings ("SEC. 248 <<NOTE>> ." and "SEC. 345"), which merged sections until the pattern allowed for them.
+
+**Open threads**
+- **83a81fa is not published:** the live objections page still has the old sentence. Publish with `Rscript R/deploy.R publish`.
+- Check by hand (they refuse scripts): the GAO B-326013 link and the Center for Constitutional Rights page cited on the objections page.
+- The objections follow-ups date quickly; they are on the watch list.
+- Required reports (D-033, proposed): restore when the owner is ready; recheck `as_of` and look for public copies first.
+- **The continuing resolution expired December 11, 2026.** Recheck `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`, `dpa-1950`, and `cisa-2015`. Not rechecked this session.
+- FY2027 NDAA: when enacted, add it to `data/ndaa_acts.yml` and its changes to `data/changes.yml`, and update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`.
+- The rest of the watch list in `natsec-wiki/CLAUDE_README.md`, including the nine executive orders.
+- Change records: 31 laws showed none when counted December 10; some, such as CAATSA, CISADA, and the Millennium Challenge Act, have later amendments. FY2026 NDAA secs. 911 and 916 (Goldwater-Nichols) are not recorded.
+- 68 changing laws have no page (D-030). Short-term extensions staying citations is still proposed, not confirmed (D-024).
+- 10 U.S.C. 130f (notice of sensitive military operations): add the FY2014 NDAA to `data/ndaa_acts.yml`, with its explanatory statement, first.
+- Five older Supreme Court opinions are scans; readable text offered, not answered. Signing statements on NDAAs other than fiscal 2014, 2018, 2020, and 2023 to 2026 have not been checked.
+- COINS Act: Treasury's final rule due about March 13, 2027. GovInfo's Code does not hold 50 U.S.C. 4581-4589 yet.
+- Executive orders not included: 11858 (CFIUS) and 14105 (outbound investment); other candidates in `CLAUDE_README.md`.
+- Owner review on the live site: the five laws and six orders added recently, the change cards, the arrow colors, Ctrl-click, and the two new pages.
+- `assets/vis/vis-network.min.js` must be refreshed if the visNetwork package's copy changes (D-027).
+- The statute data files keep their old domain names; renaming them is optional.
+- Foreign affairs and assistance: the entries stay here (D-022); whether a separate wiki still happens is open.
+- Suggested earlier and not decided: tighter statute pages, one data file per statute, splitting `CLAUDE_README.md`, a `tools/` folder for the GovInfo verification scripts, a shared engine for a second wiki, and the "Better know a district" tagline.
+- Unverified: the 1955 Formosa Resolution's repeal in 1974; Boland I's section number; the first enactment of Sec. 7008 and Sec. 8005; the account that funds the Ukraine initiative; Who's who role text.
+- `docs/v1/` (version 1) is still published but not linked; decide whether to keep it.
+- About page author section: waiting on the owner's bio and link, if wanted.
+- Send the new site link to anyone who has the old `house-knowledge` one.
+- Review the 31 Issues for Congress for balance (owner); review the layer assignments (D-005); spot-check Congress.gov and CRS links by hand.
+- A local `deploy.R open` (from Open wiki.cmd, started 8:36 PM) was still serving when this entry was written; it was not started by Claude and was left running.
+
+**Notes for picking this up**
+- Local `docs/` may hold a stray `ndaa-reports.html` from a one-page test render; the next full render clears it.
+
 ### Executive orders and signing statements explained (committed in a8920ce, published in df085c4; D-028)
 
 **Task:** Correct the wiki's claim that laws depend on executive orders, then explain how orders and signing statements relate to the laws.

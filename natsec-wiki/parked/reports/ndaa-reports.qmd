@@ -1,0 +1,92 @@
+---
+title: "Required reports"
+subtitle: "Every report to Congress that the NDAA for fiscal 2026 requires, when it is due, and whether a copy is public."
+toc: true
+---
+
+```{r}
+source("R/helpers.R")
+rep  <- load_ndaa_reports()
+meta <- attr(rep, "meta")
+day  <- \(d) ifelse(is.na(d), NA_character_, paste0(format(d, "%B "), as.integer(format(d, "%d")), format(d, ", %Y")))
+as_of <- day(as.Date(meta$as_of))
+n <- \(s) sum(rep$status == s)
+divisions <- c(
+  A = "Division A: Department of Defense",
+  B = "Division B: Military construction",
+  C = "Division C: Department of Energy national security programs",
+  E = "Division E: Department of State Authorization Act for Fiscal Year 2026",
+  F = "Division F: Intelligence Authorization Act for Fiscal Year 2026",
+  G = "Division G: Coast Guard Authorization Act of 2025",
+  H = "Division H: Other matters"
+)
+```
+
+::: {.callout-note appearance="simple" icon="false"}
+**A pilot.** It covers one act, the NDAA for fiscal 2026. Checked `r as_of`.
+:::
+
+Most NDAAs order the government to send Congress hundreds of reports. The [act for fiscal 2026](ndaa-history.qmd#fy2026) ([Pub. L. 119-60](https://www.govinfo.gov/app/details/PLAW-119publ60)), signed December 18, 2025, requires `r nrow(rep)` in `r length(unique(rep$section))` sections. This page lists each one with its deadline and links to the section that requires it.
+
+## What this page counts
+
+- **Reports, plans, strategies, and assessments** that a section tells someone to send to Congress or its committees. That includes reports the act writes into the U.S. Code.
+- **Not counted:** briefings, certifications, and notices, nor reports that earlier laws require. Section 3111 is also left out: it moves the Atomic Energy Defense Act into title 10 of the Code, and the reports it carries over are not new.
+- **Deadlines** are counted from the day the act was signed, unless the law gives a date. A recurring report shows its first deadline.
+- **How the list was made:** a script found each requirement in the [text of the law on GovInfo](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm), and the results were checked by hand. Some reports may still be missing; the section links let you check.
+
+## How to read the status
+
+```{r}
+#| results: asis
+cat("| Status | Meaning | Reports |", "|:---|:------------|---:|",
+    paste0("| [", report_status, "]{.change-action .rep-", names(report_status), "} | ",
+           report_meaning[names(report_status)], " | ", purrr::map_int(names(report_status), n), " |"),
+    "", sep = "\n")
+```
+
+**"Due, nothing public" is not "late".** A 2022 law put reports to Congress on a public website, but left out those that go to the Armed Services, Appropriations, Intelligence, or Foreign Affairs and Foreign Relations committees ([Pub. L. 117-263, sec. 7242](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203678)). Those committees receive most of the reports on this page. Many reports are also classified. The committees know what arrived; the public usually does not.
+
+**Where we looked for copies:** GovInfo's collection of reports to Congress, the Government Accountability Office, and news coverage. GAO publishes its own reports, so its `r sum(rep$by %in% "GAO")` are the likeliest to become public.
+
+## The reports
+
+```{r}
+#| results: asis
+cell <- \(x) gsub("|", "\\|", x, fixed = TRUE)
+cap  <- \(x) paste0(toupper(substr(x, 1, 1)), substring(x, 2))
+for (dv in names(divisions)) {
+  d <- rep[rep$div == dv, ]
+  if (!nrow(d)) next
+  cat(paste0("### ", divisions[[dv]], "\n\n", nrow(d), " reports.\n\n"))
+  for (g in unique(d$group)) {
+    dg <- d[d$group == g, ]
+    what <- paste0(
+      cell(dg$title),
+      ifelse(is.na(dg$part), "", paste0(": ", cell(dg$part))),
+      ifelse(is.na(dg$kind), "", paste0(" (", dg$kind, ")")),
+      ifelse(is.na(dg$by), "", paste0(" [", dg$by, "]{.rep-by}")),
+      ifelse(is.na(dg$note), "", paste0("<br>[", cell(dg$note), "]{.rep-note}")),
+      ifelse(is.na(dg$link), "", paste0("<br>[", cell(dg$link_text), "](", dg$link, ")"))
+    )
+    due <- dplyr::case_when(
+      !is.na(dg$due) ~ paste0(day(dg$due), ifelse(is.na(dg$every), "", paste0(", then ", dg$every))),
+      !is.na(dg$after) ~ paste0(cap(cell(dg$after)),
+                                ifelse(is.na(dg$every), "", paste0(", then ", dg$every))),
+      !is.na(dg$every) ~ paste0(cap(dg$every), "; the law sets no first date"),
+      TRUE ~ "No date set"
+    )
+    rows <- paste0("| [", dg$section, "](", stat_url(paste0(meta$volume, " Stat. ", dg$page)), ") | ", what, " | ", due,
+                   " | [", report_status[dg$status], "]{.change-action .rep-", dg$status, "} |")
+    cat(paste0("**", g, "**\n\n"))
+    cat("| Sec. | Report | Due | Status |", "|:--|:--------------|:------|:---|", rows, "", "", sep = "\n")
+  }
+}
+```
+
+## Finding out more
+
+- **Ask the committee.** The committees named in each section know whether a report arrived.
+- **Look in the Congressional Record.** Each chamber lists the reports it receives under "Executive Communications", though not always those sent straight to a committee.
+- **Ask the agency** for the report, or for an unclassified summary.
+- **Use the next bill.** Congress can hold back money until a report arrives, as the compromise NDAA for fiscal 2027 would do for the munitions report required by section 364 (see [Signing-statement objections](objections.qmd)).

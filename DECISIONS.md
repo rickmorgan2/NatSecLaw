@@ -277,3 +277,11 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 - **Context:** The owner asked whether the wiki should track how NDAA signing-statement objections were carried out, as oversight material.
 - **Decision:** List the objections and the public evidence, not a compliance scorecard. The pilot lists all 59 sections named in the fiscal 2026 statement and follows up seven cases, six from fiscal 2026 and the 2014 Guantanamo transfer. It never says a statement caused an agency to act, and "not carried out" needs an official source.
 - **Consequences:** The follow-ups go stale and are on the watch list. Most outcomes stay unknown, because reports to the defense, intelligence, foreign affairs, and spending committees are left out of the public portal. Other years' statements can be added to the same file.
+
+## D-033: List the reports each NDAA requires
+
+- **Date:** 2026-12-11
+- **Status:** Proposed. Built for the fiscal 2026 act and parked in `natsec-wiki/parked/reports/`; the owner likes the idea but does not want it tracked yet.
+- **Context:** The objections page led the owner to ask for a page under the NDAA menu listing every report to Congress an NDAA requires, with its status, the section, and the report itself where public.
+- **Decision (if restored):** Reports, plans, strategies and assessments only, not briefings, certifications or notices. Start with fiscal 2026. Status comes from the deadline and an as-of date: Public, Due, nothing public, Not yet due, Depends on an event, or No date set. Never "late", since most reports to the defense, intelligence, foreign affairs and spending committees are never made public.
+- **Consequences:** The as-of date and public copies need rechecking whenever the page is updated. Each later act means running the extractor again and checking its output by hand.

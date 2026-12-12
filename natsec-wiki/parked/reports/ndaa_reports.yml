@@ -1,0 +1,2417 @@
+# Reports to Congress required by the NDAA for fiscal 2026 (Pub. L. 119-60). Built from the GovInfo text of the law
+# by a script, then checked by hand; see LOG.md. One entry per report. due: first deadline counted from enactment
+# (December 18, 2025) or a date in the law; after: the event a deadline runs from; every: how often it recurs.
+# link: a public copy of the report. Status is computed from these and as_of.
+fy: 2026
+public_law: "119-60"
+volume: 139
+enacted: 2025-12-18
+as_of: 2026-12-11
+reports:
+  - section: "123"
+    page: 753
+    div: A
+    title: "Recapitalization of Navy waterborne security barriers; modification of prohibition on availability of funds for legacy waterborne security barriers"
+    group: "Title I: Procurement"
+    kind: plan
+    due: 2026-04-01
+  - section: "131"
+    page: 758
+    div: A
+    title: "Limitation on availability of funds for TAGOS ship program"
+    group: "Title I: Procurement"
+    due: 2026-03-18
+    note: "No money may go to new ships in the program until the report is in."
+  - section: "145"
+    page: 760
+    div: A
+    title: "Extension of requirements relating to C-130 aircraft"
+    group: "Title I: Procurement"
+    due: 2026-06-16
+  - section: "150"
+    page: 763
+    div: A
+    title: "B-21 bomber aircraft program accountability matrices"
+    group: "Title I: Procurement"
+    after: "180 days after the date on which the Secretary of the Air Force submits the matrices required by subsection (a)"
+    every: "yearly"
+  - section: "150"
+    page: 763
+    div: A
+    title: "B-21 bomber aircraft program accountability matrices"
+    group: "Title I: Procurement"
+    kind: assessment
+    by: GAO
+    every: "yearly"
+  - section: "151"
+    page: 764
+    div: A
+    title: "Bomber aircraft force structure and transition roadmap"
+    group: "Title I: Procurement"
+    kind: roadmap
+    due: 2026-06-16
+  - section: "152"
+    page: 765
+    div: A
+    title: "Requirement for an intelligence, surveillance, and reconnaissance roadmap for the Air Force"
+    group: "Title I: Procurement"
+    kind: roadmap
+    due: 2026-10-01
+  - section: "153"
+    page: 766
+    div: A
+    title: "Report on the F-47 advanced fighter aircraft program"
+    group: "Title I: Procurement"
+    due: 2027-03-01
+  - section: "161"
+    page: 767
+    div: A
+    title: "Requirements relating to executive airlift aircraft"
+    group: "Title I: Procurement"
+    after: "60 days after completing the analysis of alternatives required under paragraph (1)"
+  - section: "165"
+    page: 769
+    div: A
+    title: "Plan for open mission systems of F-35 aircraft"
+    group: "Title I: Procurement"
+    due: 2026-07-01
+  - section: "166"
+    page: 770
+    div: A
+    title: "Annual GAO reviews of the F-35 aircraft program"
+    group: "Title I: Procurement"
+    by: GAO
+    due: 2026-03-01
+    every: "yearly"
+  - section: "218"
+    page: 776
+    div: A
+    title: "Alternative test and evaluation pathway for designated defense acquisition programs"
+    group: "Title II: Research, development, test, and evaluation"
+    due: 2028-12-18
+  - section: "220"
+    page: 778
+    div: A
+    title: "Application of software innovation to modernize test and evaluation infrastructure"
+    group: "Title II: Research, development, test, and evaluation"
+    due: 2026-04-17
+  - section: "228"
+    page: 786
+    div: A
+    title: "Demonstration of near real-time monitoring capabilities to enhance weapon system platforms"
+    group: "Title II: Research, development, test, and evaluation"
+    due: 2027-01-01
+  - section: "229"
+    page: 787
+    div: A
+    title: "Pilot program on modernized health and usage monitoring systems to address obsolescence in rotary-wing and tiltrotor aircraft"
+    group: "Title II: Research, development, test, and evaluation"
+    after: "90 days after completion of the pilot program"
+  - section: "232"
+    page: 789
+    div: A
+    title: "Limitation on availability of funds for realignment of research, development, test, and evaluation functions of Joint conventional armaments and ammunition"
+    group: "Title II: Research, development, test, and evaluation"
+    due: 2026-11-01
+  - section: "243"
+    page: 791
+    div: A
+    title: "Bioindustrial commercialization program"
+    group: "Title II: Research, development, test, and evaluation"
+    part: "Initial report"
+    due: 2026-03-18
+  - section: "243"
+    page: 791
+    div: A
+    title: "Bioindustrial commercialization program"
+    group: "Title II: Research, development, test, and evaluation"
+    part: "Annual reports"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "244"
+    page: 793
+    div: A
+    title: "Biotechnology supply chain resiliency program"
+    group: "Title II: Research, development, test, and evaluation"
+    after: "one year after commencing the Program"
+    every: "every two years"
+  - section: "247"
+    page: 798
+    div: A
+    title: "Ethical and responsible development and deployment of biotechnology within the Department of Defense"
+    group: "Title II: Research, development, test, and evaluation"
+    due: 2026-12-18
+  - section: "318"
+    page: 807
+    div: A
+    title: "Responsibilities of executive agent for installation and operational nuclear energy"
+    group: "Title III: Operation and maintenance"
+    kind: plan
+    due: 2026-12-18
+  - section: "319"
+    page: 810
+    div: A
+    title: "Establishment of Advanced Nuclear Transition Working Group"
+    group: "Title III: Operation and maintenance"
+    due: 2026-09-30
+    every: "yearly"
+  - section: "320"
+    page: 812
+    div: A
+    title: "Department of Air Force program of record for commercial weather data"
+    group: "Title III: Operation and maintenance"
+    kind: plan
+    due: 2026-03-01
+  - section: "321"
+    page: 812
+    div: A
+    title: "Pilot program on Navy installation nuclear energy"
+    group: "Title III: Operation and maintenance"
+    part: "Annual report"
+    after: "30 days after the date of the initiation of the pilot program under subsection (a)"
+  - section: "321"
+    page: 812
+    div: A
+    title: "Pilot program on Navy installation nuclear energy"
+    group: "Title III: Operation and maintenance"
+    part: "Final report"
+    after: "upon conclusion of the pilot program"
+  - section: "322"
+    page: 814
+    div: A
+    title: "Strategy to accelerate remediation of contamination from perfluoroalkyl substances and polyfluoroalkyl substances"
+    group: "Title III: Operation and maintenance"
+    kind: strategy
+    due: 2026-06-16
+  - section: "342"
+    page: 822
+    div: A
+    title: "Joint Strike Fighter sustainment"
+    group: "Title III: Operation and maintenance"
+    due: 2026-02-01
+    every: "yearly"
+  - section: "343"
+    page: 823
+    div: A
+    title: "Depot-level maintenance coordination in multinational exercises"
+    group: "Title III: Operation and maintenance"
+    after: "180 days after the date on which the first exercise is completed in accordance with subsection (a)"
+  - section: "344"
+    page: 824
+    div: A
+    title: "Proposed actions with respect to causes and effects of declining aircraft readiness rates"
+    group: "Title III: Operation and maintenance"
+    part: "Report on proposed actions"
+    due: 2026-05-31
+  - section: "344"
+    page: 824
+    div: A
+    title: "Proposed actions with respect to causes and effects of declining aircraft readiness rates"
+    group: "Title III: Operation and maintenance"
+    part: "Annual implementation reports"
+    after: "30 days after the date on which the Secretary of the Air Force implements the proposed actions under subsection (b)"
+    every: "yearly"
+  - section: "345"
+    page: 825
+    div: A
+    title: "Technology enhancement for surface ship maintenance"
+    group: "Title III: Operation and maintenance"
+    after: "90 days after the date of the decision concerned"
+  - section: "345"
+    page: 825
+    div: A
+    title: "Technology enhancement for surface ship maintenance"
+    group: "Title III: Operation and maintenance"
+    due: 2026-06-16
+  - section: "348"
+    page: 829
+    div: A
+    title: "Pilot program on Army depot and arsenal workload sustainment"
+    group: "Title III: Operation and maintenance"
+    due: 2026-12-18
+  - section: "350"
+    page: 831
+    div: A
+    title: "Pilot program for data-enabled ground vehicle maintenance"
+    group: "Title III: Operation and maintenance"
+    due: 2026-12-18
+  - section: "351"
+    page: 832
+    div: A
+    title: "Modernization of the organic industrial base of the Army"
+    group: "Title III: Operation and maintenance"
+    due: 2026-12-18
+  - section: "363"
+    page: 834
+    div: A
+    title: "Reports on munitions response projects at sites formerly used by the Department of Defense"
+    group: "Title III: Operation and maintenance"
+    due: 2026-04-30
+    every: "quarterly"
+  - section: "364"
+    page: 834
+    div: A
+    title: "Report on critical munitions required for simultaneous conflicts"
+    group: "Title III: Operation and maintenance"
+    due: 2026-06-16
+  - section: "364"
+    page: 834
+    div: A
+    title: "Report on critical munitions required for simultaneous conflicts"
+    group: "Title III: Operation and maintenance"
+    kind: plan
+    after: "90 days after the date on which the Secretary of Defense submits the report under subsection (a)"
+  - section: "371"
+    page: 836
+    div: A
+    title: "Adjustment and diversification assistance for State and local governments affected by depot reductions"
+    group: "Title III: Operation and maintenance"
+    due: 2026-02-16
+  - section: "373"
+    page: 837
+    div: A
+    title: "Manned rotary wing aircraft safety"
+    group: "Title III: Operation and maintenance"
+    part: "Initial report"
+    due: 2026-06-16
+  - section: "373"
+    page: 837
+    div: A
+    title: "Manned rotary wing aircraft safety"
+    group: "Title III: Operation and maintenance"
+    part: "Annual report"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "383"
+    page: 846
+    div: A
+    title: "Reserve mobilization exercise to assess the capability of the Armed Forces to respond to a high-intensity contingency in the Indo-Pacific region"
+    group: "Title III: Operation and maintenance"
+    due: 2027-12-18
+  - section: "504"
+    page: 855
+    div: A
+    title: "Chaplains: career flexibility; detail as students at schools for education required for appointment"
+    group: "Title V: Military personnel policy"
+    due: 2027-03-31
+    every: "yearly"
+  - section: "514"
+    page: 862
+    div: A
+    title: "Report on National Guard sexual assault prevention and response training"
+    group: "Title V: Military personnel policy"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "515"
+    page: 862
+    div: A
+    title: "Study and report on members of the reserve components: consideration of amount of time of service in activation; authority to waive limitation on release from active duty"
+    group: "Title V: Military personnel policy"
+    due: 2026-04-01
+  - section: "522"
+    page: 864
+    div: A
+    title: "Women's initiative teams"
+    group: "Title V: Military personnel policy"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "526"
+    page: 866
+    div: A
+    title: "Report on adequacy of reimbursement for costs of permanent change of station"
+    group: "Title V: Military personnel policy"
+    due: 2028-03-31
+  - section: "532"
+    page: 869
+    div: A
+    title: "Alternative service in areas of national interest by individuals denied enlistment"
+    group: "Title V: Military personnel policy"
+    every: "yearly"
+  - section: "532"
+    page: 869
+    div: A
+    title: "Alternative service in areas of national interest by individuals denied enlistment"
+    group: "Title V: Military personnel policy"
+    due: 2026-12-18
+  - section: "533"
+    page: 869
+    div: A
+    title: "Medical accession standards for members of the Armed Forces"
+    group: "Title V: Military personnel policy"
+    every: "yearly"
+  - section: "533"
+    page: 869
+    div: A
+    title: "Medical accession standards for members of the Armed Forces"
+    group: "Title V: Military personnel policy"
+  - section: "547"
+    page: 874
+    div: A
+    title: "Pilot program for generative artificial intelligence and spatial computing for performance training and proficiency assessment"
+    group: "Title V: Military personnel policy"
+    after: "90 days after the termination of the pilot program required by subsection (a)"
+  - section: "559"
+    page: 880
+    div: A
+    title: "Detail of members of the Space Force as instructors at Air Force Institute of Technology"
+    group: "Title V: Military personnel policy"
+    due: 2027-12-18
+  - section: "565"
+    page: 883
+    div: A
+    title: "Notification of military sex offenders at military installations"
+    group: "Title V: Military personnel policy"
+    due: 2026-12-18
+  - section: "566"
+    page: 884
+    div: A
+    title: "Analysis of the advisability of modifying the definition of abusive sexual contact under the Uniform Code of Military Justice"
+    group: "Title V: Military personnel policy"
+    due: 2026-06-16
+  - section: "567"
+    page: 884
+    div: A
+    title: "Analysis of the advisability of establishing a punitive article for child pornography-related offenses under the Uniform Code of Military Justice"
+    group: "Title V: Military personnel policy"
+    due: 2026-12-31
+  - section: "571"
+    page: 884
+    div: A
+    title: "Transition Assistance Program: amendments; pilot program; reports"
+    group: "Title V: Military personnel policy"
+    every: "yearly"
+  - section: "571"
+    page: 884
+    div: A
+    title: "Transition Assistance Program: amendments; pilot program; reports"
+    group: "Title V: Military personnel policy"
+    part: "Annual report on TAP participation"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "589D"
+    page: 898
+    div: A
+    title: "Pilot program to increase payments for child care services in high-cost areas"
+    group: "Title V: Military personnel policy"
+    part: "Annual reports"
+    after: "one year after the establishment of the pilot program under this subsection"
+    every: "yearly"
+  - section: "589D"
+    page: 898
+    div: A
+    title: "Pilot program to increase payments for child care services in high-cost areas"
+    group: "Title V: Military personnel policy"
+    part: "Final report"
+    after: "90 days after the date of the termination of the pilot program"
+  - section: "593"
+    page: 900
+    div: A
+    title: "Compliance with travel charge card deactivation requirements"
+    group: "Title V: Military personnel policy"
+    due: 2026-06-16
+  - section: "613"
+    page: 907
+    div: A
+    title: "Implementation of aviation incentive pay for members of reserve components"
+    group: "Title VI: Compensation and other personnel benefits"
+    due: 2026-06-01
+  - section: "614"
+    page: 907
+    div: A
+    title: "Reviews of designations of imminent danger pay areas"
+    group: "Title VI: Compensation and other personnel benefits"
+    part: "Initial review"
+    due: 2026-03-01
+  - section: "614"
+    page: 907
+    div: A
+    title: "Reviews of designations of imminent danger pay areas"
+    group: "Title VI: Compensation and other personnel benefits"
+    part: "Reports required"
+    after: "60 days after completing a review under paragraph (1)"
+  - section: "614"
+    page: 907
+    div: A
+    title: "Reviews of designations of imminent danger pay areas"
+    group: "Title VI: Compensation and other personnel benefits"
+    part: "Reports on designation changes between reports"
+    after: "60 days after the change is made"
+  - section: "621"
+    page: 908
+    div: A
+    title: "Modifications to calculation of basic allowance for subsistence for enlisted members"
+    group: "Title VI: Compensation and other personnel benefits"
+    part: "Implementation plan"
+    kind: plan
+    due: 2026-09-30
+  - section: "621"
+    page: 908
+    div: A
+    title: "Modifications to calculation of basic allowance for subsistence for enlisted members"
+    group: "Title VI: Compensation and other personnel benefits"
+    due: 2026-03-31
+    every: "yearly"
+  - section: "624"
+    page: 909
+    div: A
+    title: "Improvements to basic allowance for housing"
+    group: "Title VI: Compensation and other personnel benefits"
+    after: "120 days after the date of the completion of the study conducted in accordance with paragraph (1)"
+  - section: "631"
+    page: 911
+    div: A
+    title: "Improved parental leave for members of the armed forces"
+    group: "Title VI: Compensation and other personnel benefits"
+    due: 2026-06-16
+  - section: "663"
+    page: 915
+    div: A
+    title: "Expansion of pilot program to increase access to food on military installations"
+    group: "Title VI: Compensation and other personnel benefits"
+    part: "Progress reports"
+    every: "quarterly"
+  - section: "663"
+    page: 915
+    div: A
+    title: "Expansion of pilot program to increase access to food on military installations"
+    group: "Title VI: Compensation and other personnel benefits"
+    part: "Final report"
+    after: "90 days after the pilot program terminates"
+  - section: "712"
+    page: 919
+    div: A
+    title: "Military-civilian medical surge program"
+    group: "Title VII: Health care provisions"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "715"
+    page: 922
+    div: A
+    title: "Military medical cooperation arrangements among Five Eyes countries"
+    group: "Title VII: Health care provisions"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "717"
+    page: 923
+    div: A
+    title: "Plan for priority assignment of medical personnel of Department of Defense"
+    group: "Title VII: Health care provisions"
+    kind: plan
+    due: 2026-04-01
+  - section: "717"
+    page: 923
+    div: A
+    title: "Plan for priority assignment of medical personnel of Department of Defense"
+    group: "Title VII: Health care provisions"
+    part: "Updates"
+    every: "quarterly"
+  - section: "717"
+    page: 923
+    div: A
+    title: "Plan for priority assignment of medical personnel of Department of Defense"
+    group: "Title VII: Health care provisions"
+    after: "if the Secretary of a military department fails to initiate timely corrective action pursuant to the directive issued by the Secretary of Defen"
+  - section: "717"
+    page: 923
+    div: A
+    title: "Plan for priority assignment of medical personnel of Department of Defense"
+    group: "Title VII: Health care provisions"
+    part: "Annual report"
+    due: 2027-01-01
+    every: "yearly"
+  - section: "718"
+    page: 925
+    div: A
+    title: "Plan and report by Defense Health Agency relating to chiropractic clinics at military installations"
+    group: "Title VII: Health care provisions"
+    due: 2026-03-31
+  - section: "719"
+    page: 925
+    div: A
+    title: "Strategic infectious disease medical research plan"
+    group: "Title VII: Health care provisions"
+    kind: plan
+    after: "90 days after the date on which the President submits a budget for fiscal year 2027 to Congress pursuant to section 1105(a) of title 31"
+  - section: "720"
+    page: 927
+    div: A
+    title: "Review of disclosure requirements under processes and forms relating to health care provider credentialing and privileging of Department of Defense"
+    group: "Title VII: Health care provisions"
+    due: 2026-12-18
+  - section: "731"
+    page: 928
+    div: A
+    title: "Improvement of availability of care for veterans from facilities and providers of the Department of Defense"
+    group: "Title VII: Health care provisions"
+    kind: plan
+  - section: "733"
+    page: 932
+    div: A
+    title: "Pilot program on wastewater surveillance system of Department of Defense"
+    group: "Title VII: Health care provisions"
+    after: "90 days after the termination of the pilot program"
+  - section: "735"
+    page: 935
+    div: A
+    title: "Study on accreditation of military dental treatment facilities"
+    group: "Title VII: Health care provisions"
+    due: 2026-12-18
+  - section: "736"
+    page: 935
+    div: A
+    title: "Study on prevalence and mortality of cancer among military rotary-wing pilots and aviation support personnel"
+    group: "Title VII: Health care provisions"
+    after: "one year after the date on which the Secretary provides the briefing under subsection (b)(2)"
+  - section: "737"
+    page: 937
+    div: A
+    title: "Study on psychological effects of and mental health effects of unmanned aircraft systems in combat operations"
+    group: "Title VII: Health care provisions"
+    due: 2026-12-18
+  - section: "803"
+    page: 940
+    div: A
+    title: "Pilot program for financing for covered activities"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2028-02-15
+  - section: "817"
+    page: 953
+    div: A
+    title: "Review of Department of Defense Instruction relating to conventional ammunition management"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-12-31
+  - section: "823"
+    page: 954
+    div: A
+    title: "Hiring authorities for Defense Civilian Training Corps"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-01-31
+    every: "yearly"
+  - section: "825"
+    page: 957
+    div: A
+    title: "Report on strengthening the Defense Acquisition University"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-12-18
+  - section: "834"
+    page: 964
+    div: A
+    title: "Strategy to eliminate acquisition of optical glass from certain nations"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2027-03-15
+  - section: "835"
+    page: 965
+    div: A
+    title: "Strategy to eliminate sourcing of computer displays from certain nations"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2027-03-15
+  - section: "841"
+    page: 971
+    div: A
+    title: "Requirements relating to long-term concessions agreements with certain retailers"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    after: "30 days after each use of the waiver authority under paragraph (1)"
+  - section: "851"
+    page: 981
+    div: A
+    title: "Prohibition on contracting with certain biotechnology providers"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    kind: assessment
+    after: "30 days after the completion of the assessment developed under paragraph (1)"
+  - section: "851"
+    page: 981
+    div: A
+    title: "Prohibition on contracting with certain biotechnology providers"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "863"
+    page: 989
+    div: A
+    title: "Special Operations Command Urgent Innovative Technologies and Capabilities Initiative"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "864"
+    page: 990
+    div: A
+    title: "United States-Israel Defense Industrial Base Working Group"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    after: "120 days after convening the United States-Israel Defense Industrial Base Working Group"
+  - section: "866"
+    page: 995
+    div: A
+    title: "Cybersecurity regulatory harmonization"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-06-01
+  - section: "866"
+    page: 995
+    div: A
+    title: "Cybersecurity regulatory harmonization"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-12-31
+    every: "yearly"
+  - section: "867"
+    page: 996
+    div: A
+    title: "Modifications to defense industrial base fund"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    due: 2026-10-15
+    every: "yearly"
+  - section: "867"
+    page: 996
+    div: A
+    title: "Modifications to defense industrial base fund"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    part: "Coordination with other defense industrial base activities"
+    due: 2026-03-18
+  - section: "874"
+    page: 1003
+    div: A
+    title: "Annual report on contract cancellations and terminations"
+    group: "Title VIII: Acquisition policy, acquisition management, and related matters"
+    after: "10 days after the date on which the President submits the budget to Congress pursuant to section 1105 of title 31"
+    every: "yearly"
+  - section: "906"
+    page: 1011
+    div: A
+    title: "Additional authorities for Office of Strategic Capital"
+    group: "Title IX: Department of Defense organization and management"
+    part: "Annual report"
+    due: 2026-03-01
+    every: "yearly"
+  - section: "906"
+    page: 1011
+    div: A
+    title: "Additional authorities for Office of Strategic Capital"
+    group: "Title IX: Department of Defense organization and management"
+    part: "Audit"
+    due: 2028-03-28
+  - section: "907"
+    page: 1013
+    div: A
+    title: "Defense Science Board study on optimal organizational structure for digital solution and software delivery"
+    group: "Title IX: Department of Defense organization and management"
+    after: "30 days after the date on which the Secretary receives the final report under paragraph (1)"
+  - section: "912"
+    page: 1015
+    div: A
+    title: "Joint Interagency Task Force 401"
+    group: "Title IX: Department of Defense organization and management"
+    part: "Annual reports"
+    every: "yearly"
+  - section: "912"
+    page: 1015
+    div: A
+    title: "Joint Interagency Task Force 401"
+    group: "Title IX: Department of Defense organization and management"
+    due: 2026-06-16
+  - section: "912"
+    page: 1015
+    div: A
+    title: "Joint Interagency Task Force 401"
+    group: "Title IX: Department of Defense organization and management"
+    part: "Strategy and funding plan"
+    due: 2026-06-16
+  - section: "914"
+    page: 1019
+    div: A
+    title: "Small-UAS Industrial Base Working Group"
+    group: "Title IX: Department of Defense organization and management"
+    every: "twice a year"
+  - section: "1002"
+    page: 1026
+    div: A
+    title: "Consolidation of reporting requirements relating to Department of Defense financial improvement and audit remediation plan"
+    group: "Title X: General provisions"
+    due: 2026-06-30
+    every: "yearly"
+  - section: "1003"
+    page: 1028
+    div: A
+    title: "Concurrent reporting date for annual update to Defense Business Systems Audit Remediation Plan and Department of Defense annual financial statements"
+    group: "Title X: General provisions"
+    every: "yearly"
+  - section: "1006"
+    page: 1029
+    div: A
+    title: "Reporting requirements for amounts made available pursuant to title II of Public Law 119-21"
+    group: "Title X: General provisions"
+    every: "quarterly"
+  - section: "1016"
+    page: 1031
+    div: A
+    title: "Metrics for basic and functional design for ship construction"
+    group: "Title X: General provisions"
+    after: "45 days after the selection of a metric under subsection (a)"
+  - section: "1019"
+    page: 1032
+    div: A
+    title: "Strategy for Navy investment in and support for the maritime industrial base"
+    group: "Title X: General provisions"
+    due: 2026-07-16
+  - section: "1021"
+    page: 1033
+    div: A
+    title: "Pilot program on use of automated shipbuilding technologies and capabilities"
+    group: "Title X: General provisions"
+    due: 2026-09-30
+    every: "yearly"
+  - section: "1042"
+    page: 1035
+    div: A
+    title: "Senior leaders of the Department of Defense and other specified persons: authority to provide protection"
+    group: "Title X: General provisions"
+    after: "15 days after the date on which the determination is made"
+  - section: "1042"
+    page: 1035
+    div: A
+    title: "Senior leaders of the Department of Defense and other specified persons: authority to provide protection"
+    group: "Title X: General provisions"
+    part: "Regulations and guidelines"
+  - section: "1053"
+    page: 1043
+    div: A
+    title: "Congressional notification of support for immigration enforcement operations"
+    group: "Title X: General provisions"
+    after: "if the Department of Defense approves a Request for Assistance for support for immigration enforcement operations"
+  - section: "1062"
+    page: 1045
+    div: A
+    title: "Modifications to authority for transfer and sale of certain surplus firearms, ammunition, and parts"
+    group: "Title X: General provisions"
+  - section: "1063"
+    page: 1047
+    div: A
+    title: "Extension of mobility capability requirements study"
+    group: "Title X: General provisions"
+    due: 2027-01-15
+  - section: "1066"
+    page: 1047
+    div: A
+    title: "Reports on installation of certain collision avoidance systems in military rotary-wing aircraft"
+    group: "Title X: General provisions"
+    due: 2026-06-16
+  - section: "1066"
+    page: 1047
+    div: A
+    title: "Reports on installation of certain collision avoidance systems in military rotary-wing aircraft"
+    group: "Title X: General provisions"
+    due: 2026-06-16
+  - section: "1068"
+    page: 1049
+    div: A
+    title: "GAO review and report on biological weapons experiments on and in relation to ticks, tick-borne disease"
+    group: "Title X: General provisions"
+    by: GAO
+    due: 2027-12-18
+  - section: "1070"
+    page: 1050
+    div: A
+    title: "Semiannual report on Department of Defense operations at the southern land border"
+    group: "Title X: General provisions"
+    due: 2026-06-16
+  - section: "1070"
+    page: 1050
+    div: A
+    title: "Semiannual report on Department of Defense operations at the southern land border"
+    group: "Title X: General provisions"
+    after: "180 days after the first report, then every 180 days while the border emergency lasts"
+    every: "twice a year"
+  - section: "1071"
+    page: 1052
+    div: A
+    title: "Assessment on potential establishment of incubator programs for secure facilities and networks at universities"
+    group: "Title X: General provisions"
+    kind: assessment
+    due: 2026-09-14
+  - section: "1085"
+    page: 1054
+    div: A
+    title: "AUKUS Improvement Act of 2025"
+    group: "Title X: General provisions"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "1085"
+    page: 1054
+    div: A
+    title: "AUKUS Improvement Act of 2025"
+    group: "Title X: General provisions"
+  - section: "1086"
+    page: 1056
+    div: A
+    title: "Framework for reforming technology transfer and foreign disclosure policies"
+    group: "Title X: General provisions"
+    part: "Submission of framework"
+    due: 2026-06-16
+  - section: "1086"
+    page: 1056
+    div: A
+    title: "Framework for reforming technology transfer and foreign disclosure policies"
+    group: "Title X: General provisions"
+    part: "Annual reports"
+    after: "one year after the date of the submission of the framework required under subsection (a)"
+    every: "yearly"
+  - section: "1087"
+    page: 1058
+    div: A
+    title: "Procurement and distribution of sports foods and dietary supplements to members of the Armed Forces assigned to the United States Special Operations Command"
+    group: "Title X: General provisions"
+    due: 2026-09-30
+  - section: "1095"
+    page: 1066
+    div: A
+    title: "Commission on the National Defense Strategy"
+    group: "Title X: General provisions"
+    after: "one year after the date of establishment of the Commission"
+  - section: "1102"
+    page: 1073
+    div: A
+    title: "Living quarter allowance for Department of Defense civilian employees with permanent duty station in Guam"
+    group: "Title XI: Civilian personnel"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "1107"
+    page: 1074
+    div: A
+    title: "Modifications to total force management requirements"
+    group: "Title XI: Civilian personnel"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "1110"
+    page: 1075
+    div: A
+    title: "Amendments to title 5, United States Code"
+    group: "Title XI: Civilian personnel"
+    due: 2026-12-18
+  - section: "1115"
+    page: 1078
+    div: A
+    title: "Personnel management"
+    group: "Title XI: Civilian personnel"
+    kind: plan
+    due: 2026-06-16
+  - section: "1201"
+    page: 1080
+    div: A
+    title: "Modification of authorities"
+    group: "Title XII: Matters relating to foreign nations"
+    every: "quarterly"
+  - section: "1213"
+    page: 1085
+    div: A
+    title: "Periodic review of FMS-only list"
+    group: "Title XII: Matters relating to foreign nations"
+    after: "30 days after the completion of each review required by subsection (a)"
+  - section: "1226"
+    page: 1091
+    div: A
+    title: "Enhancing security partnership with Jordan and Lebanon"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-06-30
+  - section: "1229"
+    page: 1093
+    div: A
+    title: "Report on strategy for increasing membership in the Comprehensive Security Integration and Prosperity Agreement"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-07-01
+  - section: "1229A"
+    page: 1093
+    div: A
+    title: "Report on ISIS detention facilities in Syria"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-03-31
+    every: "yearly"
+  - section: "1229B"
+    page: 1094
+    div: A
+    title: "Report on United States force posture and activities in Syria"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-04-17
+    every: "yearly"
+  - section: "1232"
+    page: 1095
+    div: A
+    title: "Extension and modification of United States-Israel cooperation to counter unmanned systems in all warfighting domains"
+    group: "Title XII: Matters relating to foreign nations"
+    every: "yearly"
+  - section: "1234"
+    page: 1097
+    div: A
+    title: "Research, development, test, and evaluation of emerging technologies to further the warfighting capabilities of the United States and certain partner countries"
+    group: "Title XII: Matters relating to foreign nations"
+    every: "twice a year"
+  - section: "1235"
+    page: 1098
+    div: A
+    title: "Report on United States-Israel military exercises"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "1245"
+    page: 1104
+    div: A
+    title: "Report relating to allied and partner support to Ukraine"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-03-18
+    every: "quarterly"
+  - section: "1247"
+    page: 1106
+    div: A
+    title: "Baltic Security Initiative"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-04-17
+    note: "The law says \"120 after the date of the enactment\"; read here as 120 days."
+  - section: "1250"
+    page: 1111
+    div: A
+    title: "Report on United States deterrence and defense posture in the European region"
+    group: "Title XII: Matters relating to foreign nations"
+    after: "with the budget request"
+  - section: "1253"
+    page: 1113
+    div: A
+    title: "Partnership for Indo-Pacific Industrial Resilience"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2027-03-01
+    every: "yearly"
+  - section: "1254"
+    page: 1115
+    div: A
+    title: "Strategy to strengthen multilateral defense in the Indo- Pacific"
+    group: "Title XII: Matters relating to foreign nations"
+    part: "Submission of strategy"
+    kind: strategy
+    due: 2026-06-16
+  - section: "1254"
+    page: 1115
+    div: A
+    title: "Strategy to strengthen multilateral defense in the Indo- Pacific"
+    group: "Title XII: Matters relating to foreign nations"
+    part: "Interim report on implementation"
+    due: 2027-03-15
+  - section: "1269"
+    page: 1124
+    div: A
+    title: "Report on enhanced defense relations with the Philippines"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-06-01
+    every: "yearly"
+  - section: "1270"
+    page: 1125
+    div: A
+    title: "Modernizing the defense capabilities of the Philippines"
+    group: "Title XII: Matters relating to foreign nations"
+    part: "Annual spending plan"
+    kind: plan
+    due: 2026-03-01
+    every: "yearly"
+  - section: "1270"
+    page: 1125
+    div: A
+    title: "Modernizing the defense capabilities of the Philippines"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-09-14
+    every: "yearly"
+  - section: "1273"
+    page: 1130
+    div: A
+    title: "Defending international security by restricting unacceptable partnerships and tactics"
+    group: "Title XII: Matters relating to foreign nations"
+    after: "180 days after the establishment of the Working Groups on Adversary Alignment required by subsection (a)"
+  - section: "1274"
+    page: 1133
+    div: A
+    title: "Report regarding joint training with Mexico to counter transnational criminal organizations"
+    group: "Title XII: Matters relating to foreign nations"
+    due: 2026-06-16
+  - section: "1503"
+    page: 1138
+    div: A
+    title: "Framework for integration of information technology technical debt assessment into annual budget process"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2028-06-30
+  - section: "1505"
+    page: 1143
+    div: A
+    title: "Future force employment concepts development tabletop exercises"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2027-01-01
+  - section: "1511"
+    page: 1147
+    div: A
+    title: "Secure mobile phones for senior officials and personnel performing sensitive functions"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-06-16
+  - section: "1512"
+    page: 1147
+    div: A
+    title: "Artificial intelligence and machine learning security in the Department of Defense"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-08-31
+  - section: "1513"
+    page: 1149
+    div: A
+    title: "Physical and cybersecurity procurement requirements for artificial intelligence systems"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-06-16
+  - section: "1514"
+    page: 1151
+    div: A
+    title: "Collaborative cybersecurity educational program"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "1521"
+    page: 1154
+    div: A
+    title: "Accountability of the Authorization to Operate processes"
+    group: "Title XV: Cyberspace-related matters"
+    part: "Secretary report"
+    due: 2026-04-17
+  - section: "1521"
+    page: 1154
+    div: A
+    title: "Accountability of the Authorization to Operate processes"
+    group: "Title XV: Cyberspace-related matters"
+    part: "Chief information officer report"
+    due: 2026-07-01
+  - section: "1521"
+    page: 1154
+    div: A
+    title: "Accountability of the Authorization to Operate processes"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-06-18
+    every: "twice a year"
+  - section: "1522"
+    page: 1156
+    div: A
+    title: "Annual report on Department of Defense unified datalink strategy"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "1531"
+    page: 1156
+    div: A
+    title: "Modification of high-performance computing roadmap"
+    group: "Title XV: Cyberspace-related matters"
+    kind: roadmap
+    due: 2027-03-01
+    every: "every three years"
+  - section: "1533"
+    page: 1159
+    div: A
+    title: "Artificial intelligence model assessment and oversight"
+    group: "Title XV: Cyberspace-related matters"
+    after: "one year after the date on which the Cross-Functional Team is terminated"
+    every: "yearly"
+  - section: "1535"
+    page: 1164
+    div: A
+    title: "Artificial Intelligence Futures Steering Committee"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2027-01-31
+  - section: "1543"
+    page: 1167
+    div: A
+    title: "Study on reducing incentives for cyber attacks on defense critical infrastructure of the United States"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-12-01
+  - section: "1544"
+    page: 1168
+    div: A
+    title: "Integration of reserve component into cyber mission force"
+    group: "Title XV: Cyberspace-related matters"
+    after: "30 days after the date on which the Secretary of Defense completes the study required by subsection (a)"
+  - section: "1545"
+    page: 1169
+    div: A
+    title: "Annual report on Mission Assurance Coordination Board activities"
+    group: "Title XV: Cyberspace-related matters"
+    due: 2026-12-01
+    every: "yearly"
+  - section: "1601"
+    page: 1172
+    div: A
+    title: "Acquisition career path in the Space Force"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2026-02-16
+    every: "yearly"
+  - section: "1601"
+    page: 1172
+    div: A
+    title: "Acquisition career path in the Space Force"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2026-12-18
+  - section: "1601"
+    page: 1172
+    div: A
+    title: "Acquisition career path in the Space Force"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2025-12-31
+    every: "yearly"
+  - section: "1601"
+    page: 1172
+    div: A
+    title: "Acquisition career path in the Space Force"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    after: "60 days before the date on which a change is made to the career fields or mission occupational specialty codes for the Space Force"
+  - section: "1607"
+    page: 1176
+    div: A
+    title: "Study on establishing a tactical surveillance, reconnaissance, and tracking program of record"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2026-07-31
+  - section: "1608"
+    page: 1177
+    div: A
+    title: "Spaceport of the Future initiative and study on future space launch capacity"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    part: "Initial report"
+    due: 2026-03-31
+  - section: "1608"
+    page: 1177
+    div: A
+    title: "Spaceport of the Future initiative and study on future space launch capacity"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    part: "Annual updates"
+    kind: assessment
+    due: 2027-03-31
+    every: "yearly"
+  - section: "1621"
+    page: 1180
+    div: A
+    title: "Vendor support to clandestine activities"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2026-04-17
+  - section: "1625"
+    page: 1183
+    div: A
+    title: "Annual report on requests of combatant commands for remote sensing data"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2026-02-01
+    every: "yearly"
+  - section: "1640"
+    page: 1189
+    div: A
+    title: "Limitation on availability of funds for compensation caps"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    kind: strategy
+    after: "with the budget request"
+  - section: "1652"
+    page: 1193
+    div: A
+    title: "Golden Dome missile defense system"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+  - section: "1655"
+    page: 1196
+    div: A
+    title: "Matters related to integrated air and missile defense capabilities to defend Guam"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2026-03-18
+  - section: "1661"
+    page: 1201
+    div: A
+    title: "Biennial assessments of the Ronald Reagan Ballistic Missile Defense Test Site"
+    group: "Title XVI: Space activities, strategic programs, and intelligence matters"
+    due: 2026-03-15
+    every: "yearly"
+  - section: "1704"
+    page: 1211
+    div: A
+    title: "Mapping and report on strategic ports"
+    group: "Title XVII: Other defense matters"
+    due: 2026-12-18
+  - section: "1706"
+    page: 1214
+    div: A
+    title: "Continual assessment of impact of international state arms embargoes on Israel and actions to address defense capability gaps"
+    group: "Title XVII: Other defense matters"
+    due: 2026-04-17
+    every: "yearly"
+  - section: "1707"
+    page: 1215
+    div: A
+    title: "Protection of certain facilities and assets from unmanned aircraft"
+    group: "Title XVII: Other defense matters"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "1707"
+    page: 1215
+    div: A
+    title: "Protection of certain facilities and assets from unmanned aircraft"
+    group: "Title XVII: Other defense matters"
+    part: "Briefing, report, and publication"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "1707"
+    page: 1215
+    div: A
+    title: "Protection of certain facilities and assets from unmanned aircraft"
+    group: "Title XVII: Other defense matters"
+    part: "Additional annual report"
+    due: 2026-04-01
+    every: "yearly"
+  - section: "1803"
+    page: 1227
+    div: A
+    title: "Amendments to life-cycle management and product support"
+    group: "Title XVIII: Acquisition reform"
+    after: "five days after the date on which the budget of the President is submitted to Congress pursuant to section 1105 of title 31"
+  - section: "1828"
+    page: 1251
+    div: A
+    title: "Review of commercial products and commercial services acquisition approach"
+    group: "Title XVIII: Acquisition reform"
+    due: 2026-06-16
+  - section: "1833"
+    page: 1253
+    div: A
+    title: "Bridging Operational Objectives and Support for Transition program"
+    group: "Title XVIII: Acquisition reform"
+    due: 2027-12-18
+  - section: "1841"
+    page: 1254
+    div: A
+    title: "Civil Reserve Manufacturing Network"
+    group: "Title XVIII: Acquisition reform"
+    kind: plan
+    due: 2026-06-16
+  - section: "1841"
+    page: 1254
+    div: A
+    title: "Civil Reserve Manufacturing Network"
+    group: "Title XVIII: Acquisition reform"
+    part: "Interim report"
+    due: 2027-06-11
+  - section: "1843"
+    page: 1258
+    div: A
+    title: "Working group on the advanced manufacturing workforce"
+    group: "Title XVIII: Acquisition reform"
+    due: 2026-12-18
+  - section: "1845"
+    page: 1261
+    div: A
+    title: "Facility clearance acceleration for members of defense industrial consortiums"
+    group: "Title XVIII: Acquisition reform"
+    due: 2026-03-18
+  - section: "1847"
+    page: 1263
+    div: A
+    title: "Report on surge capacity in the defense industrial base"
+    group: "Title XVIII: Acquisition reform"
+    due: 2026-03-01
+  - section: "2802"
+    page: 1292
+    div: B
+    title: "Facility construction or repair: transactions other than contracts and grants"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-06-16
+    every: "twice a year"
+  - section: "2803"
+    page: 1293
+    div: B
+    title: "Requirement for the military departments to develop and update a 20-year infrastructure improvement plan"
+    group: "Title XXVIII: Military construction general provisions"
+    kind: plan
+    after: "with the budget request"
+    every: "every five years"
+  - section: "2803"
+    page: 1293
+    div: B
+    title: "Requirement for the military departments to develop and update a 20-year infrastructure improvement plan"
+    group: "Title XXVIII: Military construction general provisions"
+    part: "Service chief assessment"
+    kind: plan
+  - section: "2809"
+    page: 1299
+    div: B
+    title: "Authority to use accelerated design-build and progressive design-build procedures for military construction projects"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2028-03-01
+    every: "yearly"
+  - section: "2817"
+    page: 1304
+    div: B
+    title: "Implementation of Comptroller General recommendations relating to information sharing to improve oversight of military construction"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-12-18
+    note: "Only if the Secretary does not carry out the GAO recommendations named in the section."
+  - section: "2821"
+    page: 1304
+    div: B
+    title: "Improvements to Department of Defense Housing Requirements and Market Analysis"
+    group: "Title XXVIII: Military construction general provisions"
+    after: "30 days after the date on which the evaluation under paragraph (1) is completed"
+  - section: "2827"
+    page: 1311
+    div: B
+    title: "Improvement of administration of military unaccompanied housing"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-12-18
+  - section: "2829"
+    page: 1312
+    div: B
+    title: "Pilot program for emerging technologies for moisture control and mitigation"
+    group: "Title XXVIII: Military construction general provisions"
+    after: "180 days after the termination date in subsection (e)"
+  - section: "2830"
+    page: 1313
+    div: B
+    title: "Standardization of mold remediation guidelines across military departments"
+    group: "Title XXVIII: Military construction general provisions"
+    after: "180 days after date of the issuance of the guidelines under subsection (a)"
+  - section: "2831"
+    page: 1314
+    div: B
+    title: "Inspections by qualified home inspector of privatized and Government-owned military housing"
+    group: "Title XXVIII: Military construction general provisions"
+    part: "Inspection implementation plan"
+    kind: plan
+    due: 2026-02-01
+  - section: "2831"
+    page: 1314
+    div: B
+    title: "Inspections by qualified home inspector of privatized and Government-owned military housing"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2027-03-01
+    every: "yearly"
+  - section: "2832"
+    page: 1315
+    div: B
+    title: "Plan to improve accuracy, integration, and interoperability of Department of Defense data with respect to real property, infrastructure, and military unaccompanied housing"
+    group: "Title XXVIII: Military construction general provisions"
+    kind: plan
+    due: 2026-09-30
+  - section: "2846"
+    page: 1318
+    div: B
+    title: "Requirements relating to military installation closures and report on Army organic industrial base sites"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-04-17
+    every: "yearly"
+  - section: "2850"
+    page: 1319
+    div: B
+    title: "Master plans for Service Academies"
+    group: "Title XXVIII: Military construction general provisions"
+    after: "30 days after the date on which a Secretary of a military department completes a master plan required under subsection (a) or December 1"
+  - section: "2851"
+    page: 1320
+    div: B
+    title: "Annual report on cost premium for construction of certain facilities"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-03-01
+    every: "yearly"
+  - section: "2852"
+    page: 1322
+    div: B
+    title: "Implementation of Comptroller General recommendations relating to critical military housing supply and affordability"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-12-18
+  - section: "2853"
+    page: 1323
+    div: B
+    title: "Plan for deploying private fifth generation and future generation Open Radio Access Network architecture on Department of Defense military installations"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-03-01
+  - section: "2883"
+    page: 1329
+    div: B
+    title: "Joint base facility management of Department of Defense"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-04-17
+  - section: "2887"
+    page: 1331
+    div: B
+    title: "Pilot program on use of advanced manufacturing construction technologies at military installations"
+    group: "Title XXVIII: Military construction general provisions"
+    part: "Interim report"
+    due: 2027-06-18
+  - section: "2887"
+    page: 1331
+    div: B
+    title: "Pilot program on use of advanced manufacturing construction technologies at military installations"
+    group: "Title XXVIII: Military construction general provisions"
+    part: "Final report"
+    after: "180 days after the termination date in subsection (f)"
+  - section: "2888"
+    page: 1332
+    div: B
+    title: "Pilot program on procurement of utility services for installations of the Department of Defense through areawide contracts"
+    group: "Title XXVIII: Military construction general provisions"
+    after: "90 days after the date on which the pilot program is terminated pursuant to subsection (e)"
+  - section: "2889"
+    page: 1333
+    div: B
+    title: "Consideration of modular construction methods for military construction projects with protective design elements"
+    group: "Title XXVIII: Military construction general provisions"
+    due: 2026-06-16
+  - section: "3122"
+    page: 1467
+    div: C
+    title: "Assessment of the National Nuclear Security Administration Spent Fuel Handling Recapitalization Project"
+    group: "Title XXXI: Department of Energy national security programs"
+    after: "30 days after the date on which the Deputy Administrator completes the assessment required under subsection (a)"
+  - section: "3123"
+    page: 1467
+    div: C
+    title: "Department of Energy report on expansion of other transaction authorities for National Nuclear Security Administration"
+    group: "Title XXXI: Department of Energy national security programs"
+    due: 2026-03-01
+  - section: "3124"
+    page: 1467
+    div: C
+    title: "Office of Environmental Management program-wide performance metrics for reducing risk"
+    group: "Title XXXI: Department of Energy national security programs"
+    due: 2026-12-18
+    every: "every two years"
+  - section: "3125"
+    page: 1469
+    div: C
+    title: "Office of Environmental Management integrated radioactive waste disposal planning and optimization"
+    group: "Title XXXI: Department of Energy national security programs"
+    due: 2027-12-18
+  - section: "3501"
+    page: 1472
+    div: C
+    title: "Authorization of appropriations for Maritime Administration"
+    group: "Title XXXV: Maritime Administration"
+    after: "three days after the date on which such determination is made"
+  - section: "5143"
+    page: 1570
+    div: E
+    title: "Ambassador-at-Large for the Arctic"
+    group: "Title I: Organization and operations"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "5173"
+    page: 1587
+    div: E
+    title: "Notification requirements for authorized and ordered departures"
+    group: "Title I: Organization and operations"
+    due: 2026-06-16
+  - section: "5176"
+    page: 1589
+    div: E
+    title: "Report on China's diplomatic posts"
+    group: "Title I: Organization and operations"
+    due: 2026-03-18
+    every: "every two years"
+  - section: "5201"
+    page: 1590
+    div: E
+    title: "Report on vetting of Foreign Service Institute language instructors"
+    group: "Title II: Workforce matters"
+    due: 2026-04-17
+  - section: "5204"
+    page: 1591
+    div: E
+    title: "Options for comprehensive evaluations"
+    group: "Title II: Workforce matters"
+    due: 2026-06-16
+  - section: "5205"
+    page: 1591
+    div: E
+    title: "Job share and part-time employment opportunities"
+    group: "Title II: Workforce matters"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "5301"
+    page: 1592
+    div: E
+    title: "Post Data Pilot Program"
+    group: "Title III: Information security and cyber diplomacy"
+    kind: plan
+    due: 2026-06-16
+  - section: "5301"
+    page: 1592
+    div: E
+    title: "Post Data Pilot Program"
+    group: "Title III: Information security and cyber diplomacy"
+    part: "Annual reporting requirement"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "5303"
+    page: 1593
+    div: E
+    title: "Reports on technology transformation projects at the Department"
+    group: "Title III: Information security and cyber diplomacy"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "5303"
+    page: 1593
+    div: E
+    title: "Reports on technology transformation projects at the Department"
+    group: "Title III: Information security and cyber diplomacy"
+    part: "Government Accountability Office evaluation"
+    by: GAO
+    due: 2027-06-18
+    every: "every two years"
+  - section: "5404"
+    page: 1598
+    div: E
+    title: "Foreign information manipulation and interference strategy"
+    group: "Title IV: Public diplomacy"
+    kind: strategy
+    due: 2026-03-18
+  - section: "5404"
+    page: 1598
+    div: E
+    title: "Foreign information manipulation and interference strategy"
+    group: "Title IV: Public diplomacy"
+    due: 2026-01-17
+  - section: "5506"
+    page: 1601
+    div: E
+    title: "Report on security conditions in Damascus, Syria, required for the reopening of the United States diplomatic mission"
+    group: "Title V: Diplomatic security"
+    due: 2026-06-16
+  - section: "5507"
+    page: 1602
+    div: E
+    title: "Embassies, consulates, and other diplomatic installations return to standards report"
+    group: "Title V: Diplomatic security"
+    due: 2026-03-18
+  - section: "5602"
+    page: 1603
+    div: E
+    title: "Quarterly report on diplomatic pouch access"
+    group: "Title VI: Miscellaneous"
+    due: 2026-01-17
+    every: "quarterly"
+  - section: "5603"
+    page: 1603
+    div: E
+    title: "Report on utility of instituting a processing fee for ITAR license applications"
+    group: "Title VI: Miscellaneous"
+    due: 2026-03-18
+  - section: "5604"
+    page: 1603
+    div: E
+    title: "HAVANA Act payment fix"
+    group: "Title VI: Miscellaneous"
+    due: 2026-06-16
+  - section: "5606"
+    page: 1604
+    div: E
+    title: "Report on United States Mission Australia staffing"
+    group: "Title VI: Miscellaneous"
+    due: 2026-01-17
+  - section: "6309"
+    page: 1614
+    div: F
+    title: "Plan for implementing an integrated system spanning the intelligence community for accreditation of sensitive compartmented information facilities"
+    group: "Title LXIII: Intelligence community matters"
+    kind: plan
+    due: 2026-06-16
+  - section: "6310"
+    page: 1614
+    div: F
+    title: "Reforms relating to inactive security clearances"
+    group: "Title LXIII: Intelligence community matters"
+    kind: assessment
+    due: 2026-04-17
+  - section: "6403"
+    page: 1617
+    div: F
+    title: "Plan for optimized staffing of the Office of the Director of National Intelligence"
+    group: "Title LXIV: Intelligence community efficiency and effectiveness"
+    kind: plan
+    due: 2026-04-17
+  - section: "6404"
+    page: 1617
+    div: F
+    title: "National Counterproliferation and Biosecurity Center"
+    group: "Title LXIV: Intelligence community efficiency and effectiveness"
+    due: 2026-03-18
+  - section: "6503"
+    page: 1627
+    div: F
+    title: "Annual Central Intelligence Agency workplace climate assessment"
+    group: "Title LXV: Matters relating to elements of the intelligence community"
+    kind: assessment
+    every: "yearly"
+  - section: "6523"
+    page: 1631
+    div: F
+    title: "Annual report on United States persons on the terrorist watch list"
+    group: "Title LXV: Matters relating to elements of the intelligence community"
+    due: 2026-01-31
+    every: "yearly"
+  - section: "6524"
+    page: 1632
+    div: F
+    title: "Annual report on Federal Bureau of Investigation case data"
+    group: "Title LXV: Matters relating to elements of the intelligence community"
+    due: 2026-01-17
+    every: "yearly"
+  - section: "6612"
+    page: 1637
+    div: F
+    title: "Plan on enhanced intelligence sharing relating to foreign adversary biotechnological threats"
+    group: "Title LXVI: Artificial intelligence and other emerging technologies"
+    part: "Plan"
+    kind: plan
+    due: 2026-03-18
+  - section: "6612"
+    page: 1637
+    div: F
+    title: "Plan on enhanced intelligence sharing relating to foreign adversary biotechnological threats"
+    group: "Title LXVI: Artificial intelligence and other emerging technologies"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "6616"
+    page: 1640
+    div: F
+    title: "Strategy for addressing intelligence gaps relating to China's investment in United States-origin biotechnology"
+    group: "Title LXVI: Artificial intelligence and other emerging technologies"
+    kind: strategy
+    due: 2026-03-18
+  - section: "6622"
+    page: 1641
+    div: F
+    title: "Report on identification of intelligence community sites for advanced nuclear technologies"
+    group: "Title LXVI: Artificial intelligence and other emerging technologies"
+    due: 2026-08-15
+  - section: "6623"
+    page: 1642
+    div: F
+    title: "Strategy on intelligence coordination and sharing relating to critical and emerging technologies"
+    group: "Title LXVI: Artificial intelligence and other emerging technologies"
+    after: "30 days after the development of the strategy required by subsection (b)"
+  - section: "6704"
+    page: 1645
+    div: F
+    title: "Report on the wealth of the leadership of the Chinese Communist Party"
+    group: "Title LXVII: Matters relating to foreign countries"
+    due: 2026-12-18
+  - section: "6705"
+    page: 1646
+    div: F
+    title: "Assessment and report on investments by the People's Republic of China in the agriculture sector of Brazil"
+    group: "Title LXVII: Matters relating to foreign countries"
+    due: 2026-03-18
+  - section: "6706"
+    page: 1647
+    div: F
+    title: "Identification of entities that provide support to the People's Liberation Army"
+    group: "Title LXVII: Matters relating to foreign countries"
+    due: 2026-06-16
+  - section: "6712"
+    page: 1649
+    div: F
+    title: "Policy toward certain agents of foreign governments"
+    group: "Title LXVII: Matters relating to foreign countries"
+    due: 2026-03-18
+    every: "yearly"
+  - section: "6804"
+    page: 1655
+    div: F
+    title: "Classified intelligence budget justification materials and submission of intelligence community drug control resource summary"
+    group: "Title LXVIII: Reports and other matters"
+  - section: "6806"
+    page: 1657
+    div: F
+    title: "Standard guidelines for intelligence community to report and document anomalous health incidents"
+    group: "Title LXVIII: Reports and other matters"
+    after: "10 days after the date on which the Director issues the standard guidelines required by subsection (a)"
+  - section: "7102"
+    page: 1663
+    div: G
+    title: "Authorized levels of military strength and training"
+    group: "Title LXXI: Coast Guard"
+    after: "with the budget request"
+    every: "yearly"
+  - section: "7111"
+    page: 1664
+    div: G
+    title: "Annual report on progress of certain homeporting projects"
+    group: "Title LXXI: Coast Guard"
+    due: 2026-06-16
+  - section: "7111"
+    page: 1664
+    div: G
+    title: "Annual report on progress of certain homeporting projects"
+    group: "Title LXXI: Coast Guard"
+    due: 2026-04-17
+  - section: "7114"
+    page: 1668
+    div: G
+    title: "Overdue reports"
+    group: "Title LXXI: Coast Guard"
+    due: 2026-02-16
+    every: "yearly"
+  - section: "7115"
+    page: 1669
+    div: G
+    title: "Requirement for Coast Guard to provide analysis of alternatives for aircraft"
+    group: "Title LXXI: Coast Guard"
+    due: 2026-06-18
+  - section: "7116"
+    page: 1669
+    div: G
+    title: "Oversight of funds"
+    group: "Title LXXI: Coast Guard"
+    kind: plan
+    due: 2026-03-18
+    every: "yearly"
+  - section: "7117"
+    page: 1670
+    div: G
+    title: "Regular polar security cutter updates"
+    group: "Title LXXI: Coast Guard"
+    due: 2026-04-17
+  - section: "7118"
+    page: 1671
+    div: G
+    title: "Annual plan for Coast Guard operations in the Pacific; feasibility study on supporting additional port visits and deployments in support of operation blue pacific"
+    group: "Title LXXI: Coast Guard"
+    part: "Annual plan for Coast Guard operations in the Pacific"
+    kind: plan
+    due: 2026-12-31
+    every: "yearly"
+  - section: "7118"
+    page: 1671
+    div: G
+    title: "Annual plan for Coast Guard operations in the Pacific; feasibility study on supporting additional port visits and deployments in support of operation blue pacific"
+    group: "Title LXXI: Coast Guard"
+    part: "Annual budget display for Coast Guard operations in the Pacific"
+    due: 2027-02-15
+    every: "yearly"
+  - section: "7118"
+    page: 1671
+    div: G
+    title: "Annual plan for Coast Guard operations in the Pacific; feasibility study on supporting additional port visits and deployments in support of operation blue pacific"
+    group: "Title LXXI: Coast Guard"
+    due: 2026-06-16
+  - section: "7119"
+    page: 1673
+    div: G
+    title: "Annual plan for Coast Guard operations in the Caribbean"
+    group: "Title LXXI: Coast Guard"
+    kind: plan
+    due: 2026-12-31
+    every: "yearly"
+  - section: "7119"
+    page: 1673
+    div: G
+    title: "Annual plan for Coast Guard operations in the Caribbean"
+    group: "Title LXXI: Coast Guard"
+    part: "Annual budget display for Coast Guard operations in the Caribbean"
+    due: 2027-02-15
+    every: "yearly"
+  - section: "7215"
+    page: 1696
+    div: G
+    title: "Great Lakes icebreaking"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    part: "Strategy"
+    kind: strategy
+    due: 2026-03-18
+  - section: "7215"
+    page: 1696
+    div: G
+    title: "Great Lakes icebreaking"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    part: "Report on bay class icebreaking tug fleet replacement"
+    due: 2026-06-16
+  - section: "7215"
+    page: 1696
+    div: G
+    title: "Great Lakes icebreaking"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    after: "180 days after the end of each of the 5 ice seasons beginning after the date of enactment of the Coast Guard Authorization Act of 2025"
+    every: "yearly"
+  - section: "7228"
+    page: 1707
+    div: G
+    title: "Authority for certain personnel; command sponsorship for dependents of members of Coast Guard assigned to Unalaska, Alaska; improved prevention of and response to hazing and bullying"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-05-31
+    every: "yearly"
+  - section: "7231"
+    page: 1709
+    div: G
+    title: "Behavioral health"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    part: "Plan"
+    kind: plan
+    due: 2026-09-14
+  - section: "7231"
+    page: 1709
+    div: G
+    title: "Behavioral health"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    part: "Annual report"
+    due: 2026-09-01
+    every: "yearly"
+  - section: "7233"
+    page: 1714
+    div: G
+    title: "Tuition assistance and advanced education assistance pilot program"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    after: "1 year after the date on which the pilot program is established"
+    every: "yearly"
+  - section: "7234"
+    page: 1715
+    div: G
+    title: "Recruitment, relocation, and retention incentive program for civilian firefighters employed by Coast Guard remote locations"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    every: "yearly"
+  - section: "7241"
+    page: 1716
+    div: G
+    title: "Modification of reporting requirements on covered misconduct in Coast Guard Academy; consideration of request for transfer of a cadet at the Coast Guard Academy who is the victim of a sexual assault or related offense; room reassignment"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    after: "270 days after the date on which the Commandant receives a report from the Superintendent under paragraph (1)"
+  - section: "7243"
+    page: 1727
+    div: G
+    title: "Coast Guard Academy Cadet Advisory Board"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    after: "30 days after the receipt by the Commandant of a report under this subsection"
+  - section: "7247"
+    page: 1731
+    div: G
+    title: "Study on Coast Guard Academy oversight"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    after: "1 year after the date on which the Commandant enters into an agreement under subsection (a)"
+  - section: "7249"
+    page: 1732
+    div: G
+    title: "Report on existing behavioral health and wellness support services facilities at Coast Guard Academy"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-04-17
+  - section: "7264"
+    page: 1739
+    div: G
+    title: "Aids to navigation"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-09-14
+  - section: "7264"
+    page: 1739
+    div: G
+    title: "Aids to navigation"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-09-14
+  - section: "7264"
+    page: 1739
+    div: G
+    title: "Aids to navigation"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2027-06-18
+  - section: "7265"
+    page: 1742
+    div: G
+    title: "Study and gap analysis with respect to Coast Guard Air Station Corpus Christi aviation hanger"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    after: "1 year after the commencement of the study and gap analysis required under subsection (a)"
+  - section: "7266"
+    page: 1743
+    div: G
+    title: "Report on impacts of joint travel regulations on members of Coast Guard who rely on ferry systems"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-06-16
+  - section: "7267"
+    page: 1743
+    div: G
+    title: "Report on Junior Reserve Officers' Training Corps program"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-12-18
+  - section: "7268"
+    page: 1745
+    div: G
+    title: "Report on and expansion of Coast Guard Junior Reserve Officers' Training Corps program"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-03-18
+  - section: "7270"
+    page: 1746
+    div: G
+    title: "Report on Coast Guard personnel skills"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-06-16
+  - section: "7271"
+    page: 1746
+    div: G
+    title: "Report on Coast Guard search and rescue operations"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "7272"
+    page: 1747
+    div: G
+    title: "Report on East Rockaway Inlet navigation"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-06-16
+  - section: "7273"
+    page: 1748
+    div: G
+    title: "Responsible property ownership and tracking"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-01-17
+  - section: "7274"
+    page: 1748
+    div: G
+    title: "Study on effects of oceanographic, weather, and coastal conditions on Coast Guard missions"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+  - section: "7277"
+    page: 1750
+    div: G
+    title: "Retention of certain records"
+    group: "Title LXXII: Organization, authorities, acquisition, and personnel of the Coast Guard"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "7317"
+    page: 1764
+    div: G
+    title: "Study of amphibious vessels"
+    group: "Title LXXIII: Shipping and navigation"
+    due: 2026-12-18
+  - section: "7321"
+    page: 1765
+    div: G
+    title: "Ports and waterways safety"
+    group: "Title LXXIII: Shipping and navigation"
+    part: "Staffing"
+    kind: analysi
+    due: 2026-03-18
+  - section: "7321"
+    page: 1765
+    div: G
+    title: "Ports and waterways safety"
+    group: "Title LXXIII: Shipping and navigation"
+    part: "Report on transition to fiber and satellite data coverage"
+    due: 2026-01-17
+  - section: "7322"
+    page: 1767
+    div: G
+    title: "Study on Bering Strait vessel traffic projections and emergency response posture at ports of the United States"
+    group: "Title LXXIII: Shipping and navigation"
+    after: "1 year after initiating the study under this section"
+  - section: "7323"
+    page: 1769
+    div: G
+    title: "Improving vessel traffic service monitoring"
+    group: "Title LXXIII: Shipping and navigation"
+    due: 2027-12-18
+  - section: "7323"
+    page: 1769
+    div: G
+    title: "Improving vessel traffic service monitoring"
+    group: "Title LXXIII: Shipping and navigation"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "7335"
+    page: 1773
+    div: G
+    title: "Uncrewed systems capabilities report"
+    group: "Title LXXIII: Shipping and navigation"
+    due: 2026-12-18
+  - section: "7336"
+    page: 1774
+    div: G
+    title: "Medium unmanned aircraft systems capabilities study"
+    group: "Title LXXIII: Shipping and navigation"
+    due: 2026-12-18
+  - section: "7337"
+    page: 1775
+    div: G
+    title: "National Academy of Sciences report on uncrewed systems and use of data"
+    group: "Title LXXIII: Shipping and navigation"
+    kind: assessment
+    after: "1 year after entering into an arrangement under subsection (a)"
+  - section: "7401"
+    page: 1783
+    div: G
+    title: "Vessel response plans"
+    group: "Title LXXIV: Oil pollution response"
+    by: GAO
+    due: 2026-09-14
+    link: https://www.gao.gov/products/gao-26-108533
+    link_text: "GAO-26-108533, September 29, 2026"
+  - section: "7404"
+    page: 1784
+    div: G
+    title: "Online incident reporting system"
+    group: "Title LXXIV: Oil pollution response"
+    kind: plan
+    due: 2027-06-18
+  - section: "7501"
+    page: 1788
+    div: G
+    title: "Independent review of Coast Guard reforms"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    after: "90 days after the date on which the Comptroller General completes all actions under subsection (a)"
+  - section: "7502"
+    page: 1789
+    div: G
+    title: "Coast Guard implementation of independent review commission recommendations on addressing sexual assault and sexual harassment in the military"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    kind: strategy
+    due: 2026-12-18
+  - section: "7511"
+    page: 1790
+    div: G
+    title: "Covered misconduct"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    due: 2026-03-01
+    every: "yearly"
+  - section: "7523"
+    page: 1814
+    div: G
+    title: "Establishment of special victim capabilities to respond to allegations of certain special victim offenses"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    due: 2026-04-17
+  - section: "7525"
+    page: 1816
+    div: G
+    title: "Confidential reporting of sexual harassment"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    due: 2026-04-30
+    every: "every two years"
+  - section: "7526"
+    page: 1816
+    div: G
+    title: "Report on policy on whistleblower protections"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    due: 2026-03-18
+  - section: "7527"
+    page: 1818
+    div: G
+    title: "Coast Guard and Coast Guard Academy access to defense sexual assault incident database"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    kind: plan
+    after: "60 days after entering into the memorandum of understanding required under subsection (a)"
+  - section: "7528"
+    page: 1819
+    div: G
+    title: "Expedited transfer in cases of sexual misconduct or domestic violence"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    part: "Initial report"
+  - section: "7528"
+    page: 1819
+    div: G
+    title: "Expedited transfer in cases of sexual misconduct or domestic violence"
+    group: "Title LXXV: Sexual assault and sexual harassment response"
+    part: "Subsequent reports"
+    after: "1 year after the Commandant submits the report required under paragraph (1)"
+    every: "yearly"
+  - section: "7601"
+    page: 1822
+    div: G
+    title: "Comptroller General report on Coast Guard research, development, and innovation program"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    due: 2027-06-18
+  - section: "7602"
+    page: 1823
+    div: G
+    title: "Comptroller General study on vessel traffic service center employment, compensation, and retention"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    after: "1 year after commencing the study required under subsection (b)"
+  - section: "7603"
+    page: 1824
+    div: G
+    title: "Comptroller General review of quality and availability of Coast Guard behavioral health care and resources for personnel wellness"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    due: 2026-12-18
+  - section: "7604"
+    page: 1826
+    div: G
+    title: "Comptroller General study on Coast Guard efforts to reduce prevalence of missing or incomplete medical records and sharing of medical data with Department of Veterans Affairs and other entities"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    after: "upon completion of the study under subsection (a)"
+  - section: "7605"
+    page: 1826
+    div: G
+    title: "Comptroller General study on Coast Guard training facility infrastructure"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    after: "1 year after commencing the study required under subsection (a)"
+  - section: "7606"
+    page: 1828
+    div: G
+    title: "Comptroller General study on facility and infrastructure needs of Coast Guard stations conducting border security operations"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    after: "1 year after commencing the study required under subsection (a)"
+  - section: "7607"
+    page: 1829
+    div: G
+    title: "Comptroller General study on Coast Guard basic allowance for housing"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    after: "1 year after the date on which the study required under subsection (a) commences"
+  - section: "7607"
+    page: 1829
+    div: G
+    title: "Comptroller General study on Coast Guard basic allowance for housing"
+    group: "Title LXXVI: Comptroller General reports"
+    part: "Plan"
+    kind: plan
+    after: "1 year after the date on which the report required by subsection (c) is submitted to the Commandant"
+  - section: "7608"
+    page: 1830
+    div: G
+    title: "Comptroller General report on safety and security infrastructure at Coast Guard Academy"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    due: 2026-12-18
+  - section: "7608"
+    page: 1830
+    div: G
+    title: "Comptroller General report on safety and security infrastructure at Coast Guard Academy"
+    group: "Title LXXVI: Comptroller General reports"
+    after: "180 days after the date on which the Comptroller General submits the report required under subsection (a)"
+  - section: "7609"
+    page: 1832
+    div: G
+    title: "Comptroller General study on athletic coaching at Coast Guard Academy"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+  - section: "7610"
+    page: 1832
+    div: G
+    title: "Comptroller General study and report on permanent change of station process"
+    group: "Title LXXVI: Comptroller General reports"
+    by: GAO
+    after: "1 year after commencing the study required by subsection (a)"
+  - section: "8104"
+    page: 1839
+    div: H
+    title: "Study and report"
+    group: "Title LXXXI: Financial services matters"
+    due: 2026-12-18
+  - section: "8313"
+    page: 1855
+    div: H
+    title: "Study and report on efforts to address fentanyl trafficking from the people's republic of china and other relevant countries"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-06-16
+  - section: "8319"
+    page: 1859
+    div: H
+    title: "Responding to crime and corruption in Haiti"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "8336"
+    page: 1870
+    div: H
+    title: "Democratic and economic development and prosperity initiatives"
+    group: "Title LXXXIII: Foreign affairs matters"
+    kind: strategy
+    due: 2026-06-16
+  - section: "8339"
+    page: 1876
+    div: H
+    title: "Supporting cybersecurity and cyber resilience in the Western Balkans"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-12-18
+  - section: "8341"
+    page: 1878
+    div: H
+    title: "Reports on Russian and Chinese malign influence operations and campaigns in the Western Balkans"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-06-16
+    every: "every two years"
+  - section: "8352"
+    page: 1880
+    div: H
+    title: "Designation of a foreign country as a State Sponsor of Unlawful or Wrongful Detention"
+    group: "Title LXXXIII: Foreign affairs matters"
+    after: "7 days after making a designation of a foreign country as a State Sponsor of Unlawful or Wrongful Detention under subsection (a)"
+  - section: "8353"
+    page: 1883
+    div: H
+    title: "Congressional Report on components related to hostage affairs and recovery"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-06-16
+  - section: "8363"
+    page: 1885
+    div: H
+    title: "Supporting the identification and recovery of abducted Ukrainian children"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-02-16
+  - section: "8363"
+    page: 1885
+    div: H
+    title: "Supporting the identification and recovery of abducted Ukrainian children"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-02-16
+  - section: "8363"
+    page: 1885
+    div: H
+    title: "Supporting the identification and recovery of abducted Ukrainian children"
+    group: "Title LXXXIII: Foreign affairs matters"
+  - section: "8365"
+    page: 1888
+    div: H
+    title: "Strategy for countering transnational criminal organizations in Mexico"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-06-16
+  - section: "8365"
+    page: 1888
+    div: H
+    title: "Strategy for countering transnational criminal organizations in Mexico"
+    group: "Title LXXXIII: Foreign affairs matters"
+    part: "Implementation report"
+    after: "one year after the submission of the report and strategy required by subsection (a)"
+    every: "yearly"
+  - section: "8366"
+    page: 1889
+    div: H
+    title: "International nuclear energy"
+    group: "Title LXXXIII: Foreign affairs matters"
+    part: "Limitation on assistance to embarking civil nuclear nations"
+    kind: plan
+    due: 2026-12-18
+  - section: "8366"
+    page: 1889
+    div: H
+    title: "International nuclear energy"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-12-18
+  - section: "8366"
+    page: 1889
+    div: H
+    title: "International nuclear energy"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "8366"
+    page: 1889
+    div: H
+    title: "International nuclear energy"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-12-18
+  - section: "8366"
+    page: 1889
+    div: H
+    title: "International nuclear energy"
+    group: "Title LXXXIII: Foreign affairs matters"
+    part: "Strategy"
+    kind: strategy
+    due: 2026-06-16
+  - section: "8367"
+    page: 1903
+    div: H
+    title: "Strategy to respond to global bases of the People's Republic of China"
+    group: "Title LXXXIII: Foreign affairs matters"
+    kind: assessment
+    due: 2026-06-16
+  - section: "8367"
+    page: 1903
+    div: H
+    title: "Strategy to respond to global bases of the People's Republic of China"
+    group: "Title LXXXIII: Foreign affairs matters"
+    kind: strategy
+    due: 2026-06-16
+  - section: "8367"
+    page: 1903
+    div: H
+    title: "Strategy to respond to global bases of the People's Republic of China"
+    group: "Title LXXXIII: Foreign affairs matters"
+    part: "Quadrennial reviews and reports"
+    after: "4 years after the submission of the strategy required in subsection (b)"
+    every: "every four years"
+  - section: "8368"
+    page: 1905
+    div: H
+    title: "Disposition of weapons and materiel in transit from Iran to the Houthis in Yemen"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-06-16
+    every: "yearly"
+  - section: "8369"
+    page: 1905
+    div: H
+    title: "Repeal of Caesar Syria Civilian Protection Act of 2019"
+    group: "Title LXXXIII: Foreign affairs matters"
+    due: 2026-03-18
+    every: "twice a year"
+  - section: "8402"
+    page: 1908
+    div: H
+    title: "National Oceanic and Atmospheric Administration vessel fleet"
+    group: "Title LXXXIV: National Oceanic and Atmospheric Administration"
+    kind: plan
+    due: 2026-06-16
+    every: "every two years"
+  - section: "8404"
+    page: 1911
+    div: H
+    title: "Eligibility of former officers to compete for certain positions"
+    group: "Title LXXXIV: National Oceanic and Atmospheric Administration"
+    due: 2028-12-18
+  - section: "8511"
+    page: 1921
+    div: H
+    title: "Imposition of sanctions"
+    group: "Title LXXXV: Comprehensive Outbound Investment National Security Act of 2025"
+    due: 2026-12-18
+    every: "yearly"
+  - section: "8521"
+    page: 1924
+    div: H
+    title: "Prohibition and notification on investments relating to covered national security transactions"
+    group: "Title LXXXV: Comprehensive Outbound Investment National Security Act of 2025"
+    due: 2027-06-18
+    every: "yearly"
+  - section: "8521"
+    page: 1924
+    div: H
+    title: "Prohibition and notification on investments relating to covered national security transactions"
+    group: "Title LXXXV: Comprehensive Outbound Investment National Security Act of 2025"
+    after: "one year after the date of the regulations implementing enactment of this title"
+    every: "yearly"
+  - section: "8531"
+    page: 1936
+    div: H
+    title: "Requirements relating to the Non-SDN Chinese Military- Industrial Complex Companies List"
+    group: "Title LXXXV: Comprehensive Outbound Investment National Security Act of 2025"
+    due: 2027-12-18
+    every: "every two years"
+  - section: "8602"
+    page: 1938
+    div: H
+    title: "Drone countermeasures to protect public safety and critical infrastructure"
+    group: "Title LXXXVI: Securing the airspace, facilitating emergency response, and safeguarding key infrastructure, entertainment venues, and stadiums"
+    due: 2026-12-18
+    every: "twice a year"
+  - section: "8712"
+    page: 1947
+    div: H
+    title: "Less developed country focus"
+    group: "Title LXXXVII: DFC Modernization and Reauthorization Act of 2025"
+    due: 2026-04-17
+    every: "yearly"
+  - section: "8731"
+    page: 1958
+    div: H
+    title: "Development finance education"
+    group: "Title LXXXVII: DFC Modernization and Reauthorization Act of 2025"
+    due: 2026-12-18
+  - section: "8733"
+    page: 1960
+    div: H
+    title: "Independent accountability mechanism"
+    group: "Title LXXXVII: DFC Modernization and Reauthorization Act of 2025"
+    due: 2026-03-18
+  - section: "8802"
+    page: 1971
+    div: H
+    title: "Alignment of timing of updates of strategic plan with updates to National Strategy for Advanced Manufacturing"
+    group: "Title LXXXVIII: Other matters"
+    kind: plan
+    after: "upon completion of each update required under paragraph (2)(D)"
+  - section: "8804"
+    page: 1974
+    div: H
+    title: "Drinking water well replacement for Chincoteague, Virginia"
+    group: "Title LXXXVIII: Other matters"
+    due: 2027-06-18

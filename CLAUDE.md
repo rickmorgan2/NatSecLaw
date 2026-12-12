@@ -16,6 +16,7 @@ What's true now about this repo. History is in `LOG.md`; decisions are in `DECIS
 | `LOG.md`, `DECISIONS.md` | Session log (newest first) and decision record. Written by the `close-up-shop` skill. |
 | `.claude/skills/close-up-shop/` | End-of-session skill: `/close-up-shop`. |
 | `natsec-wiki/parked/members/` | The Crow and Jacobs member lenses, off the site for now (D-017); its README says how to restore them. |
+| `natsec-wiki/parked/reports/` | A "Required reports" page for the fiscal 2026 NDAA, built but not yet on the site (D-033); its README says how to restore it. |
 | `CO-06/`, `archive/` | Local only, gitignored (D-008). `archive/natsec-wiki-v1/` is version 1, frozen; do not edit. |
 
 ## Run and publish
