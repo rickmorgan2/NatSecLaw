@@ -41,14 +41,14 @@ In force as recodified: the Neutrality Act of 1818 repealed and reenacted the 17
 These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/18/960?link-type=html) list them all.
 
 ::: {.change}
-[1800]{.change-year} [Extended]{.change-action .action-extended} by the Act of April 24, 1800, [2 Stat. 54](https://www.govinfo.gov/link/statute/2/54 "Enacted text on GovInfo, at the page where the law begins")
+[1800]{.change-year} [Extended]{.change-action .action-extended} by the [Neutrality Act extension (1800)](neutrality-perm-1800.qmd), [2 Stat. 54](https://www.govinfo.gov/link/statute/2/54 "Enacted text on GovInfo, at the page where the law begins")
 
 Made the 1794 act permanent. Congress had passed it for about two years and renewed it once, in 1797.
 
 :::
 
 ::: {.change}
-[1818]{.change-year} [Restated]{.change-action .action-restated} by the Neutrality Act of 1818, [3 Stat. 447](https://www.govinfo.gov/link/statute/3/447 "Enacted text on GovInfo, at the page where the law begins")
+[1818]{.change-year} [Restated]{.change-action .action-restated} by the [Neutrality Act of 1818](neutrality-1818.qmd), [3 Stat. 447](https://www.govinfo.gov/link/statute/3/447 "Enacted text on GovInfo, at the page where the law begins")
 
 Repealed the 1794 act (sec. 12) and reenacted its prohibitions in fuller form. They now reached serving or fighting a "colony, district, or people" as well as a state, at a time when Americans were joining the revolts of Spain's colonies.
 
@@ -62,7 +62,7 @@ Strengthened enforcement. It let the President detain armed ships that might be 
 :::
 
 ::: {.change}
-[1948]{.change-year} [Restated]{.change-action .action-restated} by the 1948 enactment of Title 18, U.S. Code (Pub. L. 80-772), [62 Stat. 683](https://www.govinfo.gov/link/statute/62/683 "Enacted text on GovInfo, at the page where the law begins")
+[1948]{.change-year} [Restated]{.change-action .action-restated} by the [Title 18 enactment (1948)](title18-1948.qmd), [62 Stat. 683](https://www.govinfo.gov/link/statute/62/683 "Enacted text on GovInfo, at the page where the law begins")
 
 Restated the neutrality offenses in the new criminal code, as 18 U.S.C. 958 to 962.
 
@@ -70,8 +70,9 @@ Restated the neutrality offenses in the new criminal code, as 18 U.S.C. 958 to 9
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 38 statutes) and [Constitution and the Code](index.html?topic=foundations) (10 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 76 statutes) and [Constitution and the Code](index.html?topic=foundations) (13 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
+- **Built upon by.** [Neutrality Act extension (1800)](neutrality-perm-1800.qmd), [Neutrality Act of 1818](neutrality-1818.qmd), [Title 18 enactment (1948)](title18-1948.qmd).
 - **Era.** Founding and the early republic ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 1: Where the power comes from](../study/units/foundations.qmd) (core reading).
 
@@ -81,6 +82,9 @@ Restated the neutrality offenses in the new criminal code, as 18 U.S.C. 958 to 9
 |---|---|---|
 | related to | [Logan Act](logan-1799.qmd){.subj} | Companion statutes barring private diplomacy and private warfare. |
 | related to | [Espionage Act](espionage-1917.qmd){.subj} | The 1917 act added to the enforcement of neutrality. |
+| amended by | [Neutrality Act extension (1800)](neutrality-perm-1800.qmd){.subj} | Made the 1794 act permanent. |
+| amended by | [Neutrality Act of 1818](neutrality-1818.qmd){.subj} | Repealed the 1794 act (sec. |
+| amended by | [Title 18 enactment (1948)](title18-1948.qmd){.subj} | Restated the neutrality offenses in the new criminal code, as 18 U.S.C. 958 to 962. |
 
 ## Knowledge graph
 
@@ -90,11 +94,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
-<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
-<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#44505f"></span>Constitution and Code</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span></div>
+<div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
+<div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"neutrality-1794","label":"Neutrality Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"neutrality-1794.html","title":"<b>Neutrality Act of 1794<\/b><br>1794 | In force | Framework statute"},{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"}],"edges":[{"from":"logan-1799","to":"neutrality-1794","arrows":"","dashes":true,"color":"#a3abb5","title":"Logan Act <b>related to<\/b> Neutrality Act<br>Companion statutes barring private diplomacy and private warfare."},{"from":"espionage-1917","to":"neutrality-1794","arrows":"","dashes":true,"color":"#a3abb5","title":"Espionage Act <b>related to<\/b> Neutrality Act<br>The 1917 act added to the enforcement of neutrality."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"neutrality-1794","label":"Neutrality Act","color":"#6c4289","shape":"dot","size":24,"focal":true,"historic":false,"url":"neutrality-1794.html","title":"<b>Neutrality Act of 1794<\/b><br>1794 | In force | Framework statute"},{"id":"logan-1799","label":"Logan Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"logan-1799.html","title":"<b>Logan Act<\/b><br>1799 | In force | Targeted provision"},{"id":"espionage-1917","label":"Espionage Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"espionage-1917.html","title":"<b>Espionage Act of 1917<\/b><br>1917 | In force | Framework statute"},{"id":"neutrality-perm-1800","label":"Neutrality Act extension (1800)","color":"#6c4289","shape":"square","size":14,"focal":false,"historic":false,"url":"neutrality-perm-1800.html","title":"<b>Act of April 24, 1800 (Neutrality Act made permanent)<\/b><br>1800 | Lapsed | Targeted provision"},{"id":"neutrality-1818","label":"Neutrality Act of 1818","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"neutrality-1818.html","title":"<b>Neutrality Act of 1818<\/b><br>1818 | In force | Framework statute"},{"id":"title18-1948","label":"Title 18 enactment (1948)","color":"#44505f","shape":"dot","size":14,"focal":false,"historic":false,"url":"title18-1948.html","title":"<b>Act of June 25, 1948, Enacting Title 18, U.S. Code<\/b><br>1948 | In force | Framework statute"}],"edges":[{"from":"logan-1799","to":"neutrality-1794","arrows":"","dashes":true,"color":"#a3abb5","title":"Logan Act <b>related to<\/b> Neutrality Act<br>Companion statutes barring private diplomacy and private warfare."},{"from":"espionage-1917","to":"neutrality-1794","arrows":"","dashes":true,"color":"#a3abb5","title":"Espionage Act <b>related to<\/b> Neutrality Act<br>The 1917 act added to the enforcement of neutrality."},{"from":"title18-1948","to":"espionage-1917","arrows":"to","dashes":false,"color":"#3363f2","title":"Title 18 enactment (1948) <b>amends<\/b> Espionage Act<br>Moved the espionage offenses from Title 50 to the new criminal code, as 18 U.S.C. 792 to 794, and the wartime interference offenses, as 18 U.S.C. 2388."},{"from":"neutrality-perm-1800","to":"neutrality-1794","arrows":"to","dashes":false,"color":"#3363f2","title":"Neutrality Act extension (1800) <b>amends<\/b> Neutrality Act<br>Made the 1794 act permanent."},{"from":"neutrality-1818","to":"neutrality-1794","arrows":"to","dashes":false,"color":"#3363f2","title":"Neutrality Act of 1818 <b>amends<\/b> Neutrality Act<br>Repealed the 1794 act (sec."},{"from":"title18-1948","to":"neutrality-1794","arrows":"to","dashes":false,"color":"#3363f2","title":"Title 18 enactment (1948) <b>amends<\/b> Neutrality Act<br>Restated the neutrality offenses in the new criminal code, as 18 U.S.C. 958 to 962."},{"from":"title18-1948","to":"logan-1799","arrows":"","dashes":true,"color":"#a3abb5","title":"Title 18 enactment (1948) <b>related to<\/b> Logan Act<br>Carried the Logan Act into Title 18 as section 953."},{"from":"title18-1948","to":"neutrality-1818","arrows":"","dashes":true,"color":"#a3abb5","title":"Title 18 enactment (1948) <b>related to<\/b> Neutrality Act of 1818<br>Restated the 1818 act's offenses, by way of the Revised Statutes and the 1909 Criminal Code, as 18 U.S.C. 958-962."},{"from":"neutrality-1818","to":"neutrality-perm-1800","arrows":"","dashes":true,"color":"#a3abb5","title":"Neutrality Act of 1818 <b>related to<\/b> Neutrality Act extension (1800)<br>Repealed the 1794 act that the 1800 act had made permanent."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```

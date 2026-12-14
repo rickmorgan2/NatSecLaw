@@ -71,15 +71,15 @@
   layer: authorizing
   usc: "Title 10 U.S.C. (various)"
   usc_titles: [10, 50]
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
     The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed
     December 18, 2025). For fiscal year 2027 the House passed H.R. 8800 on July 22,
     2026; the Senate did not pass its bill (S. 4784) after a motion to begin debate
     failed in July. The Armed Services committees released a compromise text on
-    December 8, 2026, which neither chamber had voted on as of December 9. Check
-    current status.
+    December 8, 2026. As of December 14 neither chamber had passed it; a House vote
+    to begin debate failed on December 10. Check current status.
   summary: >-
     The annual law that authorizes funding levels and sets policy for the Defense
     Department and the nuclear weapons programs of the Energy Department. It has
@@ -153,15 +153,17 @@
   stat: "64 Stat. 798"
   usc: "50 U.S.C. 4501 et seq."
   usc_path: "50/4501"
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: partly-expired
   status_note: >-
     Most authorities carry a sunset. They were extended from September 30, 2025 to
     January 30, 2026, then to September 30, 2026 by the FY2026 defense
     authorization, then to December 11, 2026 by the fall 2026 continuing resolution
-    (Pub. L. 119-103, Division B, Sec. 2004). As of December 9, 2026 no further
-    extension had been enacted. Section 721 (foreign investment review) is
-    permanent. Check current status.
+    (Pub. L. 119-103, Division B, Sec. 2004). News reports say the continuing
+    resolution signed December 12, 2026 extends them to September 30, 2027; its text
+    was not yet on GovInfo to confirm as of December 14. Section 721 (foreign
+    investment review) and Title VIII (outbound investment, to 2032) have their own
+    terms. Check current status.
   summary: >-
     A Korean War statute that lets the President direct private industry in the
     interest of national defense: by putting government orders first in line, by
@@ -184,6 +186,12 @@
       url: "https://www.everycrsreport.com/reports/IN12484.html"
     - label: "GovInfo, Pub. L. 119-103, Division B, Sec. 2004 (extension to December 11, 2026)"
       url: "https://www.govinfo.gov/link/plaw/119/public/103"
+    - label: "Government Executive, Government shutdown averted after Senate passes stopgap funding bill (December 2026)"
+      url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    - label: "NBC News, Trump signs short-term funding bill, averting a government shutdown (December 12, 2026)"
+      url: "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+    - label: "Breaking Defense, House appropriators propose funding stopgap with $2B boost for DoD cyber, AI (December 2026)"
+      url: "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/"
 
 - id: aeca-1976
   title: Arms Export Control Act
@@ -322,7 +330,7 @@
   status_note: In force with no sunset.
   summary: >-
     The permanent statutory basis for Commerce Department controls on dual-use
-    exports. It replaced the Export Administration Act of 1979, which had lapsed
+    exports. It replaced the [[eaa-1979]], which had lapsed
     and been kept alive for years by emergency declarations. It was enacted as
     part of the FY2019 defense authorization.
   provisions:

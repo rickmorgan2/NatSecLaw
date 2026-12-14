@@ -1838,9 +1838,7 @@
 # Money and impoundment, continued --------------------------------------------------------
 
 - statute: impoundment-1974
-  law: Balanced Budget and Emergency Deficit Control Reaffirmation Act of 1987
-  public_law: "100-119"
-  date: "1987-09-29"
+  by: gramm-rudman-1987
   section: "206-207"
   stat: "101 Stat. 785"
   action: amended
@@ -1852,9 +1850,7 @@
     proposed for rescission again.
 
 - statute: impoundment-1974
-  law: Line Item Veto Act
-  public_law: "104-130"
-  date: "1996-04-09"
+  by: line-item-veto-1996
   section: "2"
   stat: "110 Stat. 1200"
   action: amended
@@ -1865,8 +1861,7 @@
     expired at the start of 2005.
 
 - statute: antideficiency
-  law: urgent deficiencies appropriations act of 1906
-  date: "1906-02-27"
+  by: deficiency-1906
   section: "3"
   stat: "34 Stat. 49"
   action: amended
@@ -1876,9 +1871,7 @@
     reasons reported to Congress.
 
 - statute: antideficiency
-  law: General Appropriation Act, 1951
-  public_law: "81-759"
-  date: "1950-09-06"
+  by: general-approps-1951
   section: "1211"
   stat: "64 Stat. 765"
   action: amended
@@ -1900,9 +1893,7 @@
     requires reporting them to Congress.
 
 - statute: antideficiency
-  law: 1982 codification of Title 31, U.S. Code
-  public_law: "97-258"
-  date: "1982-09-13"
+  by: title31-1982
   stat: "96 Stat. 877"
   action: restated
   what: >-
@@ -1910,9 +1901,7 @@
     Its rules are now spread across 31 U.S.C. 1341, 1342, 1349 to 1351, and 1511 to 1519.
 
 - statute: antideficiency
-  law: Omnibus Budget Reconciliation Act of 1990
-  public_law: "101-508"
-  date: "1990-11-05"
+  by: obra-1990
   section: "13213"
   stat: "104 Stat. 1388-621"
   action: amended
@@ -1922,9 +1911,7 @@
     human life or property.
 
 - statute: antideficiency
-  law: Consolidated Appropriations Act, 2005
-  public_law: "108-447"
-  date: "2004-12-08"
+  by: consolidated-approps-2005
   section: "1401"
   stat: "118 Stat. 3192"
   action: amended
@@ -1933,9 +1920,7 @@
     it goes to the President and Congress.
 
 - statute: antideficiency
-  law: Government Employee Fair Treatment Act of 2019
-  public_law: "116-1"
-  date: "2019-01-16"
+  by: gefta-2019
   section: "2"
   stat: "133 Stat. 3"
   action: amended
@@ -1947,18 +1932,14 @@
 # Intelligence, secrecy, and foreign influence, continued -----------------------------------
 
 - statute: alien-enemies-1798
-  law: Act of April 16, 1918
-  public_law: "65-131"
-  date: "1918-04-16"
+  by: alien-enemies-1918
   stat: "40 Stat. 531"
   action: amended
   what: >-
     Extended the act to women. It had covered only males aged fourteen and older.
 
 - statute: espionage-1917
-  law: Sedition Act of 1918
-  public_law: "65-150"
-  date: "1918-05-16"
+  by: sedition-1918
   stat: "40 Stat. 553"
   action: amended
   what: >-
@@ -1968,9 +1949,7 @@
     1917 text (41 Stat. 1360).
 
 - statute: espionage-1917
-  law: 1948 enactment of Title 18, U.S. Code
-  public_law: "80-772"
-  date: "1948-06-25"
+  by: title18-1948
   stat: "62 Stat. 683"
   action: restated
   what: >-
@@ -1978,9 +1957,7 @@
     794, and the wartime interference offenses, as 18 U.S.C. 2388.
 
 - statute: espionage-1917
-  law: Act of May 13, 1950
-  public_law: "81-513"
-  date: "1950-05-13"
+  by: comint-1950
   stat: "64 Stat. 159"
   action: amended
   what: >-
@@ -2000,9 +1977,7 @@
     and it punishes conspiracy.
 
 - statute: espionage-1917
-  law: Espionage and Sabotage Act of 1954
-  public_law: "83-777"
-  date: "1954-09-03"
+  by: espionage-sabotage-1954
   section: "201"
   stat: "68 Stat. 1219"
   action: amended
@@ -2011,9 +1986,7 @@
     to death or any prison term up to life. The death penalty had been limited to wartime.
 
 - statute: espionage-1917
-  law: Act of October 4, 1961
-  public_law: "87-369"
-  date: "1961-10-04"
+  by: espionage-abroad-1961
   section: "1"
   stat: "75 Stat. 795"
   action: amended
@@ -2022,9 +1995,7 @@
     them to the United States, the high seas, and U.S. maritime jurisdiction.
 
 - statute: espionage-1917
-  law: Violent Crime Control and Law Enforcement Act of 1994
-  public_law: "103-322"
-  date: "1994-09-13"
+  by: crime-act-1994
   section: "60003"
   stat: "108 Stat. 1968"
   action: amended
@@ -2035,9 +2006,7 @@
     or element of defense strategy.
 
 - statute: cipa-1980
-  law: Intelligence Authorization Act for Fiscal Year 2001
-  public_law: "106-567"
-  date: "2000-12-27"
+  by: iaa-2001
   section: "607"
   stat: "114 Stat. 2855"
   action: amended
@@ -2047,9 +2016,7 @@
     proceeds.
 
 - statute: fara-1938
-  law: Act of April 29, 1942
-  public_law: "77-532"
-  date: "1942-04-29"
+  by: fara-amendments-1942
   stat: "56 Stat. 248"
   action: amended
   what: >-
@@ -2058,9 +2025,7 @@
     moved enforcement from the State Department to the Attorney General.
 
 - statute: fara-1938
-  law: Act of July 4, 1966
-  public_law: "89-486"
-  date: "1966-07-04"
+  by: fara-amendments-1966
   stat: "80 Stat. 244"
   action: amended
   what: >-
@@ -2071,9 +2036,7 @@
     principal.
 
 - statute: fara-1938
-  law: Lobbying Disclosure Act of 1995
-  public_law: "104-65"
-  date: "1995-12-19"
+  by: lda-1995
   section: "9"
   stat: "109 Stat. 699"
   action: amended
@@ -2084,9 +2047,7 @@
     materials."
 
 - statute: fara-1938
-  law: Honest Leadership and Open Government Act of 2007
-  public_law: "110-81"
-  date: "2007-09-14"
+  by: hloga-2007
   section: "212"
   stat: "121 Stat. 749"
   action: amended
@@ -2095,9 +2056,7 @@
     post them in a free, searchable public database.
 
 - statute: cia-act-1949
-  law: Intelligence Authorization Act, Fiscal Year 1990
-  public_law: "101-193"
-  date: "1989-11-30"
+  by: iaa-1990
   section: "801"
   stat: "103 Stat. 1711"
   action: amended
@@ -2107,9 +2066,7 @@
     to report to the intelligence committees on the agency's own inspector general.
 
 - statute: cia-act-1949
-  law: Intelligence Authorization Act for Fiscal Year 1997
-  public_law: "104-293"
-  date: "1996-10-11"
+  by: iaa-1997
   section: "813"
   stat: "110 Stat. 3483"
   action: amended
@@ -2128,9 +2085,7 @@
     Director of National Intelligence's duty to protect sources and methods.
 
 - statute: cia-act-1949
-  law: HAVANA Act of 2021
-  public_law: "117-46"
-  date: "2021-10-08"
+  by: havana-2021
   section: "2"
   stat: "135 Stat. 391"
   action: amended
@@ -2181,9 +2136,7 @@
     lists what counts as a significant undertaking that must be reported.
 
 - statute: iaa-1991
-  law: Intelligence Authorization Act for Fiscal Year 2014
-  public_law: "113-126"
-  date: "2014-07-07"
+  by: iaa-2014
   section: "308"
   stat: "128 Stat. 1397"
   action: amended
@@ -2211,9 +2164,7 @@
     investigate across the agencies the Director oversees.
 
 - statute: irtpa-2004
-  law: Intelligence Authorization Act for Fiscal Year 2014
-  public_law: "113-126"
-  date: "2014-07-07"
+  by: iaa-2014
   section: "602"
   stat: "128 Stat. 1416"
   action: amended
@@ -2244,8 +2195,7 @@
 # Neutrality and the United Nations, continued -----------------------------------------------
 
 - statute: neutrality-1794
-  law: Act of April 24, 1800
-  date: "1800-04-24"
+  by: neutrality-perm-1800
   stat: "2 Stat. 54"
   action: extended
   what: >-
@@ -2253,8 +2203,7 @@
     once, in 1797.
 
 - statute: neutrality-1794
-  law: Neutrality Act of 1818
-  date: "1818-04-20"
+  by: neutrality-1818
   stat: "3 Stat. 447"
   action: restated
   what: >-
@@ -2273,18 +2222,14 @@
     ones and to people who pay for or take part in them.
 
 - statute: neutrality-1794
-  law: 1948 enactment of Title 18, U.S. Code
-  public_law: "80-772"
-  date: "1948-06-25"
+  by: title18-1948
   stat: "62 Stat. 683"
   action: restated
   what: >-
     Restated the neutrality offenses in the new criminal code, as 18 U.S.C. 958 to 962.
 
 - statute: unpa-1945
-  law: Act of October 10, 1949
-  public_law: "81-341"
-  date: "1949-10-10"
+  by: unpa-amendments-1949
   section: "5"
   stat: "63 Stat. 735"
   action: amended
@@ -2294,9 +2239,7 @@
     supplies, for work to settle disputes peacefully.
 
 - statute: unpa-1945
-  law: Act of March 18, 1977
-  public_law: "95-12"
-  date: "1977-03-18"
+  by: rhodesian-chrome-1977
   section: "1"
   stat: "91 Stat. 22"
   action: amended
@@ -2305,9 +2248,7 @@
     law, ending imports of Rhodesian chrome that Congress had allowed since 1971.
 
 - statute: unpa-1945
-  law: Admiral James W. Nance and Meg Donovan Foreign Relations Authorization Act, Fiscal Years 2000 and 2001
-  public_law: "106-113"
-  date: "1999-11-29"
+  by: fraa-2000
   section: "723-724"
   stat: "113 Stat. 1501A-463"
   action: amended
@@ -2317,9 +2258,7 @@
     peacekeeping.
 
 - statute: unpa-1945
-  law: Foreign Relations Authorization Act, Fiscal Year 2003
-  public_law: "107-228"
-  date: "2002-09-30"
+  by: fraa-2003
   section: "403"
   stat: "116 Stat. 1389"
   action: amended
@@ -2382,9 +2321,7 @@
     command authority, and gained a Vice Chairman.
 
 - statute: trade-act-1974
-  law: Trade Agreements Act of 1979
-  public_law: "96-39"
-  date: "1979-07-26"
+  by: trade-agreements-1979
   section: "901"
   stat: "93 Stat. 295"
   action: amended
@@ -2403,9 +2340,7 @@
     to protect U.S. intellectual property, and rewrote Section 201.
 
 - statute: trade-act-1974
-  law: Customs and Trade Act of 1990
-  public_law: "101-382"
-  date: "1990-08-20"
+  by: customs-trade-1990
   section: "132"
   stat: "104 Stat. 643"
   action: amended
@@ -2414,9 +2349,7 @@
     resolution, which the President can veto, after [[chadha-1983]].
 
 - statute: trade-act-1974
-  law: Uruguay Round Agreements Act
-  public_law: "103-465"
-  date: "1994-12-08"
+  by: uraa-1994
   section: "314"
   stat: "108 Stat. 4939"
   action: amended
@@ -2426,9 +2359,7 @@
     being denied.
 
 - statute: trade-act-1974
-  law: Russia and Moldova Jackson-Vanik Repeal and Sergei Magnitsky Rule of Law Accountability Act of 2012
-  public_law: "112-208"
-  date: "2012-12-14"
+  by: magnitsky-2012
   section: "102"
   stat: "126 Stat. 1497"
   action: amended
@@ -2438,9 +2369,7 @@
     ([[russia-belarus-ntr-2022]]).
 
 - statute: nnpa-1978
-  law: Export Administration Amendments Act of 1985
-  public_law: "99-64"
-  date: "1985-07-12"
+  by: eaaa-1985
   section: "301"
   stat: "99 Stat. 159"
   action: amended
@@ -2451,9 +2380,7 @@
     approving it.
 
 - statute: nnpa-1978
-  law: Energy Policy Act of 2005
-  public_law: "109-58"
-  date: "2005-08-08"
+  by: energy-policy-2005
   section: "632"
   stat: "119 Stat. 788"
   action: amended
@@ -2462,9 +2389,7 @@
     identified as a state sponsor of terrorism.
 
 - statute: nnpa-1978
-  law: Henry J. Hyde United States-India Peaceful Atomic Energy Cooperation Act of 2006
-  public_law: "109-401"
-  date: "2006-12-18"
+  by: hyde-india-2006
   section: "104"
   stat: "120 Stat. 2729"
   action: amended
@@ -2476,9 +2401,7 @@
 # Arms sales, continued ----------------------------------------------------------------------
 
 - statute: aeca-1976
-  law: International Security and Development Cooperation Act of 1981
-  public_law: "97-113"
-  date: "1981-12-29"
+  by: isdca-1981
   section: "101-109"
   stat: "95 Stat. 1519"
   action: amended
@@ -2490,9 +2413,7 @@
     of sales (chapter 5).
 
 - statute: aeca-1976
-  law: Anti-Terrorism and Arms Export Amendments Act of 1989
-  public_law: "101-222"
-  date: "1989-12-12"
+  by: antiterrorism-arms-1989
   section: "2"
   stat: "103 Stat. 1892"
   action: amended
@@ -2512,9 +2433,7 @@
     aimed at the spread of missile technology.
 
 - statute: aeca-1976
-  law: Chemical and Biological Weapons Control and Warfare Elimination Act of 1991
-  public_law: "102-182"
-  date: "1991-12-04"
+  by: cbw-1991
   section: "305"
   stat: "105 Stat. 1250"
   action: amended
@@ -2532,9 +2451,7 @@
     over from the Foreign Assistance Act and toughened them.
 
 - statute: aeca-1976
-  law: 1996 defense and security assistance amendments
-  public_law: "104-164"
-  date: "1996-07-21"
+  by: security-assistance-1996
   section: "141, 150, and 155"
   stat: "110 Stat. 1430"
   action: amended
@@ -2544,9 +2461,7 @@
     (section 40A); and required notices of proposed sales to be published.
 
 - statute: aeca-1976
-  law: Foreign Relations Authorization Act, Fiscal Year 2003
-  public_law: "107-228"
-  date: "2002-09-30"
+  by: fraa-2003
   section: "1205 and 1405"
   stat: "116 Stat. 1456"
   action: amended
@@ -2557,9 +2472,7 @@
     to 1 million dollars.
 
 - statute: aeca-1976
-  law: Naval Vessel Transfer Act of 2008
-  public_law: "110-429"
-  date: "2008-10-15"
+  by: naval-vessel-2008
   section: "201 and 203"
   stat: "122 Stat. 4843"
   action: amended
@@ -2569,9 +2482,7 @@
     Korea the shorter review that NATO members get.
 
 - statute: aeca-1976
-  law: Security Cooperation Act of 2010
-  public_law: "111-266"
-  date: "2010-10-08"
+  by: security-cooperation-2010
   section: "102 and 301"
   stat: "124 Stat. 2797"
   action: amended
@@ -2580,9 +2491,7 @@
     Australia, and gave Israel the shorter review that NATO members get.
 
 - statute: aeca-1976
-  law: Naval Vessel Transfer Act of 2013
-  public_law: "113-276"
-  date: "2014-12-18"
+  by: naval-vessel-2013
   section: "201"
   stat: "128 Stat. 2990"
   action: amended
@@ -2631,9 +2540,7 @@
     services under a sale from duties of a combatant nature.
 
 - statute: fmf
-  law: International Security and Development Cooperation Act of 1985
-  public_law: "99-83"
-  date: "1985-08-08"
+  by: isdca-1985
   section: "102"
   stat: "99 Stat. 195"
   action: amended
@@ -2643,9 +2550,7 @@
     allows longer.
 
 - statute: fmf
-  law: 1996 defense and security assistance amendments
-  public_law: "104-164"
-  date: "1996-07-21"
+  by: security-assistance-1996
   section: "102"
   stat: "110 Stat. 1422"
   action: amended
@@ -2666,9 +2571,7 @@
     outside international safeguards.
 
 - statute: symington-glenn
-  law: International Security Assistance Act of 1977
-  public_law: "95-92"
-  date: "1977-08-04"
+  by: isa-1977
   section: "12"
   stat: "91 Stat. 620"
   action: amended
@@ -2688,9 +2591,7 @@
     designs and parts for them.
 
 - statute: symington-glenn
-  law: Department of Defense Appropriations Act, 2000
-  public_law: "106-79"
-  date: "1999-10-25"
+  by: defense-approps-2000
   section: "9001"
   stat: "113 Stat. 1283"
   action: amended
@@ -2709,9 +2610,7 @@
     and cannot be met under the arms sales law or any other.
 
 - statute: pda-506
-  law: International Security Assistance Act of 1979
-  public_law: "96-92"
-  date: "1979-10-29"
+  by: isa-1979
   section: "5"
   stat: "93 Stat. 702"
   action: amended
@@ -2721,9 +2620,7 @@
     (1980) and 75 million (1981).
 
 - statute: pda-506
-  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1990
-  public_law: "101-167"
-  date: "1989-11-21"
+  by: foreign-ops-approps-1990
   section: "551"
   stat: "103 Stat. 1236"
   action: amended
@@ -2732,9 +2629,7 @@
     disaster relief, and helping refugees.
 
 - statute: pda-506
-  law: 1996 defense and security assistance amendments
-  public_law: "104-164"
-  date: "1996-07-21"
+  by: security-assistance-1996
   section: "103"
   stat: "110 Stat. 1423"
   action: amended
@@ -2743,9 +2638,7 @@
     power to the stocks and services of any federal agency.
 
 - statute: pda-506
-  law: Security Assistance Act of 2000
-  public_law: "106-280"
-  date: "2000-10-06"
+  by: security-assistance-2000
   section: "121"
   stat: "114 Stat. 850"
   action: amended
@@ -2755,9 +2648,7 @@
     War to its purposes.
 
 - statute: eda-516
-  law: 1996 defense and security assistance amendments
-  public_law: "104-164"
-  date: "1996-07-21"
+  by: security-assistance-1996
   section: "104"
   stat: "110 Stat. 1424"
   action: amended
@@ -2767,9 +2658,7 @@
     limited mainly to NATO's southern flank and a few other countries.
 
 - statute: eda-516
-  law: Naval Vessel Transfer Act of 2013
-  public_law: "113-276"
-  date: "2014-12-18"
+  by: naval-vessel-2013
   section: "202"
   stat: "128 Stat. 2990"
   action: amended
@@ -2788,9 +2677,7 @@
 # Foreign aid and the State Department, continued --------------------------------------------
 
 - statute: faa-1961
-  law: Foreign Assistance Act of 1973
-  public_law: "93-189"
-  date: "1973-12-17"
+  by: faa-1973
   section: "2"
   stat: "87 Stat. 714"
   action: amended
@@ -2799,9 +2686,7 @@
     nutrition, population and health, and education.
 
 - statute: faa-1961
-  law: Foreign Assistance Act of 1974
-  public_law: "93-559"
-  date: "1974-12-30"
+  by: faa-1974
   section: "30 and 46"
   stat: "88 Stat. 1803"
   action: amended
@@ -2811,9 +2696,7 @@
     [[hughes-ryan-1974]].
 
 - statute: faa-1961
-  law: International Development and Food Assistance Act of 1975
-  public_law: "94-161"
-  date: "1975-12-20"
+  by: idfaa-1975
   section: "310"
   stat: "89 Stat. 860"
   action: amended
@@ -2823,9 +2706,7 @@
     needy people.
 
 - statute: faa-1961
-  law: International Security Assistance Act of 1978
-  public_law: "95-384"
-  date: "1978-09-26"
+  by: isa-1978
   section: "6, 10, and 12"
   stat: "92 Stat. 731"
   action: amended
@@ -2836,9 +2717,7 @@
     [[pko-551|Peacekeeping Operations]].
 
 - statute: faa-1961
-  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1997
-  public_law: "104-208"
-  date: "1996-09-30"
+  by: foreign-ops-approps-1997
   section: "559"
   stat: "110 Stat. 3009-161"
   action: amended
@@ -2848,9 +2727,7 @@
     the President finds that providing it is in the national security interest.
 
 - statute: faa-1961
-  law: United States Leadership Against HIV/AIDS, Tuberculosis, and Malaria Act of 2003
-  public_law: "108-25"
-  date: "2003-05-27"
+  by: pepfar-2003
   section: "301"
   stat: "117 Stat. 728"
   action: amended
@@ -2859,9 +2736,7 @@
     Relief (PEPFAR).
 
 - statute: faa-1961
-  law: BUILD Act of 2018
-  public_law: "115-254"
-  date: "2018-10-05"
+  by: build-act-2018
   section: "1464"
   stat: "132 Stat. 3513"
   action: amended
@@ -2884,9 +2759,7 @@
     division. The House bill had no similar division; the House receded.
 
 - statute: imet
-  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1991
-  public_law: "101-513"
-  date: "1990-11-05"
+  by: foreign-ops-approps-1991
   section: "Title III"
   stat: "104 Stat. 1997"
   action: amended
@@ -2896,9 +2769,7 @@
     control of the military, or advance military justice and human rights.
 
 - statute: imet
-  law: 1996 defense and security assistance amendments
-  public_law: "104-164"
-  date: "1996-07-21"
+  by: security-assistance-1996
   section: "112"
   stat: "110 Stat. 1427"
   action: amended
@@ -2907,9 +2778,7 @@
     countries: Austria, Finland, South Korea, Singapore, and Spain.
 
 - statute: pko-551
-  law: International Security and Development Cooperation Act of 1985
-  public_law: "99-83"
-  date: "1985-08-08"
+  by: isdca-1985
   section: "105"
   stat: "99 Stat. 195"
   action: amended
@@ -2927,9 +2796,7 @@
     year for Taiwan.
 
 - statute: leahy-laws
-  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1997
-  public_law: "104-208"
-  date: "1996-09-30"
+  by: foreign-ops-approps-1997
   section: "Title II, International Narcotics Control heading"
   stat: "110 Stat. 3009-133"
   action: enacted
@@ -2940,9 +2807,7 @@
     responsible to justice.
 
 - statute: leahy-laws
-  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1998
-  public_law: "105-118"
-  date: "1997-11-26"
+  by: foreign-ops-approps-1998
   section: "570"
   stat: "111 Stat. 2429"
   action: amended
@@ -2953,9 +2818,7 @@
     those responsible to justice.
 
 - statute: leahy-laws
-  law: Consolidated Appropriations Act, 2008
-  public_law: "110-161"
-  date: "2007-12-26"
+  by: consolidated-approps-2008
   section: "651"
   stat: "121 Stat. 2341"
   action: codified
@@ -2964,9 +2827,7 @@
     Act, where it is now section 620M.
 
 - statute: leahy-laws
-  law: Consolidated Appropriations Act, 2012
-  public_law: "112-74"
-  date: "2011-12-23"
+  by: consolidated-approps-2012
   section: "7034(k)"
   stat: "125 Stat. 1216"
   action: amended
@@ -2977,9 +2838,7 @@
     units.
 
 - statute: leahy-laws
-  law: Consolidated Appropriations Act, 2022
-  public_law: "117-103"
-  date: "2022-03-15"
+  by: consolidated-approps-2022
   section: "7035(b)(6)"
   stat: "136 Stat. 629"
   action: amended
@@ -2989,9 +2848,7 @@
     the aid from them.
 
 - statute: fsa-1980
-  law: Federal Employees' Retirement System Act of 1986
-  public_law: "99-335"
-  date: "1986-06-06"
+  by: fers-1986
   section: "Title IV"
   stat: "100 Stat. 609"
   action: amended
@@ -3010,9 +2867,7 @@
     Service personnel system.
 
 - statute: fsa-1980
-  law: Foreign Relations Authorization Act, Fiscal Year 2003
-  public_law: "107-228"
-  date: "2002-09-30"
+  by: fraa-2003
   section: "314"
   stat: "116 Stat. 1378"
   action: amended
@@ -3029,7 +2884,7 @@
   action: amended
   what: >-
     Tightened the rules on suspending members over a lost security clearance or a suspected
-    crime, a power added in 2016 (Pub. L. 114-323). The State Department must explain to
+    crime, a power added in 2016 by the [[state-authorities-2017]]. The State Department must explain to
     Congress any clearance suspension that lasts more than a year, and may withhold pay over
     a suspected crime only after a final written decision.
   route: both
@@ -3054,9 +2909,7 @@
     provision. The Senate receded with amendments.
 
 - statute: state-basic-1956
-  law: Foreign Missions Act
-  public_law: "97-241"
-  date: "1982-08-24"
+  by: foreign-missions-1982
   section: "202"
   stat: "96 Stat. 282"
   action: amended
@@ -3066,9 +2919,7 @@
     treats U.S. missions.
 
 - statute: state-basic-1956
-  law: 1984 Act to Combat International Terrorism
-  public_law: "98-533"
-  date: "1984-10-19"
+  by: combat-terrorism-1984
   section: "102"
   stat: "98 Stat. 2708"
   action: amended
@@ -3077,9 +2928,7 @@
     and known as Rewards for Justice.
 
 - statute: state-basic-1956
-  law: Foreign Relations Authorization Act, Fiscal Years 1994 and 1995
-  public_law: "103-236"
-  date: "1994-04-30"
+  by: fraa-1994
   section: "161"
   stat: "108 Stat. 402"
   action: amended
@@ -3103,9 +2952,7 @@
     division. The House bill had no similar provision.
 
 - statute: smith-mundt-1948
-  law: Foreign Relations Authorization Act of 1972
-  public_law: "92-352"
-  date: "1972-07-13"
+  by: fraa-1972
   section: "204"
   stat: "86 Stat. 494"
   action: amended
@@ -3221,9 +3068,7 @@
     an Act of Congress.
 
 - statute: internal-security-1950
-  law: FRIENDSHIP Act
-  public_law: "103-199"
-  date: "1993-12-17"
+  by: friendship-1993
   section: "803"
   stat: "107 Stat. 2329"
   action: repealed
@@ -3248,12 +3093,135 @@
     information. The Senate receded.
 
 - statute: nppa-1994
-  law: 1996 defense and security assistance amendments
-  public_law: "104-164"
-  date: "1996-07-21"
+  by: security-assistance-1996
   section: "157"
   stat: "110 Stat. 1440"
   action: extended
   what: >-
     Made the act permanent by repealing its last part, which would have ended its sanctions
     when the next Foreign Relations Authorization Act passed.
+
+# Added December 14, 2026 with the pages for changing laws (D-034) -----------------------
+
+- statute: sedition-1918
+  by: war-end-1921
+  stat: "41 Stat. 1360"
+  action: repealed
+  what: >-
+    Repealed the Sedition Act of 1918 as part of the resolution treating the First World
+    War as ended for most wartime laws, without excusing earlier violations.
+
+- statute: espionage-1917
+  by: war-end-1921
+  stat: "41 Stat. 1360"
+  action: amended
+  what: >-
+    Revived section 3 of Title I of the 1917 act as originally enacted, undoing the Sedition
+    Act of 1918's speech offenses. The resolution excepted the [[twea-1917]] from its rule
+    that wartime laws end with the war.
+
+- statute: build-act-2018
+  by: ndaa-annual
+  fy: 2026
+  section: "8744"
+  stat: "139 Stat. 1963"
+  action: extended
+  what: >-
+    Extended the Development Finance Corporation's authorities, which were to end seven
+    years after the 2018 act, to December 31, 2031, as part of Title LXXXVII, the DFC
+    Modernization and Reauthorization Act of 2025.
+  route: senate
+  route_note: >-
+    The Senate bill (secs. 1270 to 1298) carried the DFC Modernization and Reauthorization
+    Act of 2025; the House bill had no similar provision. The agreement includes the Senate
+    provisions with a clarifying amendment.
+
+- statute: twea-1917
+  by: emergency-banking-1933
+  section: "2"
+  stat: "48 Stat. 1"
+  action: amended
+  what: >-
+    Extended Section 5(b) of the 1917 act from wartime to any period of national emergency
+    declared by the President, covering foreign exchange, transfers of credit, and gold and
+    silver, and ratified the bank holiday ordered under it. For more than forty years this
+    made the act the main peacetime sanctions authority, until the 1977 reform.
+
+- statute: comint-1950
+  by: title18-amendments-1951
+  section: "24 and 56(c)"
+  stat: "65 Stat. 719"
+  action: restated
+  what: >-
+    Reenacted the 1950 crime of disclosing communications intelligence in Title 18 as
+    section 798 (sec. 24) and repealed the freestanding 1950 act (sec. 56(c)).
+
+- statute: eaa-1979
+  by: eaaa-1985
+  stat: "99 Stat. 120"
+  action: amended
+  what: >-
+    Reauthorized the 1979 act, which had expired in 1983, and amended its export control
+    procedures.
+
+- statute: eaa-1979
+  by: ecra-2018
+  section: "1766"
+  stat: "132 Stat. 2232"
+  action: repealed
+  what: >-
+    Repealed the 1979 act, which had been kept in force by an emergency declared under
+    [[ieepa-1977]], except its sections 11A, 11B, and 11C on sanctions, and replaced it with
+    permanent authority for dual-use export controls.
+
+- statute: iran-sanctions-1996
+  by: ifsa-2006
+  section: "203-205"
+  stat: "120 Stat. 1346"
+  action: amended
+  what: >-
+    Removed Libya and renamed the law the Iran Sanctions Act of 1996 (sec. 205(g)),
+    extended it from September 29, 2006 to December 31, 2011 (sec. 204), and added as a
+    ground for ending its sanctions that Iran poses no significant threat to U.S. national
+    security, interests, or allies (sec. 203).
+
+- statute: iran-sanctions-1996
+  by: itrshra-2012
+  section: "201-207"
+  stat: "126 Stat. 1219"
+  action: amended
+  what: >-
+    Required at least five of the act's sanctions, rather than three, for sanctionable
+    energy activity; added sanctions for transporting Iranian crude oil and for shipping
+    companies that help evade sanctions; and added new penalties, such as bans on investing
+    in a sanctioned person's equity or debt and on the entry of its corporate officers.
+
+- statute: fsa-1980
+  by: state-authorities-2017
+  section: "415"
+  stat: "130 Stat. 1933"
+  action: amended
+  what: >-
+    Added section 610(c): the Secretary may suspend a member whose security clearance is
+    suspended, or who there is reasonable cause to believe committed a crime punishable by
+    imprisonment, with written notice and a chance to respond.
+
+- statute: dpa-1950
+  by: continuing-resolutions
+  section: "Div. B, sec. 2004"
+  stat: "140 Stat. 1000"
+  date: "2026-09-02"
+  action: extended
+  what: >-
+    Pub. L. 119-103 extended the act's expiring authorities (sec. 717(a)) from September 30,
+    2026 to December 11, 2026.
+
+- statute: cisa-2015
+  by: continuing-resolutions
+  section: "Div. B, sec. 2011"
+  stat: "140 Stat. 1001"
+  date: "2026-09-02"
+  action: extended
+  what: >-
+    Pub. L. 119-103 extended the act (sec. 111(a)) from September 30, 2026 to December 11,
+    2026.

@@ -47,7 +47,7 @@ The workhorse of U.S. economic sanctions. After declaring a national emergency o
 ::: {.reading-card .topic-emergencies data-statute="twea-1917"}
 [Trading with the Enemy Act](../../statutes/twea-1917.qmd) [1917]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
-A First World War statute giving the President sweeping control over trade and property involving enemy countries and nationals. Between 1933 and 1977 its Section 5(b) also applied in declared peacetime emergencies and became the all-purpose economic sanctions authority.
+A First World War statute giving the President sweeping control over trade and property involving enemy countries and nationals. Between 1933 and 1977 its Section 5(b), as rewritten by the Emergency Banking Act (1933), also applied in declared peacetime emergencies and became the all-purpose economic sanctions authority.
 
 [Study note.]{.reading-note-label} Read Sec. 5(b) for the powers IEEPA later copied, then the 1977 change: TWEA became a wartime statute, though programs in place then could be extended a year at a time.
 
@@ -134,7 +134,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("nea-1976", "ieepa-1977", "twea-1917", "caatsa-2017", "glomag-2016", "iran-sanctions-1996", "inara-2015", "eo-13818", "helms-burton-1996", "caesar-2019", "sec232-1962", "trade-act-1974", "aedpa-1996", "fsia-1976", "jasta-2016", "cisada-2010", "fraa-1985", "sec2808-milcon-1982", "ieepa-enhancement-2007", "isa-extension-2016", "russia-belarus-ntr-2022", "graham-sanctions-2026", "eo-13224", "eo-13603", "omnibus-trade-1988")
+unit_ids <- c("nea-1976", "ieepa-1977", "twea-1917", "caatsa-2017", "glomag-2016", "iran-sanctions-1996", "inara-2015", "eo-13818", "helms-burton-1996", "caesar-2019", "sec232-1962", "trade-act-1974", "aedpa-1996", "fsia-1976", "jasta-2016", "cisada-2010", "fraa-1985", "sec2808-milcon-1982", "ieepa-enhancement-2007", "isa-extension-2016", "russia-belarus-ntr-2022", "graham-sanctions-2026", "eo-13224", "eo-13603", "omnibus-trade-1988", "alien-enemies-1918", "war-end-1921", "rhodesian-chrome-1977", "trade-agreements-1979", "customs-trade-1990", "uraa-1994", "magnitsky-2012", "combat-terrorism-1984", "emergency-banking-1933", "ifsa-2006", "itrshra-2012")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -163,6 +163,17 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [EO 13224 (terrorism)](../../statutes/eo-13224.qmd){.subj}: The main U.S. sanctions program against terrorists. President Bush's order, signed 12 days after the September 11 attacks, declares a national emergency and freezes the property of people and groups the State or Treasury Department names.
 - [EO 13603 (defense industry)](../../statutes/eo-13603.qmd){.subj}: Decides which agency may use which Defense Production Act power. The act gives its powers to the President; President Obama's 2012 order passes them to the departments, so that Energy handles energy, Health and Human Services handles health resources, and so on.
 - [1988 trade act](../../statutes/omnibus-trade-1988.qmd){.subj}: A broad trade law with lasting national security effects. It first let the President block foreign takeovers of U.S. companies on security grounds, it exempted books, films, and other informational materials from economic sanctions, and it rebuilt the process for retaliating against unfair foreign trade practices.
+- [Alien Enemies Act amendment (1918)](../../statutes/alien-enemies-1918.qmd){.subj}: Extended the Alien Enemies Act to women during the First World War. The 1798 act had reached only males aged fourteen and older.
+- [Wartime laws resolution (1921)](../../statutes/war-end-1921.qmd){.subj}: Public Resolution No. 64 of the 66th Congress. For laws whose force depended on the war with Germany and Austria-Hungary or on the wartime emergency, it treated the war and the emergency as ended on the date the resolution took effect, with listed exceptions.
+- [Rhodesian chrome act (1977)](../../statutes/rhodesian-chrome-1977.qmd){.subj}: Restored full U.S. compliance with United Nations sanctions on Southern Rhodesia. It let the President enforce those sanctions notwithstanding any other law, ending the imports of Rhodesian chrome that the Byrd Amendment of 1971 had allowed.
+- [Trade Agreements Act (1979)](../../statutes/trade-agreements-1979.qmd){.subj}: Approved and carried out the trade agreements of the Tokyo Round. It rewrote U.S. countervailing and antidumping duty law and recast Section 301 of the Trade Act of 1974 as a tool to enforce U.S. rights under trade agreements.
+- [Customs and Trade Act (1990)](../../statutes/customs-trade-1990.qmd){.subj}: A law making miscellaneous and technical changes to the trade laws, including the Caribbean Basin Economic Recovery Expansion Act of 1990.
+- [Uruguay Round Agreements Act](../../statutes/uraa-1994.qmd){.subj}: Approved and carried out the Uruguay Round agreements, which created the World Trade Organization.
+- [Magnitsky Act (2012)](../../statutes/magnitsky-2012.qmd){.subj}: Ended the Jackson-Vanik amendment's application to Russia and Moldova so that both could receive permanent normal trade relations after Russia joined the World Trade Organization, and, in Title IV, imposed visa bans and asset freezes on those responsible for the detention and death of the lawyer Sergei Magnitsky and for other gross human rights violations in Russia.
+- [Act to Combat Terrorism (1984)](../../statutes/combat-terrorism-1984.qmd){.subj}: Created rewards for information about international terrorism, paid by the Justice and State Departments, and addressed international cooperation against terrorism and the security of U.S. missions abroad, after the 1983 bombings of the U.S. embassy and Marine barracks in Beirut.
+- [Emergency Banking Act (1933)](../../statutes/emergency-banking-1933.qmd){.subj}: The first law of the New Deal, passed the day Congress convened to end the 1933 banking crisis.
+- [Iran Freedom Support Act (2006)](../../statutes/ifsa-2006.qmd){.subj}: Wrote the U.S. sanctions on Iran into law, removed Libya from the Iran and Libya Sanctions Act and renamed it the Iran Sanctions Act of 1996, extended that act to 2011, and authorized support for democracy in Iran.
+- [Iran Threat Reduction Act (2012)](../../statutes/itrshra-2012.qmd){.subj}: Broadened U.S. sanctions on Iran's energy sector, shipping, and Revolutionary Guard Corps, added sanctions for human rights abuses in Iran and Syria, and required the President to impose more of the Iran Sanctions Act's penalties on each violator.
 
 ## Key terms
 

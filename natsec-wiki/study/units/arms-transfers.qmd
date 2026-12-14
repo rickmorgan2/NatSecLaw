@@ -67,7 +67,7 @@ Two nonproliferation amendments from 1976 and 1977 that cut off U.S. economic an
 ::: {.reading-card .topic-arms-technology data-statute="ecra-2018"}
 [Export Control Reform Act](../../statutes/ecra-2018.qmd) [2018]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
-The permanent statutory basis for Commerce Department controls on dual-use exports. It replaced the Export Administration Act of 1979, which had lapsed and been kept alive for years by emergency declarations. It was enacted as part of the FY2019 defense authorization.
+The permanent statutory basis for Commerce Department controls on dual-use exports. It replaced the Export Administration Act (1979), which had lapsed and been kept alive for years by emergency declarations. It was enacted as part of the FY2019 defense authorization.
 
 [Study note.]{.reading-note-label} Read for the move from emergency powers to a permanent statute, and Sec. 1758 on emerging and foundational technologies. The AECA covers munitions; ECRA covers dual-use items.
 
@@ -110,7 +110,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "coins-2025", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978", "eo-13637", "eo-13873", "eo-14117", "nppa-1994")
+unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "coins-2025", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978", "eo-13637", "eo-13873", "eo-14117", "nppa-1994", "isa-1977", "isa-1979", "isdca-1981", "eaaa-1985", "isdca-1985", "antiterrorism-arms-1989", "cbw-1991", "security-assistance-1996", "security-assistance-2000", "energy-policy-2005", "hyde-india-2006", "naval-vessel-2008", "security-cooperation-2010", "naval-vessel-2013", "eaa-1979")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -136,6 +136,21 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [EO 13873 (tech supply chain)](../../statutes/eo-13873.qmd){.subj}: Lets the Commerce Department block Americans from buying or using technology made by a foreign adversary.
 - [EO 14117 (bulk data)](../../statutes/eo-14117.qmd){.subj}: Keeps large sets of Americans' sensitive data out of adversaries' hands. President Biden's 2024 order has the Justice Department bar or restrict deals that would give China and other countries of concern access to bulk data on Americans' health, finances, location, or genes, or to data tied to the U.S. government.
 - [Proliferation Prevention Act](../../statutes/nppa-1994.qmd){.subj}: Sanctions meant to keep nuclear weapons from spreading. It cuts off U.S. government contracts to companies and people who help others acquire a nuclear explosive, bars financing for the same purpose, and toughened the aid cutoffs for countries that test or transfer nuclear weapons.
+- [Security Assistance Act (1977)](../../statutes/isa-1977.qmd){.subj}: Authorized security assistance for fiscal year 1978 and amended the Foreign Assistance Act and the Arms Export Control Act.
+- [Security Assistance Act (1979)](../../statutes/isa-1979.qmd){.subj}: Authorized security assistance for fiscal year 1980. Its lasting change was to the President's drawdown authority, section 506 of the Foreign Assistance Act, which it made subject to notice to Congress and an annual cap.
+- [Security and Development Act (1981)](../../statutes/isdca-1981.qmd){.subj}: Authorized security and development assistance and the Peace Corps for fiscal years 1982 and 1983, and made the Peace Corps an independent agency.
+- [Export Admin. Amendments (1985)](../../statutes/eaaa-1985.qmd){.subj}: Reauthorized the Export Administration Act (1979), the dual-use export control law of the time, and amended it.
+- [Security and Development Act (1985)](../../statutes/isdca-1985.qmd){.subj}: Authorized development and security assistance and the Peace Corps for fiscal years 1986 and 1987, the last time Congress passed a comprehensive foreign aid authorization.
+- [Anti-Terrorism Arms Export Act (1989)](../../statutes/antiterrorism-arms-1989.qmd){.subj}: Barred exports of U.S. military equipment to countries that support international terrorism.
+- [CBW Act (1991)](../../statutes/cbw-1991.qmd){.subj}: Sanctions to stop the spread and use of chemical and biological weapons. It penalizes foreign companies and people that help other countries acquire them, and requires sanctions on any government the President finds has used them in violation of international law or against its own people.
+- [Security assistance act (1996)](../../statutes/security-assistance-1996.qmd){.subj}: Revised many defense and security assistance provisions of the Foreign Assistance Act and the Arms Export Control Act.
+- [Security Assistance Act (2000)](../../statutes/security-assistance-2000.qmd){.subj}: Amended the Foreign Assistance Act and the Arms Export Control Act on security assistance and arms transfers.
+- [Energy Policy Act (2005)](../../statutes/energy-policy-2005.qmd){.subj}: A broad energy law covering energy efficiency, renewable energy, oil and gas, coal, nuclear power, and electricity.
+- [Hyde Act (India nuclear)](../../statutes/hyde-india-2006.qmd){.subj}: Let the President exempt a nuclear cooperation agreement with India from requirements of the Atomic Energy Act, opening civil nuclear trade with a country outside the Nuclear Non-Proliferation Treaty, on conditions set out in the act.
+- [Naval Vessel Transfer Act (2008)](../../statutes/naval-vessel-2008.qmd){.subj}: Authorized transfers of naval vessels to certain foreign countries and amended the Arms Export Control Act.
+- [Security Cooperation Act (2010)](../../statutes/security-cooperation-2010.qmd){.subj}: Carried out defense trade cooperation treaties with the United Kingdom and Australia and amended the Arms Export Control Act.
+- [Naval Vessel Transfer Act (2013)](../../statutes/naval-vessel-2013.qmd){.subj}: Authorized transfers of naval vessels to Mexico, Taiwan, and other recipients, and amended the arms export and excess defense article laws.
+- [Export Administration Act (1979)](../../statutes/eaa-1979.qmd){.subj}: For almost forty years the law under which the Commerce Department controlled exports of dual-use goods and technology.
 
 ## Key terms
 
@@ -190,7 +205,7 @@ Advance notice and a procedure to block a sale by joint resolution. The act also
 ::: {.callout-tip collapse="true" icon="false"}
 ## 2. What statute did ECRA replace, and why?
 
-The Export Administration Act of 1979, which had lapsed and was kept alive for years by emergency declarations. See [Export Control Reform Act](../../statutes/ecra-2018.qmd) and [IEEPA](../../statutes/ieepa-1977.qmd).
+The [Export Administration Act (1979)](../../statutes/eaa-1979.qmd), which had lapsed and was kept alive for years by emergency declarations. See [Export Control Reform Act](../../statutes/ecra-2018.qmd) and [IEEPA](../../statutes/ieepa-1977.qmd).
 :::
 
 ::: {.callout-tip collapse="true" icon="false"}

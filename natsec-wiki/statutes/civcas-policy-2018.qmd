@@ -62,7 +62,7 @@ Added to the policy's required elements, among them acknowledging individuals mi
 
 ## Where it sits
 
-- **Topic.** [Civilian harm and protection](index.html?topic=civilian-harm) (11 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Civilian harm and protection](index.html?topic=civilian-harm) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Built upon by.** [Ex Gratia Payments](ex-gratia-2019.qmd).

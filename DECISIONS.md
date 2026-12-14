@@ -47,7 +47,8 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-006: Civilian harm is its own domain and study unit
 
 - **Date:** 2026-11-10
-- **Status:** Accepted. The domain became the Civilian harm and protection topic under D-026.
+- **Status:** Accepted.
+ The domain became the Civilian harm and protection topic under D-026.
 - **Context:** The owner asked to include civilian harm reduction.
 - **Decision:** Add the `civilian-protection` domain with five statutes (Foreign Claims Act; FY2018 NDAA Sec. 1057; FY2019 Sec. 936; FY2020 Sec. 1213; 10 U.S.C. 184), Unit 11, and both members' civilian harm records.
 - **Consequences:** Civilian harm is a standing priority for new content and for the watch list.
@@ -95,7 +96,8 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-012: Appropriations are covered as law, in a new purse domain and unit
 
 - **Date:** 2026-11-24
-- **Status:** Accepted. Implemented in 8f9d9dd and published November 24, 2026. The domain became The power of the purse topic under D-026.
+- **Status:** Accepted. Implemented in 8f9d9dd and published November 24, 2026.
+ The domain became The power of the purse topic under D-026.
 - **Context:** Appropriations appeared only as the vehicle for other laws; the power of the purse had no home.
 - **Decision:** A new domain and study unit for appropriations and the power of the purse, placed after war powers: annual Defense and State-Foreign Operations appropriations series entries, recurring provisions (the coup restriction, general transfer authority), historic funding limits (Case-Church, Boland), and fiscal law (Impoundment Control Act, Antideficiency Act).
 - **Consequences:** Units after war powers are renumbered. Member items that rely on funding limits link here.
@@ -156,7 +158,8 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-020: License the content CC BY 4.0 and the code MIT
 
 - **Date:** 2026-12-09
-- **Status:** Accepted. `LICENSE`, `LICENSE-content.md`, the site footer, an About page section, and the README; committed in 0c3db44. On December 10, 2026 the owner removed the reuse sentence and the suggested citation from the About page; the licenses are unchanged.
+- **Status:** Accepted. `LICENSE`, `LICENSE-content.md`, the site footer, an About page section, and the README; committed in 0c3db44.
+ On December 10, 2026 the owner removed the reuse sentence and the suggested citation from the About page; the licenses are unchanged.
 - **Context:** The public repo had no license, so by default nothing in it could be reused. The owner asked which license to use. The options compared were CC BY, BY-SA, BY-NC, BY-ND and CC0 for the text, and MIT, Apache 2.0 and GPL for the code.
 - **Decision:** CC BY 4.0 for the written content and its arrangement, including the data files; MIT for the R, JavaScript, SCSS, configuration and workflow. The copyright holder is Rick Morgan. U.S. government works are noted as public domain and outside both licenses.
 - **Consequences:** Anyone may reuse or adapt the text, commercially or not, with credit. The About page gives a suggested citation. Bundled libraries in `docs/site_libs/` keep their own licenses.
@@ -164,7 +167,8 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-021: Home page as a guide to the site; statutes get their own filterable list
 
 - **Date:** 2026-12-09
-- **Status:** Accepted; committed in 04084d0. Replaces the "How it works" menu and domain dropdown committed in 4e62907. Domains on the home page and in the statute list became topics under D-026 (`?topic=`; old `?domain=` links still work).
+- **Status:** Accepted; committed in 04084d0. Replaces the "How it works" menu and domain dropdown committed in 4e62907.
+ Domains on the home page and in the statute list became topics under D-026 (`?topic=`; old `?domain=` links still work).
 - **Context:** The home page was the statute table, with domain chips, then a domain dropdown, above it. The owner found the chips clunky, wanted "what the guide covers" to be the home page with its content linked, wanted the NDAA tab back on the top bar, and asked for a more functional site.
 - **Decision:**
   - The home page (`index.qmd`) opens with what the guide covers, then six cards: Statutes, Court cases, The NDAA, Study guide, Who's who, and Laws in flux. Below them, one block per domain from `data/domains.yml` gives a summary with links to its key laws, its filtered statute list, the units that teach it, and its cases.
@@ -200,7 +204,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
   - NDAA records also carry the fiscal year and the route the provision took into the act (House bill, Senate bill, both bills, or final agreement), taken from the act's explanatory statement, which is linked.
   - The notice on a superseded or repealed page names and links the law that did it. The build stops if one has no such record, or if a record has no edge between the two laws.
   - A law that changed an entry becomes an entry. NDAAs are covered by `ndaa-annual` and the acts listed in `ndaa_acts.yml`. The build prints the public laws cited in entry text that are not entries, as a to-do list.
-  - Proposed, not confirmed: short-term extensions (continuing resolutions, stopgap extensions of Section 702) stay as citations in status notes rather than entries.
+  - Settled December 14, 2026 by D-034 (continuing resolutions are now recorded under a series page). Originally proposed: short-term extensions (continuing resolutions, stopgap extensions of Section 702) stay as citations in status notes rather than entries.
 - **Consequences:** 112 records cover 57 entries and 21 NDAAs (FY1987 to FY2026). Fifteen laws were added because they superseded, repealed, or changed entries. Every NDAA record's section and page was checked against the act's GovInfo text, and every route against its explanatory statement. A new NDAA means adding it to `ndaa_acts.yml` and its changes to `changes.yml`.
 
 ## D-025: Publish the built site from a gh-pages branch
@@ -257,7 +261,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-030: Record the main changes to each law, and say so
 
 - **Date:** 2026-12-10, extended 2026-12-11
-- **Status:** Accepted; committed in 8648c72. The five pages were added December 11, 2026.
+- **Status:** Superseded on 2026-12-14 by D-034, which gave every changing law a page. The first part stands: pages list the main changes, not every amendment. Committed in 8648c72; the five pages were added December 11, 2026.
 - **Context:** The owner asked whether the wiki had every amendment to every statute. It did not, and the pages did not say so. D-024 says any law that changed an entry becomes an entry; applying it to this research would have added 72 pages, many for omnibus acts that touched one section.
 - **Decision:** Each statute page says it lists the main changes, not every amendment, and links GovInfo's U.S. Code, whose notes list them all. A changing law may be named in a record without a page. The owner chose to add pages for five: the 1988 trade act, the 2007 9/11 Commission act, the FY2010 intelligence authorization, the Internal Security Act of 1950, and the Nuclear Proliferation Prevention Act of 1994.
 - **Consequences:** 68 changing laws are named without pages. A later page means changing its records from `law` to `by`; the build stops if one is missed.
@@ -285,3 +289,18 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 - **Context:** The objections page led the owner to ask for a page under the NDAA menu listing every report to Congress an NDAA requires, with its status, the section, and the report itself where public.
 - **Decision (if restored):** Reports, plans, strategies and assessments only, not briefings, certifications or notices. Start with fiscal 2026. Status comes from the deadline and an as-of date: Public, Due, nothing public, Not yet due, Depends on an event, or No date set. Never "late", since most reports to the defense, intelligence, foreign affairs and spending committees are never made public.
 - **Consequences:** The as-of date and public copies need rechecking whenever the page is updated. Each later act means running the extractor again and checking its output by hand.
+
+## D-034: Every law that changed an entry gets its own page
+
+- **Date:** 2026-12-14
+- **Status:** Accepted. `data/statutes/12_changing_laws_to_1979.yml`, `data/statutes/13_changing_laws_from_1980.yml`, `data/changes.yml`, `data/edges.csv`, `data/study/units.yml`, `data/cases.yml`, `R/helpers.R` (`stat_pdfs`). Committed and published December 14, 2026.
+- **Context:** After an audit of the whole wiki, the owner asked that every law mentioned have its own page, then chose full pages for every changing law over short generated pages or a shortlist. This reverses the second part of D-030.
+- **Decision:**
+  - The 68 laws that D-030 left as named-only `law` records each have a full entry: title, citations, status, summary, provisions, significance, and topics and layer. A 69th page, the joint resolution of March 3, 1921 that repealed the Sedition Act of 1918, was added because the Sedition Act's own page needs a record naming what repealed it.
+  - Their 80 change records now use `by`. Each has an edge, generated from the record (relation from the action, note from the record's first sentence), plus 29 edges for parts of acts, annual acts in their series, and successor laws. Each page is in one unit's further reading.
+  - Each entry was checked against its GovInfo text: the Statutes at Large scan before 1995 (read with `pdftotext`) and the public law text since. Start pages for acts inside omnibus laws are where the act begins (for example 110 Stat. 3009-121 for the fiscal 1997 foreign operations act).
+  - Codifying laws (Titles 18 and 31) use the `framework` layer, not `code`, which stays for the four title overview pages.
+- **Extended the same day:** the owner then asked for pages for the laws named in prose that had changed a wiki law without a record, plus the Export Administration Act of 1979. Seven pages were added: the Emergency Banking Act of 1933, the 1951 act that moved the communications intelligence crime into Title 18, the Export Administration Act of 1979, the Iran Freedom Support Act (2006), the Iran Threat Reduction and Syria Human Rights Act of 2012, the Department of State Authorities Act, FY2017, and a `continuing-resolutions` series page. With them came nine change records. Restatements (the Revised Statutes of 1874, the Criminal Code of 1909, and Pub. L. 87-651) stay as one-line mentions.
+- **Short-term extensions (settling the open question in D-024):** extensions made by continuing resolutions are recorded under the `continuing-resolutions` series page, which cites the current act (Pub. L. 119-103), with each record's own `date`. A new stopgap updates that page and adds records once GovInfo posts its text.
+- **Consequences:** 213 statute pages and no named-only changing laws. A new change record should use `by` with a page; the `law` form is still accepted by the build but should not be used without the owner's agreement. Laws cited in text that changed no entry (the Rescissions Act of 2025, Pub. L. 81-434, 87-329, 97-377, 86-149, the FY2011 NDAA, and others named in prose, such as the War Crimes Act and the Foreign Service Act of 1946) remain citations.
+

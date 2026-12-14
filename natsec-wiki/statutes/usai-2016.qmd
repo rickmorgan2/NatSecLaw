@@ -33,9 +33,9 @@ The initiative is the Title 10, appropriations-funded path for aiding Ukraine, i
 
 ## Current status
 
-In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 119-60) extended it and authorized 400 million dollars for each of fiscal years 2026 and 2027. For fiscal 2027, the Senate Armed Services Committee's bill would authorize 750 million dollars, and the House's defense appropriations bill provided none, according to the Appropriations Committee's Democrats. The final fiscal 2027 acts were pending as of December 9, 2026. Check current status.
+In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 119-60) extended it and authorized 400 million dollars for each of fiscal years 2026 and 2027. For fiscal 2027, the Senate Armed Services Committee's bill would authorize 750 million dollars, and the House's defense appropriations bill provided none, according to the Appropriations Committee's Democrats. The final fiscal 2027 authorization had not passed as of December 14, 2026, and Defense funding ran under a continuing resolution through March 19, 2027. Check current status.
 
-[Last checked December 9, 2026.]{.checked}
+[Last checked December 14, 2026.]{.checked}
 
 ## Funding and administration
 
@@ -140,7 +140,7 @@ Extended the initiative to December 31, 2029 and authorized 400 million dollars 
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 31 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).
@@ -177,7 +177,6 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text (GovInfo, official) is linked at the top of the page.
 
-- Official government source: [GovInfo, Pub. L. 119-60 (FY2026 NDAA), Sec. 1243](https://www.govinfo.gov/link/statute/139/1102)
 - Official government source: [House Appropriations Committee Democrats, FY27 Defense bill summary](https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/fy27-defense-bill-summary.pdf)
 - Secondary or status source: [Kyiv Independent, US Senate committee backs 750 million dollars in Ukraine aid in 2027 defense budget](https://kyivindependent.com/us-senate-committee-backs-750-million-in-ukraine-aid-in-2027-defense-budget/)
 

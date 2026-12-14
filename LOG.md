@@ -6,7 +6,109 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-14
 
-### Leahy and Foreign Service Act corrections from the foreign affairs wiki (committed with this entry; not published)
+### Pages for every changing law, and for seven laws named in prose (committed and published with this entry; D-034, D-030, D-024)
+
+**Task:** The owner asked that every law mentioned in the wiki have its own page, chose full pages for every changing law, then asked for the recommended follow-up: pages for laws named in prose that changed a wiki law, plus the Export Administration Act of 1979.
+
+**What changed**
+- 76 new statute entries in two new files, `data/statutes/12_changing_laws_to_1979.yml` (26) and `13_changing_laws_from_1980.yml` (50):
+  - the 68 laws D-030 had left as named-only `law` records;
+  - `war-end-1921` (Pub. Res. 64, 66th Cong., 41 Stat. 1359), added because `sedition-1918` needs a record naming what repealed it;
+  - seven laws named in prose: `emergency-banking-1933`, `title18-amendments-1951`, `eaa-1979`, `ifsa-2006`, `itrshra-2012`, `state-authorities-2017`, and a `continuing-resolutions` series page citing Pub. L. 119-103.
+- `data/changes.yml`: 80 records switched from `law` to `by` (none named-only now); 12 new records:
+  - the 1921 repeal and revival (2);
+  - FY2026 NDAA sec. 8744 extending the BUILD Act to December 31, 2031 (route `senate`, from the CREC H5571 statement);
+  - 1933 to TWEA, 1951 to the COMINT act, 1985 and 2018 to the Export Administration Act, 2006 and 2012 to the Iran Sanctions Act, 2016 to the Foreign Service Act;
+  - Pub. L. 119-103 Div. B secs. 2004 and 2011 (DPA, CISA 2015).
+- `data/edges.csv`: 121 new edges. 80 were generated from the converted records (relation from the action, note from the record's first sentence); 41 were written by hand: parts of acts, annual acts to their series, successors, and the new records.
+- `data/cases.yml`: `zivotofsky-2015` now names `fraa-2003` (Sec. 214(d)).
+- `data/study/units.yml`: every new page added to one unit's further reading. Text links added from `iran-sanctions-1996`, `twea-1917`, `ecra-2018`, `eaaa-1985`, a `fsa-1980` NDAA record, and Unit 11's answer.
+- `R/helpers.R` `stat_pdfs`: rows for Pub. L. 119-75 (140 Stat. 173-739) and 119-103 (140 Stat. 987-1010). Six hand-written `link/statute/139|140` source URLs (sec8005, sec7008, fmf, imet, pko-551, usai-2016) re-pointed to PDF pages.
+- Verification:
+  - Each entry was checked against its GovInfo text: the Statutes at Large scan (via `pdftotext`) before 1995, the public law HTML since.
+  - A script compared every entry's and record's law number, date, and first page with GovInfo granule metadata. Remaining flags are all explained: laws that share a first page with a neighbor, provisions cited at their section page, and acts inside omnibus laws, cited where the act begins.
+  - GovInfo's metadata dates Pub. L. 91-672 January 11, 1971; the scan says January 12, which the wiki uses.
+  - All 168 U.S. Code links resolve. All 903 GovInfo URLs on the site resolve after the `stat_pdfs` fix.
+- Build: 213 statute pages, 9 executive order pages, 12 case pages, 28 who's who entries, 12 study units, 452 edges, 743 source links (666 official). Check: 264 pages, 0 broken links; phone: 19 pages, 0 problems.
+
+**Why / decisions**
+- D-034 supersedes D-030's named-only records and settles D-024's open question: continuing-resolution extensions are recorded under the `continuing-resolutions` series page.
+- Status choices avoid inventing records for laws whose repealer has no page:
+  - laws spent through the laws they amended are `lapsed` (the 1800 act, the 1906 deficiency act, the General Appropriation Act, 1951, the Rhodesian chrome act, the FY1998 foreign operations act, the Line Item Veto Act, the 1921 resolution);
+  - `neutrality-1818` stays `in-force` as recodified, matching `neutrality-1794`.
+- Codifying laws (Titles 18 and 31) use layer `framework`; `code` stays for the four title overview pages.
+- Restatements (Revised Statutes 1874, Criminal Code 1909, Pub. L. 87-651) stay one-line mentions, per the owner's agreement to the recommendation.
+
+**What failed**
+- An earlier draft claimed things the texts did not support. Each was caught by reading the law, and fixed or cut:
+  - the 1975 act requiring human rights reports;
+  - the 1974 act "cutting off" Turkey aid (it was a suspension, which the President could delay to February 5, 1975);
+  - a WCPD URL for the 2002 signing statement (the statement is granule `Pg1658-2`, not `Pg1658`);
+  - "Division B" for the Nance-Donovan arms control act;
+  - "1985 diplomatic security law" (it was 1986).
+- `deploy.R check` tests only internal links, so it never caught the dead volume 140 links. Test GovInfo links with a separate script (HEAD request, no redirects; 400 means dead).
+
+**Open threads**
+- **Foreign affairs wiki (D-022):** apply this session's shared-law changes there. It isn't on this machine (`../foreign-affairs-wiki/` is missing). That means:
+  - the audit corrections, including the Smith-Mundt and status-note fixes in the entry below;
+  - the December 12 stopgap updates to `sfops-approps-annual`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, and `millennium-challenge-2003`;
+  - pages for any of today's new laws it also covers.
+- **The December 12, 2026 continuing resolution:** when GovInfo posts it, add its number and text to `continuing-resolutions`, records for its DPA and CISA 2015 extensions (reported as September 30, 2027 and March 19, 2027, not yet confirmed), and a `stat_pdfs` row.
+- **Missing records:** earlier 2025 and early-2026 stopgaps that extended the DPA and CISA 2015.
+- **Laws named in prose that changed no entry**, now the candidate list in `CLAUDE_README.md`: War Crimes Act, Foreign Service Act of 1946, the 2022 Ukraine lend-lease act, Byrd and Clark amendments, Statutory PAYGO, and the FY2011 NDAA (belongs in `ndaa_acts.yml`).
+- **Readable text:** most new pre-1995 pages have only the scan; no `text_links.csv` rows yet.
+- **Owner review:** look over the 76 new pages on the live site, especially the topic and layer assignments and the edge notes generated from records.
+- **Watch list:** see `CLAUDE_README.md`, rechecked December 14; `pepfar-2003` added.
+- **Carried forward from the entries below and from December 11**, still open:
+  - link the foreign affairs wiki from the home or About page;
+  - 31 laws with no change records (CAATSA and others);
+  - FY2026 NDAA secs. 911 and 916 on Goldwater-Nichols;
+  - 10 U.S.C. 130f and the FY2014 NDAA;
+  - five scanned opinions and signing statements on other NDAAs;
+  - the COINS Act final rule (about March 13, 2027);
+  - executive orders 11858 and 14105;
+  - the unverified items (Formosa Resolution repeal, Boland I section, first enactment of Secs. 7008 and 8005, USAI's account, Who's who text);
+  - `docs/v1/`, the About author section, the old `house-knowledge` link;
+  - the Issues for Congress balance review and layer review;
+  - required reports (D-033, parked);
+  - refreshing `vis-network.min.js`.
+- No local server is running.
+
+**Notes for picking this up**
+- `stat_pdfs` rows need the Stat page printed on page 1 of the PDF; Pub. L. 119-60's PDF has a cover page, so its row starts at 717.
+- `R/build_pages.R` still accepts `law` records, but none remain; use `by`.
+
+### Full audit of the wiki (committed and published with the entry above)
+
+**Task:** A fresh audit of completeness and accuracy at the owner's request.
+
+**What changed**
+- Citations checked by script:
+  - every Statutes at Large cite in 146 entries and 265 change records, against GovInfo granule metadata (law number, date, page);
+  - all 104 U.S. Code links;
+  - the nine executive orders, against the Federal Register API, including later orders that amend them.
+  - One fix: `defense-approps-annual` 140 Stat. 174 → 175 (Division A begins on 175).
+- Every statute, order, and case entry was read. Fixes:
+  - `intel-oversight-1980` no longer claims the statutory covert action definition (it came with `iaa-1991`);
+  - `sec394-cyber-2018` and `boland-1982` now link `iaa-1991`, and their two edges were re-targeted from `intel-oversight-1980` to `iaa-1991`;
+  - `patriot-2001`: 18 U.S.C. 2339A dates from 1994, and AEDPA added 2339B;
+  - `smith-mundt-1948`: the Voice of America began in 1942.
+- Suspected and disproved: that Pub. L. 117-110 sec. 6 changed Global Magnitsky's human rights standard. It only repealed the sunset, as the wiki says.
+- Status updates after the December 11 lapse:
+  - the December 12 stopgap (through March 19, 2027), on the two appropriations series, sec8005, sec7008, fmf, imet, pko-551, and millennium-challenge-2003;
+  - the DPA and CISA 2015 dates as reported, marked unconfirmed;
+  - `ndaa-annual` (a House vote to begin debate failed December 10);
+  - Section 702 (still lapsed);
+  - `usai-2016`.
+  - Sources: Government Executive, NBC, Breaking Defense, Hunton, NARFE, Politico Pro.
+
+**Why / decisions**
+- The stopgap's text wasn't on GovInfo, so the DPA and CISA 2015 dates are attributed to news reports and keep "Check current status."
+
+**Open threads**
+- Not re-read this pass: the 265 change-record descriptions (their citations all check out), the study units, glossary, Who's who, and the top-level pages.
+
+### Leahy and Foreign Service Act corrections from the foreign affairs wiki (committed in 753e31d; published with the entries above)
 
 **Task:** Apply two shared-law corrections verified in the foreign affairs wiki (its D-003: a fix to a shared law's facts is made in both).
 

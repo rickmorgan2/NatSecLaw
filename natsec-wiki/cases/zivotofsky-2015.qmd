@@ -32,6 +32,7 @@ Good law.
 ## Statutes at issue
 
 - [Constitution (war powers)](../statutes/constitution-war-powers.qmd){.subj}. Held the recognition power is exclusively the President's, and rejected a general reading of Curtiss-Wright's 'sole organ' language.
+- [Foreign Relations Auth. (2003)](../statutes/fraa-2003.qmd){.subj}. Held Sec. 214(d), which required listing Israel as the birthplace of citizens born in Jerusalem on request, an unconstitutional infringement of the President's recognition power.
 
 Studied in [Unit 1: Where the power comes from](../study/units/foundations.qmd).
 

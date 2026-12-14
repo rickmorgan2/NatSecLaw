@@ -57,7 +57,7 @@ Added Title XXII, which renamed the National Protection and Programs Directorate
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (31 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Cyber Info Sharing Act](cisa-2015.qmd), [CISA Act (2018)](cisa-act-2018.qmd), [9/11 Commission Act (2007)](911-act-2007.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).

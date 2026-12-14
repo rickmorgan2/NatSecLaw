@@ -33,19 +33,27 @@ Not to be confused with the 2018 law that created the agency with the same initi
 
 ## Current status
 
-Running on short extensions. The original ten-year term ended September 30, 2025 and the law lapsed twice before being extended through September 30, 2026, then to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103, Division B, Sec. 2011). As of December 9, 2026 no further extension had been enacted; the House's next stopgap bill would carry it to March 19, 2027. Check current status.
+Running on short extensions. The original ten-year term ended September 30, 2025 and the law lapsed twice before being extended through September 30, 2026, then to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103, Division B, Sec. 2011). News reports say the continuing resolution signed December 12, 2026 extends it to March 19, 2027; its text was not yet on GovInfo to confirm as of December 14. A longer reauthorization was proposed for the fiscal 2027 defense authorization. Check current status.
 
-[Last checked December 9, 2026.]{.checked}
+[Last checked December 14, 2026.]{.checked}
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/6/1501?link-type=html) list every amendment.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/6/1501?link-type=html) list them all.
+
+::: {.change}
+[2026]{.change-year} [Extended]{.change-action .action-extended} by the [Continuing resolutions](continuing-resolutions.qmd), secs. Div. B, sec. 2011 ([140 Stat. 1001](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf#page=15 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm#:~:text=Page%20140%20STAT.%201001 "GovInfo web page, opened where the section begins"))
+
+Pub. L. 119-103 extended the act (sec. 111(a)) from September 30, 2026 to December 11, 2026.
+
+:::
 
 ## Where it sits
 
-- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (31 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Intelligence and surveillance](index.html?topic=intelligence) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Homeland Security Act](hsa-2002.qmd).
+- **Built upon by.** [Continuing resolutions](continuing-resolutions.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 7: Surveillance law](../study/units/surveillance.qmd) (further reading).
 - **Who's involved.** [DHS](../whos-who.qmd#dhs).
@@ -57,6 +65,7 @@ No major changes are recorded here. The notes after each section in [GovInfo's U
 | relies on | [Homeland Security Act](hsa-2002.qmd){.subj} | Uses the Department of Homeland Security as the civilian hub for threat sharing. |
 | related to | [NDAA (annual)](ndaa-annual.qmd){.subj} | A long-term renewal was proposed for the FY2027 NDAA. |
 | related to | [CISA Act (2018)](cisa-act-2018.qmd){.subj} | The agency it named runs the information sharing the 2015 act set up; the two laws share an acronym. |
+| amended by | [Continuing resolutions](continuing-resolutions.qmd){.subj} | Pub. L. 119-103 extended the act to December 11, 2026. |
 
 ## Knowledge graph
 
@@ -66,11 +75,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cisa-2015","label":"Cyber Info Sharing Act","color":"#2c5dae","shape":"square","size":24,"focal":true,"historic":false,"url":"cisa-2015.html","title":"<b>Cybersecurity Information Sharing Act of 2015<\/b><br>2015 | Partly expired | Specific authorization"},{"id":"hsa-2002","label":"Homeland Security Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"hsa-2002.html","title":"<b>Homeland Security Act of 2002<\/b><br>2002 | In force | Framework statute"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"cisa-act-2018","label":"CISA Act (2018)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cisa-act-2018.html","title":"<b>Cybersecurity and Infrastructure Security Agency Act of 2018<\/b><br>2018 | In force | Specific authorization"}],"edges":[{"from":"cisa-2015","to":"hsa-2002","arrows":"to","dashes":false,"color":"#208042","title":"Cyber Info Sharing Act <b>relies on<\/b> Homeland Security Act<br>Uses the Department of Homeland Security as the civilian hub for threat sharing."},{"from":"cisa-2015","to":"ndaa-annual","arrows":"","dashes":true,"color":"#a3abb5","title":"Cyber Info Sharing Act <b>related to<\/b> NDAA (annual)<br>A long-term renewal was proposed for the FY2027 NDAA."},{"from":"cisa-act-2018","to":"hsa-2002","arrows":"to","dashes":false,"color":"#3363f2","title":"CISA Act (2018) <b>amends<\/b> Homeland Security Act<br>Added Title XXII and renamed the directorate the Cybersecurity and Infrastructure Security Agency."},{"from":"cisa-act-2018","to":"cisa-2015","arrows":"","dashes":true,"color":"#a3abb5","title":"CISA Act (2018) <b>related to<\/b> Cyber Info Sharing Act<br>The agency it named runs the information sharing the 2015 act set up; the two laws share an acronym."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"cisa-2015","label":"Cyber Info Sharing Act","color":"#2c5dae","shape":"square","size":24,"focal":true,"historic":false,"url":"cisa-2015.html","title":"<b>Cybersecurity Information Sharing Act of 2015<\/b><br>2015 | Partly expired | Specific authorization"},{"id":"hsa-2002","label":"Homeland Security Act","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"hsa-2002.html","title":"<b>Homeland Security Act of 2002<\/b><br>2002 | In force | Framework statute"},{"id":"ndaa-annual","label":"NDAA (annual)","color":"#b28324","shape":"dot","size":14,"focal":false,"historic":false,"url":"ndaa-annual.html","title":"<b>National Defense Authorization Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"cisa-act-2018","label":"CISA Act (2018)","color":"#2c5dae","shape":"dot","size":14,"focal":false,"historic":false,"url":"cisa-act-2018.html","title":"<b>Cybersecurity and Infrastructure Security Agency Act of 2018<\/b><br>2018 | In force | Specific authorization"},{"id":"continuing-resolutions","label":"Continuing resolutions","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"continuing-resolutions.html","title":"<b>Continuing Appropriations Acts (continuing resolutions)<\/b><br>2026 | In force | Specific authorization"}],"edges":[{"from":"cisa-2015","to":"hsa-2002","arrows":"to","dashes":false,"color":"#208042","title":"Cyber Info Sharing Act <b>relies on<\/b> Homeland Security Act<br>Uses the Department of Homeland Security as the civilian hub for threat sharing."},{"from":"cisa-2015","to":"ndaa-annual","arrows":"","dashes":true,"color":"#a3abb5","title":"Cyber Info Sharing Act <b>related to<\/b> NDAA (annual)<br>A long-term renewal was proposed for the FY2027 NDAA."},{"from":"cisa-act-2018","to":"hsa-2002","arrows":"to","dashes":false,"color":"#3363f2","title":"CISA Act (2018) <b>amends<\/b> Homeland Security Act<br>Added Title XXII and renamed the directorate the Cybersecurity and Infrastructure Security Agency."},{"from":"cisa-act-2018","to":"cisa-2015","arrows":"","dashes":true,"color":"#a3abb5","title":"CISA Act (2018) <b>related to<\/b> Cyber Info Sharing Act<br>The agency it named runs the information sharing the 2015 act set up; the two laws share an acronym."},{"from":"continuing-resolutions","to":"cisa-2015","arrows":"to","dashes":false,"color":"#3363f2","title":"Continuing resolutions <b>amends<\/b> Cyber Info Sharing Act<br>Pub. L. 119-103 extended the act to December 11, 2026."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```
@@ -82,6 +91,9 @@ The enacted text and current U.S. Code (GovInfo, official) are linked at the top
 - Official government source: [GovInfo, Pub. L. 119-103, Division B, Sec. 2011 (extension to December 11, 2026)](https://www.govinfo.gov/link/plaw/119/public/103)
 - Secondary or status source: [Davis Wright Tremaine, 'Congress Extends CISA 2015 Through September 2026' (Feb. 2026)](https://www.dwt.com/blogs/privacy--security-law-blog/2026/02/congress-extends-cisa-2015-thru-september)
 - Secondary or status source: [Federal News Network, 'Dems point to CISA staffing, AI security and other cyber priorities' (Nov. 2026)](https://federalnewsnetwork.com/cybersecurity/2026/11/dems-point-to-cisa-staffing-ai-security-and-other-cyber-priorities)
+- Secondary or status source: [Government Executive, Government shutdown averted after Senate passes stopgap funding bill (December 2026)](https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/)
+- Secondary or status source: [NBC News, Trump signs short-term funding bill, averting a government shutdown (December 12, 2026)](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)
+- Secondary or status source: [Hunton Andrews Kurth, House Continuing Resolution Would Extend CISA 2015 Through March 2027 (December 2026)](https://www.hunton.com/privacy-and-cybersecurity-law-blog/house-continuing-resolution-would-extend-cisa-2015-through-march-2027-as-ndaa-proposes-10-year-reauthorization)
 - Secondary or status source: [CyberScoop, Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers (December 2026)](https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/)
 
 Tags: cybersecurity, information sharing, liability protection, sunset

@@ -33,13 +33,13 @@ The restriction is triggered by the facts, but in practice by a formal determina
 
 ## Current status
 
-Re-enacted each year in the State-foreign operations appropriations act; cited here as enacted for fiscal year 2026, which includes a program-by-program waiver. The continuing resolution for fiscal year 2027 (Pub. L. 119-103, through December 11, 2026) carries it forward on the prior year's terms. Check current status.
+Re-enacted each year in the State-foreign operations appropriations act; cited here as enacted for fiscal year 2026, which includes a program-by-program waiver. The continuing resolutions for fiscal year 2027 (Pub. L. 119-103, through December 11, 2026, and a second one signed December 12, 2026, through March 19, 2027) carry it forward on the prior year's terms. Check current status.
 
-[Last checked December 9, 2026.]{.checked}
+[Last checked December 14, 2026.]{.checked}
 
 ## Where it sits
 
-- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 13 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [The power of the purse](index.html?topic=purse) (lead topic, 25 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [State-foreign ops appropriations](sfops-approps-annual.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
@@ -75,7 +75,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text (GovInfo, official) is linked at the top of the page.
 
-- Official government source: [GovInfo, Pub. L. 119-75, Division F, Sec. 7008 (140 Stat. 539)](https://www.govinfo.gov/link/statute/140/539)
+- Official government source: [GovInfo, Pub. L. 119-75, Division F, Sec. 7008 (140 Stat. 539)](https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf#page=367)
 - Official government source: [Voice of America editorial, 'U.S. Officially Recognizes a Coup in Niger' (October 2023)](https://editorials.voa.gov/a/u-s-officially-recognizes-a-coup-in-niger/7307902.html)
 - Official government source: [GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)](https://www.govinfo.gov/link/plaw/119/public/103)
 

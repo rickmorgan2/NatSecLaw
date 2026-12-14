@@ -113,15 +113,15 @@
   stat: "118 Stat. 211"
   usc: "22 U.S.C. 7701 et seq."
   usc_path: "22/7701"
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
     In force. The Millennium Challenge Corporation continues to operate. A 2025
     review of foreign assistance slated more than half of its programs for
     cancellation. It has signed 50 compacts in 33 countries since it was created.
     Its fiscal 2027 budget request was 609 million dollars, and it is funded under
-    the continuing resolution through December 11, 2026. Check current status of the
-    agency and its compacts.
+    continuing resolutions, the latest signed December 12, 2026 and running through
+    March 19, 2027. Check current status of the agency and its compacts.
   summary: >-
     Created the Millennium Challenge Corporation, a small government corporation
     that gives large, multi-year grants to poor countries that pass a scorecard of
@@ -260,7 +260,8 @@
   summary: >-
     A First World War statute giving the President sweeping control over trade and
     property involving enemy countries and nationals. Between 1933 and 1977 its
-    Section 5(b) also applied in declared peacetime emergencies and became the
+    Section 5(b), as rewritten by the [[emergency-banking-1933]], also applied in declared
+    peacetime emergencies and became the
     all-purpose economic sanctions authority.
   provisions:
     - "Sec. 5(b): power to regulate or prohibit transactions in foreign exchange and property in which a foreign country or national has an interest."
@@ -335,8 +336,8 @@
     energy sector.
   provisions:
     - "Requires the President to impose a menu of sanctions on firms making significant investments in Iranian petroleum development."
-    - "Libya was removed in 2006."
-    - "Expanded in 2010 by the Comprehensive Iran Sanctions, Accountability, and Divestment Act to cover refined petroleum and financial institutions, and again in 2012."
+    - "Libya was removed, and the act renamed, by the [[ifsa-2006]]."
+    - "Expanded in 2010 by the Comprehensive Iran Sanctions, Accountability, and Divestment Act to cover refined petroleum and financial institutions, and again by the [[itrshra-2012]]."
     - "Includes presidential waiver authority, which has been the main point of leverage in negotiations."
   significance: >-
     It established the model of extraterritorial sanctions later applied to Russia

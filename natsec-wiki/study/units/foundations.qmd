@@ -135,7 +135,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("constitution-war-powers", "declarations-of-war", "militia-acts-1792", "neutrality-1794", "alien-enemies-1798", "logan-1799", "title10-usc", "title50-usc", "title22-usc", "title32-usc")
+unit_ids <- c("constitution-war-powers", "declarations-of-war", "militia-acts-1792", "neutrality-1794", "alien-enemies-1798", "logan-1799", "title10-usc", "title50-usc", "title22-usc", "title32-usc", "neutrality-perm-1800", "neutrality-1818", "title18-1948")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -150,6 +150,9 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Title 50 U.S.C.](../../statutes/title50-usc.qmd){.subj}: The title of the U.S. Code that collects the laws on war powers, emergency powers, intelligence, and economic defense.
 - [Title 22 U.S.C.](../../statutes/title22-usc.qmd){.subj}: The title of the U.S. Code for diplomacy and foreign assistance. It holds the State Department's authorities, the Foreign Service, foreign aid, arms export controls, and most country-specific sanctions and policy statutes.
 - [Title 32 U.S.C.](../../statutes/title32-usc.qmd){.subj}: The title of the U.S. Code for the National Guard when it is not in federal service. It governs organization, federal funding, and training of the Guard while it remains under the command of state governors.
+- [Neutrality Act extension (1800)](../../statutes/neutrality-perm-1800.qmd){.subj}: Made the Neutrality Act of 1794 permanent. The 1794 act had been passed for a limited term and continued once, in 1797; this short act continued it in force without an end date.
+- [Neutrality Act of 1818](../../statutes/neutrality-1818.qmd){.subj}: Repealed and reenacted the neutrality laws in fuller form. It makes it a crime, within the United States, to accept a commission or enlist to fight for a foreign power against one at peace with the United States, to fit out or arm a vessel for that purpose, or to begin a military expedition against such a power.
+- [Title 18 enactment (1948)](../../statutes/title18-1948.qmd){.subj}: Revised, codified, and enacted Title 18 of the U.S. Code, 'Crimes and Criminal Procedure', as positive law, so that its text is itself the law.
 
 ## Key terms
 

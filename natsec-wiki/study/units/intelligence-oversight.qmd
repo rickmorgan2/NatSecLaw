@@ -112,7 +112,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "iaa-1991", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "eo-12333", "eo-13526", "sec394-cyber-2018", "sec127e-2004", "fara-1938", "iaa-2026", "iaa-2010", "911-act-2007")
+unit_ids <- c("hughes-ryan-1974", "intel-oversight-1980", "iaa-1991", "nsa-1947", "cia-act-1949", "irtpa-2004", "espionage-1917", "cipa-1980", "eo-12333", "eo-13526", "sec394-cyber-2018", "sec127e-2004", "fara-1938", "iaa-2026", "iaa-2010", "911-act-2007", "sedition-1918", "comint-1950", "espionage-sabotage-1954", "espionage-abroad-1961", "fara-amendments-1942", "fara-amendments-1966", "lda-1995", "hloga-2007", "iaa-1990", "iaa-1997", "iaa-2001", "iaa-2014", "havana-2021", "crime-act-1994", "friendship-1993", "title18-amendments-1951")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -131,6 +131,22 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Intelligence Authorization (FY2026)](../../statutes/iaa-2026.qmd){.subj}: Division F of the FY2026 defense authorization. It authorizes appropriations for the intelligence community through a classified schedule and sets intelligence policy for the year.
 - [Intelligence Authorization (FY2010)](../../statutes/iaa-2010.qmd){.subj}: Strengthened oversight of the intelligence agencies, inside and outside the executive branch.
 - [9/11 Commission Act (2007)](../../statutes/911-act-2007.qmd){.subj}: Carried out 9/11 Commission recommendations that the 2004 intelligence reform had left undone.
+- [Sedition Act of 1918](../../statutes/sedition-1918.qmd){.subj}: Broadened the Espionage Act during the First World War to punish speech. It made it a crime, in wartime, to utter or publish disloyal, profane, scurrilous, or abusive language about the form of government, the Constitution, the flag, or the uniform, or to support the enemy's cause by word or act.
+- [COMINT disclosure act (1950)](../../statutes/comint-1950.qmd){.subj}: Made it a crime to disclose classified information about U.S. or foreign codes and ciphers, cryptographic devices, communications intelligence activities, or what such activities learn from foreign governments' communications.
+- [Espionage and Sabotage Act](../../statutes/espionage-sabotage-1954.qmd){.subj}: A Cold War law that strengthened the sabotage and espionage offenses. Title I extended the sabotage offenses to national emergencies, and Title II made peacetime espionage for a foreign government a capital crime.
+- [Espionage abroad act (1961)](../../statutes/espionage-abroad-1961.qmd){.subj}: Extended the espionage laws to conduct anywhere in the world by repealing 18 U.S.C. 791, which had limited them to the United States, the high seas, and places within U.S. admiralty and maritime jurisdiction.
+- [FARA amendments (1942)](../../statutes/fara-amendments-1942.qmd){.subj}: Rewrote the Foreign Agents Registration Act for wartime. It made public disclosure of foreign propaganda the act's stated purpose, required agents to label propaganda and file copies with the government, and moved enforcement from the State Department to the Attorney General.
+- [FARA amendments (1966)](../../statutes/fara-amendments-1966.qmd){.subj}: Turned the Foreign Agents Registration Act from a propaganda law into a lobbying disclosure law.
+- [Lobbying Disclosure Act](../../statutes/lda-1995.qmd){.subj}: Requires lobbyists who contact members of Congress and senior executive officials to register with the Secretary of the Senate and the Clerk of the House and to report their clients, issues, and spending.
+- [Honest Leadership Act (2007)](../../statutes/hloga-2007.qmd){.subj}: Tightened lobbying and ethics rules after the Abramoff scandal: more frequent and detailed lobbying reports, limits on gifts and travel, longer revolving-door restrictions, and electronic filing of foreign agent registrations.
+- [Intelligence Authorization (FY1990)](../../statutes/iaa-1990.qmd){.subj}: Authorized intelligence activities for fiscal year 1990. Its lasting change created an independent, Senate-confirmed Inspector General for the Central Intelligence Agency.
+- [Intelligence Authorization (FY1997)](../../statutes/iaa-1997.qmd){.subj}: Authorized intelligence activities for fiscal year 1997 and reorganized the management of the intelligence community in its Title VIII, the Intelligence Renewal and Reform Act of 1996.
+- [Intelligence Authorization (FY2001)](../../statutes/iaa-2001.qmd){.subj}: Authorized intelligence activities for fiscal year 2001. It carried the Counterintelligence Reform Act of 2000 and the Public Interest Declassification Act of 2000, and it required prosecutors to brief agencies whose secrets a case may expose.
+- [Intelligence Authorization (FY2014)](../../statutes/iaa-2014.qmd){.subj}: Authorized intelligence activities for fiscal year 2014. It added protections for intelligence community whistleblowers, including against retaliation through their security clearances, and required planning for unauthorized disclosures of covert action.
+- [HAVANA Act (2021)](../../statutes/havana-2021.qmd){.subj}: Lets the CIA and the State Department pay employees, their family members, and certain others for qualifying brain injuries suffered in connection with their service, in response to the incidents known as Havana syndrome.
+- [1994 crime act](../../statutes/crime-act-1994.qmd){.subj}: The largest federal crime law of its time. For national security law it created the crime of providing material support to terrorists, set the federal death penalty procedures, and narrowed the death penalty for peacetime espionage.
+- [FRIENDSHIP Act (1993)](../../statutes/friendship-1993.qmd){.subj}: Cleared away Cold War laws that restricted relations with Russia, Ukraine, and the other states of the former Soviet Union, and supported their reforms.
+- [Code amendments act (1951)](../../statutes/title18-amendments-1951.qmd){.subj}: A technical law that amended several titles of the U.S. Code after their enactment as positive law.
 
 ## Key terms
 

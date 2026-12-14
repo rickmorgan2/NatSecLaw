@@ -42,46 +42,85 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 | Statute | Year | Citation | Status |
 |---|---|---|---|
 | [FARA](fara-1938.qmd){.subj} | 1938 | 22 U.S.C. 611-621 | In force |
+| [FARA amendments (1942)](fara-amendments-1942.qmd){.subj} | 1942 | 22 U.S.C. 611-621 | In force |
 | [UN Participation Act](unpa-1945.qmd){.subj} | 1945 | 22 U.S.C. 287-287e | In force |
 | [Smith-Mundt Act](smith-mundt-1948.qmd){.subj} | 1948 | 22 U.S.C. 1431 et seq. | In force |
+| [UN Participation Act amendments (1949)](unpa-amendments-1949.qmd){.subj} | 1949 | 22 U.S.C. 287d-1 | In force |
 | [State Basic Authorities Act](state-basic-1956.qmd){.subj} | 1956 | 22 U.S.C. 2651a et seq. | In force |
 | [Foreign Assistance Act](faa-1961.qmd){.subj} | 1961 | 22 U.S.C. 2151 et seq. | In force |
 | [Presidential drawdown (Sec. 506)](pda-506.qmd){.subj} | 1961 | 22 U.S.C. 2318 | In force |
 | [State-foreign ops appropriations](sfops-approps-annual.qmd){.subj} | 1961 | NA | In force |
+| [FARA amendments (1966)](fara-amendments-1966.qmd){.subj} | 1966 | 22 U.S.C. 611-621 | In force |
 | [Foreign Military Financing](fmf.qmd){.subj} | 1968 | 22 U.S.C. 2763 | In force |
 | [Foreign Military Sales](fms.qmd){.subj} | 1968 | 22 U.S.C. 2761-2762 | In force |
 | [1971 FMS Act amendments](fms-amendments-1971.qmd){.subj} | 1971 | 22 U.S.C. 2412 | In force |
+| [Foreign Relations Auth. (1972)](fraa-1972.qmd){.subj} | 1972 | 22 U.S.C. 1461 | In force |
+| [Foreign Assistance Act of 1973](faa-1973.qmd){.subj} | 1973 | 22 U.S.C. 2151 et seq. | In force |
+| [Foreign Assistance Act of 1974](faa-1974.qmd){.subj} | 1974 | 22 U.S.C. 2151 et seq. | In force |
 | [Hughes-Ryan Amendment](hughes-ryan-1974.qmd){.subj} | 1974 | formerly 22 U.S.C. 2422 | Superseded |
+| [Development and Food Aid Act (1975)](idfaa-1975.qmd){.subj} | 1975 | 22 U.S.C. 2151n | In force |
 | [Arms Export Control Act](aeca-1976.qmd){.subj} | 1976 | 22 U.S.C. 2751 et seq. | In force |
 | [IMET](imet.qmd){.subj} | 1976 | 22 U.S.C. 2347 and following | In force |
 | [Symington-Glenn Amendments](symington-glenn.qmd){.subj} | 1976 | 22 U.S.C. 2799aa, 2799aa-1 | In force |
+| [Rhodesian chrome act (1977)](rhodesian-chrome-1977.qmd){.subj} | 1977 | 22 U.S.C. 287c | Lapsed |
+| [Security Assistance Act (1977)](isa-1977.qmd){.subj} | 1977 | 22 U.S.C. 2799aa-1 | In force |
+| [Security Assistance Act (1978)](isa-1978.qmd){.subj} | 1978 | 22 U.S.C. 2304 | In force |
 | [Nuclear Non-Proliferation Act](nnpa-1978.qmd){.subj} | 1978 | 22 U.S.C. 3201 et seq. | In force |
 | [Peacekeeping Operations](pko-551.qmd){.subj} | 1978 | 22 U.S.C. 2348 | In force |
+| [Security Assistance Act (1979)](isa-1979.qmd){.subj} | 1979 | 22 U.S.C. 2318 | In force |
 | [Taiwan Relations Act](tra-1979.qmd){.subj} | 1979 | 22 U.S.C. 3301 et seq. | In force |
 | [Foreign Service Act](fsa-1980.qmd){.subj} | 1980 | 22 U.S.C. 3901 et seq. | In force |
+| [Security and Development Act (1981)](isdca-1981.qmd){.subj} | 1981 | 22 U.S.C. 2776 | In force |
+| [Foreign Missions Act](foreign-missions-1982.qmd){.subj} | 1982 | 22 U.S.C. 4301 et seq. | In force |
 | [State Dept. Authorization (1983)](state-auth-1983.qmd){.subj} | 1983 | 50 U.S.C. 1546a; 22 U.S.C. 4411-4416 | In force |
+| [Act to Combat Terrorism (1984)](combat-terrorism-1984.qmd){.subj} | 1984 | 18 U.S.C. 3071-3077; 22 U.S.C. 2708 | In force |
+| [Security and Development Act (1985)](isdca-1985.qmd){.subj} | 1985 | 22 U.S.C. 2763 | In force |
 | [AECA joint resolutions (1986)](aeca-amendments-1986.qmd){.subj} | 1986 | 22 U.S.C. 2753, 2776, 2796b | In force |
 | [Excess Defense Articles](eda-516.qmd){.subj} | 1986 | 22 U.S.C. 2321j | In force |
+| [FERS Act (1986)](fers-1986.qmd){.subj} | 1986 | 22 U.S.C. 4071 et seq. | In force |
+| [Anti-Terrorism Arms Export Act (1989)](antiterrorism-arms-1989.qmd){.subj} | 1989 | 22 U.S.C. 2780 | In force |
+| [Foreign ops appropriations (1990)](foreign-ops-approps-1990.qmd){.subj} | 1989 | 22 U.S.C. 2318 | In force |
+| [Foreign ops appropriations (1991)](foreign-ops-approps-1991.qmd){.subj} | 1990 | 22 U.S.C. 2347 | In force |
+| [CBW Act (1991)](cbw-1991.qmd){.subj} | 1991 | 22 U.S.C. 5601-5606 | In force |
 | [Nunn-Lugar Act](nunn-lugar-1991.qmd){.subj} | 1991 | 22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq. | In force |
+| [Foreign Relations Auth. (1994)](fraa-1994.qmd){.subj} | 1994 | 22 U.S.C. 2651a | In force |
 | [Proliferation Prevention Act](nppa-1994.qmd){.subj} | 1994 | 22 U.S.C. 6301 et seq. | In force |
+| [Security assistance act (1996)](security-assistance-1996.qmd){.subj} | 1996 | 22 U.S.C. 2776, 2785 | In force |
 | [Helms-Burton Act](helms-burton-1996.qmd){.subj} | 1996 | 22 U.S.C. 6021 et seq. | In force |
+| [Foreign ops appropriations (1997)](foreign-ops-approps-1997.qmd){.subj} | 1996 | 22 U.S.C. 2378-1 | Partly expired |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1996 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Foreign Affairs Reform Act](farra-1998.qmd){.subj} | 1998 | 22 U.S.C. 6501 et seq. | In force |
+| [Foreign Relations Auth. (2000-01)](fraa-2000.qmd){.subj} | 1999 | 22 U.S.C. 287e-1 | In force |
+| [Defense appropriations (2000)](defense-approps-2000.qmd){.subj} | 1999 | 22 U.S.C. 2799aa-1 note | In force |
+| [Security Assistance Act (2000)](security-assistance-2000.qmd){.subj} | 2000 | 22 U.S.C. 2318 | In force |
+| [Foreign Relations Auth. (2003)](fraa-2003.qmd){.subj} | 2002 | 22 U.S.C. 287e note | In force |
+| [PEPFAR authorization (2003)](pepfar-2003.qmd){.subj} | 2003 | 22 U.S.C. 7601 et seq. | Partly expired |
 | [Millennium Challenge Act](millennium-challenge-2003.qmd){.subj} | 2004 | 22 U.S.C. 7701 et seq. | In force |
+| [Consolidated Appropriations (2008)](consolidated-approps-2008.qmd){.subj} | 2007 | 22 U.S.C. 2378d | In force |
+| [Honest Leadership Act (2007)](hloga-2007.qmd){.subj} | 2007 | 22 U.S.C. 616 | In force |
+| [Naval Vessel Transfer Act (2008)](naval-vessel-2008.qmd){.subj} | 2008 | 22 U.S.C. 2776(h) | In force |
 | [CISADA](cisada-2010.qmd){.subj} | 2010 | 22 U.S.C. 8501 et seq. | In force |
+| [Security Cooperation Act (2010)](security-cooperation-2010.qmd){.subj} | 2010 | 22 U.S.C. 2776, 2778 | In force |
+| [Consolidated Appropriations (2012)](consolidated-approps-2012.qmd){.subj} | 2011 | 22 U.S.C. 2378d | In force |
+| [Iran Threat Reduction Act (2012)](itrshra-2012.qmd){.subj} | 2012 | 22 U.S.C. 8701 et seq. | In force |
+| [Magnitsky Act (2012)](magnitsky-2012.qmd){.subj} | 2012 | 22 U.S.C. 5811 note | In force |
+| [Naval Vessel Transfer Act (2013)](naval-vessel-2013.qmd){.subj} | 2014 | 22 U.S.C. 2776, 2321j | In force |
+| [State Dept. Authorities Act (2017)](state-authorities-2017.qmd){.subj} | 2016 | 22 U.S.C. 4010 | In force |
 | [Global Magnitsky Act](glomag-2016.qmd){.subj} | 2016 | 22 U.S.C. 10101 et seq. | In force |
 | [CAATSA](caatsa-2017.qmd){.subj} | 2017 | 22 U.S.C. 9401 et seq. | In force |
 | [Women, Peace & Security Act](wps-2017.qmd){.subj} | 2017 | 22 U.S.C. 2152j et seq. | In force |
+| [BUILD Act (2018)](build-act-2018.qmd){.subj} | 2018 | 22 U.S.C. 9601 et seq. | In force |
 | [Caesar Act](caesar-2019.qmd){.subj} | 2019 | 22 U.S.C. 8791 note | Repealed |
 | [Elie Wiesel Act](wiesel-2018.qmd){.subj} | 2019 | 22 U.S.C. 2656 note | In force |
 | [Global Fragility Act](gfa-2019.qmd){.subj} | 2019 | 22 U.S.C. 9801 et seq. | Partly expired |
+| [Consolidated Appropriations (2022)](consolidated-approps-2022.qmd){.subj} | 2022 | 22 U.S.C. 2378d note | In force |
 | [Taiwan Enhanced Resilience Act](tera-2022.qmd){.subj} | 2022 | 22 U.S.C. 3351 et seq. | In force |
 | [State Dept. Authorization (2026)](state-auth-2026.qmd){.subj} | 2025 | 22 U.S.C. 2651a | In force |
 | [Coup restriction (Sec. 7008)](sec7008-coup.qmd){.subj} | 2026 | NA | In force |
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 10 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (38 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 13 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

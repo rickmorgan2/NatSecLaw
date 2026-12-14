@@ -122,7 +122,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("wpr-1973", "tonkin-1964", "aumf-gulf-1991", "aumf-2001", "aumf-iraq-2002", "unpa-1945", "case-zablocki-1972", "fms-amendments-1971", "declarations-of-war", "constitution-war-powers", "non-detention-1971", "state-auth-1983")
+unit_ids <- c("wpr-1973", "tonkin-1964", "aumf-gulf-1991", "aumf-2001", "aumf-iraq-2002", "unpa-1945", "case-zablocki-1972", "fms-amendments-1971", "declarations-of-war", "constitution-war-powers", "non-detention-1971", "state-auth-1983", "unpa-amendments-1949")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -139,6 +139,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Constitution (war powers)](../../statutes/constitution-war-powers.qmd){.subj}: The Constitution divides national security powers between Congress and the President and leaves the boundary largely undefined.
 - [Non-Detention Act](../../statutes/non-detention-1971.qmd){.subj}: One sentence of law: no citizen may be imprisoned or otherwise detained by the United States except under an Act of Congress.
 - [State Dept. Authorization (1983)](../../statutes/state-auth-1983.qmd){.subj}: The authorization act for the State Department and related agencies for fiscal 1984 and 1985.
+- [UN Participation Act amendments (1949)](../../statutes/unpa-amendments-1949.qmd){.subj}: Amended the United Nations Participation Act. Its lasting change, section 7, lets the President, at the United Nations' request, detail a limited number of U.S. service members to UN activities in noncombat roles and lend supplies for the peaceful settlement of disputes.
 
 ## Key terms
 

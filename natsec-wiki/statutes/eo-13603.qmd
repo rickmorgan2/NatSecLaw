@@ -44,7 +44,7 @@ In force as amended, most recently on March 13 and September 8, 2026 (Executive 
 
 ## Where it sits
 
-- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 35 statutes) and [Defense organization](index.html?topic=organization) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 50 statutes) and [Defense organization](index.html?topic=organization) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or cover a subject that no statute does. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Defense Production Act](dpa-1950.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

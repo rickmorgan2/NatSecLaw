@@ -184,8 +184,8 @@
   significance: >-
     This is the standing legal basis for congressional intelligence oversight. It
     cut the number of committees notified under the [[hughes-ryan-1974]] from eight to
-    two, and it is the source of the statutory definition of covert action that
-    separates CIA activity from traditional military activity.
+    two. It did not define covert action; the statutory definition, which separates
+    CIA activity from traditional military activity, came with the [[iaa-1991]].
   tags: [congressional oversight, covert action, Gang of Eight, presidential findings]
 
 - id: cipa-1980
@@ -244,8 +244,8 @@
     - "Title III: anti-money-laundering measures, including Section 311 special measures against foreign jurisdictions and banks."
     - "Sec. 805: expanded the definition of material support for terrorism."
   significance: >-
-    It reshaped [[fisa-1978]] and the material support offenses created by
-    [[aedpa-1996|AEDPA]]. The bulk telephone metadata program later justified under
+    It reshaped [[fisa-1978]] and the material support offenses: 18 U.S.C. 2339A,
+    enacted in 1994, and 2339B, added by [[aedpa-1996|AEDPA]]. The bulk telephone metadata program later justified under
     Section 215 led directly to the [[usa-freedom-2015]].
   tags: [surveillance, counterterrorism, money laundering, sunset, information sharing]
 
@@ -322,15 +322,16 @@
   stat: "122 Stat. 2436"
   usc: "50 U.S.C. 1881-1881g"
   usc_path: "50/1881a"
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: lapsed
   status_note: >-
     Title VII, including Section 702, lapsed in mid-June 2026 for the first time
     since 2008, after two short extensions in April 2026, a failed Senate vote to
     advance a reauthorization, and a failed House vote on a further extension.
     Collection can continue under court certifications approved in March 2026,
-    reported to run to March 2027. As of December 9, 2026 no reauthorization had
-    been enacted; senators were weighing attaching one to year-end legislation.
+    reported to run to mid-March 2027. As of December 14, 2026 no reauthorization had
+    been enacted; the House Rules Committee was to take up a two-year extension that
+    day, and in the Senate a shorter extension was blocked by objection.
     Check current status before relying on this page.
   summary: >-
     Added Title VII to FISA. Section 702 lets the government target non-U.S.
@@ -358,6 +359,8 @@
       url: "https://www.congress.gov/crs-product/R48592"
     - label: "The Hill, FISA 702 looms large over shutdown talks (December 2026)"
       url: "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
+    - label: "Politico Pro, House Rules Committee to revisit Section 702 reauthorization on Dec. 14 (December 2026)"
+      url: "https://subscriber.politicopro.com/article/2026/12/house-rules-committee-to-revisit-section-702-reauthorization-on-dec-14-01205374"
 
 - id: usa-freedom-2015
   title: USA FREEDOM Act of 2015
@@ -398,12 +401,12 @@
   public_law: "118-49"
   stat: "138 Stat. 862"
   usc_titles: [50]
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: lapsed
   status_note: >-
     Its two-year reauthorization of Section 702 ran to April 20, 2026. Congress
     passed a 10-day and then a 45-day extension, and the authority lapsed in
-    mid-June 2026. As of December 9, 2026 no reauthorization had been enacted. Check
+    mid-June 2026. As of December 14, 2026 no reauthorization had been enacted. Check
     current status before relying on this page.
   summary: >-
     Reauthorized Section 702 for two years, the shortest extension to date, and
@@ -438,15 +441,16 @@
   stat: "129 Stat. 2935"
   usc: "6 U.S.C. 1501-1510"
   usc_path: "6/1501"
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: partly-expired
   status_note: >-
     Running on short extensions. The original ten-year term ended September 30, 2025
     and the law lapsed twice before being extended through September 30, 2026, then
     to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103,
-    Division B, Sec. 2011). As of December 9, 2026 no further extension had been
-    enacted; the House's next stopgap bill would carry it to March 19, 2027. Check
-    current status.
+    Division B, Sec. 2011). News reports say the continuing resolution signed
+    December 12, 2026 extends it to March 19, 2027; its text was not yet on GovInfo
+    to confirm as of December 14. A longer reauthorization was proposed for the
+    fiscal 2027 defense authorization. Check current status.
   summary: >-
     Enacted as Division N of the Consolidated Appropriations Act, 2016. It set up
     a voluntary system for companies and the federal government to share cyber
@@ -470,6 +474,12 @@
       url: "https://federalnewsnetwork.com/cybersecurity/2026/11/dems-point-to-cisa-staffing-ai-security-and-other-cyber-priorities"
     - label: "GovInfo, Pub. L. 119-103, Division B, Sec. 2011 (extension to December 11, 2026)"
       url: "https://www.govinfo.gov/link/plaw/119/public/103"
+    - label: "Government Executive, Government shutdown averted after Senate passes stopgap funding bill (December 2026)"
+      url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    - label: "NBC News, Trump signs short-term funding bill, averting a government shutdown (December 12, 2026)"
+      url: "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+    - label: "Hunton Andrews Kurth, House Continuing Resolution Would Extend CISA 2015 Through March 2027 (December 2026)"
+      url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/house-continuing-resolution-would-extend-cisa-2015-through-march-2027-as-ndaa-proposes-10-year-reauthorization"
     - label: "CyberScoop, Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers (December 2026)"
       url: "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/"
 

@@ -32,7 +32,7 @@ The annual law that provides the Defense Department's money. The NDAA sets polic
 
 [Study note.]{.reading-note-label} Learn the title structure (personnel, operation and maintenance, procurement, research, and so on), then the Title VIII general provisions, where standing limits on the use of funds live. Keep the [NDAA](../../statutes/ndaa-annual.qmd) in mind as its authorizing counterpart.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm#:~:text=Page%20140%20STAT.%20174)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="defense-approps-annual"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/119/public/75), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm#:~:text=Page%20140%20STAT.%20175)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="defense-approps-annual"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="sfops-approps-annual"}
@@ -123,7 +123,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("defense-approps-annual", "sfops-approps-annual", "antideficiency", "impoundment-1974", "sec8005-transfer", "sec7008-coup", "case-church-1973", "boland-1982", "ndaa-annual", "constitution-war-powers", "sec2808-milcon-1982", "sec284-counterdrug-1990", "cia-act-1949")
+unit_ids <- c("defense-approps-annual", "sfops-approps-annual", "antideficiency", "impoundment-1974", "sec8005-transfer", "sec7008-coup", "case-church-1973", "boland-1982", "ndaa-annual", "constitution-war-powers", "sec2808-milcon-1982", "sec284-counterdrug-1990", "cia-act-1949", "deficiency-1906", "general-approps-1951", "title31-1982", "gramm-rudman-1987", "obra-1990", "line-item-veto-1996", "consolidated-approps-2005", "gefta-2019", "defense-approps-2000", "continuing-resolutions")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -139,6 +139,16 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Section 2808 (construction)](../../statutes/sec2808-milcon-1982.qmd){.subj}: One of the standby powers unlocked by a national emergency. When a declared war or emergency requires use of the armed forces, the Secretary of Defense may build military construction projects that Congress never authorized, using unspent military construction funds.
 - [Section 284 (counterdrug)](../../statutes/sec284-counterdrug-1990.qmd){.subj}: Authorizes the Defense Department to support the counterdrug and counter transnational organized crime work of other federal agencies and of state, local, and foreign law enforcement, when they ask for it.
 - [CIA Act](../../statutes/cia-act-1949.qmd){.subj}: Gave the CIA the administrative tools to operate in secret: authority to spend money without the usual accounting rules, to withhold information about its staff and structure, and to procure and transfer funds confidentially.
+- [Deficiency act (1906)](../../statutes/deficiency-1906.qmd){.subj}: An appropriations act that made up shortfalls in the fiscal year 1906 budget. Its lasting provision, section 3, strengthened the rule against spending ahead of appropriations by making agencies spread their funds over the year.
+- [General Appropriation Act (1951)](../../statutes/general-approps-1951.qmd){.subj}: The single omnibus act that funded the federal government for fiscal year 1951, an experiment in one appropriations bill that Congress did not repeat.
+- [Title 31 enactment (1982)](../../statutes/title31-1982.qmd){.subj}: Revised, codified, and enacted without substantive change the general and permanent laws on money and finance as Title 31 of the U.S. Code.
+- [Gramm-Rudman reaffirmation (1987)](../../statutes/gramm-rudman-1987.qmd){.subj}: A joint resolution that raised the debt limit and, in its Title II, restored automatic spending cuts under the 1985 Gramm-Rudman-Hollings deficit law after the Supreme Court struck down its original trigger in Bowsher v. Synar (1986).
+- [Budget Reconciliation Act (1990)](../../statutes/obra-1990.qmd){.subj}: A budget reconciliation law that cut deficits through tax and spending changes. Its Title XIII, the Budget Enforcement Act of 1990, replaced the Gramm-Rudman deficit targets with caps on discretionary spending and pay-as-you-go rules for taxes and mandatory spending.
+- [Line Item Veto Act](../../statutes/line-item-veto-1996.qmd){.subj}: Let the President cancel individual items of discretionary spending, new direct spending, and certain limited tax benefits in a law he had just signed, unless Congress passed a disapproval bill restoring them.
+- [Consolidated Appropriations (2005)](../../statutes/consolidated-approps-2005.qmd){.subj}: The omnibus act that funded most of the government for fiscal year 2005, including the foreign operations act for that year.
+- [Government Employee Fair Treatment Act](../../statutes/gefta-2019.qmd){.subj}: Guarantees back pay to federal employees furloughed or required to work without pay during a lapse in appropriations, for any lapse beginning on or after December 22, 2018.
+- [Defense appropriations (2000)](../../statutes/defense-approps-2000.qmd){.subj}: The annual act funding the Defense Department for fiscal year 2000. Its Title IX let the President waive the nuclear test sanctions imposed on India and Pakistan after their 1998 tests.
+- [Continuing resolutions](../../statutes/continuing-resolutions.qmd){.subj}: Laws that keep the government funded when the regular appropriations acts are not enacted by the start of the fiscal year, usually at the prior year's rates and for a set period.
 
 ## Key terms
 

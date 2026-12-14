@@ -1,0 +1,762 @@
+# Laws that changed an entry in this wiki, given pages of their own on December 14, 2026
+# (reversing D-030; see D-034). Each was checked against its text on GovInfo (Statutes at
+# Large scan or public law text) and against the change records in data/changes.yml.
+# This file holds the laws enacted through 1979; 13_changing_laws_from_1980.yml the rest.
+
+- id: neutrality-perm-1800
+  title: Act of April 24, 1800 (Neutrality Act made permanent)
+  short: Neutrality Act extension (1800)
+  year: 1800
+  enacted: "1800-04-24"
+  topics: [diplomacy-aid, foundations]
+  layer: provision
+  stat: "2 Stat. 54"
+  checked: "2026-12-14"
+  status: lapsed
+  status_note: >-
+    Spent. Its only effect was to keep the Neutrality Act of 1794 in force, and the
+    Neutrality Act of 1818 repealed that act and reenacted its offenses.
+  summary: >-
+    Made the Neutrality Act of 1794 permanent. The 1794 act had been passed for a limited
+    term and continued once, in 1797; this short act continued it in force without an end
+    date.
+  provisions:
+    - "Continued in force, without limit of time, the 1794 'Act in addition to the act for the punishment of certain crimes against the United States', the [[neutrality-1794]]."
+  significance: >-
+    It turned an emergency measure from the war between Britain and revolutionary France
+    into standing law. The [[neutrality-1818]] later described the 1794 act as one
+    'perpetuated' by this act when it repealed and replaced it.
+  tags: [neutrality, sunset, early republic]
+
+- id: neutrality-1818
+  title: Neutrality Act of 1818
+  short: Neutrality Act of 1818
+  year: 1818
+  enacted: "1818-04-20"
+  topics: [diplomacy-aid, foundations]
+  layer: framework
+  stat: "3 Stat. 447"
+  usc: "18 U.S.C. 958-962"
+  usc_path: "18/960"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as recodified. Its offenses passed into the Revised Statutes of 1874 and the
+    Criminal Code of 1909, and the 1948 enactment of Title 18 restated them as 18 U.S.C.
+    958 to 962.
+  summary: >-
+    Repealed and reenacted the neutrality laws in fuller form. It makes it a crime, within
+    the United States, to accept a commission or enlist to fight for a foreign power
+    against one at peace with the United States, to fit out or arm a vessel for that
+    purpose, or to begin a military expedition against such a power. Its offenses reach
+    service for a 'colony, district, or people' as well as a state.
+  provisions:
+    - "Accepting a commission in, or enlisting others for, the service of a foreign prince, state, colony, district, or people at war with a power at peace with the United States."
+    - "Fitting out, arming, or adding to the force of a vessel to cruise against a power at peace with the United States."
+    - "Beginning, setting on foot, or providing the means for a military expedition from U.S. territory against such a power."
+    - "Sec. 12: repealed the 1794 act, as made permanent in 1800, and the acts of 1797 and 1817 on privateering and neutral relations, while preserving prosecutions for past offenses."
+  significance: >-
+    It is the form in which the [[neutrality-1794]] survives: the modern offenses at 18
+    U.S.C. 958 to 962 descend from this text, carried into the criminal code by the
+    [[title18-1948]]. Its extension to colonies and peoples came as Americans were joining
+    the revolts of Spain's American colonies.
+  tags: [neutrality, private military action, criminal law, Latin America]
+
+- id: deficiency-1906
+  title: Urgent Deficiency Appropriation Act of February 27, 1906
+  short: Deficiency act (1906)
+  year: 1906
+  enacted: "1906-02-27"
+  topics: [purse]
+  layer: authorizing
+  stat: "34 Stat. 27"
+  checked: "2026-12-14"
+  status: lapsed
+  status_note: >-
+    Its appropriations are long spent. Its change to the Antideficiency Act was replaced
+    when the General Appropriation Act, 1951 rewrote that law in 1950.
+  summary: >-
+    An appropriations act that made up shortfalls in the fiscal year 1906 budget. Its
+    lasting provision, section 3, strengthened the rule against spending ahead of
+    appropriations by making agencies spread their funds over the year.
+  provisions:
+    - "Appropriations to cover urgent deficiencies for fiscal year 1906 and prior years."
+    - "Sec. 3: amended section 3679 of the Revised Statutes (the [[antideficiency]]) so that appropriations must be apportioned over the year, with a waiver only for an extraordinary emergency, made in writing and reported to Congress."
+  significance: >-
+    Deficiency appropriations, requested after agencies had spent ahead of Congress, were
+    the problem the [[antideficiency]] was written to stop. This act added apportionment,
+    the step that the [[general-approps-1951]] later handed to the Budget Bureau and that
+    links the purse to the [[impoundment-1974]].
+  tags: [appropriations, apportionment, deficiencies, fiscal law]
+
+- id: alien-enemies-1918
+  title: Act of April 16, 1918 (Alien Enemies Act extended to women)
+  short: Alien Enemies Act amendment (1918)
+  year: 1918
+  enacted: "1918-04-16"
+  topics: [emergencies, use-of-force]
+  layer: provision
+  public_law: "65-131"
+  stat: "40 Stat. 531"
+  usc: "50 U.S.C. 21"
+  usc_path: "50/21"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as part of the Alien Enemies Act.
+  summary: >-
+    Extended the Alien Enemies Act to women during the First World War. The 1798 act had
+    reached only males aged fourteen and older.
+  provisions:
+    - "Struck the word 'males' from the act, so that it covers all natives, citizens, denizens, or subjects of a hostile nation aged fourteen and older who are not naturalized."
+  significance: >-
+    It is the main change to the [[alien-enemies-1798]] since 1798, made a year into the
+    war with Germany, and it set the reach of the act as used in the Second World War and
+    invoked again in 2025.
+  tags: [wartime powers, alien enemies, women, First World War]
+
+- id: sedition-1918
+  title: Sedition Act of 1918
+  short: Sedition Act of 1918
+  year: 1918
+  enacted: "1918-05-16"
+  topics: [intelligence]
+  layer: provision
+  public_law: "65-150"
+  stat: "40 Stat. 553"
+  checked: "2026-12-14"
+  status: repealed
+  status_note: >-
+    Repealed by a joint resolution of March 3, 1921, which restored the 1917 text of the
+    Espionage Act section it had rewritten.
+  summary: >-
+    Broadened the Espionage Act during the First World War to punish speech. It made it a
+    crime, in wartime, to utter or publish disloyal, profane, scurrilous, or abusive
+    language about the form of government, the Constitution, the flag, or the uniform, or
+    to support the enemy's cause by word or act.
+  provisions:
+    - "Rewrote section 3 of Title I of the Espionage Act, which had punished false statements meant to interfere with the military and obstruction of recruiting, to add the speech offenses."
+    - "Penalties of a fine of up to 10,000 dollars, imprisonment of up to 20 years, or both."
+    - "Let the Postmaster General return mail addressed to a person found to be using the mails in violation of the act."
+  significance: >-
+    It is the high point of wartime limits on speech in U.S. law. Convictions under it,
+    such as the one upheld in Abrams v. United States (1919) over Justice Holmes's dissent,
+    shaped First Amendment doctrine. It amended the [[espionage-1917]], whose other
+    offenses survive, and was repealed by the [[war-end-1921]].
+  tags: [sedition, free speech, First World War, espionage, repeal]
+
+- id: war-end-1921
+  title: Joint Resolution of March 3, 1921, Ending Wartime Laws
+  short: Wartime laws resolution (1921)
+  year: 1921
+  enacted: "1921-03-03"
+  topics: [emergencies, intelligence]
+  layer: provision
+  stat: "41 Stat. 1359"
+  checked: "2026-12-14"
+  status: lapsed
+  status_note: >-
+    Its work is done. It ended the operation of laws tied to the First World War and
+    repealed the Sedition Act of 1918.
+  summary: >-
+    Public Resolution No. 64 of the 66th Congress. For laws whose force depended on the
+    war with Germany and Austria-Hungary or on the wartime emergency, it treated the war
+    and the emergency as ended on the date the resolution took effect, with listed
+    exceptions. It also repealed the Sedition Act of 1918.
+  provisions:
+    - "Laws, joint resolutions, and proclamations in force only during the war, or for a set time after it, were to be administered as if the war ended when the resolution took effect."
+    - "Excepted from that rule the Trading with the Enemy Act and its amendments, the Liberty Bond acts, parts of the War Finance Corporation Act, and other listed measures."
+    - "Repealed the Sedition Act of 1918 and revived section 3 of Title I of the Espionage Act as originally enacted, without excusing earlier violations."
+  significance: >-
+    It is an early example of Congress ending wartime powers by statute rather than
+    leaving them to run, the idea the [[nea-1976]] later applied to declared emergencies.
+    By excepting the [[twea-1917]], it let that act's powers outlast the war. It ended the
+    [[sedition-1918]] and restored the [[espionage-1917]] to its 1917 text.
+  tags: [wartime powers, termination, sedition, First World War]
+
+- id: fara-amendments-1942
+  title: Act of April 29, 1942 (Foreign Agents Registration Act amendments)
+  short: FARA amendments (1942)
+  year: 1942
+  enacted: "1942-04-29"
+  topics: [intelligence, diplomacy-aid]
+  layer: provision
+  public_law: "77-532"
+  stat: "56 Stat. 248"
+  usc: "22 U.S.C. 611-621"
+  usc_path: "22/611"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as part of the Foreign Agents Registration Act, as later amended, chiefly in 1966.
+  summary: >-
+    Rewrote the Foreign Agents Registration Act for wartime. It made public disclosure of
+    foreign propaganda the act's stated purpose, required agents to label propaganda and
+    file copies with the government, and moved enforcement from the State Department to
+    the Attorney General.
+  provisions:
+    - "A statement of purpose: to protect national defense, internal security, and foreign relations by requiring public disclosure by persons engaging in propaganda for foreign principals."
+    - "Agents must file copies of political propaganda they distribute and label it with the agent's name and foreign principal."
+    - "Administration moved from the Secretary of State to the Attorney General."
+  significance: >-
+    It gave the [[fara-1938]] the disclosure-and-labeling design that still frames it.
+    The [[fara-amendments-1966]] later shifted its focus from propaganda to lobbying.
+  tags: [FARA, propaganda, disclosure, Second World War]
+
+- id: title18-1948
+  title: "Act of June 25, 1948, Enacting Title 18, U.S. Code"
+  short: Title 18 enactment (1948)
+  year: 1948
+  enacted: "1948-06-25"
+  topics: [foundations, intelligence]
+  layer: framework
+  public_law: "80-772"
+  stat: "62 Stat. 683"
+  usc: "18 U.S.C. 1 et seq."
+  usc_path: "18"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as positive law, amended many times since.
+  summary: >-
+    Revised, codified, and enacted Title 18 of the U.S. Code, 'Crimes and Criminal
+    Procedure', as positive law, so that its text is itself the law. It gathered the
+    federal crimes scattered across earlier statutes, including the national security
+    offenses, into one title and repealed the statutes it replaced.
+  provisions:
+    - "Part I: crimes, arranged in chapters, among them espionage and censorship (chapter 37, 18 U.S.C. 792-794), neutrality (chapter 45, 18 U.S.C. 958-962), and treason, sedition, and subversive activities (chapter 115)."
+    - "Carried the Logan Act into section 953 and the Posse Comitatus Act into section 1385."
+    - "Part II: criminal procedure."
+    - "Repealed the earlier statutes it restated, so that later amendments are made to Title 18 itself."
+  significance: >-
+    Most national security crimes are now cited to Title 18 because of this act: the
+    [[espionage-1917]], the [[neutrality-1794]] as reenacted in 1818, the [[logan-1799]],
+    and the [[posse-comitatus-1878]] all live there. Like [[title10-usc|Title 10]] and
+    [[title32-usc|Title 32]], it is positive law, so the Code's text controls.
+  tags: [U.S. Code, positive law, criminal law, codification]
+
+- id: unpa-amendments-1949
+  title: Act of October 10, 1949 (United Nations Participation Act amendments)
+  short: UN Participation Act amendments (1949)
+  year: 1949
+  enacted: "1949-10-10"
+  topics: [use-of-force, diplomacy-aid]
+  layer: provision
+  public_law: "81-341"
+  stat: "63 Stat. 734"
+  usc: "22 U.S.C. 287d-1"
+  usc_path: "22/287d-1"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as section 7 of the United Nations Participation Act.
+  summary: >-
+    Amended the United Nations Participation Act. Its lasting change, section 7, lets the
+    President, at the United Nations' request, detail a limited number of U.S. service
+    members to UN activities in noncombat roles and lend supplies for the peaceful
+    settlement of disputes.
+  provisions:
+    - "New Sec. 7: up to 1,000 members of the armed forces may be detailed as observers, guards, or in other noncombatant capacities to UN activities directed to the peaceful settlement of disputes, and not involving enforcement measures under Chapter VII."
+    - "New Sec. 7 also allows the loan of supplies and equipment and the provision of services for such activities."
+  significance: >-
+    It is the statutory basis for sending U.S. observers to UN missions without a vote on
+    each one, distinct from the Article 43 forces the [[unpa-1945]] reserves to Congress.
+    [[pko-551|Peacekeeping Operations]] funds may reimburse the Defense Department for this
+    support.
+  tags: [United Nations, peacekeeping, observers, armed forces]
+
+- id: comint-1950
+  title: Act of May 13, 1950 (communications intelligence disclosure)
+  short: COMINT disclosure act (1950)
+  year: 1950
+  enacted: "1950-05-13"
+  topics: [intelligence]
+  layer: provision
+  public_law: "81-513"
+  stat: "64 Stat. 159"
+  usc: "18 U.S.C. 798"
+  usc_path: "18/798"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as 18 U.S.C. 798, where a 1951 law placed it.
+  summary: >-
+    Made it a crime to disclose classified information about U.S. or foreign codes and
+    ciphers, cryptographic devices, communications intelligence activities, or what such
+    activities learn from foreign governments' communications. Unlike the 1917 Espionage
+    Act, it turns on whether the government has classified the information.
+  provisions:
+    - "Covers knowingly and willfully giving such classified information to an unauthorized person, publishing it, or using it to the prejudice of the United States or for the benefit of a foreign government."
+    - "Penalties of a fine, up to ten years in prison, or both."
+    - "Defines 'classified information' as information specifically designated by a U.S. government agency for limited distribution for reasons of national security."
+  significance: >-
+    It is the narrow exception to the [[espionage-1917]]'s reliance on 'national defense
+    information', and the provision most often discussed when leaks concern signals
+    intelligence. Classification itself is governed by [[eo-13526|Executive Order 13526]].
+  tags: [communications intelligence, cryptography, classified information, leaks]
+
+- id: general-approps-1951
+  title: General Appropriation Act, 1951
+  short: General Appropriation Act (1951)
+  year: 1950
+  enacted: "1950-09-06"
+  topics: [purse]
+  layer: authorizing
+  public_law: "81-759"
+  stat: "64 Stat. 595"
+  usc: "31 U.S.C. 1341"
+  usc_path: "31/1341"
+  checked: "2026-12-14"
+  status: lapsed
+  status_note: >-
+    Its appropriations are long spent. Its rewrite of the Antideficiency Act (Sec. 1211)
+    was restated without substantive change in Title 31 in 1982 and remains the core of
+    that law.
+  summary: >-
+    The single omnibus act that funded the federal government for fiscal year 1951, an
+    experiment in one appropriations bill that Congress did not repeat. Its section 1211
+    rewrote the Antideficiency Act in its modern form.
+  provisions:
+    - "Chapters for each part of the government, each with its own short title, such as the Department of State Appropriation Act, 1951."
+    - "Sec. 1211: rewrote section 3679 of the Revised Statutes. The Budget Bureau apportions each appropriation; agencies must control spending against apportionments; reserves are allowed for contingencies and savings; violations are reported to the President and Congress and bring penalties."
+  significance: >-
+    It is where the [[antideficiency]] took the shape the [[title31-1982]] later restated,
+    building on the apportionment rule of the [[deficiency-1906]]. Apportionment and
+    reserves are the hinge between that act and the [[impoundment-1974]].
+  tags: [appropriations, Antideficiency Act, apportionment, omnibus]
+
+- id: espionage-sabotage-1954
+  title: Espionage and Sabotage Act of 1954
+  short: Espionage and Sabotage Act
+  year: 1954
+  enacted: "1954-09-03"
+  topics: [intelligence]
+  layer: authorizing
+  public_law: "83-777"
+  stat: "68 Stat. 1216"
+  usc: "18 U.S.C. 794, 2151-2156"
+  usc_path: "18/794"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    In force as amended. The Violent Crime Control and Law Enforcement Act of 1994 later
+    narrowed the death penalty it allowed for peacetime espionage.
+  summary: >-
+    A Cold War law that strengthened the sabotage and espionage offenses. Title I extended
+    the sabotage offenses to national emergencies, and Title II made peacetime espionage
+    for a foreign government a capital crime.
+  provisions:
+    - "Title I: the sabotage offenses of chapter 105 of Title 18, on war materials, premises, and utilities, also apply during a national emergency declared by the President or Congress."
+    - "Sec. 201: delivering defense information to a foreign government, 18 U.S.C. 794(a), punishable by death or imprisonment for any term of years or for life, in peace as well as war."
+  significance: >-
+    It amended the [[espionage-1917]] at the height of the atomic spy cases. The
+    [[crime-act-1994]] limited the death penalty it allowed to espionage causing an agent's
+    death or touching the most sensitive defense information.
+  tags: [espionage, sabotage, death penalty, national emergency, Cold War]
+
+- id: espionage-abroad-1961
+  title: Act of October 4, 1961 (espionage laws extended abroad)
+  short: Espionage abroad act (1961)
+  year: 1961
+  enacted: "1961-10-04"
+  topics: [intelligence]
+  layer: provision
+  public_law: "87-369"
+  stat: "75 Stat. 795"
+  usc: "formerly 18 U.S.C. 791"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force; 18 U.S.C. 791 remains repealed.
+  summary: >-
+    Extended the espionage laws to conduct anywhere in the world by repealing 18 U.S.C.
+    791, which had limited them to the United States, the high seas, and places within U.S.
+    admiralty and maritime jurisdiction.
+  provisions:
+    - "Sec. 1: repealed 18 U.S.C. 791, the territorial limit on chapter 37 of Title 18."
+  significance: >-
+    Since 1961 the [[espionage-1917]] reaches U.S. persons and others who commit the
+    offenses abroad, which matters for cases arising at embassies and overseas bases.
+  tags: [espionage, extraterritoriality, criminal law]
+
+- id: fara-amendments-1966
+  title: Act of July 4, 1966 (Foreign Agents Registration Act amendments)
+  short: FARA amendments (1966)
+  year: 1966
+  enacted: "1966-07-04"
+  topics: [intelligence, diplomacy-aid]
+  layer: provision
+  public_law: "89-486"
+  stat: "80 Stat. 244"
+  usc: "22 U.S.C. 611-621"
+  usc_path: "22/611"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as part of the Foreign Agents Registration Act.
+  summary: >-
+    Turned the Foreign Agents Registration Act from a propaganda law into a lobbying
+    disclosure law. Registration now turns on work done at a foreign principal's order,
+    request, direction, or control, such as political activity or representing the
+    principal before U.S. officials.
+  provisions:
+    - "Redefined 'agent of a foreign principal' around acting at the principal's direction or control in political activities, public relations, fundraising, or representation before U.S. agencies or officials."
+    - "Exempted lawyers' representation of foreign principals in court and agency proceedings."
+    - "Barred contingent fees that depend on political success and political contributions made on behalf of a foreign principal."
+  significance: >-
+    It followed Senate Foreign Relations Committee hearings in 1962 and 1963 on lobbying
+    for foreign interests. It is the source of the definitions applied in today's
+    [[fara-1938]] cases; the [[lda-1995]] later moved agents of foreign companies to the
+    lobbying registry.
+  tags: [FARA, lobbying, foreign influence, disclosure]
+
+- id: fraa-1972
+  title: Foreign Relations Authorization Act of 1972
+  short: Foreign Relations Auth. (1972)
+  year: 1972
+  enacted: "1972-07-13"
+  topics: [diplomacy-aid]
+  layer: authorizing
+  public_law: "92-352"
+  stat: "86 Stat. 489"
+  usc: "22 U.S.C. 1461"
+  usc_path: "22/1461"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations of appropriations are long spent. The domestic dissemination ban it
+    added to the Smith-Mundt Act was rewritten in 2012.
+  summary: >-
+    Authorized appropriations for the State Department and the U.S. Information Agency for
+    fiscal year 1973. Its lasting change was section 204, which barred spreading within the
+    United States the information material the government produced for foreign audiences.
+  provisions:
+    - "Authorizations of appropriations for the State Department and the U.S. Information Agency."
+    - "Sec. 204: amended section 501 of the Smith-Mundt Act so that material prepared for foreign audiences was not to be disseminated within the United States, though it remained available for examination by the press, scholars, and members of Congress on request."
+  significance: >-
+    It drew the domestic line in public diplomacy that held for forty years, until the
+    Smith-Mundt Modernization Act of 2012, enacted in [[ndaa-annual|the FY2013 NDAA]],
+    allowed that material to be made available at home on request. See the
+    [[smith-mundt-1948]].
+  tags: [public diplomacy, propaganda, domestic dissemination, State Department]
+
+- id: faa-1973
+  title: Foreign Assistance Act of 1973
+  short: Foreign Assistance Act of 1973
+  year: 1973
+  enacted: "1973-12-17"
+  topics: [diplomacy-aid]
+  layer: authorizing
+  public_law: "93-189"
+  stat: "87 Stat. 714"
+  usc: "22 U.S.C. 2151 et seq."
+  usc_path: "22/2151"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its amendments remain part of the Foreign Assistance Act of 1961 as amended.
+  summary: >-
+    The 'New Directions' reform of U.S. development aid. It reorganized assistance under
+    the Foreign Assistance Act around the basic needs of the poor, with separate
+    authorities for food and nutrition, population and health, and education.
+  provisions:
+    - "Sec. 2: rewrote the development assistance chapter of the 1961 act into functional accounts, among them agriculture and nutrition, population planning and health, and education and human resources."
+    - "Directed that aid reach the poor majority in recipient countries."
+    - "Sec. 32: a sense of Congress that aid should be denied to governments that intern or imprison their citizens for political purposes, the first of the human rights provisions of the 1970s."
+  significance: >-
+    It set the development side of the [[faa-1961]] on the course it still follows, and
+    its human rights language led to the binding conditions of the
+    [[faa-1974]], the [[idfaa-1975]], and the [[isa-1978]].
+  tags: [foreign aid, development, basic needs, human rights]
+
+- id: faa-1974
+  title: Foreign Assistance Act of 1974
+  short: Foreign Assistance Act of 1974
+  year: 1974
+  enacted: "1974-12-30"
+  topics: [diplomacy-aid, intelligence]
+  layer: authorizing
+  public_law: "93-559"
+  stat: "88 Stat. 1795"
+  usc: "22 U.S.C. 2151 et seq."
+  usc_path: "22/2151"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations are long spent. Its human rights and police assistance provisions
+    remain in the Foreign Assistance Act as amended; its covert action section, the
+    Hughes-Ryan Amendment, was repealed in 1991.
+  summary: >-
+    A foreign aid authorization that carried three lasting reforms: the Hughes-Ryan
+    Amendment on covert action, a ban on aid to foreign police and prisons, and the first
+    version of section 502B on human rights and security assistance.
+  provisions:
+    - "Sec. 32: the Hughes-Ryan Amendment (FAA sec. 662), requiring a presidential finding and report to Congress for CIA operations abroad other than intelligence gathering."
+    - "Sec. 30: new FAA sec. 660, barring funds for training, advice, or support of foreign police, prisons, or other law enforcement forces, with exceptions."
+    - "Sec. 46: new FAA sec. 502B, a statement of policy that security assistance should be reduced or ended for governments that engage in a consistent pattern of gross violations of human rights."
+    - "Suspended military assistance and arms sales to Turkey over its 1974 intervention in Cyprus, a suspension the President could delay to February 5, 1975 if Turkey kept the ceasefire."
+  significance: >-
+    It was the first broad use of the [[faa-1961]] to discipline both covert action and
+    security assistance. Its [[hughes-ryan-1974]] began congressional notice of covert
+    action, and its section 502B was made binding by the [[isa-1978]].
+  tags: [foreign aid, human rights, covert action, police assistance]
+
+- id: idfaa-1975
+  title: International Development and Food Assistance Act of 1975
+  short: Development and Food Aid Act (1975)
+  year: 1975
+  enacted: "1975-12-20"
+  topics: [diplomacy-aid, civilian-harm]
+  layer: authorizing
+  public_law: "94-161"
+  stat: "89 Stat. 849"
+  usc: "22 U.S.C. 2151n"
+  usc_path: "22/2151n"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its section 116 remains in force in the Foreign Assistance Act.
+  summary: >-
+    Authorized disaster relief, food aid, and development assistance. Its lasting provision
+    is the Harkin amendment, section 116 of the Foreign Assistance Act, which bars
+    development aid to governments that grossly violate human rights.
+  provisions:
+    - "Sec. 310: new FAA sec. 116: no development assistance to a government that engages in a consistent pattern of gross violations of internationally recognized human rights, unless the aid will directly benefit needy people."
+    - "New sec. 116(b): the Senate Foreign Relations or House International Relations Committee may require the aid agency to show in writing that assistance to such a government will directly benefit the needy."
+    - "Authorizations for disaster relief and for food aid under the agricultural trade law."
+  significance: >-
+    It is the development counterpart of section 502B: together they condition both kinds
+    of aid under the [[faa-1961]] on human rights. It is often called the Harkin amendment,
+    after Representative Tom Harkin.
+  tags: [human rights, development, Harkin amendment, food aid]
+
+- id: rhodesian-chrome-1977
+  title: Act of March 18, 1977 (Rhodesian chrome)
+  short: Rhodesian chrome act (1977)
+  year: 1977
+  enacted: "1977-03-18"
+  topics: [emergencies, diplomacy-aid]
+  layer: provision
+  public_law: "95-12"
+  stat: "91 Stat. 22"
+  usc: "22 U.S.C. 287c"
+  usc_path: "22/287c"
+  checked: "2026-12-14"
+  status: lapsed
+  status_note: >-
+    No longer operative. Its text remains in 22 U.S.C. 287c, but the United Nations ended
+    its sanctions on Southern Rhodesia in December 1979.
+  summary: >-
+    Restored full U.S. compliance with United Nations sanctions on Southern Rhodesia. It
+    let the President enforce those sanctions notwithstanding any other law, ending the
+    imports of Rhodesian chrome that the Byrd Amendment of 1971 had allowed.
+  provisions:
+    - "Sec. 1: an executive order applying UN measures against Southern Rhodesia may be enforced notwithstanding any other law."
+    - "Steel mill products containing chromium could enter the United States only with a certificate that the chromium was not of Rhodesian origin."
+    - "Shipments already in transit on the date of enactment could be exempted."
+  significance: >-
+    It shows Congress first carving an exception out of UN sanctions under the
+    [[unpa-1945]] and then closing it. The episode is the leading example of a statute
+    putting the United States out of compliance with a binding Security Council decision.
+  tags: [United Nations, sanctions, Rhodesia, chrome]
+
+- id: isa-1977
+  title: International Security Assistance Act of 1977
+  short: Security Assistance Act (1977)
+  year: 1977
+  enacted: "1977-08-04"
+  topics: [arms-technology, diplomacy-aid]
+  layer: authorizing
+  public_law: "95-92"
+  stat: "91 Stat. 614"
+  usc: "22 U.S.C. 2799aa-1"
+  usc_path: "22/2799aa-1"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its authorizations are long spent. The Glenn amendment it added remains in force,
+    moved into the Arms Export Control Act in 1994.
+  summary: >-
+    Authorized security assistance for fiscal year 1978 and amended the Foreign Assistance
+    Act and the Arms Export Control Act. Its lasting change, section 12, created the Glenn
+    amendment on nuclear reprocessing and nuclear tests.
+  provisions:
+    - "Authorizations for military assistance, training, and other security assistance programs for fiscal year 1978."
+    - "Sec. 12: split the 1976 nuclear aid cutoff in two. FAA section 669 (Symington) kept enrichment, and the new section 670 (Glenn) covered reprocessing transfers and cut off aid to a non-nuclear-weapon state that detonates a nuclear device."
+  significance: >-
+    It completed the [[symington-glenn]] pair of nonproliferation sanctions, which the
+    [[nppa-1994]] later moved into the [[aeca-1976]] and which were triggered against
+    India and Pakistan in 1998.
+  tags: [security assistance, nonproliferation, Glenn amendment, nuclear tests]
+
+- id: isa-1978
+  title: International Security Assistance Act of 1978
+  short: Security Assistance Act (1978)
+  year: 1978
+  enacted: "1978-09-26"
+  topics: [diplomacy-aid, arms-technology, civilian-harm]
+  layer: authorizing
+  public_law: "95-384"
+  stat: "92 Stat. 730"
+  usc: "22 U.S.C. 2304"
+  usc_path: "22/2304"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations are long spent; its amendments remain in the Foreign Assistance Act.
+  summary: >-
+    Authorized security assistance for fiscal year 1979 and rebuilt part of the Foreign
+    Assistance Act. It made the human rights rule in section 502B binding, and it created
+    the Economic Support Fund and the Peacekeeping Operations account.
+  provisions:
+    - "Sec. 6: section 502B became binding: with exceptions for extraordinary circumstances, no security assistance to a government that engages in a consistent pattern of gross violations of human rights."
+    - "Sec. 10: created the Economic Support Fund, chapter 4 of Part II of the Foreign Assistance Act."
+    - "Sec. 12: added chapter 6, [[pko-551|Peacekeeping Operations]] (FAA sec. 551)."
+  significance: >-
+    It set the structure of security-related aid under the [[faa-1961]] that the annual
+    [[sfops-approps-annual|State-foreign operations act]] still funds, and it is the source
+    of the human rights condition that the [[leahy-laws]] later applied unit by unit.
+  tags: [security assistance, human rights, Economic Support Fund, peacekeeping]
+
+- id: trade-agreements-1979
+  title: Trade Agreements Act of 1979
+  short: Trade Agreements Act (1979)
+  year: 1979
+  enacted: "1979-07-26"
+  topics: [emergencies]
+  layer: authorizing
+  public_law: "96-39"
+  stat: "93 Stat. 144"
+  usc: "19 U.S.C. 2501 et seq."
+  usc_path: "19/2501"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force as amended.
+  summary: >-
+    Approved and carried out the trade agreements of the Tokyo Round. It rewrote U.S.
+    countervailing and antidumping duty law and recast Section 301 of the Trade Act of
+    1974 as a tool to enforce U.S. rights under trade agreements.
+  provisions:
+    - "Approved the Tokyo Round agreements, including the codes on subsidies, antidumping, government procurement, and technical barriers."
+    - "Title I: new countervailing and antidumping duty procedures, in a new Title VII of the Tariff Act of 1930."
+    - "Sec. 901: rewrote Section 301 to cover denial of U.S. rights under trade agreements as well as unfair foreign practices, with deadlines for acting on petitions."
+  significance: >-
+    It is the first of the modern statutes implementing trade agreements under the
+    procedures of the [[trade-act-1974]], whose Section 301 it rewrote. The
+    [[omnibus-trade-1988]] and the [[uraa-1994]] reshaped Section 301 again.
+  tags: [trade, Tokyo Round, Section 301, antidumping, countervailing duties]
+
+- id: isa-1979
+  title: International Security Assistance Act of 1979
+  short: Security Assistance Act (1979)
+  year: 1979
+  enacted: "1979-10-29"
+  topics: [arms-technology, diplomacy-aid]
+  layer: authorizing
+  public_law: "96-92"
+  stat: "93 Stat. 701"
+  usc: "22 U.S.C. 2318"
+  usc_path: "22/2318"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: Its authorizations are long spent; its changes to section 506 have been superseded by later amendments.
+  summary: >-
+    Authorized security assistance for fiscal year 1980. Its lasting change was to the
+    President's drawdown authority, section 506 of the Foreign Assistance Act, which it
+    made subject to notice to Congress and an annual cap.
+  provisions:
+    - "Sec. 5: drawdowns require notice to Congress, may include military training, and were capped at 10 million dollars a year."
+    - "Authorizations for military assistance, training, and other security assistance for fiscal year 1980."
+  significance: >-
+    It began the cap-and-notify design of [[pda-506|presidential drawdown]], raised step by
+    step through the [[security-assistance-1996]] and the [[security-assistance-2000]] to
+    today's levels.
+  tags: [security assistance, drawdown, congressional notification]
+
+- id: emergency-banking-1933
+  title: Emergency Banking Act of 1933
+  short: Emergency Banking Act (1933)
+  year: 1933
+  enacted: "1933-03-09"
+  topics: [emergencies]
+  layer: authorizing
+  public_law: "73-1"
+  stat: "48 Stat. 1"
+  usc: "50 U.S.C. 4305(b)"
+  usc_path: "50/4305"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: >-
+    Its banking titles were later superseded or ran their course. Its rewrite of Section
+    5(b) of the Trading with the Enemy Act shaped U.S. sanctions law until 1977, when
+    Congress confined that section to wartime and moved peacetime powers to IEEPA.
+  summary: >-
+    The first law of the New Deal, passed the day Congress convened to end the 1933 banking
+    crisis. It ratified the President's bank holiday and, in section 2, extended the
+    President's power over foreign exchange, gold, and banking transactions under the
+    Trading with the Enemy Act from wartime to any national emergency the President
+    declares.
+  provisions:
+    - "Title I, sec. 1: approved and confirmed the actions, proclamations, and orders that the President and the Treasury Secretary had taken since March 4, 1933 under section 5(b) of the Trading with the Enemy Act, among them the national bank holiday."
+    - "Sec. 2: rewrote section 5(b) of the Trading with the Enemy Act so that, during war or any other period of national emergency declared by the President, the President may investigate, regulate, or prohibit transactions in foreign exchange, transfers of credit, and the export or hoarding of gold or silver, with criminal penalties."
+    - "Title II, the Bank Conservation Act: conservators for national banks."
+  significance: >-
+    Its section 2 turned a wartime authority into a peacetime emergency power, the
+    foundation on which sanctions were built for more than forty years. The 1977 reform
+    that split off the [[ieepa-1977]] and the procedures of the [[nea-1976]] were
+    Congress's response to the open-ended emergencies this change allowed under the
+    [[twea-1917]].
+  tags: [emergency powers, banking, Trading with the Enemy Act, New Deal, sanctions]
+
+- id: title18-amendments-1951
+  title: Act of October 31, 1951 (amendments to the U.S. Code)
+  short: Code amendments act (1951)
+  year: 1951
+  enacted: "1951-10-31"
+  topics: [intelligence]
+  layer: provision
+  public_law: "82-248"
+  stat: "65 Stat. 710"
+  usc: "18 U.S.C. 798"
+  usc_path: "18/798"
+  checked: "2026-12-14"
+  status: in-force
+  status_note: In force through the sections of the Code it amended.
+  summary: >-
+    A technical law that amended several titles of the U.S. Code after their enactment as
+    positive law. For national security law, it moved the 1950 crime of disclosing
+    communications intelligence into Title 18 as section 798 and repealed the freestanding
+    1950 act.
+  provisions:
+    - "Sec. 24: added 18 U.S.C. 798, disclosure of classified information about codes, ciphers, cryptographic systems, and communications intelligence."
+    - "Sec. 56(c): repealed the act of May 13, 1950, formerly 50 U.S.C. 46 to 46b."
+    - "Other sections made technical and conforming amendments across the Code."
+  significance: >-
+    It is why the [[comint-1950]] is cited today as 18 U.S.C. 798, next to the
+    [[espionage-1917]] in the chapter that the [[title18-1948]] created.
+  tags: [U.S. Code, communications intelligence, classified information, codification]
+
+- id: eaa-1979
+  title: Export Administration Act of 1979
+  short: Export Administration Act (1979)
+  year: 1979
+  enacted: "1979-09-29"
+  topics: [arms-technology, emergencies]
+  layer: framework
+  public_law: "96-72"
+  stat: "93 Stat. 503"
+  usc: "formerly 50 U.S.C. 4601 et seq."
+  checked: "2026-12-14"
+  status: partly-expired
+  status_note: >-
+    Repealed in 2018 by the Export Control Reform Act, except sections 11A, 11B, and 11C,
+    which carry sanctions for violations of multilateral, missile, and chemical and
+    biological weapons controls. Its authority had expired at intervals from 1983 on and
+    from 2001 was continued only by an emergency declared under IEEPA.
+  summary: >-
+    For almost forty years the law under which the Commerce Department controlled exports
+    of dual-use goods and technology. It authorized controls for national security, foreign
+    policy, and short supply, and barred U.S. companies from complying with foreign
+    boycotts such as the Arab League boycott of Israel.
+  provisions:
+    - "Sec. 5: national security controls on exports that would add significantly to the military potential of a country threatening U.S. security, coordinated with allies."
+    - "Sec. 6: foreign policy controls, including controls on exports to countries that support international terrorism."
+    - "Sec. 7: short supply controls on scarce materials."
+    - "Sec. 8: antiboycott rules barring U.S. persons from complying with boycotts of countries friendly to the United States."
+    - "Sec. 20: the act's authority was to end on September 30, 1983, which made it dependent on repeated extensions."
+  significance: >-
+    Because its authority kept lapsing, Presidents ran export controls for long stretches
+    under the [[ieepa-1977]], the clearest example of an emergency standing in for an
+    expired statute. The [[ecra-2018]] replaced it with permanent authority, and its
+    dual-use controls work alongside the munitions controls of the [[aeca-1976]].
+  tags: [export controls, dual-use, antiboycott, IEEPA, lapse]

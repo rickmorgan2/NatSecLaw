@@ -7,17 +7,18 @@
   topics: [purse]
   layer: authorizing
   public_law: "119-75"
-  stat: "140 Stat. 174"
+  stat: "140 Stat. 175"
   usc_titles: [10]
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
     The most recent full-year act is for fiscal year 2026, enacted as Division A of
     the Consolidated Appropriations Act, 2026 (Pub. L. 119-75, signed February 3,
     2026). Fiscal year 2027 began under a continuing resolution (Pub. L. 119-103)
-    that runs through December 11, 2026. As of December 9, 2026 no further funding
-    law had been enacted, and Congress was considering another stopgap. Check
-    current status.
+    that ran through December 11, 2026. A further continuing resolution, signed
+    December 12, 2026, funds the Department at fiscal 2026 rates through March 19,
+    2027; its public law number and text were not yet on GovInfo as of December 14.
+    Check current status.
   summary: >-
     The annual law that provides the Defense Department's money. The
     [[ndaa-annual|NDAA]] sets policy and authorizes amounts; this act makes funds
@@ -45,6 +46,10 @@
       url: "https://www.govinfo.gov/link/plaw/119/public/75"
     - label: "GovInfo, Pub. L. 119-103 (continuing appropriations for fiscal year 2027)"
       url: "https://www.govinfo.gov/link/plaw/119/public/103"
+    - label: "Government Executive, Government shutdown averted after Senate passes stopgap funding bill (December 2026)"
+      url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    - label: "NBC News, Trump signs short-term funding bill, averting a government shutdown (December 12, 2026)"
+      url: "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
     - label: "GovInfo, Pub. L. 81-434 (National Military Establishment Appropriation Act, 1950), 63 Stat. 987"
       url: "https://www.govinfo.gov/link/statute/63/987"
     - label: "CRS R48891, FY2026 Department of Defense Appropriations: In Brief"
@@ -61,15 +66,16 @@
   public_law: "119-75"
   stat: "140 Stat. 513"
   usc_titles: [22]
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
     The most recent full-year act is for fiscal year 2026, enacted as Division F of
     Pub. L. 119-75 under the House's name for the bill, the National Security,
     Department of State, and Related Programs Appropriations Act, 2026. Fiscal year
-    2027 began under the continuing resolution in Pub. L. 119-103, which runs
-    through December 11, 2026. As of December 9, 2026 no further funding law had
-    been enacted, and Congress was considering another stopgap. Check current
+    2027 began under the continuing resolution in Pub. L. 119-103, which ran
+    through December 11, 2026. A further continuing resolution, signed December 12,
+    2026, continues funding at fiscal 2026 rates through March 19, 2027; its public
+    law number and text were not yet on GovInfo as of December 14. Check current
     status.
   summary: >-
     The annual law that funds the State Department and foreign assistance,
@@ -112,13 +118,14 @@
   public_law: "119-75"
   stat: "140 Stat. 196"
   usc_titles: [10]
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
     Re-enacted each year in the Defense appropriations act; cited here as enacted
-    for fiscal year 2026. The continuing resolution for fiscal year 2027 (Pub. L.
-    119-103, through December 11, 2026) carries it forward on the prior year's
-    terms. Check current status.
+    for fiscal year 2026. The continuing resolutions for fiscal year 2027 (Pub. L.
+    119-103, through December 11, 2026, and a second one signed December 12, 2026,
+    through March 19, 2027) carry it forward on the prior year's terms. Check
+    current status.
   summary: >-
     The recurring section of the annual Defense appropriations act that lets the
     Secretary of Defense, with the approval of the Director of the Office of
@@ -143,7 +150,7 @@
   tags: [appropriations, transfer authority, reprogramming, Department of Defense, power of the purse]
   sources:
     - label: "GovInfo, Pub. L. 119-75, Division A, Sec. 8005 (140 Stat. 196)"
-      url: "https://www.govinfo.gov/link/statute/140/196"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf#page=24"
     - label: "GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)"
       url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
@@ -157,14 +164,14 @@
   public_law: "119-75"
   stat: "140 Stat. 539"
   usc_titles: [22]
-  checked: "2026-12-09"
+  checked: "2026-12-14"
   status: in-force
   status_note: >-
     Re-enacted each year in the State-foreign operations appropriations act; cited
     here as enacted for fiscal year 2026, which includes a program-by-program
-    waiver. The continuing resolution for fiscal year 2027 (Pub. L. 119-103, through
-    December 11, 2026) carries it forward on the prior year's terms. Check current
-    status.
+    waiver. The continuing resolutions for fiscal year 2027 (Pub. L. 119-103, through
+    December 11, 2026, and a second one signed December 12, 2026, through March 19,
+    2027) carry it forward on the prior year's terms. Check current status.
   summary: >-
     Bars the use of foreign assistance funds to finance assistance directly to the
     government of a country whose duly elected head of government is deposed by a
@@ -188,7 +195,7 @@
   tags: [appropriations, foreign assistance, democracy, coup, security assistance, power of the purse]
   sources:
     - label: "GovInfo, Pub. L. 119-75, Division F, Sec. 7008 (140 Stat. 539)"
-      url: "https://www.govinfo.gov/link/statute/140/539"
+      url: "https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf#page=367"
     - label: "Voice of America editorial, 'U.S. Officially Recognizes a Coup in Niger' (October 2023)"
       url: "https://editorials.voa.gov/a/u-s-officially-recognizes-a-coup-in-niger/7307902.html"
     - label: "GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)"
@@ -261,7 +268,7 @@
     than open war. Efforts to keep supporting the Contras outside appropriated
     channels led to the Iran-Contra affair, which in turn led Congress to write the
     statutory definition of covert action and tighten finding and notice rules in
-    1991 (see the [[nsa-1947]] and the [[intel-oversight-1980]]). They are a standing
+    1991, in the [[iaa-1991]], which rewrote the oversight title of the [[nsa-1947]]. They are a standing
     reference point whenever a funding limit is proposed for an intelligence or
     special operations activity.
   tags: [appropriations, funding limitation, covert action, Nicaragua, intelligence, power of the purse]

@@ -63,7 +63,7 @@
       Read for its three elements: a citizen acting without authority, correspondence
       with a foreign government, and intent to influence that government in a dispute
       with the United States, or to defeat U.S. measures.
-  further: [title10-usc, title50-usc, title22-usc, title32-usc]
+  further: [title10-usc, title50-usc, title22-usc, title32-usc, neutrality-perm-1800, neutrality-1818, title18-1948]
   cases: [curtiss-wright-1936, youngstown-1952, chadha-1983, zivotofsky-2015]
   pages: [{label: "Executive orders and signing statements", href: "../../orders-statements.qmd"}]
   terms:
@@ -323,7 +323,7 @@
       Sec. 6, which requires Congress to approve any agreement placing U.S. forces at the
       Council's disposal; none has been concluded. Compare the 1991 authorization, in
       which Congress itself authorized force to carry out a Council resolution.
-  further: [case-zablocki-1972, fms-amendments-1971, declarations-of-war, constitution-war-powers, non-detention-1971, state-auth-1983]
+  further: [case-zablocki-1972, fms-amendments-1971, declarations-of-war, constitution-war-powers, non-detention-1971, state-auth-1983, unpa-amendments-1949]
   cases: [hamdi-2004, hamdan-2006, boumediene-2008]
   terms:
     - term: AUMF
@@ -443,7 +443,7 @@
       Compare the drafting across the series: the 1982 bar turned on purpose, funds 'for
       the purpose of' overthrowing Nicaragua's government, while the 1984 version barred
       any direct or indirect support by the agencies involved in intelligence activities.
-  further: [ndaa-annual, constitution-war-powers, sec2808-milcon-1982, sec284-counterdrug-1990, cia-act-1949]
+  further: [ndaa-annual, constitution-war-powers, sec2808-milcon-1982, sec284-counterdrug-1990, cia-act-1949, deficiency-1906, general-approps-1951, title31-1982, gramm-rudman-1987, obra-1990, line-item-veto-1996, consolidated-approps-2005, gefta-2019, defense-approps-2000, continuing-resolutions]
   cases: [train-v-ny-1975]
   terms:
     - term: Authorization
@@ -620,7 +620,7 @@
       Read for the review mechanism: the agreement goes to Congress within five days,
       statutory sanctions relief is barred during the review period, and compliance is
       certified every 90 days. Compare CAATSA's review procedure for Russia.
-  further: [eo-13818, helms-burton-1996, caesar-2019, sec232-1962, trade-act-1974, aedpa-1996, fsia-1976, jasta-2016, cisada-2010, fraa-1985, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026, eo-13224, eo-13603, omnibus-trade-1988]
+  further: [eo-13818, helms-burton-1996, caesar-2019, sec232-1962, trade-act-1974, aedpa-1996, fsia-1976, jasta-2016, cisada-2010, fraa-1985, sec2808-milcon-1982, ieepa-enhancement-2007, isa-extension-2016, russia-belarus-ntr-2022, graham-sanctions-2026, eo-13224, eo-13603, omnibus-trade-1988, alien-enemies-1918, war-end-1921, rhodesian-chrome-1977, trade-agreements-1979, customs-trade-1990, uraa-1994, magnitsky-2012, combat-terrorism-1984, emergency-banking-1933, ifsa-2006, itrshra-2012]
   cases: [dames-moore-1981, learning-resources-2026, hlp-2010]
   pages: [{label: "Executive orders and signing statements", href: "../../orders-statements.qmd"}]
   terms:
@@ -738,7 +738,7 @@
       Read Secs. 4 to 6 for the tools, deletions, summaries, substitutions, and pretrial
       hearings, that let a classified case go to trial without forcing the government to
       choose between disclosure and dismissal.
-  further: [eo-12333, eo-13526, sec394-cyber-2018, sec127e-2004, fara-1938, iaa-2026, iaa-2010, 911-act-2007]
+  further: [eo-12333, eo-13526, sec394-cyber-2018, sec127e-2004, fara-1938, iaa-2026, iaa-2010, 911-act-2007, sedition-1918, comint-1950, espionage-sabotage-1954, espionage-abroad-1961, fara-amendments-1942, fara-amendments-1966, lda-1995, hloga-2007, iaa-1990, iaa-1997, iaa-2001, iaa-2014, havana-2021, crime-act-1994, friendship-1993, title18-amendments-1951]
   pages: [{label: "Title 10 and Title 50", href: "../../title10-title50.qmd"}]
   terms:
     - term: Covert action
@@ -1154,7 +1154,7 @@
       Read for the policy that preventing atrocities is a national security interest,
       and for the annual report to Congress on atrocity risks and the government's
       response.
-  further: [sec7008-coup, pda-506, millennium-challenge-2003, farra-1998, state-basic-1956, fsa-1980, state-auth-1983, state-auth-2026, nunn-lugar-1991, mutual-security-1951, smith-mundt-1948]
+  further: [sec7008-coup, pda-506, millennium-challenge-2003, farra-1998, state-basic-1956, fsa-1980, state-auth-1983, state-auth-2026, nunn-lugar-1991, mutual-security-1951, smith-mundt-1948, fraa-1972, faa-1973, faa-1974, idfaa-1975, isa-1978, foreign-missions-1982, fers-1986, foreign-ops-approps-1990, foreign-ops-approps-1991, fraa-1994, foreign-ops-approps-1997, foreign-ops-approps-1998, fraa-2000, fraa-2003, pepfar-2003, consolidated-approps-2008, consolidated-approps-2012, consolidated-approps-2022, build-act-2018, state-authorities-2017]
   pages: [{label: "Title 10 and Title 50: neighboring titles", href: "../../title10-title50.qmd#neighboring-titles"}]
   terms:
     - term: Security cooperation
@@ -1273,7 +1273,7 @@
       future, the commitment to make defensive arms available, and the requirement to
       maintain U.S. capacity to resist coercion. Arms sales to Taiwan go through the
       AECA like other sales.
-  further: [coins-2025, pda-506, usai-2016, tera-2022, eda-516, aeca-amendments-1986, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978, eo-13637, eo-13873, eo-14117, nppa-1994]
+  further: [coins-2025, pda-506, usai-2016, tera-2022, eda-516, aeca-amendments-1986, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978, eo-13637, eo-13873, eo-14117, nppa-1994, isa-1977, isa-1979, isdca-1981, eaaa-1985, isdca-1985, antiterrorism-arms-1989, cbw-1991, security-assistance-1996, security-assistance-2000, energy-policy-2005, hyde-india-2006, naval-vessel-2008, security-cooperation-2010, naval-vessel-2013, eaa-1979]
   terms:
     - term: Congressional notification
       definition: >-
@@ -1340,7 +1340,7 @@
     - q: What role does the AECA give Congress in major arms sales?
       a: Advance notice and a procedure to block a sale by joint resolution. The act also sets the purposes for which U.S. weapons may be sold and requires licenses for commercial sales. See [[aeca-1976]].
     - q: What statute did ECRA replace, and why?
-      a: The Export Administration Act of 1979, which had lapsed and was kept alive for years by emergency declarations. See [[ecra-2018]] and [[ieepa-1977]].
+      a: The [[eaa-1979]], which had lapsed and was kept alive for years by emergency declarations. See [[ecra-2018]] and [[ieepa-1977]].
     - q: What triggers the Symington and Glenn Amendments?
       a: Trading in nuclear enrichment or reprocessing technology outside international safeguards, or testing a nuclear device, which cuts off U.S. economic and military aid. See [[symington-glenn]].
     - q: Beyond takeovers, what did FIRRMA bring under review?

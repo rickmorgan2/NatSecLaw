@@ -368,6 +368,8 @@
   statutes:
     - id: constitution-war-powers
       effect: "Held the recognition power is exclusively the President's, and rejected a general reading of Curtiss-Wright's 'sole organ' language."
+    - id: fraa-2003
+      effect: "Held Sec. 214(d), which required listing Israel as the birthplace of citizens born in Jerusalem on request, an unconstitutional infringement of the President's recognition power."
   tags: [recognition, foreign affairs, executive power, Jerusalem, passports]
 
 - id: learning-resources-2026

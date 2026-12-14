@@ -30,7 +30,7 @@ An omnibus counterterrorism law passed six weeks after September 11. It widened 
 
 ## Why it matters
 
-It reshaped [FISA](fisa-1978.qmd) and the material support offenses created by [AEDPA](aedpa-1996.qmd). The bulk telephone metadata program later justified under Section 215 led directly to the [USA FREEDOM Act](usa-freedom-2015.qmd).
+It reshaped [FISA](fisa-1978.qmd) and the material support offenses: 18 U.S.C. 2339A, enacted in 1994, and 2339B, added by [AEDPA](aedpa-1996.qmd). The bulk telephone metadata program later justified under Section 215 led directly to the [USA FREEDOM Act](usa-freedom-2015.qmd).
 
 ## Current status
 
@@ -74,7 +74,7 @@ Let the President block property while an investigation is pending; when the Uni
 
 ## Where it sits
 
-- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 31 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (35 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 51 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FISA](fisa-1978.qmd), [IEEPA](ieepa-1977.qmd), [AEDPA (terrorism)](aedpa-1996.qmd).
 - **Built upon by.** [USA FREEDOM Act](usa-freedom-2015.qmd).
