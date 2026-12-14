@@ -1,5 +1,5 @@
 # Written by `Rscript R/deploy.R publish`. A change to this file starts the Pages
 # workflow (.github/workflows/pages.yml), which deploys the gh-pages branch.
-site: 222577fa6ae1e22d095b0e8ea2847018979a1675
-source: d5bfbc1
-published: 2026-12-12 20:56:29 EST
+site: c7f6566c5b1bed2ab2e88f1fef50cd9635082a3f
+source: 894d8a6
+published: 2026-12-14 18:50:34 EST
