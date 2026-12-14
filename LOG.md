@@ -4,6 +4,40 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-14
+
+### Leahy and Foreign Service Act corrections from the foreign affairs wiki (committed with this entry; not published)
+
+**Task:** Apply two shared-law corrections verified in the foreign affairs wiki (its D-003: a fix to a shared law's facts is made in both).
+
+**What changed**
+- `leahy-laws`: year 1996, not 1997. New "enacted" record for the FY1997 foreign operations act (Pub. L. 104-208, Title II, International Narcotics Control heading, 110 Stat. 3009-133), which barred counternarcotics aid to abusive units. The FY1998 record (Pub. L. 105-118) is now "amended", extending the bar to all of the act's funds. Checked against the GovInfo text of Pub. L. 104-208.
+- `fsa-1980`: up-or-out is carried forward from the Foreign Service Act of 1946 (secs. 633-634, 60 Stat. 999), not created by the 1980 act; sec. 607 (22 U.S.C. 4007) extends it to the Senior Foreign Service.
+- `natsec-wiki/CLAUDE_README.md`: inventory year; totals now 265 change records (179 from other laws).
+- Check: built 137 statute pages, 9 executive order pages, 12 case pages, 28 who's who entries, 12 study units, 331 edges, 558 source links (493 official). Links: 188 pages, 0 broken; phone: 19 pages, 0 problems.
+
+**Open threads**
+- Publish these changes (`Rscript R/deploy.R publish`); until then the live site still dates the Leahy Laws to 1997.
+- Link to the foreign affairs wiki, now live at https://rickmorgan2.github.io/foreign-affairs-wiki/, from the home or About page.
+- Both wikis are served from rickmorgan2.github.io, so they share browser storage. The foreign affairs wiki is prefixing its study-progress keys (`fa-`) so the two don't overwrite each other; this wiki's keys (`wiki-read-`, `wiki-box-`, `wiki-card-`) can stay as they are.
+- All threads in the December 11 entry stay open except the first: 83a81fa was published December 12 (see below).
+
+## 2026-12-12
+
+### Statutes tile reworded, and the December 11 edit published (committed in d5bfbc1, published in 2d77c31)
+
+**Task:** Say on the home page's Statutes tile that it covers the laws in the wiki, not any law, and publish.
+
+**What changed**
+- `natsec-wiki/index.qmd`: the tile now reads "Look up a law the wiki covers: its bottom line, key provisions, status, and official text."
+- Published with 83a81fa (the objections page without "so that staff know what to ask"). Check: 188 pages, 0 broken links; 19 phone pages, 0 problems; gh-pages 222577f. Both changes confirmed on the live site.
+
+**Why / decisions**
+- The foreign affairs wiki, built the same session in its own repository (D-022), was left out of this publish at the owner's request.
+
+**Open threads**
+- Carried into the December 14 entry above.
+
 ## 2026-12-11
 
 ### Signing-statement objections pilot, and a required-reports page parked (pilot committed in 665ef7c, published in 5be6d24; reports parked in this commit; D-032, D-033)

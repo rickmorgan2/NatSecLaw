@@ -2927,16 +2927,30 @@
     year for Taiwan.
 
 - statute: leahy-laws
+  law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1997
+  public_law: "104-208"
+  date: "1996-09-30"
+  section: "Title II, International Narcotics Control heading"
+  stat: "110 Stat. 3009-133"
+  action: enacted
+  what: >-
+    Barred the year's international narcotics control funds from any unit of a foreign
+    country's security forces that the Secretary of State had credible evidence had committed
+    gross violations of human rights, unless its government was taking steps to bring those
+    responsible to justice.
+
+- statute: leahy-laws
   law: Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1998
   public_law: "105-118"
   date: "1997-11-26"
   section: "570"
   stat: "111 Stat. 2429"
-  action: enacted
+  action: amended
   what: >-
-    Barred the year's foreign operations funds from any foreign security unit that the
-    Secretary of State had credible evidence had committed gross violations of human rights,
-    unless its government was acting to bring those responsible to justice.
+    Extended the bar from counternarcotics aid to all of the year's foreign operations funds,
+    for any foreign security unit that the Secretary of State had credible evidence had
+    committed gross violations of human rights, unless its government was acting to bring
+    those responsible to justice.
 
 - statute: leahy-laws
   law: Consolidated Appropriations Act, 2008

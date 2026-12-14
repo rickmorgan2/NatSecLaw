@@ -479,7 +479,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `fsa-1980` | Foreign Service Act of 1980 | 1980 | framework | in-force |  | 22 |
 | `state-auth-1983` | Department of State Authorization Act, Fiscal Years 1984 and 1985 | 1983 | authorizing | in-force | use-of-force | 22, 50 |
 | `fraa-1985` | Foreign Relations Authorization Act, Fiscal Years 1986 and 1987 | 1985 | authorizing | in-force | emergencies | 50 |
-| `leahy-laws` | Leahy Laws | 1997 | provision | in-force | civilian-harm, arms-technology | 10, 22 |
+| `leahy-laws` | Leahy Laws | 1996 | provision | in-force | civilian-harm, arms-technology | 10, 22 |
 | `farra-1998` | Foreign Affairs Reform and Restructuring Act of 1998 | 1998 | framework | in-force |  | 22 |
 | `millennium-challenge-2003` | Millennium Challenge Act of 2003 | 2004 | authorizing | in-force |  | 22 |
 | `jasta-2016` | Justice Against Sponsors of Terrorism Act | 2016 | provision | in-force |  | 18, 28 |
@@ -543,4 +543,4 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations, diplomacy-aid | constitution-war-powers |
 | `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies | ieepa-1977 |
 
-Totals: 137 statutes, 9 executive orders, 331 edges, 12 court cases, 28 Who's who entries, 264 change records (86 from 21 NDAAs, 178 from other laws), 83 study notes.
+Totals: 137 statutes, 9 executive orders, 331 edges, 12 court cases, 28 Who's who entries, 265 change records (86 from 21 NDAAs, 179 from other laws), 83 study notes.

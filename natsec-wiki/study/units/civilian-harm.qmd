@@ -75,7 +75,7 @@ Requires the Secretary of Defense to operate a Civilian Protection Center of Exc
 :::
 
 ::: {.reading-card .topic-diplomacy-aid data-statute="leahy-laws"}
-[Leahy Laws](../../statutes/leahy-laws.qmd) [1997]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
+[Leahy Laws](../../statutes/leahy-laws.qmd) [1996]{.reading-year} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 
 Two parallel provisions that bar U.S. assistance to any unit of a foreign security force when there is credible information that the unit committed a gross violation of human rights. They began as an appropriations rider sponsored by Senator Patrick Leahy.
 

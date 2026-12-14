@@ -31,6 +31,7 @@ From `natsec-wiki/`:
 - Commit or push only when the owner asks.
 - Edit the sources of truth (`data/`, `R/`, `assets/`, `_includes/`, the top-level `.qmd` files), never the generated `statutes/`, `cases/`, `study/units/` or `docs/`.
 - Never put the owner's email or other personal details in requests to outside services.
+- A law this wiki shares with the foreign affairs wiki (`../foreign-affairs-wiki/`) has a full entry in each; a fix to its facts is made in both (D-022).
 - End a work session with `/close-up-shop`.
 
 ## Gotchas
