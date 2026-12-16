@@ -29,7 +29,7 @@ Read these in order. Each card says what the law does and, in a study note, what
 
 A one-sentence criminal statute that bars using federal military forces to execute the laws unless the Constitution or an act of Congress expressly authorizes it.
 
-[Study note.]{.reading-note-label} Read the single sentence and its limits: it covers federal forces, not the National Guard in state status, and gives way where the Constitution or an act of Congress expressly authorizes. 10 U.S.C. 271 to 284 allow support short of direct participation in searches, seizures, and arrests.
+[Study note.]{.reading-note-label} Read the single sentence and its limits: it covers federal forces, not the National Guard in state status, and gives way where the Constitution or an act of Congress expressly authorizes. [10 U.S.C. 271 to 284](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap15.htm) allow support short of direct participation in searches, seizures, and arrests.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/20/152) (scan), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap67-sec1385.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="posse-comitatus-1878"> I have read this</label>
 :::

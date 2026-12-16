@@ -7,7 +7,7 @@
   layer: framework
   public_law: "99-433"
   stat: "100 Stat. 992"
-  usc: "10 U.S.C. 151 et seq."
+  usc: "10 U.S.C. 151 et seq., 161 et seq., 619a, 661 et seq."
   usc_path: "10/151"
   status: in-force
   status_note: In force as amended, with notable adjustments in the FY2017 defense authorization.
@@ -681,13 +681,14 @@
   significance: >-
     It is the main industrial policy statute in U.S. national security law: instead of
     restricting what leaves the country, as [[ecra-2018|export controls]] and the
-    [[coins-2025]] do, it pays to bring production back. Congress wrote it after
-    concluding that dependence on chip factories in East Asia was a defense risk, and it
-    came into the defense authorization from both chambers' bills. The 2022 amendments
+    [[coins-2025]] do, it pays to bring production back. It came into the defense authorization
+    from both chambers' bills, as some members raised concerns about competition with China
+    and about whether domestic manufacturing could meet security needs. The 2022 amendments
     tied the money to limits on expansion in China, and the [[sec5949-chips-2022]]
-    later barred federal purchases of chips from named Chinese makers. Supporters credit
-    it with a wave of announced factories; critics question the cost per job, the pace of
-    awards, and since 2025 whether the government should hold equity in a recipient.
+    later barred federal purchases of chips from named Chinese makers. Issues before
+    Congress, according to the Congressional Research Service, include the pace of awards,
+    the supply of workers, older-generation chips, and the government's equity stake in a
+    recipient.
   tags: [semiconductors, industrial policy, supply chains, China, Commerce Department, CHIPS]
   sources:
     - label: "Congressional Research Service, Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress (R49031, July 14, 2026)"
@@ -728,8 +729,7 @@
     - "Sec. 107 (26 U.S.C. 48D): an advanced manufacturing investment credit of 25 percent, now 35 percent, of investment in facilities that make semiconductors or semiconductor manufacturing equipment, payable as a refund. It is denied to foreign entities of concern and recaptured if the taxpayer materially expands manufacturing in a country of concern within 10 years."
     - "Division B, the Research and Development, Competition, and Innovation Act: authorizations for the National Science Foundation, including a new technology directorate, the Energy Department's Office of Science, and the National Institute of Standards and Technology, and regional technology hubs."
   significance: >-
-    It turned an unfunded authorization into the largest federal industrial subsidy in
-    decades, and it made the money a tool of China policy: both the grants and the tax
+    It put money behind an unfunded authorization, and it made the money a tool of China policy: both the grants and the tax
     credit are lost if a recipient expands advanced chip production in China. Because the
     appropriations were written into the act, the program has not depended on the annual
     appropriations acts, and Congress now faces what follows when they end. The tax
@@ -759,7 +759,7 @@
     In force. One of its three exemptions applied only to projects that had begun by
     December 31, 2024; the other two have no end date.
   summary: >-
-    Exempted most semiconductor projects that receive federal incentives from federal
+    Exempted many semiconductor projects that receive federal incentives from federal
     environmental review. It amended the [[chips-2021]] so that a CHIPS award is not, by
     itself, a major federal action under the National Environmental Policy Act. The act
     keeps the year of its introduction in its name; it was signed on October 2, 2024.
@@ -770,12 +770,16 @@
     - "New Sec. 9909(e): Commerce may rely on earlier federal, state, or tribal studies in a review."
   significance: >-
     It is an example of Congress trading environmental procedure for speed in a program
-    it treats as a security priority. Chipmakers and both parties' sponsors said reviews
-    could delay factories by years after awards were announced; environmental groups and
-    some House members objected that the exemptions removed public scrutiny of plants that
-    use large amounts of water and hazardous chemicals. The Senate passed it in December
+    it treats as a security priority. The
+    Congressional Research Service reports that some observers called environmental review
+    a bottleneck for manufacturing projects, and that residents near several funded sites
+    have raised concerns about wetlands, wastewater, and chemicals. A project that needs
+    another federal permit can still require review, as Micron's New York plant did. The Senate passed it in December
     2023 and the House in September 2024.
   tags: [semiconductors, environmental review, NEPA, permitting, CHIPS]
+  sources:
+    - label: "Congressional Research Service, Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress (R49031, July 14, 2026)"
+      url: "https://www.congress.gov/crs-product/R49031"
 
 - id: sec5949-chips-2022
   title: Prohibition on Certain Semiconductor Products and Services (FY2023 NDAA, Sec. 5949)

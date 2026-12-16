@@ -6,6 +6,21 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ## 2026-12-15
 
+### Bio edits, and code-link gaps the second audit left (committed and published with this entry; D-035)
+
+**Task:** The owner asked for three wording changes to the bio on About. Two pieces of the second audit, noticed but not finished before it was published, were completed in the same pass.
+
+**What changed**
+- `about.qmd`: dropped "Army combat veteran" and the sentence on Reserve service; added the Ph.D.'s focus, "international relations and conflict studies" (the owner's wording); said the FEWS NET and USAID roles were as a contractor, as the resume does; corrected which entries were written from enacted text (the roughly 80 added December 14 and 15).
+- Code links that did not reach the sections the study notes say to read: `caatsa-2017` (added 22 U.S.C. 9501 et seq., which holds Secs. 216 and 231), `goldwater-nichols-1986` (added 10 U.S.C. 161 et seq., 619a, and 661 et seq.), `dta-2005` (now the whole chapter), `patriot-2001` (had no code cite; now 50 U.S.C. 1804, 1823, 1861). The Posse Comitatus note links 10 U.S.C. chapter 15.
+- Sentences written from memory on the CHIPS, Building Chips, reconciliation, and Case-Church pages were cut or replaced with points sourced to CRS R49031 and RL33803.
+
+**What failed**
+- The publish summary of December 15 said the codified-link fix was complete. It covered ranges but had not been compared with the study notes; a script that resolves each cited section and tests it against the page's links found the gaps.
+
+**Open threads**
+- As in the next entry. The script compares only sections cited by U.S. Code number; notes that cite an act's own section numbers were read by eye.
+
 ### Second audit, CHIPS and Food for Peace pages, codified links, new layout, author page, and flagged decisions (committed and published with this entry; D-035, D-036, D-037, D-038)
 
 **Task:** The owner is starting to share the site under his name and said it has to be correct. He asked for the CHIPS Act and related laws, Food for Peace, a full accuracy and currency check, flags on earlier decisions that limit the wiki, a fresh look at the layout, an author section with his resume and email, and a fix for codified links that opened only one section. He then asked that every flagged decision be addressed.

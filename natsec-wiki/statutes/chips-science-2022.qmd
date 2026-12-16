@@ -30,7 +30,7 @@ Paid for the semiconductor programs of the [CHIPS for America Act](chips-2021.qm
 
 ## Why it matters
 
-It turned an unfunded authorization into the largest federal industrial subsidy in decades, and it made the money a tool of China policy: both the grants and the tax credit are lost if a recipient expands advanced chip production in China. Because the appropriations were written into the act, the program has not depended on the annual appropriations acts, and Congress now faces what follows when they end. The tax credit has no dollar cap. Debate continues over extending the credit, the administration's renegotiation of awards since 2025, and whether tariffs under [Section 232](sec232-1962.qmd) should replace subsidies.
+It put money behind an unfunded authorization, and it made the money a tool of China policy: both the grants and the tax credit are lost if a recipient expands advanced chip production in China. Because the appropriations were written into the act, the program has not depended on the annual appropriations acts, and Congress now faces what follows when they end. The tax credit has no dollar cap. Debate continues over extending the credit, the administration's renegotiation of awards since 2025, and whether tariffs under [Section 232](sec232-1962.qmd) should replace subsidies.
 
 ## Current status
 

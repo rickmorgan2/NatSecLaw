@@ -91,7 +91,7 @@ Known as the McCain Amendment, it prohibits cruel, inhuman, or degrading treatme
 
 [Study note.]{.reading-note-label} Read Secs. 1002 and 1003: the Army Field Manual limit on Defense Department interrogations, extended to every agency in 2015, and the ban on cruel, inhuman, or degrading treatment wherever a person is held.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/109/public/148), [readable text](https://www.govinfo.gov/content/pkg/PLAW-109publ148/html/PLAW-109publ148.htm#:~:text=Page%20119%20STAT.%202739), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap21D-sec2000dd.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dta-2005"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/109/public/148), [readable text](https://www.govinfo.gov/content/pkg/PLAW-109publ148/html/PLAW-109publ148.htm#:~:text=Page%20119%20STAT.%202739), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap21D.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="dta-2005"> I have read this</label>
 :::
 
 ## How they connect

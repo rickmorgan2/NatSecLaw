@@ -5,11 +5,11 @@ subtitle: "Who wrote it, who it is for, what it covers, how entries are organize
 
 ## About the author
 
-Rick Morgan, Ph.D., is an Army combat veteran and political scientist who works on national security, conflict prevention, foreign assistance, and democratic governance. For more than a decade he advised U.S. government decision-makers on conflict, fragile states, and democratic backsliding. He was most recently a senior conflict and stability advisor with FEWS NET, the famine early warning network funded by USAID, and before that a conflict data scientist in USAID's Center for Conflict and Violence Prevention, where he co-led conflict assessments in Liberia and Kosovo and briefed ambassadors and embassy leadership on what they found. Several laws in this wiki ran through that work, among them the [Global Fragility Act](statutes/gfa-2019.qmd) and the [Elie Wiesel Genocide and Atrocities Prevention Act](statutes/wiesel-2018.qmd).
+Rick Morgan, Ph.D., is a political scientist who works on national security, conflict prevention, foreign assistance, and democratic governance. For more than a decade he advised U.S. government decision-makers on conflict, fragile states, and democratic backsliding. Working as a contractor, he was most recently a senior conflict and stability advisor with FEWS NET, the famine early warning network funded by USAID, and before that a conflict data scientist in USAID's Center for Conflict and Violence Prevention, where he co-led conflict assessments in Liberia and Kosovo and briefed ambassadors and embassy leadership on what they found. Several laws in this wiki ran through that work, among them the [Global Fragility Act](statutes/gfa-2019.qmd) and the [Elie Wiesel Genocide and Atrocities Prevention Act](statutes/wiesel-2018.qmd).
 
-Before USAID he was a postdoctoral research fellow at the Varieties of Democracy (V-Dem) Institute at the University of Gothenburg, where he helped build forecasts of which countries were at risk of democratic breakdown. He holds a Ph.D. in political science from Emory University. His dissertation, based on a field survey in India, found that armed security patrols built civilians' support for the government in one insurgency and eroded it in another.
+Before USAID he was a postdoctoral research fellow at the Varieties of Democracy (V-Dem) Institute at the University of Gothenburg, where he helped build forecasts of which countries were at risk of democratic breakdown. He holds a Ph.D. in political science from Emory University, focusing on international relations and conflict studies. His dissertation, based on a field survey in India, found that armed security patrols built civilians' support for the government in one insurgency and eroded it in another.
 
-He served twelve years in the U.S. Army Reserve, from 1999 to 2011, with deployments to Afghanistan, Iraq, and Qatar. In 2007 and 2008 he led a tactical psychological operations team in Kunar Province, Afghanistan, and was awarded the Bronze Star. He has met the laws in this wiki from both ends: as a soldier serving under them, and as an analyst writing for the officials who carry them out.
+In 2007 and 2008 he led a tactical psychological operations team in Kunar Province, Afghanistan, and was awarded the Bronze Star. He has met the laws in this wiki from both ends: as a soldier serving under them, and as an analyst writing for the officials who carry them out.
 
 ::: {.contact-links}
 [Résumé (PDF)](assets/Rick_Morgan_Resume.pdf) · [rick.morgan2@gmail.com](mailto:rick.morgan2@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rick-morgan2)
@@ -89,7 +89,7 @@ Each statute page shows when it was last checked. The whole wiki was reviewed on
 - Every link to the U.S. Code was opened to confirm that it leads to the section or chapter cited.
 - Every executive order's citation and status was compared with the Federal Register.
 - Every entry was read again, and statements that raised a question were checked against the enacted text, the U.S. Code, the opinion, or a Congressional Research Service report.
-- Entries added since December 9, 2026, about 80 of them, were written from the enacted text on GovInfo.
+- The roughly 80 entries added on December 14 and 15 were written from the enacted text on GovInfo.
 
 Not every section number and description in the older entries has been compared line by line with the primary text. Those entries were written from reference knowledge and corrected where a check found an error.
 

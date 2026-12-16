@@ -50,7 +50,7 @@ Congress has declared war eleven times, in five conflicts: the War of 1812, the 
 
 Two acts passed six days apart. The first let the President call out state militias to repel invasion, suppress insurrection, and enforce federal law. The second required the states to enroll and organize a militia of adult male citizens.
 
-[Study note.]{.reading-note-label} Read for the conditions Congress put on the first calling-forth power, such as the proclamation ordering insurgents to disperse. That requirement survives in today's Insurrection Act (10 U.S.C. 254), which you meet in Unit 9.
+[Study note.]{.reading-note-label} Read for the conditions Congress put on the first calling-forth power, such as the proclamation ordering insurgents to disperse. That requirement survives in today's [Insurrection Act](../../statutes/insurrection-1807.qmd) (10 U.S.C. 254), which you meet in Unit 9.
 
 [Read it: [enacted text](https://www.govinfo.gov/link/statute/1/264) (scan), [readable text](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/2nd_Congress/1st_Session/Chapter_28), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap12-sec246.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="militia-acts-1792"> I have read this</label>
 :::

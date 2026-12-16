@@ -31,7 +31,7 @@ Created the federal programs that subsidize semiconductor manufacturing and rese
 
 ## Why it matters
 
-It is the main industrial policy statute in U.S. national security law: instead of restricting what leaves the country, as [export controls](ecra-2018.qmd) and the [COINS Act (outbound investment)](coins-2025.qmd) do, it pays to bring production back. Congress wrote it after concluding that dependence on chip factories in East Asia was a defense risk, and it came into the defense authorization from both chambers' bills. The 2022 amendments tied the money to limits on expansion in China, and the [Sec. 5949 chip ban](sec5949-chips-2022.qmd) later barred federal purchases of chips from named Chinese makers. Supporters credit it with a wave of announced factories; critics question the cost per job, the pace of awards, and since 2025 whether the government should hold equity in a recipient.
+It is the main industrial policy statute in U.S. national security law: instead of restricting what leaves the country, as [export controls](ecra-2018.qmd) and the [COINS Act (outbound investment)](coins-2025.qmd) do, it pays to bring production back. It came into the defense authorization from both chambers' bills, as some members raised concerns about competition with China and about whether domestic manufacturing could meet security needs. The 2022 amendments tied the money to limits on expansion in China, and the [Sec. 5949 chip ban](sec5949-chips-2022.qmd) later barred federal purchases of chips from named Chinese makers. Issues before Congress, according to the Congressional Research Service, include the pace of awards, the supply of workers, older-generation chips, and the government's equity stake in a recipient.
 
 ## Current status
 

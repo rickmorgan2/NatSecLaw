@@ -108,7 +108,7 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 | [Naval Vessel Transfer Act (2013)](naval-vessel-2013.qmd){.subj} | 2014 | 22 U.S.C. 2776, 2321j | In force |
 | [State Dept. Authorities Act (2017)](state-authorities-2017.qmd){.subj} | 2016 | 22 U.S.C. 4010 | In force |
 | [Global Magnitsky Act](glomag-2016.qmd){.subj} | 2016 | 22 U.S.C. 10101 et seq. | In force |
-| [CAATSA](caatsa-2017.qmd){.subj} | 2017 | 22 U.S.C. 9401 et seq. | In force |
+| [CAATSA](caatsa-2017.qmd){.subj} | 2017 | 22 U.S.C. 9401 et seq., 9501 et seq. | In force |
 | [Women, Peace & Security Act](wps-2017.qmd){.subj} | 2017 | 22 U.S.C. 2152j et seq. | In force |
 | [BUILD Act (2018)](build-act-2018.qmd){.subj} | 2018 | 22 U.S.C. 9601 et seq. | In force |
 | [Caesar Act](caesar-2019.qmd){.subj} | 2019 | 22 U.S.C. 8791 note | Repealed |

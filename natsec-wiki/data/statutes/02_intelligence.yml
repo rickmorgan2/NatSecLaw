@@ -226,6 +226,7 @@
   layer: authorizing
   public_law: "107-56"
   stat: "115 Stat. 272"
+  usc: "50 U.S.C. 1804, 1823, 1861"
   usc_titles: [50, 18, 31]
   status: partly-expired
   status_note: >-

@@ -29,7 +29,7 @@ The 2025 tax and spending law passed through budget reconciliation. For national
 
 ## Why it matters
 
-It shows a second road for defense money. Reconciliation needs only a simple majority in the Senate, so Title II reached the Defense Department without the 60 votes the [Defense appropriations (annual)](defense-approps-annual.qmd) usually needs and without the detailed tables of the [NDAA](ndaa-annual.qmd). Because it sits outside the annual acts, the money does not carry their funding tables and conditions. Its change to the tax credit is the only amendment so far to the funding side of the [CHIPS and Science Act](chips-science-2022.qmd).
+It shows a second road for defense money. Reconciliation needs only a simple majority in the Senate, so Title II reached the Defense Department without the 60 votes the [Defense appropriations (annual)](defense-approps-annual.qmd) usually needs and without the detailed tables of the [NDAA](ndaa-annual.qmd). Because it sits outside the annual acts, the money does not carry their funding tables and conditions. It also raised the tax credit created by the [CHIPS and Science Act](chips-science-2022.qmd).
 
 ## Current status
 

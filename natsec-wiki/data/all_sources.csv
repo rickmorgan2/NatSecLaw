@@ -54,8 +54,10 @@ Statute,BUILD Act (2018),Readable text,GovInfo web page,https://www.govinfo.gov/
 Statute,Building Chips in America Act,"Current U.S. Code (GovInfo, official)",15 U.S.C. 4652,https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap72A-sec4652.htm,TRUE
 Statute,Building Chips in America Act,"Current U.S. Code (GovInfo, official)",15 U.S.C. 4659,https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap72A-sec4659.htm,TRUE
 Statute,Building Chips in America Act,"Enacted text (GovInfo, official)",Pub. L. 118-105,https://www.govinfo.gov/link/plaw/118/public/105,TRUE
+Statute,Building Chips in America Act,Official government source,"Congressional Research Service, Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress (R49031, July 14, 2026)",https://www.congress.gov/crs-product/R49031,TRUE
 Statute,Building Chips in America Act,Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-118publ105/html/PLAW-118publ105.htm#:~:text=Page%20138%20STAT.%201587,TRUE
 Statute,CAATSA,"Current U.S. Code (GovInfo, official)",22 U.S.C. 9401 et seq.,https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap101.htm,TRUE
+Statute,CAATSA,"Current U.S. Code (GovInfo, official)",22 U.S.C. 9501 et seq.,https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap102.htm,TRUE
 Statute,CAATSA,"Enacted text (GovInfo, official)",Pub. L. 115-44,https://www.govinfo.gov/link/plaw/115/public/44,TRUE
 Statute,CAATSA,Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-115publ44/html/PLAW-115publ44.htm#:~:text=Page%20131%20STAT.%20886,TRUE
 Statute,Caesar Act,"Current U.S. Code (GovInfo, official)",22 U.S.C. 8791 note,https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap94-subchapVII-sec8791.htm,TRUE
@@ -199,7 +201,7 @@ Statute,Defense Production Act,Secondary or status source,"CRS IN12484, Reauthor
 Statute,Defense Production Act,Secondary or status source,"Government Executive, Government shutdown averted after Senate passes stopgap funding bill (December 2026)",https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/,FALSE
 Statute,Defense Production Act,Secondary or status source,"NBC News, Trump signs short-term funding bill, averting a government shutdown (December 12, 2026)",https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838,FALSE
 Statute,Defense Production Act,Secondary or status source,"Breaking Defense, House appropriators propose funding stopgap with $2B boost for DoD cyber, AI (December 2026)",https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/,FALSE
-Statute,Detainee Treatment Act,"Current U.S. Code (GovInfo, official)",42 U.S.C. 2000dd,https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap21D-sec2000dd.htm,TRUE
+Statute,Detainee Treatment Act,"Current U.S. Code (GovInfo, official)",42 U.S.C. 2000dd et seq.,https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap21D.htm,TRUE
 Statute,Detainee Treatment Act,"Enacted text (GovInfo, official)",Pub. L. 109-148,https://www.govinfo.gov/link/plaw/109/public/148,TRUE
 Statute,Detainee Treatment Act,Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-109publ148/html/PLAW-109publ148.htm#:~:text=Page%20119%20STAT.%202739,TRUE
 Statute,Export Administration Act (1979),"Enacted text (GovInfo, official)",93 Stat. 503,https://www.govinfo.gov/link/statute/93/503,TRUE
@@ -358,6 +360,9 @@ Statute,Global Magnitsky Act,"Current U.S. Code (GovInfo, official)",22 U.S.C. 1
 Statute,Global Magnitsky Act,"Enacted text (GovInfo, official)",Pub. L. 114-328,https://www.govinfo.gov/link/plaw/114/public/328,TRUE
 Statute,Global Magnitsky Act,Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202533,TRUE
 Statute,Goldwater-Nichols Act,"Current U.S. Code (GovInfo, official)",10 U.S.C. 151 et seq.,https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap5.htm,TRUE
+Statute,Goldwater-Nichols Act,"Current U.S. Code (GovInfo, official)",10 U.S.C. 161 et seq.,https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6.htm,TRUE
+Statute,Goldwater-Nichols Act,"Current U.S. Code (GovInfo, official)",10 U.S.C. 619a,https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partII-chap36-subchapII-sec619a.htm,TRUE
+Statute,Goldwater-Nichols Act,"Current U.S. Code (GovInfo, official)",10 U.S.C. 661 et seq.,https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partII-chap38.htm,TRUE
 Statute,Goldwater-Nichols Act,"Enacted text (GovInfo, official)",100 Stat. 992,https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=1,TRUE
 Statute,Goldwater-Nichols Act,Readable text,10 U.S.C. ch. 5 (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap5.htm,TRUE
 Statute,Goldwater-Nichols Act,Readable text,10 U.S.C. ch. 6 (GovInfo),https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6.htm,TRUE
@@ -553,6 +558,9 @@ Statute,1988 trade act,"Current U.S. Code (GovInfo, official)",19 U.S.C. 2901 et
 Statute,1988 trade act,"Enacted text (GovInfo, official)",102 Stat. 1107,https://www.govinfo.gov/link/statute/102/1107,TRUE
 Statute,Protect America Act,"Enacted text (GovInfo, official)",Pub. L. 110-55,https://www.govinfo.gov/link/plaw/110/public/55,TRUE
 Statute,Protect America Act,Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-110publ55/html/PLAW-110publ55.htm#:~:text=Page%20121%20STAT.%20552,TRUE
+Statute,USA PATRIOT Act,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1804,https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap36-subchapI-sec1804.htm,TRUE
+Statute,USA PATRIOT Act,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1823,https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap36-subchapII-sec1823.htm,TRUE
+Statute,USA PATRIOT Act,"Current U.S. Code (GovInfo, official)",50 U.S.C. 1861,https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap36-subchapIV-sec1861.htm,TRUE
 Statute,USA PATRIOT Act,"Enacted text (GovInfo, official)",Pub. L. 107-56,https://www.govinfo.gov/link/plaw/107/public/56,TRUE
 Statute,USA PATRIOT Act,Readable text,GovInfo web page,https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20272,TRUE
 Statute,Presidential drawdown (Sec. 506),"Current U.S. Code (GovInfo, official)",22 U.S.C. 2318,https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partII-sec2318.htm,TRUE

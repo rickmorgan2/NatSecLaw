@@ -41,7 +41,7 @@ An omnibus counterterrorism law passed six weeks after September 11. It widened 
 
 [Study note.]{.reading-note-label} Read Secs. 215 and 218 for what they did to FISA: orders for 'any tangible things', and the 'significant purpose' test. Section 215 became the basis for bulk collection of telephone records, which the USA FREEDOM Act ended.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/56), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20272)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="patriot-2001"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/107/public/56), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20272), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap36-subchapI-sec1804.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="patriot-2001"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="fisa-amendments-2008"}

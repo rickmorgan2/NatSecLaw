@@ -106,12 +106,12 @@ The 1949 provisions moved into [Title 10](title10-usc.qmd): those on the Joint C
 | [DoD Reorganization Act (1958)](dod-reorg-1958.qmd){.subj} | 1958 | 10 U.S.C. 113, 162, 164 | In force |
 | [NDAA (annual)](ndaa-annual.qmd){.subj} | 1961 | Title 10 U.S.C. (various) | In force |
 | [Section 2808 (construction)](sec2808-milcon-1982.qmd){.subj} | 1982 | 10 U.S.C. 2808 | In force |
-| [Goldwater-Nichols Act](goldwater-nichols-1986.qmd){.subj} | 1986 | 10 U.S.C. 151 et seq. | In force |
+| [Goldwater-Nichols Act](goldwater-nichols-1986.qmd){.subj} | 1986 | 10 U.S.C. 151 et seq., 161 et seq., 619a, 661 et seq. | In force |
 | [Nunn-Cohen Amendment](nunn-cohen-1986.qmd){.subj} | 1986 | 10 U.S.C. 167 | In force |
 | [Section 284 (counterdrug)](sec284-counterdrug-1990.qmd){.subj} | 1990 | 10 U.S.C. 284; 10 U.S.C. 124 | In force |
 | [Leahy Laws](leahy-laws.qmd){.subj} | 1996 | 22 U.S.C. 2378d; 10 U.S.C. 362 | In force |
 | [Section 127e](sec127e-2004.qmd){.subj} | 2004 | 10 U.S.C. 127e | In force |
-| [Detainee Treatment Act](dta-2005.qmd){.subj} | 2005 | 42 U.S.C. 2000dd | In force |
+| [Detainee Treatment Act](dta-2005.qmd){.subj} | 2005 | 42 U.S.C. 2000dd et seq. | In force |
 | [Military Commissions Act](mil-commissions-2006.qmd){.subj} | 2006 | 10 U.S.C. 948a-950t | In force |
 | [Ukraine Security Assistance Initiative](usai-2016.qmd){.subj} | 2015 | NA | In force |
 | [Security Cooperation (Ch. 16)](seccoop-2016.qmd){.subj} | 2016 | 10 U.S.C. 301-386 | In force |

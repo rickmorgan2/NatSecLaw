@@ -18,7 +18,7 @@ cite: Pub. L. 118-105; 138 Stat. 1587; 15 U.S.C. 4652, 4659
 :::
 ::::
 
-Exempted most semiconductor projects that receive federal incentives from federal environmental review. It amended the [CHIPS for America Act](chips-2021.qmd) so that a CHIPS award is not, by itself, a major federal action under the National Environmental Policy Act. The act keeps the year of its introduction in its name; it was signed on October 2, 2024.
+Exempted many semiconductor projects that receive federal incentives from federal environmental review. It amended the [CHIPS for America Act](chips-2021.qmd) so that a CHIPS award is not, by itself, a major federal action under the National Environmental Policy Act. The act keeps the year of its introduction in its name; it was signed on October 2, 2024.
 
 ## Key provisions
 
@@ -29,7 +29,7 @@ Exempted most semiconductor projects that receive federal incentives from federa
 
 ## Why it matters
 
-It is an example of Congress trading environmental procedure for speed in a program it treats as a security priority. Chipmakers and both parties' sponsors said reviews could delay factories by years after awards were announced; environmental groups and some House members objected that the exemptions removed public scrutiny of plants that use large amounts of water and hazardous chemicals. The Senate passed it in December 2023 and the House in September 2024.
+It is an example of Congress trading environmental procedure for speed in a program it treats as a security priority. The Congressional Research Service reports that some observers called environmental review a bottleneck for manufacturing projects, and that residents near several funded sites have raised concerns about wetlands, wastewater, and chemicals. A project that needs another federal permit can still require review, as Micron's New York plant did. The Senate passed it in December 2023 and the House in September 2024.
 
 ## Current status
 
@@ -85,6 +85,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.
 
+- Official government source: [Congressional Research Service, Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress (R49031, July 14, 2026)](https://www.congress.gov/crs-product/R49031)
 
 Tags: semiconductors, environmental review, NEPA, permitting, CHIPS
 

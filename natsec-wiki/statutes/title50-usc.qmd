@@ -69,7 +69,7 @@ In force. It is not positive law: it is an editorial compilation of separate sta
 | [Iran Sanctions Act](iran-sanctions-1996.qmd){.subj} | 1996 | 50 U.S.C. 1701 note | In force |
 | [Intelligence Authorization (FY2001)](iaa-2001.qmd){.subj} | 2000 | 50 U.S.C. 3355 | In force |
 | [2001 AUMF](aumf-2001.qmd){.subj} | 2001 | 50 U.S.C. 1541 note | In force |
-| [USA PATRIOT Act](patriot-2001.qmd){.subj} | 2001 | NA | Partly expired |
+| [USA PATRIOT Act](patriot-2001.qmd){.subj} | 2001 | 50 U.S.C. 1804, 1823, 1861 | Partly expired |
 | [2002 Iraq AUMF](aumf-iraq-2002.qmd){.subj} | 2002 | 50 U.S.C. 1541 note | Repealed |
 | [IRTPA](irtpa-2004.qmd){.subj} | 2004 | 50 U.S.C. 3023 et seq. | In force |
 | [Iran Freedom Support Act (2006)](ifsa-2006.qmd){.subj} | 2006 | 50 U.S.C. 1701 note | In force |
