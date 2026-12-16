@@ -17,47 +17,56 @@ in_flux  <- sum(grepl("Check current status", statutes$status_note))
 
 ```{r}
 #| results: asis
+changes  <- load_changes(statutes = statutes)
+core_n   <- length(unique(unlist(purrr::map(units, "core"))))
 cat(
-  "The federal laws and Supreme Court decisions that decide how the United States goes to war, gathers intelligence, ",
-  "arms and aids other countries, imposes sanctions, and pays for all of it, along with the constitutional powers they rest on. ",
-  "It covers ", sum(!statutes$is_order), " statutes, ", nrow(cases), " cases, and ", sum(statutes$is_order),
-  " executive orders that carry out those statutes or fill gaps they leave. ",
-  "Every entry links to its official text, and the [knowledge graph](graph.qmd) maps the ", nrow(edges),
-  " recorded connections among them. Regulations and lower-court rulings appear only where they help explain a statute or case.\n\n",
+  "This guide explains the federal laws that decide how the United States goes to war, gathers intelligence, ",
+  "arms and aids other countries, imposes sanctions, protects its technology, and pays for all of it. ",
+  "Each law has a page that leads with what it does, cites it precisely, says whether it is still in force, ",
+  "and links to the official text.\n\n",
+  "[By [Rick Morgan, Ph.D.](about.qmd#about-the-author) Reviewed ", long_date(wiki_reviewed),
+  ". [What was checked, and how](about.qmd#accuracy-and-limits).]{.byline}\n\n",
   sep = ""
 )
 
-# one card per way into the site
+# one card per way into the site, in the order most readers need them
 door <- \(href, title, count, text) paste0(
   "<a class=\"door\" href=\"", href, "\"><span class=\"door-title\">", title, "</span>",
   if (nzchar(count)) paste0("<span class=\"door-count\">", count, "</span>"),
   "<span class=\"door-text\">", text, "</span></a>"
 )
 cat(
+  "## Start here",
+  "",
   "```{=html}",
   "<nav class=\"doors\" aria-label=\"Main sections\">",
-  door("statutes/index.html", "Statutes", paste(sum(!statutes$is_order), "laws"),
-       "Look up a law the wiki covers: its bottom line, key provisions, status, and official text. Filter by topic, layer, status, or code title."),
-  door("cases/index.html", "Court cases", paste(nrow(cases), "decisions"),
-       "The Supreme Court decisions that define how the statutes work, each with the question before the Court and the holding."),
-  door("ndaa.html", "The NDAA", paste(length(unique(stats::na.omit(load_changes(statutes = statutes)$fy))), "acts traced"),
-       "How the annual defense authorization is drafted and enacted, how to trace a provision to its source, and what each act changed in these laws."),
-  door("study/index.html", "Study guide", paste(length(units), "units"),
-       "A path through the field for newcomers, with key terms, review questions, Issues for Congress, and flashcards."),
-  door("whos-who.html", "Who's who", paste(length(insts), "entries"),
-       "The committees, agencies, and courts that recur across the wiki, and what each one does."),
-  door("in-flux.html", "Laws in flux", paste(in_flux, "laws"),
+  door("statutes/index.html", "Look up a law", paste0(sum(!statutes$is_order), " laws, ", core_n, " of them core readings"),
+       "Each law's bottom line, key provisions, status, later changes, and official text. Filter by topic, layer, status, or code title."),
+  door("in-flux.html", "See what is changing", paste(in_flux, "laws in flux"),
        "Sunsets, lapses, pending reauthorizations, and litigation: the statuses to confirm before relying on them."),
+  door("ndaa.html", "Follow the NDAA", paste(length(unique(stats::na.omit(changes$fy))), "acts traced"),
+       "How the annual defense authorization is drafted and enacted, how to trace a provision to its source, and what each act changed in these laws."),
+  door("study/index.html", "Learn the field", paste(length(units), "units"),
+       "A path through the field for newcomers, with reading notes, key terms, review questions, Issues for Congress, and flashcards."),
+  door("cases/index.html", "Read the court cases", paste(nrow(cases), "decisions"),
+       "The Supreme Court decisions that define how the statutes work, each with the question before the Court and the holding."),
+  door("whos-who.html", "Find who does what", paste(length(insts), "entries"),
+       "The committees, agencies, and courts that recur across the wiki, and the laws behind each one."),
   "</nav>",
   "```",
+  "",
+  paste0("Also here: the [knowledge graph](graph.qmd), a map of the ", nrow(edges),
+         " recorded connections among the laws; [executive orders and signing statements](orders-statements.qmd), with pages for ",
+         sum(statutes$is_order), " orders; [Title 10 and Title 50](title10-title50.qmd), on the line between military and intelligence authority; ",
+         "and the [glossary](study/glossary.qmd)."),
   "",
   sep = "\n"
 )
 ```
 
-## What this guide covers
+## Browse by topic {#what-this-guide-covers}
 
-The laws are sorted into ten topics, in the order the study guide teaches them. A law can sit under more than one topic: the National Security Act of 1947, for example, built both the defense establishment and the CIA. Each topic below links to its key laws, every statute under it, the study units that teach it, and the court cases decided in it.
+The laws are sorted into eleven topics, in the order the study guide teaches them. A law can sit under more than one topic: the National Security Act of 1947, for example, built both the defense establishment and the CIA. Each topic below links to its key laws, every statute under it, the study units that teach it, and the court cases decided in it.
 
 ```{r}
 #| results: asis
@@ -84,6 +93,10 @@ for (d in topics) {
   )
 }
 ```
+
+## What is and is not here
+
+The wiki covers federal statutes, the appropriations that fund them, Supreme Court decisions, and a short list of executive orders. Regulations, treaties, Defense Department instructions, and lower-court rulings appear only where they help explain a statute or case. It is a reference and a study guide, not legal advice: [About](about.qmd) explains who wrote it, what was verified, and how to report an error.
 
 ## Using the site
 

@@ -3225,3 +3225,103 @@
   what: >-
     Pub. L. 119-103 extended the act (sec. 111(a)) from September 30, 2026 to December 11,
     2026.
+
+- statute: dpa-1950
+  by: continuing-resolutions
+  section: "Div. E, sec. 110"
+  date: "2026-12-12"
+  action: extended
+  what: >-
+    The continuing resolution signed December 12, 2026 (H.R. 1520) extended the act's expiring
+    authorities (sec. 717(a)) from December 11, 2026 to September 30, 2027.
+
+- statute: cisa-2015
+  by: continuing-resolutions
+  section: "Div. E, sec. 105"
+  date: "2026-12-12"
+  action: extended
+  what: >-
+    The continuing resolution signed December 12, 2026 (H.R. 1520) extended the act (sec.
+    111(a)) from December 11, 2026 to March 19, 2027.
+
+- statute: chips-2021
+  by: ndaa-annual
+  fy: 2021
+  section: "9901-9908"
+  stat: "134 Stat. 4843"
+  action: enacted
+  what: >-
+    Enacted the CHIPS for America Act as Title XCIX of Division H: Commerce incentives for
+    semiconductor factories, Defense and Commerce research programs, and a multilateral
+    fund, all subject to later appropriations.
+  route: both
+  route_note: >-
+    The House bill (secs. 1821 to 1825) and the Senate amendment (secs. 1094 to 1099) had
+    similar provisions. The House receded with an amendment.
+
+- statute: chips-2021
+  by: chips-science-2022
+  section: "102-103"
+  stat: "136 Stat. 1372"
+  action: amended
+  what: >-
+    Appropriated the money for the title's programs (sec. 102) and amended it (sec. 103):
+    assistance for materials, equipment, and mature technology nodes, the 10-year limit on
+    expanding manufacturing in China and other countries of concern, and a new Sec. 9909
+    on Commerce's authority to make awards.
+
+- statute: chips-2021
+  by: building-chips-2024
+  section: "2"
+  stat: "138 Stat. 1587"
+  action: amended
+  what: >-
+    Added Sec. 9902(h) and Sec. 9909(c) to (f), which exempt most assisted projects from
+    review under the National Environmental Policy Act and make Commerce the lead agency
+    for the rest.
+
+- statute: chips-science-2022
+  by: reconciliation-2025
+  section: "70308"
+  stat: "139 Stat. 201"
+  action: amended
+  what: >-
+    Raised the advanced manufacturing investment credit (26 U.S.C. 48D) from 25 to 35
+    percent for property placed in service after December 31, 2025. The end date for
+    starting construction, December 31, 2026, did not change.
+
+- statute: sec5949-chips-2022
+  by: ndaa-annual
+  fy: 2023
+  section: "5949"
+  stat: "136 Stat. 3485"
+  action: enacted
+  what: >-
+    Enacted the prohibition on federal procurement of semiconductor products and services
+    from SMIC, CXMT, and YMTC, effective five years after enactment.
+  route: senate
+  route_note: >-
+    The Senate amendment had it (sec. 5871), as an update to the FY2019 act's ban on
+    certain telecommunications equipment; the House bill did not. The agreement includes
+    the Senate provision with modifying amendments.
+
+- statute: food-for-peace-1954
+  by: continuing-resolutions
+  section: "Div. B, sec. 2003"
+  stat: "140 Stat. 1000"
+  date: "2026-09-02"
+  action: extended
+  what: >-
+    Pub. L. 119-103 applied Sec. 408 of the act as if its end date for new agreements,
+    December 31, 2023, were December 11, 2026.
+
+- statute: food-for-peace-1954
+  by: continuing-resolutions
+  section: "Div. E, sec. 102"
+  date: "2026-12-12"
+  action: extended
+  what: >-
+    The continuing resolution signed December 12, 2026 (H.R. 1520) continued the
+    authorities of the 2018 farm bill, and of the laws it amended, through at least
+    September 30, 2027. The 2018 act had set this act's end date for new agreements.
+

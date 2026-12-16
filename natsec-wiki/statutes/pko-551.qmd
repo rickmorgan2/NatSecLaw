@@ -14,7 +14,7 @@ cite: Pub. L. 95-384; 92 Stat. 736; 22 U.S.C. 2348
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 95-384, 92 Stat. 736](https://www.govinfo.gov/link/statute/92/736 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2348](https://www.govinfo.gov/link/uscode/22/2348?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 95-384, 92 Stat. 736](https://www.govinfo.gov/link/statute/92/736 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2348](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partVI-sec2348.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -34,7 +34,7 @@ Peacekeeping Operations is the State Department's main tool for supporting regio
 
 In force. Funded each year in Title IV of the State-foreign operations appropriations act. For fiscal year 2027 it is funded at fiscal 2026 rates, first under the continuing resolution in Pub. L. 119-103, through December 11, 2026, and then under a second one, signed December 12, 2026, through March 19, 2027. Check current status.
 
-[Last checked December 14, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Funding and administration
 
@@ -44,7 +44,7 @@ In force. Funded each year in Title IV of the State-foreign operations appropria
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2348?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partVI-sec2348.htm) list them all.
 
 ::: {.change}
 [1985]{.change-year} [Amended]{.change-action .action-amended} by the [Security and Development Act (1985)](isdca-1985.qmd), sec. 105 ([99 Stat. 195](https://www.govinfo.gov/link/statute/99/195 "Enacted text on GovInfo, at the page where the section begins"))
@@ -62,7 +62,7 @@ Added a separate emergency drawdown under section 552(c) of up to 25 million dol
 
 ## Where it sits
 
-- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [State-foreign ops appropriations](sfops-approps-annual.qmd), [Security Assistance Act (1978)](isa-1978.qmd).
 - **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd), [Security and Development Act (1985)](isdca-1985.qmd).
@@ -90,7 +90,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#9c1f43"></span>Use of force</span> <span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#9c1f43"></span>Use of force</span> <span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#0191b2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#0191b2"/></svg>part of</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#834400" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#834400"/></svg>funded through</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
@@ -103,6 +103,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.
 
+- Official government source: [GovInfo, 22 U.S.C. 2348](https://www.govinfo.gov/link/uscode/22/2348?link-type=html)
 - Official government source: [GovInfo, Pub. L. 119-75, Division F, Title IV (FY2026 appropriation)](https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf#page=358)
 - Official government source: [GovInfo, Pub. L. 119-103 (continuing appropriations and extensions for fiscal year 2027)](https://www.govinfo.gov/link/plaw/119/public/103)
 

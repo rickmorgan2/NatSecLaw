@@ -31,7 +31,7 @@ Governs U.S. arms exports. It sets the purposes for which American weapons may b
 
 [Study note.]{.reading-note-label} Read Sec. 36(b) and (c) first: notice of major sales and the joint resolution of disapproval, which the President can veto, and the emergency waiver of the review period. Then read Secs. 3 and 4 on permitted uses and retransfer, and Sec. 38 on commercial licenses.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/729) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1061/pdf/COMPS-1061.pdf), [current code](https://www.govinfo.gov/link/uscode/22/2751?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aeca-1976"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/729) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1061/pdf/COMPS-1061.pdf), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aeca-1976"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="fms"}
@@ -41,7 +41,7 @@ The government-to-government channel for selling U.S. defense articles, services
 
 [Study note.]{.reading-note-label} Read Secs. 21 and 22 for the two ways a sale is filled, from stocks or by procurement, and note that the buyer pays in advance, so the articles need no appropriation.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1323) (scan), [current code](https://www.govinfo.gov/link/uscode/22/2761?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fms"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1323) (scan), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapII.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fms"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="fmf"}
@@ -51,7 +51,7 @@ The main U.S. program that pays for foreign governments' purchases of American w
 
 [Study note.]{.reading-note-label} Connect Sec. 23 to the appropriations act: Sec. 23 authorizes the financing, the annual State-foreign operations act provides the money and adds conditions, and the partner usually spends it through Foreign Military Sales.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1324) (scan), [current code](https://www.govinfo.gov/link/uscode/22/2763?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fmf"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/82/1324) (scan), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapII-sec2763.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fmf"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="symington-glenn"}
@@ -61,27 +61,27 @@ Two nonproliferation amendments from 1976 and 1977 that cut off U.S. economic an
 
 [Study note.]{.reading-note-label} Read the two triggers, unsafeguarded enrichment or reprocessing transfers and nuclear testing, and note how presidential and country-specific waivers have shaped their use.
 
-[Read it: [current code](https://www.govinfo.gov/link/uscode/22/2799aa?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="symington-glenn"> I have read this</label>
+[Read it: [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapX-sec2799aa.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="symington-glenn"> I have read this</label>
 :::
 
-::: {.reading-card .topic-arms-technology data-statute="ecra-2018"}
+::: {.reading-card .topic-economic-security data-statute="ecra-2018"}
 [Export Control Reform Act](../../statutes/ecra-2018.qmd) [2018]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 The permanent statutory basis for Commerce Department controls on dual-use exports. It replaced the Export Administration Act (1979), which had lapsed and been kept alive for years by emergency declarations. It was enacted as part of the FY2019 defense authorization.
 
 [Study note.]{.reading-note-label} Read for the move from emergency powers to a permanent statute, and Sec. 1758 on emerging and foundational technologies. The AECA covers munitions; ECRA covers dual-use items.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202208), [current code](https://www.govinfo.gov/link/uscode/50/4811?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ecra-2018"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202208), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap58.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ecra-2018"> I have read this</label>
 :::
 
-::: {.reading-card .topic-arms-technology data-statute="firrma-2018"}
+::: {.reading-card .topic-economic-security data-statute="firrma-2018"}
 [FIRRMA (CFIUS)](../../statutes/firrma-2018.qmd) [2018]{.reading-year} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 
 Expanded the Committee on Foreign Investment in the United States, which reviews foreign acquisitions for national security risk. Coverage now extends beyond takeovers to minority stakes in sensitive businesses and to some real estate.
 
 [Study note.]{.reading-note-label} Read for what CFIUS can now review beyond takeovers: non-controlling stakes in sensitive businesses and real estate near sensitive sites, with mandatory filings for some deals. It amended Section 721 of the Defense Production Act.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202174), [current code](https://www.govinfo.gov/link/uscode/50/4565?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="firrma-2018"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/232), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ232/html/PLAW-115publ232.htm#:~:text=Page%20132%20STAT.%202174), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap55-subchapIII-sec4565.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="firrma-2018"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="aea-1954"}
@@ -91,7 +91,7 @@ The governing law for both civilian and military uses of nuclear material in the
 
 [Study note.]{.reading-note-label} Read Sec. 123 for the nine nonproliferation criteria and congressional review of nuclear cooperation agreements, Sec. 135, added by the [Iran Nuclear Review Act](../../statutes/inara-2015.qmd), and the concept of Restricted Data.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/68/919) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1630/pdf/COMPS-1630.pdf), [current code](https://www.govinfo.gov/link/uscode/42/2011?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aea-1954"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/68/919) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1630/pdf/COMPS-1630.pdf), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap23.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="aea-1954"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-arms-technology data-statute="tra-1979"}
@@ -101,7 +101,7 @@ Passed after the United States recognized the People's Republic of China and end
 
 [Study note.]{.reading-note-label} Read Secs. 2 and 3: concern about any non-peaceful effort to determine Taiwan's future, the commitment to make defensive arms available, and the requirement to maintain U.S. capacity to resist coercion. Arms sales to Taiwan go through the AECA like other sales.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/93/14) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap48.htm), [current code](https://www.govinfo.gov/link/uscode/22/3301?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="tra-1979"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/93/14) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap48.htm), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap48.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="tra-1979"> I have read this</label>
 :::
 
 ## How they connect
@@ -110,7 +110,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "coins-2025", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978", "eo-13637", "eo-13873", "eo-14117", "nppa-1994", "isa-1977", "isa-1979", "isdca-1981", "eaaa-1985", "isdca-1985", "antiterrorism-arms-1989", "cbw-1991", "security-assistance-1996", "security-assistance-2000", "energy-policy-2005", "hyde-india-2006", "naval-vessel-2008", "security-cooperation-2010", "naval-vessel-2013", "eaa-1979")
+unit_ids <- c("aeca-1976", "fms", "fmf", "symington-glenn", "ecra-2018", "firrma-2018", "aea-1954", "tra-1979", "coins-2025", "chips-2021", "chips-science-2022", "sec5949-chips-2022", "building-chips-2024", "pda-506", "usai-2016", "tera-2022", "eda-516", "aeca-amendments-1986", "leahy-laws", "dpa-1950", "nunn-lugar-1991", "sec232-1962", "nnpa-1978", "eo-13637", "eo-13873", "eo-14117", "nppa-1994", "isa-1977", "isa-1979", "isdca-1981", "eaaa-1985", "isdca-1985", "antiterrorism-arms-1989", "cbw-1991", "security-assistance-1996", "security-assistance-2000", "energy-policy-2005", "hyde-india-2006", "naval-vessel-2008", "security-cooperation-2010", "naval-vessel-2013", "eaa-1979")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -122,6 +122,10 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 ## Further reading
 
 - [COINS Act (outbound investment)](../../statutes/coins-2025.qmd){.subj}: Limits U.S. investment in sensitive technology in China and other countries of concern. The Treasury Department may prohibit U.S. persons from investing in advanced semiconductors, artificial intelligence, quantum information, high-performance computing, and hypersonics there, and must require notice of other investments in those fields.
+- [CHIPS for America Act](../../statutes/chips-2021.qmd){.subj}: Created the federal programs that subsidize semiconductor manufacturing and research in the United States.
+- [CHIPS and Science Act](../../statutes/chips-science-2022.qmd){.subj}: Paid for the semiconductor programs of the CHIPS for America Act and attached conditions to the money.
+- [Sec. 5949 chip ban](../../statutes/sec5949-chips-2022.qmd){.subj}: Bars federal agencies, from December 23, 2027, from buying electronic products or services that include semiconductors made by three named Chinese companies, and from contracting for critical systems that use products containing them.
+- [Building Chips in America Act](../../statutes/building-chips-2024.qmd){.subj}: Exempted most semiconductor projects that receive federal incentives from federal environmental review.
 - [Presidential drawdown (Sec. 506)](../../statutes/pda-506.qmd){.subj}: Lets the President send weapons, equipment, services, and training from existing Defense Department stocks to a foreign country in an emergency or for listed purposes, without a new appropriation.
 - [Ukraine Security Assistance Initiative](../../statutes/usai-2016.qmd){.subj}: The Defense Department's authority to provide security assistance and intelligence support, including training, equipment, and logistics, to Ukraine's military and other security forces.
 - [Taiwan Enhanced Resilience Act](../../statutes/tera-2022.qmd){.subj}: Subtitle A of Title LV of the FY2023 defense authorization. It built a U.S.-financed security assistance program for Taiwan: Foreign Military Financing grants authorized at up to 2 billion dollars a year for fiscal 2023 through 2027, a regional contingency stockpile, presidential drawdown of up to 1 billion dollars a year, military education and training, and steps to speed arms sales.

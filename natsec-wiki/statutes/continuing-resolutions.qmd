@@ -24,6 +24,7 @@ Laws that keep the government funded when the regular appropriations acts are no
 
 - Pub. L. 119-103, Division A, the Continuing Appropriations Act, 2027: funding for fiscal year 2027 at the prior year's rates and on its terms.
 - Division B, Authorizing Extensions: among others, the Defense Production Act (sec. 2004) and the Cybersecurity Information Sharing Act of 2015 (sec. 2011), each to December 11, 2026.
+- H.R. 1520 (signed December 12, 2026), Division A: changed the end date in Pub. L. 119-103 to March 19, 2027. Division E: extended the Defense Production Act to September 30, 2027 (sec. 110) and the Cybersecurity Information Sharing Act of 2015 to March 19, 2027 (sec. 105).
 - Continuing resolutions generally bar new programs, new production rates, and multiyear procurement not provided for in the prior year, unless an exception is written in.
 
 ## Why it matters
@@ -32,9 +33,9 @@ When the [Defense appropriations (annual)](defense-approps-annual.qmd) or the [S
 
 ## Current status
 
-Cited here as Pub. L. 119-103, the Continuing Appropriations and Extensions Act, 2027, which funded the government through December 11, 2026. A second continuing resolution, signed December 12, 2026, runs through March 19, 2027; its public law number and text were not yet on GovInfo as of December 14. Check current status.
+Cited here as Pub. L. 119-103, the Continuing Appropriations and Extensions Act, 2027, which funded the government through December 11, 2026. A second act, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 (H.R. 1520), signed December 12, 2026, amended it to run through March 19, 2027 and enacted two full-year appropriations acts. Its enrolled text is on GovInfo; its public law number was not yet posted on December 15. Check current status.
 
-[Last checked December 14, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes it made to other laws
 
@@ -52,11 +53,39 @@ Pub. L. 119-103 extended the act (sec. 111(a)) from September 30, 2026 to Decemb
 
 :::
 
+::: {.change data-statute="food-for-peace-1954"}
+[2026]{.change-year} [Extended]{.change-action .action-extended} [Food for Peace Act](food-for-peace-1954.qmd), by secs. Div. B, sec. 2003 (140 Stat. 1000)
+
+Pub. L. 119-103 applied Sec. 408 of the act as if its end date for new agreements, December 31, 2023, were December 11, 2026.
+
+:::
+
+::: {.change data-statute="dpa-1950"}
+[2026]{.change-year} [Extended]{.change-action .action-extended} [Defense Production Act](dpa-1950.qmd), by secs. Div. E, sec. 110
+
+The continuing resolution signed December 12, 2026 (H.R. 1520) extended the act's expiring authorities (sec. 717(a)) from December 11, 2026 to September 30, 2027.
+
+:::
+
+::: {.change data-statute="cisa-2015"}
+[2026]{.change-year} [Extended]{.change-action .action-extended} [Cyber Info Sharing Act](cisa-2015.qmd), by secs. Div. E, sec. 105
+
+The continuing resolution signed December 12, 2026 (H.R. 1520) extended the act (sec. 111(a)) from December 11, 2026 to March 19, 2027.
+
+:::
+
+::: {.change data-statute="food-for-peace-1954"}
+[2026]{.change-year} [Extended]{.change-action .action-extended} [Food for Peace Act](food-for-peace-1954.qmd), by secs. Div. E, sec. 102
+
+The continuing resolution signed December 12, 2026 (H.R. 1520) continued the authorities of the 2018 farm bill, and of the laws it amended, through at least September 30, 2027. The 2018 act had set this act's end date for new agreements.
+
+:::
+
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
-- **Builds on.** [Defense Production Act](dpa-1950.qmd), [Cyber Info Sharing Act](cisa-2015.qmd).
+- **Builds on.** [Defense Production Act](dpa-1950.qmd), [Cyber Info Sharing Act](cisa-2015.qmd), [Food for Peace Act](food-for-peace-1954.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).
 - **Study.** [Unit 4: The power of the purse](../study/units/purse.qmd) (further reading).
 
@@ -68,6 +97,7 @@ Pub. L. 119-103 extended the act (sec. 111(a)) from September 30, 2026 to Decemb
 | amends | [Cyber Info Sharing Act](cisa-2015.qmd){.subj} | Pub. L. 119-103 extended the act to December 11, 2026. |
 | related to | [Defense appropriations (annual)](defense-approps-annual.qmd){.subj} | Funds the Defense Department at the prior year's rates when the annual act is late. |
 | related to | [State-foreign ops appropriations](sfops-approps-annual.qmd){.subj} | Funds State and foreign operations at the prior year's rates when the annual act is late. |
+| amends | [Food for Peace Act](food-for-peace-1954.qmd){.subj} | Stopgap acts in 2026 carried forward the act's end date for new agreements. |
 
 ## Knowledge graph
 
@@ -77,11 +107,11 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#ba5a48"></span>Economic security</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
-<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"continuing-resolutions","label":"Continuing resolutions","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"continuing-resolutions.html","title":"<b>Continuing Appropriations Acts (continuing resolutions)<\/b><br>2026 | In force | Specific authorization"},{"id":"dpa-1950","label":"Defense Production Act","color":"#328173","shape":"square","size":14,"focal":false,"historic":false,"url":"dpa-1950.html","title":"<b>Defense Production Act of 1950<\/b><br>1950 | Partly expired | Framework statute"},{"id":"cisa-2015","label":"Cyber Info Sharing Act","color":"#2c5dae","shape":"square","size":14,"focal":false,"historic":false,"url":"cisa-2015.html","title":"<b>Cybersecurity Information Sharing Act of 2015<\/b><br>2015 | Partly expired | Specific authorization"},{"id":"defense-approps-annual","label":"Defense appropriations (annual)","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"defense-approps-annual.html","title":"<b>Department of Defense Appropriations Act (annual series)<\/b><br>1949 | In force | Specific authorization"},{"id":"sfops-approps-annual","label":"State-foreign ops appropriations","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sfops-approps-annual.html","title":"<b>State, Foreign Operations, and Related Programs Appropriations Act (annual series)<\/b><br>1961 | In force | Specific authorization"}],"edges":[{"from":"continuing-resolutions","to":"dpa-1950","arrows":"to","dashes":false,"color":"#3363f2","title":"Continuing resolutions <b>amends<\/b> Defense Production Act<br>Pub. L. 119-103 extended the act's expiring authorities to December 11, 2026."},{"from":"continuing-resolutions","to":"cisa-2015","arrows":"to","dashes":false,"color":"#3363f2","title":"Continuing resolutions <b>amends<\/b> Cyber Info Sharing Act<br>Pub. L. 119-103 extended the act to December 11, 2026."},{"from":"continuing-resolutions","to":"defense-approps-annual","arrows":"","dashes":true,"color":"#a3abb5","title":"Continuing resolutions <b>related to<\/b> Defense appropriations (annual)<br>Funds the Defense Department at the prior year's rates when the annual act is late."},{"from":"continuing-resolutions","to":"sfops-approps-annual","arrows":"","dashes":true,"color":"#a3abb5","title":"Continuing resolutions <b>related to<\/b> State-foreign ops appropriations<br>Funds State and foreign operations at the prior year's rates when the annual act is late."}]}</script>
+<script type="application/json" id="statute-graph-data">{"nodes":[{"id":"continuing-resolutions","label":"Continuing resolutions","color":"#617209","shape":"dot","size":24,"focal":true,"historic":false,"url":"continuing-resolutions.html","title":"<b>Continuing Appropriations Acts (continuing resolutions)<\/b><br>2026 | In force | Specific authorization"},{"id":"dpa-1950","label":"Defense Production Act","color":"#ba5a48","shape":"square","size":14,"focal":false,"historic":false,"url":"dpa-1950.html","title":"<b>Defense Production Act of 1950<\/b><br>1950 | Partly expired | Framework statute"},{"id":"cisa-2015","label":"Cyber Info Sharing Act","color":"#2c5dae","shape":"square","size":14,"focal":false,"historic":false,"url":"cisa-2015.html","title":"<b>Cybersecurity Information Sharing Act of 2015<\/b><br>2015 | Partly expired | Specific authorization"},{"id":"defense-approps-annual","label":"Defense appropriations (annual)","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"defense-approps-annual.html","title":"<b>Department of Defense Appropriations Act (annual series)<\/b><br>1949 | In force | Specific authorization"},{"id":"sfops-approps-annual","label":"State-foreign ops appropriations","color":"#617209","shape":"dot","size":14,"focal":false,"historic":false,"url":"sfops-approps-annual.html","title":"<b>State, Foreign Operations, and Related Programs Appropriations Act (annual series)<\/b><br>1961 | In force | Specific authorization"},{"id":"food-for-peace-1954","label":"Food for Peace Act","color":"#6c4289","shape":"dot","size":14,"focal":false,"historic":false,"url":"food-for-peace-1954.html","title":"<b>Food for Peace Act (Agricultural Trade Development and Assistance Act of 1954)<\/b><br>1954 | In force | Framework statute"}],"edges":[{"from":"continuing-resolutions","to":"dpa-1950","arrows":"to","dashes":false,"color":"#3363f2","title":"Continuing resolutions <b>amends<\/b> Defense Production Act<br>Pub. L. 119-103 extended the act's expiring authorities to December 11, 2026."},{"from":"continuing-resolutions","to":"cisa-2015","arrows":"to","dashes":false,"color":"#3363f2","title":"Continuing resolutions <b>amends<\/b> Cyber Info Sharing Act<br>Pub. L. 119-103 extended the act to December 11, 2026."},{"from":"continuing-resolutions","to":"defense-approps-annual","arrows":"","dashes":true,"color":"#a3abb5","title":"Continuing resolutions <b>related to<\/b> Defense appropriations (annual)<br>Funds the Defense Department at the prior year's rates when the annual act is late."},{"from":"continuing-resolutions","to":"sfops-approps-annual","arrows":"","dashes":true,"color":"#a3abb5","title":"Continuing resolutions <b>related to<\/b> State-foreign ops appropriations<br>Funds State and foreign operations at the prior year's rates when the annual act is late."},{"from":"continuing-resolutions","to":"food-for-peace-1954","arrows":"to","dashes":false,"color":"#3363f2","title":"Continuing resolutions <b>amends<\/b> Food for Peace Act<br>Stopgap acts in 2026 carried forward the act's end date for new agreements."}]}</script>
 <script src="../assets/vis/vis-network.min.js"></script>
 <script src="../assets/statute-graph.js"></script>
 ```
@@ -90,6 +120,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text (GovInfo, official) is linked at the top of the page.
 
+- Official government source: [GovInfo, H.R. 1520, enrolled bill (the continuing resolution signed December 12, 2026)](https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm)
 - Secondary or status source: [Government Executive, Government shutdown averted after Senate passes stopgap funding bill (December 2026)](https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/)
 - Secondary or status source: [NBC News, Trump signs short-term funding bill, averting a government shutdown (December 12, 2026)](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)
 

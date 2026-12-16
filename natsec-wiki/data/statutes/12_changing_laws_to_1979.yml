@@ -613,7 +613,7 @@
   short: Trade Agreements Act (1979)
   year: 1979
   enacted: "1979-07-26"
-  topics: [emergencies]
+  topics: [economic-security]
   layer: authorizing
   public_law: "96-39"
   stat: "93 Stat. 144"
@@ -731,7 +731,7 @@
   short: Export Administration Act (1979)
   year: 1979
   enacted: "1979-09-29"
-  topics: [arms-technology, emergencies]
+  topics: [economic-security, arms-technology, emergencies]
   layer: framework
   public_law: "96-72"
   stat: "93 Stat. 503"

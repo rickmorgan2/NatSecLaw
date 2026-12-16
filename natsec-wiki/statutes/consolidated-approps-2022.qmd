@@ -14,7 +14,7 @@ cite: Pub. L. 117-103; 136 Stat. 49; 22 U.S.C. 2378d note
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 117-103, 136 Stat. 49](https://www.govinfo.gov/link/plaw/117/public/103 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-117publ103/html/PLAW-117publ103.htm#:~:text=Page%20136%20STAT.%2049 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2378d note](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 117-103, 136 Stat. 49](https://www.govinfo.gov/link/plaw/117/public/103 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-117publ103/html/PLAW-117publ103.htm#:~:text=Page%20136%20STAT.%2049 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2378d note](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapIII-partI-sec2378d.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ Its appropriations expired with fiscal year 2022 or as each account provided.
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapIII-partI-sec2378d.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -51,7 +51,7 @@ Reached aid whose final users are not known in advance. The State Department mus
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 76 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 77 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Leahy Laws](leahy-laws.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

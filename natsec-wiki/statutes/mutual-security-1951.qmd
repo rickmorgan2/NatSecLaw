@@ -38,7 +38,7 @@ It set the Cold War pattern of treating economic and military aid as one securit
 
 Superseded by the Mutual Security Act of 1954, which repealed it (Sec. 542(a)(9)). The Foreign Assistance Act of 1961 in turn replaced the 1954 act.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
@@ -53,7 +53,7 @@ Repealed it, with the 1952 and 1953 mutual security acts and the other postwar a
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 76 statutes) and [Arms transfers and technology](index.html?topic=arms-technology) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 77 statutes) and [Arms transfers and nonproliferation](index.html?topic=arms-technology) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Mutual Security Act of 1954](msa-1954.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
@@ -75,7 +75,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-triangle"></span>Repealed or superseded</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#cf811a" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#cf811a"/></svg>succeeds</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>

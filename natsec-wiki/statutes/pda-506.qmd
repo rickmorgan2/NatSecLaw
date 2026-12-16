@@ -1,7 +1,7 @@
 ---
 title: Presidential Drawdown Authority (Foreign Assistance Act, Sec. 506)
 year: 1961
-topic: Arms and technology
+topic: Arms transfers
 layer: Targeted provision
 status: In force
 cite: Pub. L. 87-195; 75 Stat. 437; 22 U.S.C. 2318
@@ -11,10 +11,10 @@ cite: Pub. L. 87-195; 75 Stat. 437; 22 U.S.C. 2318
 
 :::: {.cite-bar .topic-arms-technology}
 ::: {.cite-badges}
-[Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
+[Arms transfers]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 87-195, 75 Stat. 437](https://www.govinfo.gov/link/statute/75/437 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2318](https://www.govinfo.gov/link/uscode/22/2318?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 87-195, 75 Stat. 437](https://www.govinfo.gov/link/statute/75/437 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2318](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partII-sec2318.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -33,9 +33,9 @@ Drawdown is the fastest way to arm a partner because the equipment already exist
 
 ## Current status
 
-In force. The annual caps can be raised by statute, as supplemental appropriations acts for Ukraine did in 2022 through 2024; for fiscal years 2025 and 2026 the cap was back at its standard level. Previously authorized drawdown authority for Ukraine of about 5 billion dollars remained available as of March 31, 2026, according to the Congressional Research Service. Check current status.
+In force. The annual caps can be raised by statute, as supplemental appropriations acts for Ukraine did in 2022 through 2024; for fiscal years 2025 and 2026 the cap was back at its standard level. Previously authorized drawdown authority for Ukraine of about 5 billion dollars remained available as of June 30, 2026, according to the Congressional Research Service. Check current status.
 
-[Last checked December 9, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Funding and administration
 
@@ -45,7 +45,7 @@ In force. The annual caps can be raised by statute, as supplemental appropriatio
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2318?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partII-sec2318.htm) list them all.
 
 ::: {.change}
 [1976]{.change-year} [Amended]{.change-action .action-amended} by the [Arms Export Control Act](aeca-1976.qmd), sec. 102 ([90 Stat. 730](https://www.govinfo.gov/link/statute/90/730 "Enacted text on GovInfo, at the page where the section begins"))
@@ -91,7 +91,7 @@ Added Sec. 506(a)(3): drawdown from Defense Department stocks of defense article
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and nonproliferation](index.html?topic=arms-technology) (lead topic, 45 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [Defense appropriations (annual)](defense-approps-annual.qmd).
 - **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd), [Arms Export Control Act](aeca-1976.qmd), [Security Assistance Act (1979)](isa-1979.qmd), [Foreign ops appropriations (1990)](foreign-ops-approps-1990.qmd), [Security assistance act (1996)](security-assistance-1996.qmd), [Security Assistance Act (2000)](security-assistance-2000.qmd).
@@ -121,7 +121,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#617209"></span>Power of the purse</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#0191b2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#0191b2"/></svg>part of</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#834400" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#834400"/></svg>funded through</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
@@ -134,6 +134,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.
 
+- Official government source: [GovInfo, 22 U.S.C. 2318](https://www.govinfo.gov/link/uscode/22/2318?link-type=html)
 - Official government source: [CRS IF12040, U.S. Security Assistance to Ukraine Since 2022 (updated August 2026)](https://www.congress.gov/crs-product/IF12040)
 
 Tags: security assistance, drawdown, emergency, Ukraine, Title 22

@@ -14,7 +14,7 @@ cite: Pub. L. 77-532; 56 Stat. 248; 22 U.S.C. 611-621
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 77-532, 56 Stat. 248](https://www.govinfo.gov/link/statute/56/248 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 611-621](https://www.govinfo.gov/link/uscode/22/611?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 77-532, 56 Stat. 248](https://www.govinfo.gov/link/statute/56/248 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 611-621](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap11-subchapII.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ In force as part of the Foreign Agents Registration Act, as later amended, chief
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/611?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap11-subchapII.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -51,7 +51,7 @@ Rewrote the act for wartime. It made public disclosure of foreign propaganda the
 
 ## Where it sits
 
-- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FARA](fara-1938.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

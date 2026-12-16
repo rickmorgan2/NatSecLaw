@@ -18,6 +18,7 @@ $t-intelligence:     #2c5dae;
 $t-military-at-home: #713408;
 $t-diplomacy-aid:    #6c4289;
 $t-arms-technology:  #6690bb;
+$t-economic-security: #ba5a48;
 $t-civilian-harm:    #c54864;
 
 $body-bg:    $paper;
@@ -46,6 +47,7 @@ $topics: (
   "military-at-home": $t-military-at-home,
   "diplomacy-aid": $t-diplomacy-aid,
   "arms-technology": $t-arms-technology,
+  "economic-security": $t-economic-security,
   "civilian-harm": $t-civilian-harm
 );
 
@@ -441,6 +443,22 @@ a.door {
   .sf-also { display: block; margin-top: 0.1rem; color: $ink-soft; font-size: 0.78rem; }
   .sf-cite { min-width: 9rem; color: $ink-soft; font-size: 0.85rem; }
 }
+
+// a law on a study unit's core reading path, marked in the statute list
+.sf-core {
+  display: inline-block; margin-left: 0.4rem; padding: 0 0.35rem; border: 1px solid $rule; border-radius: 0.2rem;
+  font-family: $font-family-sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em;
+  text-transform: uppercase; color: $ink-soft; vertical-align: 0.1em;
+}
+
+// top bar links stay on one line
+.navbar .navbar-nav .nav-link { white-space: nowrap; }
+
+// who wrote the site and when it was last reviewed, under the home page's opening paragraph
+.byline { display: block; font-family: $font-family-sans-serif; font-size: 0.9rem; color: $ink-soft; }
+
+// the author's contact links on the About page
+.contact-links { font-family: $font-family-sans-serif; font-size: 0.95rem; }
 
 .sf-dot { display: inline-block; width: 0.6rem; height: 0.6rem; margin-right: 0.35rem; border-radius: 50%; background: $ink; }
 

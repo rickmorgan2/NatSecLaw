@@ -14,7 +14,7 @@ cite: Pub. L. 104-114; 110 Stat. 785; 22 U.S.C. 6021 et seq.
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 104-114, 110 Stat. 785](https://www.govinfo.gov/link/plaw/104/public/114 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ114/html/PLAW-104publ114.htm#:~:text=Page%20110%20STAT.%20785 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 6021 et seq.](https://www.govinfo.gov/link/uscode/22/6021?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 104-114, 110 Stat. 785](https://www.govinfo.gov/link/plaw/104/public/114 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ114/html/PLAW-104publ114.htm#:~:text=Page%20110%20STAT.%20785 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 6021 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap69A.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,15 +35,15 @@ It is the leading example of Congress taking a sanctions program out of presiden
 
 In force. Title III lawsuits, suspended by every President for 23 years, have been allowed since May 2019.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/6021?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap69A.htm) list every amendment.
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Trading with the Enemy Act](twea-1917.qmd), [Foreign Assistance Act](faa-1961.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

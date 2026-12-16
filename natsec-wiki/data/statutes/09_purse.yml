@@ -9,7 +9,7 @@
   public_law: "119-75"
   stat: "140 Stat. 175"
   usc_titles: [10]
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     The most recent full-year act is for fiscal year 2026, enacted as Division A of
@@ -17,7 +17,8 @@
     2026). Fiscal year 2027 began under a continuing resolution (Pub. L. 119-103)
     that ran through December 11, 2026. A further continuing resolution, signed
     December 12, 2026, funds the Department at fiscal 2026 rates through March 19,
-    2027; its public law number and text were not yet on GovInfo as of December 14.
+    2027 (H.R. 1520, Division A; its public law number was not yet on GovInfo on
+    December 15).
     Check current status.
   summary: >-
     The annual law that provides the Defense Department's money. The
@@ -66,7 +67,7 @@
   public_law: "119-75"
   stat: "140 Stat. 513"
   usc_titles: [22]
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     The most recent full-year act is for fiscal year 2026, enacted as Division F of
@@ -74,9 +75,9 @@
     Department of State, and Related Programs Appropriations Act, 2026. Fiscal year
     2027 began under the continuing resolution in Pub. L. 119-103, which ran
     through December 11, 2026. A further continuing resolution, signed December 12,
-    2026, continues funding at fiscal 2026 rates through March 19, 2027; its public
-    law number and text were not yet on GovInfo as of December 14. Check current
-    status.
+    2026 (H.R. 1520, Division A), continues funding at fiscal 2026 rates through March
+    19, 2027; its public law number was not yet on GovInfo on December 15. Check
+    current status.
   summary: >-
     The annual law that funds the State Department and foreign assistance,
     including the security assistance accounts that pay for [[fmf]], [[imet]], and
@@ -118,7 +119,7 @@
   public_law: "119-75"
   stat: "140 Stat. 196"
   usc_titles: [10]
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     Re-enacted each year in the Defense appropriations act; cited here as enacted
@@ -164,7 +165,7 @@
   public_law: "119-75"
   stat: "140 Stat. 539"
   usc_titles: [22]
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     Re-enacted each year in the State-foreign operations appropriations act; cited
@@ -202,39 +203,48 @@
       url: "https://www.govinfo.gov/link/plaw/119/public/103"
 
 - id: case-church-1973
-  title: Case-Church Amendment
+  title: Case-Church Amendment and the 1973 Indochina Funding Cutoff
   short: Case-Church Amendment
   year: 1973
-  enacted: "1973-07-01"
+  enacted: "1973-10-18"
   topics: [purse, use-of-force]
   layer: provision
-  public_law: "93-50"
-  stat: "87 Stat. 129"
-  checked: "2026-11-24"
+  public_law: "93-126"
+  stat: "87 Stat. 454"
+  checked: "2026-12-15"
   status: lapsed
   status_note: >-
-    Its funding prohibition applied to the appropriations it covered and is no
-    longer operative. Of historical and precedential interest.
+    No longer operative: the hostilities it addressed ended. Sec. 13 was never repealed
+    and is not in the U.S. Code. Of historical and precedential interest.
   summary: >-
-    The funding cutoff that ended U.S. combat in Indochina. Section 307 of the
-    Second Supplemental Appropriations Act, 1973 barred the use of its funds to
-    support, directly or indirectly, combat by U.S. forces in or over Cambodia, Laos,
-    North Vietnam, and South Vietnam or off their shores, and barred any previously
-    appropriated funds for that purpose after August 15, 1973.
+    The funding cutoff that ended U.S. combat in Indochina. Congress enacted it three
+    times in 1973. Two appropriations measures signed on July 1 barred funds for U.S.
+    combat in or over Cambodia, Laos, North Vietnam, and South Vietnam after August 15,
+    1973. The Case-Church Amendment, Sec. 13 of the Department of State Appropriations
+    Authorization Act of 1973, then made the bar permanent: no funds, past or future,
+    for U.S. forces in hostilities there unless Congress specifically authorizes it.
   provisions:
-    - "Sec. 307: no funds under the act for direct or indirect support of U.S. combat activities in or over Cambodia, Laos, North Vietnam, and South Vietnam, or off their shores."
-    - "After August 15, 1973, the same bar applied to funds appropriated under any other act."
-    - "Named for Senators Clifford Case and Frank Church."
+    - "Sec. 307 of the Second Supplemental Appropriations Act, 1973 (Pub. L. 93-50, July 1, 1973, 87 Stat. 129): none of the act's funds may support, directly or indirectly, combat by U.S. forces in or over Cambodia, Laos, North Vietnam, and South Vietnam or off their shores, and after August 15, 1973 no funds under any earlier act may be used for that purpose."
+    - "Sec. 108 of the continuing resolution for fiscal 1974 (Pub. L. 93-52, July 1, 1973, 87 Stat. 134): on or after August 15, 1973, no funds in it or in any earlier act may finance combat activities by U.S. forces in or over or from off the shores of North Vietnam, South Vietnam, Laos, or Cambodia."
+    - "Sec. 13 of Pub. L. 93-126 (October 18, 1973, 87 Stat. 454), the Case-Church Amendment: on or after August 15, 1973, no funds 'heretofore or hereafter appropriated' may finance the involvement of U.S. military forces in hostilities in or over or from off the shores of North Vietnam, South Vietnam, Laos, or Cambodia, unless specifically authorized hereafter by the Congress."
+    - "Sec. 13 also barred assistance of any kind to North Vietnam unless Congress specifically authorized it."
+    - "Named for Senators Clifford Case and Frank Church, who had offered a cutoff since 1972."
   significance: >-
     The clearest example of Congress ending a military operation with the purse
-    rather than a vote on the war itself. U.S. bombing in Cambodia stopped on the
-    August 15 deadline. It passed four months before the [[wpr-1973]] and two years
-    after Congress repealed the [[tonkin-1964]], and it remains the model for later
-    proposals to cut off funds for a specific operation.
+    rather than a vote on the war itself. The August 15 date was a compromise: President
+    Nixon vetoed an immediate cutoff in June 1973, then accepted the dated one, and U.S.
+    bombing in Cambodia stopped on the deadline. The cutoffs came two and a half years
+    after Congress repealed the [[tonkin-1964]], and Sec. 13 became law three weeks before
+    the [[wpr-1973]]. They remain the model for later proposals to cut off funds for a
+    specific operation.
   tags: [appropriations, funding limitation, Vietnam, war powers, power of the purse]
   sources:
     - label: "GovInfo, 87 Stat. 129 (Pub. L. 93-50, Sec. 307)"
       url: "https://www.govinfo.gov/link/statute/87/129"
+    - label: "GovInfo, 87 Stat. 134 (Pub. L. 93-52, Sec. 108)"
+      url: "https://www.govinfo.gov/link/statute/87/134"
+    - label: "Congressional Research Service, Congressional Restrictions on U.S. Military Operations in Vietnam, Cambodia, Laos, Somalia, and Kosovo (RL33803)"
+      url: "https://www.everycrsreport.com/reports/RL33803.html"
 
 - id: boland-1982
   title: Boland Amendments
@@ -287,7 +297,7 @@
   stat: "88 Stat. 332"
   usc: "2 U.S.C. 681-688"
   usc_path: "2/683"
-  checked: "2026-12-09"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force and contested. In July 2025 Congress enacted a rescission bill the
@@ -379,3 +389,39 @@
       url: "https://www.govinfo.gov/link/uscode/31/1341?link-type=html"
     - label: "GovInfo, 31 U.S.C. 1301 (purpose statute)"
       url: "https://www.govinfo.gov/link/uscode/31/1301?link-type=html"
+
+
+- id: reconciliation-2025
+  title: 2025 Budget Reconciliation Act (One Big Beautiful Bill Act)
+  short: 2025 reconciliation act
+  year: 2025
+  enacted: "2025-07-04"
+  topics: [purse, economic-security]
+  layer: authorizing
+  public_law: "119-21"
+  stat: "139 Stat. 72"
+  checked: "2026-12-15"
+  status: in-force
+  status_note: >-
+    In force. Most of its defense appropriations are available until September 30, 2029,
+    and its Defense Production Act money until September 30, 2027.
+  summary: >-
+    The 2025 tax and spending law passed through budget reconciliation. For national
+    security it did three things: Title II appropriated defense money directly, outside
+    the annual appropriations acts; Section 30004 appropriated 1 billion dollars for the
+    Defense Production Act; and Section 70308 raised the semiconductor investment tax
+    credit from 25 to 35 percent. The law has no official short title; it is widely called
+    the One Big Beautiful Bill Act.
+  provisions:
+    - "Title II (Secs. 20001-20013): appropriations to the Defense Department for fiscal year 2025, most available until September 30, 2029, for shipbuilding, air and missile defense, munitions and supply chains, low-cost weapons, nuclear forces, the Indo-Pacific, readiness, and quality of life for service members."
+    - "Sec. 20011: 1 billion dollars for military support to border operations, counter-narcotics missions, and temporary detention of migrants on military installations."
+    - "Sec. 30004: 1 billion dollars, available until September 30, 2027, to carry out the Defense Production Act."
+    - "Sec. 70308: raised the advanced manufacturing investment credit (26 U.S.C. 48D) to 35 percent for property placed in service after December 31, 2025."
+  significance: >-
+    It shows a second road for defense money. Reconciliation needs only a simple majority
+    in the Senate, so Title II reached the Defense Department without the 60 votes the
+    [[defense-approps-annual]] usually needs and without the detailed tables of the
+    [[ndaa-annual|NDAA]]. Because it sits outside the annual acts, the money does not
+    carry their funding tables and conditions. Its change to the tax credit is the only
+    amendment so far to the funding side of the [[chips-science-2022]].
+  tags: [reconciliation, appropriations, defense spending, tax credit, semiconductors, power of the purse]

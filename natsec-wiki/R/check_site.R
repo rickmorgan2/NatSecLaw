@@ -18,7 +18,6 @@ broken_links <- function(file) {
 
 check_links <- function(docs) {
   pages <- list.files(docs, pattern = "\\.html$", recursive = TRUE, full.names = TRUE)
-  pages <- pages[!grepl("/v1/", pages)]
   bad <- purrr::map(pages, broken_links)
   names(bad) <- sub(paste0("^", docs, "/"), "", pages)
   bad <- purrr::compact(bad)

@@ -14,7 +14,7 @@ cite: Pub. L. 104-65; 109 Stat. 691; 2 U.S.C. 1601 et seq.
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 104-65, 109 Stat. 691](https://www.govinfo.gov/link/plaw/104/public/65 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ65/html/PLAW-104publ65.htm#:~:text=Page%20109%20STAT.%20691 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [2 U.S.C. 1601 et seq.](https://www.govinfo.gov/link/uscode/2/1601?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 104-65, 109 Stat. 691](https://www.govinfo.gov/link/plaw/104/public/65 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ65/html/PLAW-104publ65.htm#:~:text=Page%20109%20STAT.%20691 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [2 U.S.C. 1601 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2025-title2/html/USCODE-2025-title2-chap26.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ In force as amended, notably by the Honest Leadership and Open Government Act of
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/2/1601?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2025-title2/html/USCODE-2025-title2-chap26.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -51,7 +51,7 @@ Exempted agents of foreign companies and individuals who register as lobbyists u
 
 ## Where it sits
 
-- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FARA](fara-1938.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).

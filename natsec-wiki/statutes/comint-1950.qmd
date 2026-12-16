@@ -14,7 +14,7 @@ cite: Pub. L. 81-513; 64 Stat. 159; 18 U.S.C. 798
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 81-513, 64 Stat. 159](https://www.govinfo.gov/link/statute/64/159 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [18 U.S.C. 798](https://www.govinfo.gov/link/uscode/18/798?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 81-513, 64 Stat. 159](https://www.govinfo.gov/link/statute/64/159 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [18 U.S.C. 798](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap37-sec798.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ In force as 18 U.S.C. 798, where a 1951 law placed it.
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/18/798?link-type=html) list them all.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap37-sec798.htm) list them all.
 
 ::: {.change}
 [1951]{.change-year} [Restated]{.change-action .action-restated} by the [Code amendments act (1951)](title18-amendments-1951.qmd), secs. 24 and 56(c) ([65 Stat. 719](https://www.govinfo.gov/link/statute/65/719 "Enacted text on GovInfo, at the page where the section begins"))

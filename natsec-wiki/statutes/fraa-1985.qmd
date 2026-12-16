@@ -14,7 +14,7 @@ cite: Pub. L. 99-93; 99 Stat. 405; 50 U.S.C. 1622
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 99-93, 99 Stat. 405](https://www.govinfo.gov/link/statute/99/405 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [50 U.S.C. 1622](https://www.govinfo.gov/link/uscode/50/1622?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 99-93, 99 Stat. 405](https://www.govinfo.gov/link/statute/99/405 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [50 U.S.C. 1622](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1622.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -37,7 +37,7 @@ Its authorizations of appropriations are long spent; Sec. 801's change to the Na
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/1622?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1622.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -57,7 +57,7 @@ Tightened the domestic ban: the U.S. Information Agency could not use its funds 
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 76 statutes) and [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 77 statutes) and [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Emergencies Act](nea-1976.qmd), [Smith-Mundt Act](smith-mundt-1948.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

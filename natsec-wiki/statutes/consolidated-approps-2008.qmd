@@ -14,7 +14,7 @@ cite: Pub. L. 110-161; 121 Stat. 1844; 22 U.S.C. 2378d
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 110-161, 121 Stat. 1844](https://www.govinfo.gov/link/plaw/110/public/161 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-110publ161/html/PLAW-110publ161.htm#:~:text=Page%20121%20STAT.%201844 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2378d](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 110-161, 121 Stat. 1844](https://www.govinfo.gov/link/plaw/110/public/161 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-110publ161/html/PLAW-110publ161.htm#:~:text=Page%20121%20STAT.%201844 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2378d](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapIII-partI-sec2378d.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -37,7 +37,7 @@ Its appropriations expired with fiscal year 2008; the Leahy law it made permanen
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapIII-partI-sec2378d.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -50,7 +50,7 @@ Made the State Department Leahy law permanent by adding it to the Foreign Assist
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 76 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 77 statutes) and [Civilian harm and protection](index.html?topic=civilian-harm) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Leahy Laws](leahy-laws.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

@@ -1,7 +1,7 @@
 ---
 title: Naval Vessel Transfer Act of 2013
 year: 2014
-topic: Arms and technology
+topic: Arms transfers
 layer: Specific authorization
 status: In force
 cite: Pub. L. 113-276; 128 Stat. 2989; 22 U.S.C. 2776, 2321j
@@ -11,10 +11,10 @@ cite: Pub. L. 113-276; 128 Stat. 2989; 22 U.S.C. 2776, 2321j
 
 :::: {.cite-bar .topic-arms-technology}
 ::: {.cite-badges}
-[Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
+[Arms transfers]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 113-276, 128 Stat. 2989](https://www.govinfo.gov/link/plaw/113/public/276 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-113publ276/html/PLAW-113publ276.htm#:~:text=Page%20128%20STAT.%202989 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2776, 2321j](https://www.govinfo.gov/link/uscode/22/2321j?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 113-276, 128 Stat. 2989](https://www.govinfo.gov/link/plaw/113/public/276 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-113publ276/html/PLAW-113publ276.htm#:~:text=Page%20128%20STAT.%202989 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 2776](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapIII-sec2776.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [2321j](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partII-sec2321j.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ In force as amended.
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2321j?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapIII-sec2776.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -58,7 +58,7 @@ Raised the cap on the value of articles transferred in a year to 500 million dol
 
 ## Where it sits
 
-- **Topic.** [Arms transfers and technology](index.html?topic=arms-technology) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Arms transfers and nonproliferation](index.html?topic=arms-technology) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Arms Export Control Act](aeca-1976.qmd), [Excess Defense Articles](eda-516.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
@@ -80,7 +80,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span></div>
 </div>

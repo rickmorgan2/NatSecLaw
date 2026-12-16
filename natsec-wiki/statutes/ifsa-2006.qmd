@@ -14,7 +14,7 @@ cite: Pub. L. 109-293; 120 Stat. 1344; 50 U.S.C. 1701 note
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 109-293, 120 Stat. 1344](https://www.govinfo.gov/link/plaw/109/public/293 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-109publ293/html/PLAW-109publ293.htm#:~:text=Page%20120%20STAT.%201344 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1701 note](https://www.govinfo.gov/link/uscode/50/1701?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 109-293, 120 Stat. 1344](https://www.govinfo.gov/link/plaw/109/public/293 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-109publ293/html/PLAW-109publ293.htm#:~:text=Page%20120%20STAT.%201344 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1701 note](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap35-sec1701.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force as amended; the Iran Sanctions Act's end date it set has since been ext
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/1701?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap35-sec1701.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -53,7 +53,7 @@ Removed Libya and renamed the law the Iran Sanctions Act of 1996 (sec. 205(g)), 
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Iran Sanctions Act](iran-sanctions-1996.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

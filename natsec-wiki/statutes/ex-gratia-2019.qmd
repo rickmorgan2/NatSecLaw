@@ -14,7 +14,7 @@ cite: Pub. L. 116-92; 133 Stat. 1629; 10 U.S.C. 2731 note
 [Civilian harm]{.topic-badge .topic-civilian-harm} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 116-92, 133 Stat. 1629](https://www.govinfo.gov/link/plaw/116/public/92 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%201629 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 2731 note](https://www.govinfo.gov/link/uscode/10/2731?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 116-92, 133 Stat. 1629](https://www.govinfo.gov/link/plaw/116/public/92 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm#:~:text=Page%20133%20STAT.%201629 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 2731 note](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partIV-chap163-sec2731.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -37,11 +37,11 @@ It fills the combat gap left by the [Foreign Claims Act](foreign-claims-1942.qmd
 
 In force through December 31, 2033 under the current text, with up to $3 million a year available. Amended by the defense authorizations for FY2022, FY2023, and FY2024.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/10/2731?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partIV-chap163-sec2731.htm) list them all.
 
 ::: {.change}
 [2019]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2020 NDAA](../ndaa-history.qmd#fy2020), sec. 1213 ([133 Stat. 1629](https://www.govinfo.gov/link/statute/133/1629 "Enacted text on GovInfo, at the page where the section begins"))

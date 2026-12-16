@@ -15,7 +15,7 @@ A Quarto website, rendered with R, hosted locally or on GitHub Pages, that works
 - A Sources page listing every source, with official government sources marked.
 - A site-wide "Current law only" switch that hides repealed and superseded laws.
 
-Version 1 (one anonymized member lens, Cornell links) is archived in `../archive/natsec-wiki-v1/` and published under `v1/`. Do not edit the archive.
+Version 1 (one anonymized member lens, Cornell links) is archived in `../archive/natsec-wiki-v1/`, local only, and is not published (D-037). Do not edit the archive.
 
 The owner is a data scientist with a PhD in political science and a background in conflict and stability analysis.
 
@@ -48,15 +48,18 @@ data/changes.yml            later laws that enacted, amended, extended, restated
 data/objections.yml         NDAA signing-statement objections and what happened next, for objections.qmd (source of truth; a pilot, D-032)
 data/ndaa_acts.yml          the defense authorization acts that changes.yml cites: bill, public law, Stat, date, explanatory statement, and a one-sentence summary (highlights)
 data/text_links.csv         readable text for laws whose official copy is a scan, and the page where a law begins inside a big act
+data/usc_links.csv          where each part of a `usc` cite links: a section, or the whole chapter or subchapter for a range
+                            or "et seq." cite. Written by R/usc_links.R; rows marked `hand` are kept (D-035)
 data/reference_sources.csv  general sources
 data/research_sources.csv   sources consulted for the current edition
 R/helpers.R                 loaders, vocabularies, layers, eras, colors, official link builders, mini_graph()
 R/build_pages.R             validates data; writes statutes/*.qmd, cases/*.qmd, study/units/*.qmd,
                             _includes/wiki-data.html, and the manifest and source CSVs
-R/post_render.R             copies ../archive/natsec-wiki-v1/docs into docs/v1 after a full render
 R/deploy.R                  local runner: Rscript R/deploy.R [open|preview|render|serve|zip|check|publish]
 R/publish.R                 the publish mode: check, commit, copy the build to the gh-pages branch, push, wait for the deploy
 R/check_site.R              `check` mode: internal links, and phone width and JS errors with chromote
+R/usc_links.R               run by hand after adding or changing a `usc` cite: asks GovInfo where each section sits and
+                            rewrites data/usc_links.csv. The build stops if the file does not match the cites
 assets/graph.js             controller for the main graph (inlined by graph.qmd)
 assets/statute-table.js     filters, sorting, and URL state for the statute list (inlined into statutes/index.qmd)
 assets/statute-graph.js     draws each statute page's own graph from the JSON R/build_pages.R writes into the page
@@ -117,7 +120,7 @@ To change content, edit YAML or CSV and render. To change behavior, edit the R, 
       url: "https://..."
 ```
 
-`[[id]]` wiki links work in `summary`, `significance`, and `provisions`. Do not give dollar amounts for programs (D-011); statutory caps and thresholds are fine.
+`[[id]]` wiki links work in `summary`, `significance`, and `provisions`. Do not give a program's yearly funding level, which goes stale with each appropriations act (D-011). Amounts written into the statute itself are fine: caps, thresholds, and sums a law appropriates directly, as the CHIPS and Science Act did (D-038).
 
 Every statute needs at least one of `public_law`, `stat`, `usc`, or `usc_path` so that it gets an official link, or else official sources under `sources`.
 
@@ -138,11 +141,11 @@ Every statute needs at least one of `public_law`, `stat`, `usc`, or `usc_path` s
 
 `R/helpers.R` builds them from citations; do not hand-write these URLs in statute entries.
 
-Link each document once per page. On statute pages the bar under the title holds the lead topic, status, and layer badges, then the citations: "Enacted" (public law and Statutes at Large cite, one link to the enacted text) and "Codified" (one link to the current U.S. Code). Case pages link the opinion there the same way. Pages carry no Quarto `categories`, so no second row of chips. The Sources section says the official text is linked at the top and lists only the other sources. The site-wide Sources page still lists every official link.
+Link each document once per page. On statute pages the bar under the title holds the lead topic, status, and layer badges, then the citations: "Enacted" (public law and Statutes at Large cite, one link to the enacted text) and "Codified" (the U.S. Code cite, each part linked to its section or chapter). Case pages link the opinion there the same way. Pages carry no Quarto `categories`, so no second row of chips. The Sources section says the official text is linked at the top and lists only the other sources. The site-wide Sources page still lists every official link.
 
 - Public law text: `https://www.govinfo.gov/link/plaw/{congress}/public/{number}`, 104th Congress onward.
 - Statutes at Large: `https://www.govinfo.gov/link/statute/{volume}/{page}`. GovInfo covers every volume from 1789. Volumes with a letter (70A) or hyphenated pages fall back to the volume page.
-- U.S. Code: `https://www.govinfo.gov/link/uscode/{title}/{section}?link-type=html`, from `usc_path` or else the first plain cite in `usc`. A bare title goes to the title's contents. GovInfo's Code runs a year or more behind, so a section from a recent law may not be there (the link service returns 400). Until it is, start `usc` with words instead of a title number, as `coins-2025` does, so that no link is built.
+- U.S. Code: each part of a `usc` cite has its own link in `data/usc_links.csv` (D-035). A single section opens that section; a range ("50 U.S.C. 1541-1550") or an "et seq." cite opens the GovInfo page that holds the whole chapter, subchapter, or part, so the reader gets every section. After adding or changing a `usc` cite, run `Rscript R/usc_links.R`, then read the new rows: for "et seq." the script picks the chapter, which is sometimes too wide (set a `hand` row for a subchapter or one section) or wrong for a whole-title cite (point it at the title's contents). Open each new link and check its heading: a section number can lead to a renumbered stub (10 U.S.C. 251 did until December 15, 2026) and a wrong title number to an unrelated chapter. A statute with no row, or with `usc_path` and no `usc`, still links `https://www.govinfo.gov/link/uscode/{title}/{section}?link-type=html`. A bare title goes to the title's contents. GovInfo's Code runs a year or more behind, so a section from a recent law may not be there (the link service returns 400). Until it is, give the cite a `hand` row in `data/usc_links.csv` that links the House's Code, as `coins-2025` and `graham-sanctions-2026` do (`https://uscode.house.gov/us/usc/t50/chapter55-subchapterIV.html`); that site is in a temporary format, so recheck those links.
 - Federal Register (executive orders): `https://www.govinfo.gov/link/fr/{volume}/{page}`, from `fr`.
 - Readable text, beside the official copy. GovInfo's pre-1995 laws are scanned, and the bar marks them "Enacted (scan)". For a law since 1995 the build links GovInfo's web page (`content/pkg/PLAW-{c}publ{n}/html/...htm`) and jumps to the page where the law begins, using the page markers in that text (`#:~:text=Page%20139%20STAT.%201920`); change cards do the same. For older laws, `data/text_links.csv` lists a source: a House Legislative Counsel compilation of the act as amended (GovInfo `COMPS`, which is not an official edition), a whole chapter of the U.S. Code on GovInfo (`USCODE-2024-...`; update the year when a new edition is out), or a transcription at the National Archives or Wikisource. A row with only a `page` sets where a law begins inside a big act. With no source listed, the bar labels the Code link "Codified (readable text)". A pre-1995 law with neither a listed source nor a Code cite has only the scan; that includes most of the older changing laws added December 14, 2026 (D-034), for which no readable text has been listed yet.
 - Dead pages: GovInfo's link service cannot open Statutes at Large volumes it has not posted (139 and 140 as of December 2026) or some pages inside Goldwater-Nichols. `stat_pdfs` in `R/helpers.R` sends those cites to the right page of a PDF. Add a row for each new law in an unposted volume, with the Stat page printed on page 1 of its PDF (a cover page shifts it by one, as in Pub. L. 119-60); drop rows once the volume is posted. Hand-written source URLs into an unposted volume must use the same PDF-page form, not `link/statute`. Rows for Pub. L. 119-75 and 119-103 were missing until December 14, 2026, which left every volume 140 link from those laws dead.
@@ -215,7 +218,7 @@ Each unit in `data/study/units.yml` has `id`, `number`, `title`, `question`, `ov
 
 ## Controlled vocabularies
 
-Topic keys (D-026), in study-unit order: `foundations` (Constitution and the Code), `organization` (Defense organization), `use-of-force`, `purse`, `emergencies` (Emergency and economic powers), `intelligence`, `military-at-home`, `diplomacy-aid` (Diplomacy and foreign assistance), `arms-technology`, `civilian-harm`. Each statute and case lists one or more, lead topic first. The lead is the subject of the law's main purpose, usually the unit where it is a core reading; add other topics where the law is also a core reading or substantially governs the subject. Most laws have none or one. The intelligence community's structure stays under `intelligence`, not `organization`.
+Topic keys (D-026), in study-unit order: `foundations` (Constitution and the Code), `organization` (Defense organization), `use-of-force`, `purse`, `emergencies` (Emergency powers and sanctions), `intelligence`, `military-at-home`, `diplomacy-aid` (Diplomacy and foreign assistance), `arms-technology` (Arms transfers and nonproliferation), `economic-security` (Economic security and technology: the Defense Production Act, export controls, investment screening, the CHIPS laws, and the trade and tariff statutes; added December 15, 2026, D-038), `civilian-harm`. Each statute and case lists one or more, lead topic first. The lead is the subject of the law's main purpose, usually the unit where it is a core reading; add other topics where the law is also a core reading or substantially governs the subject. Most laws have none or one. The intelligence community's structure stays under `intelligence`, not `organization`.
 
 Status keys: `in-force`, `partly-expired`, `lapsed`, `repealed`, `superseded`. The "Current law only" switch hides `repealed` and `superseded`.
 
@@ -283,14 +286,14 @@ The owner's R skill is high. Use the native pipe, namespace-qualified calls (`dp
 - "Add a case": add an entry to `data/cases.yml`, verified against the opinion; add it to a unit's `cases`; check that its `short` label fits the layered view.
 - "Add a new page type or view": edit or add a `.qmd`; load data with `source("R/helpers.R")`, `load_statutes()`, `load_edges()`, `load_members()`, `load_units()`.
 
-## Watch list as of December 14, 2026
+## Watch list as of December 15, 2026
 
 The entries whose status notes end with "Check current status." are on the public Laws in flux page (`in-flux.qmd`); the 23 listed first were rechecked on December 9, 2026, and three entries added that day joined them. Recheck these first:
 
-- `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`: fiscal year 2027 ran under Pub. L. 119-103 through December 11, 2026, and now under a second continuing resolution, signed December 12, 2026, through March 19, 2027 (rechecked December 14 from news reports). GovInfo had not posted its public law number or text on December 14; add the number and check the text when it does.
-- `dpa-1950`, `cisa-2015`: extended to December 11, 2026 by Pub. L. 119-103, Division B, Secs. 2004 and 2011 (checked against GovInfo). News reports say the December 12, 2026 continuing resolution extends the DPA to September 30, 2027 and CISA 2015 to March 19, 2027; confirm both against its text when GovInfo posts it.
-- `ndaa-annual`: FY2027 compromise text released December 8, 2026; a House vote to begin debate failed December 10, and neither chamber had passed it on December 14. When it is enacted, add the act to `data/ndaa_acts.yml` and its changes to wiki entries to `data/changes.yml` (with routes from its explanatory statement), update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`, and update `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
-- `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 14. The House Rules Committee was to take up a two-year extension on December 14.
+- `defense-approps-annual`, `sfops-approps-annual`, `sec8005-transfer`, `sec7008-coup`, `fmf`, `imet`, `pko-551`, `millennium-challenge-2003`, `continuing-resolutions`: fiscal year 2027 ran under Pub. L. 119-103 through December 11, 2026, and now under H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, signed December 12, 2026, through March 19, 2027 (checked December 15 against the enrolled bill on GovInfo, `BILLS-119hr1520enr`, and its BILLSTATUS file). Its public law number was not on GovInfo on December 15 (laws were posted through 119-154); add the number, a Stat cite to its two change records, and a `stat_pdfs` row when it is.
+- `dpa-1950`, `cisa-2015`: H.R. 1520, Division E, extended the DPA to September 30, 2027 (sec. 110) and CISA 2015 to March 19, 2027 (sec. 105); both checked against the enrolled bill and recorded in `changes.yml`. The fiscal 2027 defense bill (H.R. 11244) has its own DPA extension (sec. 10231).
+- `ndaa-annual`: the FY2027 compromise is H.R. 11244, introduced December 8, 2026. The rule H. Res. 1691 failed December 10, 197 to 224 (BILLSTATUS); the Rules Committee reported H. Res. 1699 on December 14, and news reports say it failed December 15, 212 to 216 (not yet in BILLSTATUS). Neither chamber had passed the bill on December 15. It carries the Chip Security Act (Title CIII, Subtitle A), which would bear on `ecra-2018` and the CHIPS pages. When it is enacted, add the act to `data/ndaa_acts.yml` and its changes to wiki entries to `data/changes.yml` (with routes from its explanatory statement), update `ndaa-annual` and the fiscal 2027 section of `ndaa-history.qmd`, and update `usai-2016` (the Senate committee bill would authorize 750 million dollars for USAI).
+- `fisa-amendments-2008`, `risaa-2024`, `fisa-1978`: Section 702 lapsed in mid-June 2026; no reauthorization enacted as of December 15. The House bill is H.R. 11245; its rule, H. Res. 1700, was reported December 14, and news reports say the December 15 vote was called off.
 - `coins-2025` (added December 10, 2026): Treasury's proposed outbound investment rules were published October 26, 2026 (91 Fed. Reg. 67396) and comments closed December 7; no final rule as of December 10. The act calls for rules by about March 13, 2027. When they issue, update the status note and the Venezuela line in the provisions, and check whether GovInfo's Code has 50 U.S.C. 4581 to 4589 yet.
 - The nine executive orders (`eo-12333`, `eo-13224`, `eo-13526`, `eo-13603`, `eo-13637`, `eo-13818`, `eo-13873`, `eo-14086`, `eo-14117`; all in force December 11, 2026): search the Federal Register for orders that amend or revoke them. Three rest on emergencies renewed each year: 13224 in September, 13818 in December, and 13873 (with 14117) in May. The emergency behind `eo-13818` runs to December 20, 2027 unless renewed.
 - `objections.qmd` (added December 11, 2026): recheck every follow-up in `data/objections.yml`. The two "likely overdue" labels, and the Guantanamo, Europe, and South Korea entries, cite the fiscal 2027 compromise bill (its secs. 346, 1031 to 1034, 1056, 1222, and 1236), which was not law on December 11; update them when it passes or changes, and add its signing statement. In December 2026 the President threatened to withdraw troops from Europe and Asia if government funding lapsed (Stars and Stripes, December 9).
@@ -308,6 +311,10 @@ The entries whose status notes end with "Check current status." are on the publi
 
 - `graham-sanctions-2026`, `russia-belarus-ntr-2022`, `fisa-reauth-2017` (added December 9, 2026): how the Russia sanctions and duties of the Graham act have been carried out; whether normal trade relations were restored for Russia or Belarus under Sec. 4 of the 2022 act; and the 2017 act's Section 702 changes, which lapsed with Title VII.
 
+- `chips-2021`, `chips-science-2022`, `sec5949-chips-2022` (added December 15, 2026): the investment tax credit (26 U.S.C. 48D) closes to construction begun after December 31, 2026 unless extended (S. 5809, introduced November 19, 2026, not enacted); Commerce's incentive appropriations end with fiscal 2026; the FAR rule for Sec. 5949 was proposed February 17, 2026 (91 Fed. Reg. 7223) with no final rule; the ban takes effect December 23, 2027. Status facts on awards come from CRS R49031 (July 14, 2026), read on everycrsreport.com.
+- `food-for-peace-1954` (added December 15, 2026): authority for new agreements runs through September 30, 2027 under the farm bill extension in H.R. 1520 (Division E, sec. 102; checked against the enrolled bill). The Agriculture Department runs Title II under a one-year interagency agreement of December 2025 (House Agriculture Committee paper); watch for the farm bill, which in the House version moves the program to USDA permanently, and for what follows the agreement.
+- `graham-sanctions-2026`: Executive Order 14436 (October 16, 2026, 91 Fed. Reg. 66627) set the act's duties and waived them and most of its sanctions under Sec. 115. Watch for an end to the waiver.
+- `selective-service-1948`: no proposed or final rule on automatic registration was in the Federal Register on December 15, 2026 (Federal Register API, agency selective-service-system).
 - `pepfar-2003` (added December 14, 2026): time-limited requirements lapsed March 25, 2025; watch for a reauthorization.
 - `build-act-2018` (added December 14, 2026): authorities run to December 31, 2031 under Sec. 8744 of the FY2026 NDAA.
 
@@ -387,7 +394,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `defense-approps-annual` | Department of Defense Appropriations Act (annual series) | 1949 | authorizing | in-force |  | 10 |
 | `general-approps-1951` | General Appropriation Act, 1951 | 1950 | authorizing | lapsed |  | 31 |
 | `sfops-approps-annual` | State, Foreign Operations, and Related Programs Appropriations Act (annual series) | 1961 | authorizing | in-force | diplomacy-aid | 22 |
-| `case-church-1973` | Case-Church Amendment | 1973 | provision | lapsed | use-of-force |  |
+| `case-church-1973` | Case-Church Amendment and the 1973 Indochina Funding Cutoff | 1973 | provision | lapsed | use-of-force |  |
 | `impoundment-1974` | Impoundment Control Act of 1974 | 1974 | framework | in-force |  | 2 |
 | `title31-1982` | Act of September 13, 1982, Enacting Title 31, U.S. Code | 1982 | framework | in-force |  | 31 |
 | `boland-1982` | Boland Amendments | 1982 | provision | lapsed | intelligence | 50 |
@@ -396,11 +403,12 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `line-item-veto-1996` | Line Item Veto Act | 1996 | authorizing | lapsed |  | 2 |
 | `consolidated-approps-2005` | Consolidated Appropriations Act, 2005 | 2004 | authorizing | in-force |  | 31 |
 | `gefta-2019` | Government Employee Fair Treatment Act of 2019 | 2019 | provision | in-force |  | 31 |
+| `reconciliation-2025` | 2025 Budget Reconciliation Act (One Big Beautiful Bill Act) | 2025 | authorizing | in-force | economic-security |  |
 | `continuing-resolutions` | Continuing Appropriations Acts (continuing resolutions) | 2026 | authorizing | in-force |  |  |
 | `sec7008-coup` | Coup Restriction (State-Foreign Operations Appropriations, Sec. 7008) | 2026 | provision | in-force | diplomacy-aid | 22 |
 | `sec8005-transfer` | General Transfer Authority (Defense Appropriations Act, Sec. 8005) | 2026 | provision | in-force |  | 10 |
 
-### Emergency and economic powers (`emergencies`)
+### Emergency powers and sanctions (`emergencies`)
 
 | id | title | year | layer | status | other topics | code titles |
 |---|---|---|---|---|---|---|
@@ -409,17 +417,10 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `alien-enemies-1918` | Act of April 16, 1918 (Alien Enemies Act extended to women) | 1918 | provision | in-force | use-of-force | 50 |
 | `war-end-1921` | Joint Resolution of March 3, 1921, Ending Wartime Laws | 1921 | provision | lapsed | intelligence |  |
 | `emergency-banking-1933` | Emergency Banking Act of 1933 | 1933 | authorizing | in-force |  | 50 |
-| `dpa-1950` | Defense Production Act of 1950 | 1950 | framework | partly-expired | organization, arms-technology | 50 |
-| `sec232-1962` | Trade Expansion Act of 1962, Section 232 | 1962 | provision | in-force |  | 19 |
-| `trade-act-1974` | Trade Act of 1974 | 1975 | framework | in-force |  | 19 |
 | `nea-1976` | National Emergencies Act | 1976 | framework | in-force | use-of-force | 50 |
 | `rhodesian-chrome-1977` | Act of March 18, 1977 (Rhodesian chrome) | 1977 | provision | lapsed | diplomacy-aid | 22 |
 | `ieepa-1977` | International Emergency Economic Powers Act | 1977 | framework | in-force |  | 50 |
-| `trade-agreements-1979` | Trade Agreements Act of 1979 | 1979 | authorizing | in-force |  | 19 |
 | `sec2808-milcon-1982` | Emergency Military Construction Authority (10 U.S.C. 2808) | 1982 | provision | in-force | purse, organization | 10 |
-| `omnibus-trade-1988` | Omnibus Trade and Competitiveness Act of 1988 | 1988 | authorizing | partly-expired | arms-technology | 19 |
-| `customs-trade-1990` | Customs and Trade Act of 1990 | 1990 | authorizing | in-force |  | 19 |
-| `uraa-1994` | Uruguay Round Agreements Act | 1994 | authorizing | in-force |  | 19 |
 | `aedpa-1996` | Antiterrorism and Effective Death Penalty Act of 1996 | 1996 | authorizing | in-force |  | 8, 18 |
 | `helms-burton-1996` | Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996 | 1996 | authorizing | in-force |  | 22 |
 | `iran-sanctions-1996` | Iran Sanctions Act of 1996 | 1996 | authorizing | in-force |  | 50 |
@@ -427,7 +428,6 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `ifsa-2006` | Iran Freedom Support Act | 2006 | authorizing | in-force |  | 50 |
 | `ieepa-enhancement-2007` | International Emergency Economic Powers Enhancement Act | 2007 | provision | in-force |  | 50 |
 | `cisada-2010` | Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010 | 2010 | authorizing | in-force |  | 22 |
-| `eo-13603` | Executive Order 13603, National Defense Resources Preparedness | 2012 | order | in-force | organization |  |
 | `itrshra-2012` | Iran Threat Reduction and Syria Human Rights Act of 2012 | 2012 | authorizing | in-force |  | 22 |
 | `magnitsky-2012` | Russia and Moldova Jackson-Vanik Repeal and Sergei Magnitsky Rule of Law Accountability Act of 2012 | 2012 | authorizing | in-force | civilian-harm | 22 |
 | `inara-2015` | Iran Nuclear Agreement Review Act of 2015 | 2015 | authorizing | in-force | arms-technology | 42 |
@@ -436,8 +436,8 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `caatsa-2017` | Countering America's Adversaries Through Sanctions Act | 2017 | authorizing | in-force |  | 22 |
 | `eo-13818` | Executive Order 13818, Blocking the Property of Persons Involved in Serious Human Rights Abuse or Corruption | 2017 | order | in-force |  |  |
 | `caesar-2019` | Caesar Syria Civilian Protection Act of 2019 | 2019 | authorizing | repealed |  | 22 |
-| `russia-belarus-ntr-2022` | Suspending Normal Trade Relations with Russia and Belarus Act | 2022 | authorizing | in-force |  |  |
-| `graham-sanctions-2026` | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026 | authorizing | in-force |  |  |
+| `russia-belarus-ntr-2022` | Suspending Normal Trade Relations with Russia and Belarus Act | 2022 | authorizing | in-force | economic-security |  |
+| `graham-sanctions-2026` | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026 | authorizing | in-force |  | 22 |
 
 ### Intelligence and surveillance (`intelligence`)
 
@@ -511,6 +511,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `neutrality-1818` | Neutrality Act of 1818 | 1818 | framework | in-force | foundations | 18 |
 | `smith-mundt-1948` | U.S. Information and Educational Exchange Act of 1948 (Smith-Mundt) | 1948 | framework | in-force |  | 22 |
 | `mutual-security-1951` | Mutual Security Act of 1951 | 1951 | authorizing | superseded | arms-technology |  |
+| `food-for-peace-1954` | Food for Peace Act (Agricultural Trade Development and Assistance Act of 1954) | 1954 | framework | in-force |  | 7 |
 | `msa-1954` | Mutual Security Act of 1954 | 1954 | authorizing | superseded | arms-technology |  |
 | `state-basic-1956` | State Department Basic Authorities Act of 1956 | 1956 | framework | in-force |  | 22 |
 | `faa-1961` | Foreign Assistance Act of 1961 | 1961 | framework | in-force | arms-technology | 22 |
@@ -553,7 +554,7 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `consolidated-approps-2022` | Consolidated Appropriations Act, 2022 | 2022 | authorizing | in-force | civilian-harm | 22 |
 | `state-auth-2026` | Department of State Authorization Act for Fiscal Year 2026 | 2025 | authorizing | in-force |  | 22 |
 
-### Arms transfers and technology (`arms-technology`)
+### Arms transfers and nonproliferation (`arms-technology`)
 
 | id | title | year | layer | status | other topics | code titles |
 |---|---|---|---|---|---|---|
@@ -567,11 +568,9 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `symington-glenn` | Symington and Glenn Amendments | 1976 | provision | in-force | diplomacy-aid | 22 |
 | `isa-1977` | International Security Assistance Act of 1977 | 1977 | authorizing | in-force | diplomacy-aid | 22 |
 | `nnpa-1978` | Nuclear Non-Proliferation Act of 1978 | 1978 | framework | in-force |  | 22, 42 |
-| `eaa-1979` | Export Administration Act of 1979 | 1979 | framework | partly-expired | emergencies | 50 |
 | `isa-1979` | International Security Assistance Act of 1979 | 1979 | authorizing | in-force | diplomacy-aid | 22 |
 | `tra-1979` | Taiwan Relations Act | 1979 | authorizing | in-force | diplomacy-aid | 22 |
 | `isdca-1981` | International Security and Development Cooperation Act of 1981 | 1981 | authorizing | in-force | diplomacy-aid | 22 |
-| `eaaa-1985` | Export Administration Amendments Act of 1985 | 1985 | authorizing | partly-expired |  | 42 |
 | `isdca-1985` | International Security and Development Cooperation Act of 1985 | 1985 | authorizing | in-force | diplomacy-aid | 22 |
 | `aeca-amendments-1986` | An Act to Amend the Arms Export Control Act (1986) | 1986 | provision | in-force |  | 22 |
 | `eda-516` | Excess Defense Articles (Foreign Assistance Act, Sec. 516) | 1986 | provision | in-force | diplomacy-aid | 22 |
@@ -583,18 +582,37 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `defense-approps-2000` | Department of Defense Appropriations Act, 2000 | 1999 | authorizing | in-force | purse | 22 |
 | `security-assistance-2000` | Security Assistance Act of 2000 | 2000 | authorizing | in-force | diplomacy-aid | 22 |
 | `energy-policy-2005` | Energy Policy Act of 2005 | 2005 | authorizing | in-force |  | 42 |
-| `hyde-india-2006` | Henry J. Hyde United States-India Peaceful Atomic Energy Cooperation Act of 2006 | 2006 | authorizing | in-force | diplomacy-aid | 42 |
+| `hyde-india-2006` | Henry J. Hyde United States-India Peaceful Atomic Energy Cooperation Act of 2006 | 2006 | authorizing | in-force | diplomacy-aid | 22 |
 | `naval-vessel-2008` | Naval Vessel Transfer Act of 2008 | 2008 | authorizing | in-force |  | 22 |
 | `security-cooperation-2010` | Security Cooperation Act of 2010 | 2010 | authorizing | in-force |  | 22 |
 | `eo-13637` | Executive Order 13637, Administration of Reformed Export Controls | 2013 | order | in-force |  |  |
 | `naval-vessel-2013` | Naval Vessel Transfer Act of 2013 | 2014 | authorizing | in-force |  | 22 |
 | `usai-2016` | Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250) | 2015 | provision | in-force | diplomacy-aid | 10 |
-| `ecra-2018` | Export Control Reform Act of 2018 | 2018 | framework | in-force |  | 50 |
-| `firrma-2018` | Foreign Investment Risk Review Modernization Act of 2018 | 2018 | framework | in-force | emergencies | 50 |
-| `eo-13873` | Executive Order 13873, Securing the Information and Communications Technology and Services Supply Chain | 2019 | order | in-force | emergencies |  |
 | `tera-2022` | Taiwan Enhanced Resilience Act | 2022 | authorizing | in-force | diplomacy-aid | 22 |
+
+### Economic security and technology (`economic-security`)
+
+| id | title | year | layer | status | other topics | code titles |
+|---|---|---|---|---|---|---|
+| `dpa-1950` | Defense Production Act of 1950 | 1950 | framework | partly-expired | emergencies, organization | 50 |
+| `sec232-1962` | Trade Expansion Act of 1962, Section 232 | 1962 | provision | in-force | emergencies | 19 |
+| `trade-act-1974` | Trade Act of 1974 | 1975 | framework | in-force | emergencies | 19 |
+| `eaa-1979` | Export Administration Act of 1979 | 1979 | framework | partly-expired | arms-technology, emergencies | 50 |
+| `trade-agreements-1979` | Trade Agreements Act of 1979 | 1979 | authorizing | in-force |  | 19 |
+| `eaaa-1985` | Export Administration Amendments Act of 1985 | 1985 | authorizing | partly-expired | arms-technology | 42 |
+| `omnibus-trade-1988` | Omnibus Trade and Competitiveness Act of 1988 | 1988 | authorizing | partly-expired | emergencies | 19 |
+| `customs-trade-1990` | Customs and Trade Act of 1990 | 1990 | authorizing | in-force |  | 19 |
+| `uraa-1994` | Uruguay Round Agreements Act | 1994 | authorizing | in-force |  | 19 |
+| `eo-13603` | Executive Order 13603, National Defense Resources Preparedness | 2012 | order | in-force | emergencies, organization |  |
+| `ecra-2018` | Export Control Reform Act of 2018 | 2018 | framework | in-force | arms-technology | 50 |
+| `firrma-2018` | Foreign Investment Risk Review Modernization Act of 2018 | 2018 | framework | in-force |  | 50 |
+| `eo-13873` | Executive Order 13873, Securing the Information and Communications Technology and Services Supply Chain | 2019 | order | in-force | emergencies |  |
+| `chips-2021` | CHIPS for America Act (FY2021 NDAA, Title XCIX) | 2021 | framework | in-force |  | 15 |
+| `chips-science-2022` | CHIPS and Science Act | 2022 | authorizing | in-force |  | 15, 26 |
+| `sec5949-chips-2022` | Prohibition on Certain Semiconductor Products and Services (FY2023 NDAA, Sec. 5949) | 2022 | provision | in-force |  | 41 |
+| `building-chips-2024` | Building Chips in America Act of 2023 | 2024 | authorizing | in-force |  | 15 |
 | `eo-14117` | Executive Order 14117, Preventing Access to Americans' Bulk Sensitive Personal Data and United States Government-Related Data by Countries of Concern | 2024 | order | in-force | emergencies |  |
-| `coins-2025` | Comprehensive Outbound Investment National Security Act of 2025 | 2025 | framework | in-force | emergencies | 50 |
+| `coins-2025` | Comprehensive Outbound Investment National Security Act of 2025 | 2025 | framework | in-force |  | 50 |
 
 ### Civilian harm and protection (`civilian-harm`)
 
@@ -621,6 +639,6 @@ Use these IDs exactly. Regenerate this section from the data when entries change
 | `hlp-2010` | Holder v. Humanitarian Law Project | 561 U.S. 1 | 2010 | emergencies | aedpa-1996 |
 | `clapper-2013` | Clapper v. Amnesty International USA | 568 U.S. 398 | 2013 | intelligence | fisa-amendments-2008 |
 | `zivotofsky-2015` | Zivotofsky v. Kerry | 576 U.S. 1 | 2015 | foundations, diplomacy-aid | constitution-war-powers, fraa-2003 |
-| `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies | ieepa-1977 |
+| `learning-resources-2026` | Learning Resources, Inc. v. Trump | 607 U.S. ___ | 2026 | emergencies, economic-security | ieepa-1977 |
 
-Totals: 213 statutes, 9 executive orders, 452 edges, 12 court cases, 28 Who's who entries, 277 change records (87 from 21 NDAAs, 190 from other laws), 83 study notes.
+Totals: 219 statutes, 9 executive orders, 466 edges, 12 court cases, 28 Who's who entries, 286 change records (89 from 21 NDAAs, 197 from other laws), 83 study notes.

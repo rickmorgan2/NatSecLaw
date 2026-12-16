@@ -44,9 +44,9 @@
   summary: >-
     How a national emergency or a war unlocks standby powers, and how economic
     sanctions work: the [[nea-1976]], [[ieepa-1977|IEEPA]], the [[twea-1917]], the
-    [[alien-enemies-1798]], the [[dpa-1950]], country and human rights sanctions such
-    as [[caatsa-2017|CAATSA]] and the [[glomag-2016]], terrorist designations under
-    the [[aedpa-1996|AEDPA]], and the tariff powers of the [[trade-act-1974]].
+    [[alien-enemies-1798]], country and human rights sanctions such as
+    [[caatsa-2017|CAATSA]] and the [[glomag-2016]], and terrorist designations under
+    the [[aedpa-1996|AEDPA]].
 
 - id: intelligence
   units: [intelligence-oversight, surveillance]
@@ -81,11 +81,19 @@
 - id: arms-technology
   units: [arms-transfers]
   summary: >-
-    How weapons, technology, and investment cross borders: the [[aeca-1976]],
-    [[fms|Foreign Military Sales]] and [[fmf|Foreign Military Financing]],
-    [[pda-506|drawdown]], [[ecra-2018|export controls]],
-    screening of investment [[firrma-2018|coming in]] and [[coins-2025|going out]], and
-    nonproliferation law from the [[aea-1954]] to the [[symington-glenn]].
+    How weapons reach other countries and how the spread of nuclear weapons is
+    restrained: the [[aeca-1976]], [[fms|Foreign Military Sales]] and
+    [[fmf|Foreign Military Financing]], [[pda-506|drawdown]], and nonproliferation law
+    from the [[aea-1954]] to the [[symington-glenn]].
+
+- id: economic-security
+  units: [arms-transfers, emergencies-sanctions]
+  summary: >-
+    How the government protects and builds the industrial and technological base of
+    national power: the [[dpa-1950]], [[ecra-2018|export controls]], screening of
+    investment [[firrma-2018|coming in]] and [[coins-2025|going out]], semiconductor
+    subsidies under the [[chips-2021]] and the [[chips-science-2022]], and the tariff
+    powers of [[sec232-1962|Section 232]] and the [[trade-act-1974]].
 
 - id: civilian-harm
   units: [civilian-harm]

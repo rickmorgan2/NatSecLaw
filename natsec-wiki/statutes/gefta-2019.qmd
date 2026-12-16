@@ -14,7 +14,7 @@ cite: Pub. L. 116-1; 133 Stat. 3; 31 U.S.C. 1341(c)
 [Power of the purse]{.topic-badge .topic-purse} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 116-1, 133 Stat. 3](https://www.govinfo.gov/link/plaw/116/public/1 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-116publ1/html/PLAW-116publ1.htm#:~:text=Page%20133%20STAT.%203 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [31 U.S.C. 1341(c)](https://www.govinfo.gov/link/uscode/31/1341?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 116-1, 133 Stat. 3](https://www.govinfo.gov/link/plaw/116/public/1 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-116publ1/html/PLAW-116publ1.htm#:~:text=Page%20133%20STAT.%203 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [31 U.S.C. 1341(c)](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII-sec1341.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -37,7 +37,7 @@ In force.
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/31/1341?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII-sec1341.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -50,7 +50,7 @@ Guaranteed back pay to federal employees furloughed or required to work during a
 
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Antideficiency Act](antideficiency.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

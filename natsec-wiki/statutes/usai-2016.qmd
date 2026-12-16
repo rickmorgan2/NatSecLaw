@@ -1,7 +1,7 @@
 ---
 title: Ukraine Security Assistance Initiative (FY2016 NDAA, Sec. 1250)
 year: 2015
-topic: Arms and technology
+topic: Arms transfers
 layer: Targeted provision
 status: In force
 cite: Pub. L. 114-92; 129 Stat. 1068
@@ -11,7 +11,7 @@ cite: Pub. L. 114-92; 129 Stat. 1068
 
 :::: {.cite-bar .topic-arms-technology}
 ::: {.cite-badges}
-[Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
+[Arms transfers]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
 [[Enacted]{.cite-label} [Pub. L. 114-92, 129 Stat. 1068](https://www.govinfo.gov/link/plaw/114/public/92 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ92/html/PLAW-114publ92.htm#:~:text=Page%20129%20STAT.%201068 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group}
@@ -33,9 +33,9 @@ The initiative is the Title 10, appropriations-funded path for aiding Ukraine, i
 
 ## Current status
 
-In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 119-60) extended it and authorized 400 million dollars for each of fiscal years 2026 and 2027. For fiscal 2027, the Senate Armed Services Committee's bill would authorize 750 million dollars, and the House's defense appropriations bill provided none, according to the Appropriations Committee's Democrats. The final fiscal 2027 authorization had not passed as of December 14, 2026, and Defense funding ran under a continuing resolution through March 19, 2027. Check current status.
+In force through December 31, 2029, after Sec. 1243 of the FY2026 NDAA (Pub. L. 119-60) extended it and authorized 400 million dollars for each of fiscal years 2026 and 2027. For fiscal 2027, the Senate Armed Services Committee's bill would authorize 750 million dollars, and the House's defense appropriations bill provided none, according to the Appropriations Committee's Democrats. The final fiscal 2027 authorization had not passed as of December 15, 2026, and Defense funding ran under a continuing resolution through March 19, 2027. Check current status.
 
-[Last checked December 14, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Funding and administration
 
@@ -140,7 +140,7 @@ Extended the initiative to December 31, 2029 and authorized 400 million dollars 
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and nonproliferation](index.html?topic=arms-technology) (lead topic, 45 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [NDAA (annual)](ndaa-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).
@@ -164,7 +164,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>

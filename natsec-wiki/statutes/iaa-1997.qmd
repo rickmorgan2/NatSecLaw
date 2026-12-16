@@ -14,7 +14,7 @@ cite: Pub. L. 104-293; 110 Stat. 3461; 50 U.S.C. 3520
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 104-293, 110 Stat. 3461](https://www.govinfo.gov/link/plaw/104/public/293 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ293/html/PLAW-104publ293.htm#:~:text=Page%20110%20STAT.%203461 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3520](https://www.govinfo.gov/link/uscode/50/3520?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 104-293, 110 Stat. 3461](https://www.govinfo.gov/link/plaw/104/public/293 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ293/html/PLAW-104publ293.htm#:~:text=Page%20110%20STAT.%203461 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3520](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap46-sec3520.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ Its authorizations are long spent; its organizational changes remain, as amended
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3520?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap46-sec3520.htm) list every amendment.
 
 ## Changes it made to other laws
 

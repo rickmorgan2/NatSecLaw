@@ -14,7 +14,7 @@ cite: Pub. L. 97-214; 96 Stat. 153; 10 U.S.C. 2808
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 97-214, 96 Stat. 153](https://www.govinfo.gov/link/statute/96/153 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 2808](https://www.govinfo.gov/link/uscode/10/2808?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 97-214, 96 Stat. 153](https://www.govinfo.gov/link/statute/96/153 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 2808](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partIV-chap169-subchapI-sec2808.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ Used quietly for overseas projects after 2001, it became prominent in 2019 when 
 
 In force. The FY2021 defense authorization capped its use at 500 million dollars per emergency, and 100 million for projects inside the United States.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/10/2808?link-type=html) list them all.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partIV-chap169-subchapI-sec2808.htm) list them all.
 
 ::: {.change}
 [2021]{.change-year} [Amended]{.change-action .action-amended} by the [FY2021 NDAA](../ndaa-history.qmd#fy2021), sec. 2801 ([134 Stat. 4317](https://www.govinfo.gov/link/statute/134/4317 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-116publ283/html/PLAW-116publ283.htm#:~:text=Page%20134%20STAT.%204317 "GovInfo web page, opened where the section begins"))
@@ -52,7 +52,7 @@ Capped the total cost of construction under the authority during a national emer
 
 ## Where it sits
 
-- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 50 statutes), [The power of the purse](index.html?topic=purse) (25 statutes), and [Defense organization](index.html?topic=organization) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency powers and sanctions](index.html?topic=emergencies) (lead topic, 45 statutes), [The power of the purse](index.html?topic=purse) (26 statutes), and [Defense organization](index.html?topic=organization) (19 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [National Emergencies Act](nea-1976.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

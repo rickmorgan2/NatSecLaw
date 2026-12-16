@@ -15,7 +15,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-002: Version 2 lives at natsec-wiki/; version 1 is archived
 
 - **Date:** 2026-11-10
-- **Status:** Accepted.
+- **Status:** Accepted. Changed on 2026-12-15 by D-037: version 1 stays archived but is no longer published.
 - **Context:** The owner asked for a new version and for the current one to be archived.
 - **Decision:** Move the wiki from `CO-06/natsec-wiki/` to `natsec-wiki/` at the repo root. Freeze version 1 in `archive/natsec-wiki-v1/`, with its built site, and publish it under `v1/` by copying it in `R/post_render.R`.
 - **Consequences:** Version 1 is never edited. See D-008 for why the archive is now local only.
@@ -88,7 +88,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-011: Programs are provision entries with a funding field; no dollar figures
 
 - **Date:** 2026-11-24
-- **Status:** Accepted. Implemented in 8f9d9dd and published November 24, 2026.
+- **Status:** Accepted. Implemented in 8f9d9dd and published November 24, 2026. Narrowed on 2026-12-15 by D-038: the bar is on yearly funding levels, not on amounts a statute itself sets or appropriates.
 - **Context:** IMET and FMF were missing, and the Title 10 versus Title 22 contrast had no concrete programs. Options were a separate program page type or entries for the sections that authorize each program.
 - **Decision:** Add programs as `provision` entries for their authorizing sections (FMF, IMET, Foreign Military Sales, presidential drawdown, Excess Defense Articles, Peacekeeping Operations, the Ukraine Security Assistance Initiative), each with a `funding` field naming the account, the appropriations act, the administering agency, and the committees. No dollar amounts. New relations `part_of` and `funded_by`.
 - **Consequences:** The authority stack runs from the Constitution down to the section that funds and runs a program, without becoming a budget tracker.
@@ -221,7 +221,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-026: Topics replace domains
 
 - **Date:** 2026-12-10
-- **Status:** Accepted. Implemented in `natsec-wiki/R/helpers.R` (`topic_labels`, `topic_short`, `topic_colors`, `load_topics()`, `has_topic()`), `R/build_pages.R`, `data/topics.yml` (replacing `data/domains.yml`), the `topics:` field of every statute and case, `assets/graph.js`, `assets/statute-table.js`, `styles.scss`, and the home, graph, flashcard, timeline, in-flux, and study pages.
+- **Status:** Accepted. Implemented in `natsec-wiki/R/helpers.R` (`topic_labels`, `topic_short`, `topic_colors`, `load_topics()`, `has_topic()`), `R/build_pages.R`, `data/topics.yml` (replacing `data/domains.yml`), the `topics:` field of every statute and case, `assets/graph.js`, `assets/statute-table.js`, `styles.scss`, and the home, graph, flashcard, timeline, in-flux, and study pages. Extended on 2026-12-15 by D-038, which added an eleventh topic, economic security.
 - **Context:** The owner doubted domains fit, given the overlap: each law had exactly one, so the National Security Act of 1947 sat under intelligence though it also built the defense establishment, and the National Emergencies Act under war powers though every sanctions program runs on it. The eight domains also mixed kinds of category (a subject, a function, an era) and bundled unrelated fields (defense organization with arms transfers; foreign aid with sanctions), while the twelve study units already sorted the laws by subject. The owner reviewed a drafted assignment table for every law and case (topics-draft.md, kept locally in `archive/`) and answered its open calls.
 - **Decision:**
   - Each statute and case lists one or more topics, lead topic first. The lead sets its color and the badge in the bar under the title; the statute list filter, graph focus, flashcards, and home page count it under every topic it has. "Where it sits" lists all of them.
@@ -253,7 +253,7 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 ## D-029: Link readable text beside the official copy
 
 - **Date:** 2026-12-10
-- **Status:** Accepted. `data/text_links.csv`, `R/helpers.R` (`plaw_text_url()`, `readable_text()`, `stat_pdfs`); committed in 0f3f3f9.
+- **Status:** Accepted. `data/text_links.csv`, `R/helpers.R` (`plaw_text_url()`, `readable_text()`, `stat_pdfs`); committed in 0f3f3f9. Extended on 2026-12-15 by D-038: a law too recent for GovInfo's Code links the House's Code.
 - **Context:** Many enacted-text links open scanned pages. The owner asked for an additional, machine-readable link, keeping the original.
 - **Decision:** The bar under the title keeps the official link, marked "scan" where it is one, and adds "Readable text": GovInfo's web text since 1995, or else a listed compilation or transcription. Some of those are not official, so staff should cite the original.
 - **Consequences:** Six laws have only a scan. When GovInfo posts Statutes at Large volumes 139 and 140, drop their rows from `stat_pdfs`.
@@ -303,4 +303,46 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
 - **Extended the same day:** the owner then asked for pages for the laws named in prose that had changed a wiki law without a record, plus the Export Administration Act of 1979. Seven pages were added: the Emergency Banking Act of 1933, the 1951 act that moved the communications intelligence crime into Title 18, the Export Administration Act of 1979, the Iran Freedom Support Act (2006), the Iran Threat Reduction and Syria Human Rights Act of 2012, the Department of State Authorities Act, FY2017, and a `continuing-resolutions` series page. With them came nine change records. Restatements (the Revised Statutes of 1874, the Criminal Code of 1909, and Pub. L. 87-651) stay as one-line mentions.
 - **Short-term extensions (settling the open question in D-024):** extensions made by continuing resolutions are recorded under the `continuing-resolutions` series page, which cites the current act (Pub. L. 119-103), with each record's own `date`. A new stopgap updates that page and adds records once GovInfo posts its text.
 - **Consequences:** 213 statute pages and no named-only changing laws. A new change record should use `by` with a page; the `law` form is still accepted by the build but should not be used without the owner's agreement. Laws cited in text that changed no entry (the Rescissions Act of 2025, Pub. L. 81-434, 87-329, 97-377, 86-149, the FY2011 NDAA, and others named in prose, such as the War Crimes Act and the Foreign Service Act of 1946) remain citations.
+
+## D-035: The Codified link opens every section the cite names
+
+- **Date:** 2026-12-15
+- **Status:** Accepted. `natsec-wiki/data/usc_links.csv`, `natsec-wiki/R/usc_links.R`, `R/helpers.R` (`code_texts()`, `code_cite_md()`), `R/build_pages.R`. Not yet committed.
+- **Context:** The owner pointed out that on some statute pages the link to the codified law did not include all the sections the study guide tells readers to read. The link opened only the first section of a range.
+- **Decision:** Each part of a `usc` cite gets its own link. A single section opens that section. A range or an "et seq." cite opens the GovInfo page holding the whole chapter, subchapter, or part. The links are worked out by a script that asks GovInfo where each section sits and are stored in a file the owner can correct by hand; the build stops if the file does not match the cites.
+- **Consequences:** A changed `usc` cite needs `Rscript R/usc_links.R` and a look at the new rows. Checking where each link lands found two errors the redirect test had missed: 10 U.S.C. 251 opened a renumbered stub, and the Hyde Act was cited to Title 42 instead of Title 22. Chapter pages for the largest acts are big (the Foreign Assistance Act's is about 4 MB).
+
+## D-036: Mark the core readings, promote Laws in flux, and say who wrote the site
+
+- **Date:** 2026-12-15
+- **Status:** Accepted in outline: the owner asked for a fresh look at the layout, for the CHIPS Act and related laws, and for an author section with a resume link and email. The details below were chosen by Claude and are open to the owner's review. Not yet committed.
+- **Context:** The owner plans to share the site publicly and asked whether it is laid out as well as it can be. After D-034 the statute list held 218 laws, most of them amending acts, with nothing to tell a newcomer which sixty or so matter most.
+- **Decision:**
+  - The statute list marks laws on a study unit's core reading path as "Core" and can filter to them. Nothing new is stored: it reads the units' `core` lists.
+  - Laws in flux moves from the Reference menu to the top bar. The glossary joins the Study guide menu, the manifest joins Reference, and About becomes a single link.
+  - The home page opens with one paragraph, a byline with the review date, and eight task-named cards ("Look up a law", "See what is changing"), then the topics.
+  - About opens with an author section (third person), a link to the resume PDF in `assets/`, the owner's email and LinkedIn, and gains "How to cite". Its accuracy section says what the December 14 and 15 review checked and what it did not.
+  - Six entries were added at the owner's request: `chips-2021`, `chips-science-2022`, `building-chips-2024`, `sec5949-chips-2022`, and `reconciliation-2025` for the CHIPS Act and related laws, and `food-for-peace-1954`.
+- **Consequences:** The owner's email and resume are on the public site once it is published. The CHIPS pages state the dollar amounts the 2022 act appropriated, which D-011 would bar if read strictly; they are statutory figures, not annual levels. `wiki_reviewed` is now December 15, 2026, so pages without their own `checked` date show that date.
+
+## D-037: Stop publishing version 1
+
+- **Date:** 2026-12-15
+- **Status:** Accepted: the owner asked that the flagged decisions be addressed. `natsec-wiki/R/post_render.R` deleted; `_quarto.yml`, `R/publish.R`, `R/check_site.R`. Not yet committed; `v1/` leaves the live site at the next publish.
+- **Context:** D-002 kept the first version of the wiki on the public site under `v1/`. It was frozen in November 2026 and has had none of the corrections made since. The owner is now sharing the site under his own name and needs everything on it to be correct.
+- **Decision:** Version 1 stays in `archive/natsec-wiki-v1/` on the owner's computer and is no longer copied into the build. `publish` no longer requires `docs/v1`.
+- **Consequences:** Old links into `v1/` will return "not found" after the next publish. Nothing on the current site linked to it.
+
+## D-038: An economic security topic, and three narrower rules
+
+- **Date:** 2026-12-15
+- **Status:** Accepted: the owner asked that the flagged decisions be addressed; the details are Claude's and open to review. `R/helpers.R`, `styles.scss`, `assets/graph.js`, `data/topics.yml`, the `topics` of 21 statutes and one case, `data/usc_links.csv`, `R/build_pages.R`, `in-flux.qmd`, `objections.qmd`. Not yet committed.
+- **Context:** A review of earlier decisions found four that were limiting the wiki: no topic for industrial and technology policy (D-026), a rule against dollar figures that the CHIPS pages could not follow (D-011), code links that only GovInfo could supply (D-029), and status notes with no warning when they age.
+- **Decision:**
+  - An eleventh topic, `economic-security` ("Economic security and technology"), holds the Defense Production Act, export controls, investment screening, the CHIPS laws, and the trade and tariff statutes. `arms-technology` is now "Arms transfers and nonproliferation" and `emergencies` is "Emergency powers and sanctions". The new color, #ba5a48, was picked by a script that maximized its distance from the other ten for normal and red-green color vision; it was not run through the data-viz validator.
+  - D-011 now bars only a program's yearly funding level. Amounts a statute sets or appropriates itself may be stated.
+  - A law too recent for GovInfo's Code links the House's Code through a `hand` row in `data/usc_links.csv` (`coins-2025`, `graham-sanctions-2026`).
+  - The build names any "Check current status" entry last checked more than 14 days ago, and the Laws in flux page gives its oldest and newest check dates. All 33 entries were rechecked on December 15, 2026.
+  - The objections page says up front that the fiscal 2027 defense bill it cites is not law.
+- **Consequences:** The House's Code site says it is in a temporary format, so those two links may break when it changes; `check` does not test outside links. D-034 (a page for every amending law) stands, eased by the Core marker of D-036. D-022 (two wikis kept in step by hand) is unchanged and cannot be fixed from this repository: the fixes are in a handoff file kept beside this repository, `Documents/handoff-foreign-affairs-wiki-dec15.md`.
 

@@ -42,7 +42,7 @@
   topics: [organization]
   layer: framework
   public_law: "99-661"
-  stat: "100 Stat. 3816"
+  stat: "100 Stat. 3983"
   usc: "10 U.S.C. 167"
   usc_path: "10/167"
   status: in-force
@@ -71,15 +71,17 @@
   layer: authorizing
   usc: "Title 10 U.S.C. (various)"
   usc_titles: [10, 50]
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     The most recent enacted act is for fiscal year 2026 (Pub. L. 119-60, signed
     December 18, 2025). For fiscal year 2027 the House passed H.R. 8800 on July 22,
     2026; the Senate did not pass its bill (S. 4784) after a motion to begin debate
     failed in July. The Armed Services committees released a compromise text on
-    December 8, 2026. As of December 14 neither chamber had passed it; a House vote
-    to begin debate failed on December 10. Check current status.
+    December 8, 2026, introduced as H.R. 11244. Neither chamber had passed it as of
+    December 15. A House rule to begin debate (H. Res. 1691) failed on December 10, 197
+    to 224; the Rules Committee reported a new rule (H. Res. 1699) on December 14, and
+    news reports say it also failed on December 15. Check current status.
   summary: >-
     The annual law that authorizes funding levels and sets policy for the Defense
     Department and the nuclear weapons programs of the Energy Department. It has
@@ -119,7 +121,7 @@
   topics: [diplomacy-aid, arms-technology]
   layer: framework
   public_law: "114-328"
-  stat: "130 Stat. 2000"
+  stat: "130 Stat. 2497"
   usc: "10 U.S.C. 301-386"
   usc_path: "10/333"
   status: in-force
@@ -147,21 +149,21 @@
   short: Defense Production Act
   year: 1950
   enacted: "1950-09-08"
-  topics: [emergencies, organization, arms-technology]
+  topics: [economic-security, emergencies, organization]
   layer: framework
   public_law: "81-774"
   stat: "64 Stat. 798"
   usc: "50 U.S.C. 4501 et seq."
   usc_path: "50/4501"
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: partly-expired
   status_note: >-
     Most authorities carry a sunset. They were extended from September 30, 2025 to
     January 30, 2026, then to September 30, 2026 by the FY2026 defense
     authorization, then to December 11, 2026 by the fall 2026 continuing resolution
-    (Pub. L. 119-103, Division B, Sec. 2004). News reports say the continuing
-    resolution signed December 12, 2026 extends them to September 30, 2027; its text
-    was not yet on GovInfo to confirm as of December 14. Section 721 (foreign
+    (Pub. L. 119-103, Division B, Sec. 2004), and to September 30, 2027 by the
+    continuing resolution signed December 12, 2026 (H.R. 1520, Division E, Sec. 110;
+    checked against the enrolled bill). Section 721 (foreign
     investment review) and Title VIII (outbound investment, to 2032) have their own
     terms. Check current status.
   summary: >-
@@ -320,10 +322,10 @@
   short: Export Control Reform Act
   year: 2018
   enacted: "2018-08-13"
-  topics: [arms-technology]
+  topics: [economic-security, arms-technology]
   layer: framework
   public_law: "115-232"
-  stat: "132 Stat. 1636"
+  stat: "132 Stat. 2208"
   usc: "50 U.S.C. 4801-4852"
   usc_path: "50/4811"
   status: in-force
@@ -350,10 +352,10 @@
   short: FIRRMA (CFIUS)
   year: 2018
   enacted: "2018-08-13"
-  topics: [arms-technology, emergencies]
+  topics: [economic-security]
   layer: framework
   public_law: "115-232"
-  stat: "132 Stat. 1636"
+  stat: "132 Stat. 2174"
   usc: "50 U.S.C. 4565"
   usc_path: "50/4565"
   status: in-force
@@ -564,13 +566,13 @@
   short: COINS Act (outbound investment)
   year: 2025
   enacted: "2025-12-18"
-  topics: [arms-technology, emergencies]
+  topics: [economic-security]
   layer: framework
   public_law: "119-60"
   stat: "139 Stat. 1920"
-  # GovInfo's U.S. Code does not hold these sections yet, so the cite starts with words and gets no link
-  usc: "DPA Title VIII, 50 U.S.C. 4581-4589"
-  checked: "2026-12-10"
+  # GovInfo's U.S. Code does not hold these sections yet; data/usc_links.csv links the House's Code by hand
+  usc: "50 U.S.C. 4581-4589"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force until December 18, 2032, seven years after enactment (sec. 8505). The act
@@ -638,3 +640,181 @@
     the companies and banks that help them. Its sanctions on weapon tests, now in the
     [[aeca-1976]], were imposed on India and Pakistan in 1998.
   tags: [nonproliferation, nuclear weapons, sanctions, procurement ban, India, Pakistan]
+
+- id: chips-2021
+  title: CHIPS for America Act (FY2021 NDAA, Title XCIX)
+  short: CHIPS for America Act
+  year: 2021
+  enacted: "2021-01-01"
+  topics: [economic-security]
+  layer: framework
+  public_law: "116-283"
+  stat: "134 Stat. 4843"
+  usc: "15 U.S.C. 4651-4659"
+  checked: "2026-12-15"
+  status: in-force
+  status_note: >-
+    In force, with no sunset on its authorities. The money came from the CHIPS and
+    Science Act of 2022, whose appropriations for the Commerce incentives program run
+    through fiscal year 2026. The Congressional Research Service
+    reported in July 2026 that awards to 19 companies for 40 projects had been made by
+    January 2025, that 12 companies with preliminary terms were still waiting for a final
+    award, and that no award had been publicly rescinded or reduced. Executive Order 14255
+    (March 31, 2025) made a new United States Investment Accelerator in the Commerce
+    Department responsible for the program office, and in August 2025 the government
+    converted Intel's award into an equity stake of about 9.9 percent. Check current
+    status.
+  summary: >-
+    Created the federal programs that subsidize semiconductor manufacturing and research
+    in the United States. The Commerce Department may give grants, loans, and loan
+    guarantees to companies that build or expand chip factories, and Commerce and the
+    Defense Department run research programs. Enacted as Title XCIX of the FY2021 defense
+    authorization without funding, it was funded and amended in 2022 by the
+    [[chips-science-2022]].
+  provisions:
+    - "Sec. 9902 (15 U.S.C. 4652): Commerce financial assistance for facilities and equipment in the United States to fabricate, assemble, test, package, or research semiconductors, and since 2022 to make the materials and equipment used to manufacture them. An award of more than 3 billion dollars to one project needs a presidential certification to Congress. Each award carries terms for taking money back if the recipient misses its commitments."
+    - "Sec. 9902(a)(6), added in 2022: a recipient must agree not to make a significant transaction that materially expands semiconductor manufacturing capacity in China or another foreign country of concern for 10 years, apart from legacy chips (logic of the 28-nanometer generation or older)."
+    - "Sec. 9903 (15 U.S.C. 4653): a Defense Department partnership with industry for measurably secure microelectronics, and a national network for microelectronics research and development."
+    - "Sec. 9905 (15 U.S.C. 4655): a Multilateral Semiconductors Security Fund that the State Department may use with partner governments to build secure supply chains."
+    - "Sec. 9906 (15 U.S.C. 4656): a national strategy on microelectronics research, the National Semiconductor Technology Center, the National Advanced Packaging Manufacturing Program, and Manufacturing USA institutes for semiconductors."
+    - "Sec. 9907: no money under the title may go to a foreign entity of concern. Sec. 9908: the President must report a plan for any use of Title III of the [[dpa-1950]] to build domestic microelectronics production."
+  significance: >-
+    It is the main industrial policy statute in U.S. national security law: instead of
+    restricting what leaves the country, as [[ecra-2018|export controls]] and the
+    [[coins-2025]] do, it pays to bring production back. Congress wrote it after
+    concluding that dependence on chip factories in East Asia was a defense risk, and it
+    came into the defense authorization from both chambers' bills. The 2022 amendments
+    tied the money to limits on expansion in China, and the [[sec5949-chips-2022]]
+    later barred federal purchases of chips from named Chinese makers. Supporters credit
+    it with a wave of announced factories; critics question the cost per job, the pace of
+    awards, and since 2025 whether the government should hold equity in a recipient.
+  tags: [semiconductors, industrial policy, supply chains, China, Commerce Department, CHIPS]
+  sources:
+    - label: "Congressional Research Service, Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress (R49031, July 14, 2026)"
+      url: "https://www.congress.gov/crs-product/R49031"
+    - label: "Federal Register, Executive Order 14255, Establishing the United States Investment Accelerator (March 31, 2025)"
+      url: "https://www.govinfo.gov/link/fr/90/14701"
+
+- id: chips-science-2022
+  title: CHIPS and Science Act
+  short: CHIPS and Science Act
+  year: 2022
+  enacted: "2022-08-09"
+  topics: [economic-security]
+  layer: authorizing
+  public_law: "117-167"
+  stat: "136 Stat. 1366"
+  usc: "26 U.S.C. 48D"
+  usc_titles: [15]
+  checked: "2026-12-15"
+  status: in-force
+  status_note: >-
+    In force. Its appropriations for the Commerce incentives program end with fiscal year
+    2026, though the money stays available until spent. The investment tax credit, raised
+    from 25 to 35 percent in 2025, does not apply to property whose construction begins
+    after December 31, 2026; a bill to extend it five years (S. 5809) was introduced in
+    November 2026 and had not been enacted as of December 15, 2026. Check current status.
+  summary: >-
+    Paid for the semiconductor programs of the [[chips-2021]] and attached conditions to
+    the money. Division A, the CHIPS Act of 2022, appropriated 52.7 billion dollars over
+    fiscal years 2022 to 2027, of which 39 billion is for manufacturing incentives, and
+    created a tax
+    credit for investment in chip factories. Division B authorized, but did not fund,
+    large increases for federal research agencies.
+  provisions:
+    - "Sec. 102: four funds. The CHIPS for America Fund at Commerce received 50 billion dollars for fiscal years 2022 to 2026: 39 billion for the incentives of Sec. 9902, with 2 billion of it reserved for mature technology nodes, and 11 billion for research and development. A Defense Fund (2 billion), an International Technology Security and Innovation Fund at the State Department (500 million), and a Workforce and Education Fund at the National Science Foundation (200 million) run through fiscal year 2027."
+    - "Sec. 102(g): recipients may not use the money for stock buybacks or dividends."
+    - "Sec. 103: amended the 2021 title. It added the 10-year limit on expanding manufacturing in China and other foreign countries of concern, a definition of those countries, assistance for mature technology nodes, and authority for Commerce to make and administer awards (new Sec. 9909)."
+    - "Sec. 107 (26 U.S.C. 48D): an advanced manufacturing investment credit of 25 percent, now 35 percent, of investment in facilities that make semiconductors or semiconductor manufacturing equipment, payable as a refund. It is denied to foreign entities of concern and recaptured if the taxpayer materially expands manufacturing in a country of concern within 10 years."
+    - "Division B, the Research and Development, Competition, and Innovation Act: authorizations for the National Science Foundation, including a new technology directorate, the Energy Department's Office of Science, and the National Institute of Standards and Technology, and regional technology hubs."
+  significance: >-
+    It turned an unfunded authorization into the largest federal industrial subsidy in
+    decades, and it made the money a tool of China policy: both the grants and the tax
+    credit are lost if a recipient expands advanced chip production in China. Because the
+    appropriations were written into the act, the program has not depended on the annual
+    appropriations acts, and Congress now faces what follows when they end. The tax
+    credit has no dollar cap. Debate continues over extending the credit, the administration's renegotiation
+    of awards since 2025, and whether tariffs under [[sec232-1962|Section 232]] should
+    replace subsidies.
+  tags: [semiconductors, industrial policy, tax credit, appropriations, China, research, CHIPS]
+  sources:
+    - label: "Congressional Research Service, Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress (R49031, July 14, 2026)"
+      url: "https://www.congress.gov/crs-product/R49031"
+    - label: "GovInfo, S. 5809, a bill to extend the advanced manufacturing investment credit (introduced November 19, 2026)"
+      url: "https://www.govinfo.gov/app/details/BILLS-119s5809is"
+
+- id: building-chips-2024
+  title: Building Chips in America Act of 2023
+  short: Building Chips in America Act
+  year: 2024
+  enacted: "2024-10-02"
+  topics: [economic-security]
+  layer: authorizing
+  public_law: "118-105"
+  stat: "138 Stat. 1587"
+  usc: "15 U.S.C. 4652, 4659"
+  checked: "2026-12-15"
+  status: in-force
+  status_note: >-
+    In force. One of its three exemptions applied only to projects that had begun by
+    December 31, 2024; the other two have no end date.
+  summary: >-
+    Exempted most semiconductor projects that receive federal incentives from federal
+    environmental review. It amended the [[chips-2021]] so that a CHIPS award is not, by
+    itself, a major federal action under the National Environmental Policy Act. The act
+    keeps the year of its introduction in its name; it was signed on October 2, 2024.
+  provisions:
+    - "Sec. 2(1), adding Sec. 9902(h): a Commerce award is not a major federal action under the National Environmental Policy Act, or an undertaking under the National Historic Preservation Act, if the project began by December 31, 2024, if the assistance is a loan or loan guarantee, or if the assistance other than loans is no more than 10 percent of the project's cost."
+    - "Sec. 2(2), adding Sec. 9909(c): for a project that still needs review, the Commerce Department has the first right to be the lead agency."
+    - "New Sec. 9909(d): categorical exclusions for projects on or next to a site where similar construction has already taken place, for Defense Department microelectronics assistance, and for research programs under Sec. 9906."
+    - "New Sec. 9909(e): Commerce may rely on earlier federal, state, or tribal studies in a review."
+  significance: >-
+    It is an example of Congress trading environmental procedure for speed in a program
+    it treats as a security priority. Chipmakers and both parties' sponsors said reviews
+    could delay factories by years after awards were announced; environmental groups and
+    some House members objected that the exemptions removed public scrutiny of plants that
+    use large amounts of water and hazardous chemicals. The Senate passed it in December
+    2023 and the House in September 2024.
+  tags: [semiconductors, environmental review, NEPA, permitting, CHIPS]
+
+- id: sec5949-chips-2022
+  title: Prohibition on Certain Semiconductor Products and Services (FY2023 NDAA, Sec. 5949)
+  short: Sec. 5949 chip ban
+  year: 2022
+  enacted: "2022-12-23"
+  topics: [economic-security]
+  layer: provision
+  public_law: "117-263"
+  stat: "136 Stat. 3485"
+  usc: "41 U.S.C. 4713 note"
+  checked: "2026-12-15"
+  status: in-force
+  status_note: >-
+    Enacted, but the prohibition does not take effect until December 23, 2027, five years
+    after enactment. The Federal Acquisition Regulatory Council proposed the implementing
+    rule on February 17, 2026 (91 Fed. Reg. 7223), after the statute's three-year
+    deadline; no final rule had been published as of December 15, 2026. Check current
+    status.
+  summary: >-
+    Bars federal agencies, from December 23, 2027, from buying electronic products or
+    services that include semiconductors made by three named Chinese companies, and from
+    contracting for critical systems that use products containing them. The companies are
+    Semiconductor Manufacturing International Corporation (SMIC), ChangXin Memory
+    Technologies (CXMT), and Yangtze Memory Technologies (YMTC).
+  provisions:
+    - "Subsec. (a): an agency may not procure or obtain electronic parts, products, or services that include covered semiconductor products or services, or contract with an entity for electronic products that use them in a critical system. Chips already in equipment need not be removed."
+    - "Subsec. (b): waivers by the Secretaries of Defense, Commerce, Homeland Security, and Energy and the Director of National Intelligence for critical national security interests, and by any agency head for up to two years at a time when no compliant product is available; each is reported to Congress within 30 days."
+    - "Subsec. (c): takes effect five years after enactment; implementing regulations were due within three years."
+    - "Subsec. (j): besides the three named companies, covers chips from any entity that the Secretary of Defense or of Commerce finds is owned or controlled by, or connected to, the government of a foreign country of concern, once the finding is published in the Federal Register."
+  significance: >-
+    It extends to semiconductors the approach Congress took to Huawei and ZTE equipment in
+    Section 889 of the FY2019 defense authorization: use federal purchasing to push
+    contractors to clear a supplier out of their products. Paired with the subsidies of
+    the [[chips-2021]] and with [[ecra-2018|export controls]], it is the demand side of
+    semiconductor policy. The long delay reflects how hard it is for a contractor to know
+    whose chips are inside a finished product, a point industry raised in comments on the
+    proposed rule.
+  tags: [semiconductors, procurement, China, supply chains, Federal Acquisition Regulation]
+  sources:
+    - label: "Federal Register, Federal Acquisition Regulation: Prohibition on Certain Semiconductor Products and Services, proposed rule (February 17, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/7223"

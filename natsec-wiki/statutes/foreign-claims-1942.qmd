@@ -14,7 +14,7 @@ cite: 55 Stat. 880; 10 U.S.C. 2734
 [Civilian harm]{.topic-badge .topic-civilian-harm} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [55 Stat. 880](https://www.govinfo.gov/link/statute/55/880 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 2734](https://www.govinfo.gov/link/uscode/10/2734?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [55 Stat. 880](https://www.govinfo.gov/link/statute/55/880 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 2734](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partIV-chap163-sec2734.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ The combat exclusion is the gap that shapes the rest of the civilian harm framew
 
 In force. Restated in 1943 and codified in Title 10 in 1956. It does not cover harm caused by combat, which is why Congress later created a separate ex gratia authority.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/10/2734?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partIV-chap163-sec2734.htm) list every amendment.
 
 ## Where it sits
 

@@ -14,7 +14,7 @@ cite: 33 Stat. 1257; 31 U.S.C. 1341-1342, 1349-1351, 1511-1519
 [Power of the purse]{.topic-badge .topic-purse} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [33 Stat. 1257](https://www.govinfo.gov/link/statute/33/1257 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [31 U.S.C. ch. 13 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [31 U.S.C. 1341-1342, 1349-1351, 1511-1519](https://www.govinfo.gov/link/uscode/31/1341?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [33 Stat. 1257](https://www.govinfo.gov/link/statute/33/1257 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [31 U.S.C. ch. 13 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [31 U.S.C. 1341-1342](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [1349-1351](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [1511-1519](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap15-subchapII.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -40,7 +40,7 @@ In force. The current text is in Title 31, restated without substantive change i
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/31/1341?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII.htm) list them all.
 
 ::: {.change}
 [1906]{.change-year} [Amended]{.change-action .action-amended} by the [Deficiency act (1906)](deficiency-1906.qmd), sec. 3 ([34 Stat. 49](https://www.govinfo.gov/link/statute/34/49 "Enacted text on GovInfo, at the page where the section begins"))
@@ -93,7 +93,7 @@ Guaranteed back pay to federal employees furloughed or required to work during a
 
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Constitution (war powers)](constitution-war-powers.qmd).
 - **Built upon by.** [Deficiency act (1906)](deficiency-1906.qmd), [General Appropriation Act (1951)](general-approps-1951.qmd), [Title 31 enactment (1982)](title31-1982.qmd), [Budget Reconciliation Act (1990)](obra-1990.qmd), [Consolidated Appropriations (2005)](consolidated-approps-2005.qmd), [Government Employee Fair Treatment Act](gefta-2019.qmd).
@@ -136,6 +136,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.
 
+- Official government source: [GovInfo, 31 U.S.C. 1341 (with historical and revision notes)](https://www.govinfo.gov/link/uscode/31/1341?link-type=html)
 - Official government source: [GovInfo, 31 U.S.C. 1301 (purpose statute)](https://www.govinfo.gov/link/uscode/31/1301?link-type=html)
 
 Tags: appropriations, fiscal law, shutdown, apportionment, GAO, power of the purse

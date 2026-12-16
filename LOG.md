@@ -4,6 +4,60 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-15
+
+### Second audit, CHIPS and Food for Peace pages, codified links, new layout, author page, and flagged decisions (committed and published with this entry; D-035, D-036, D-037, D-038)
+
+**Task:** The owner is starting to share the site under his name and said it has to be correct. He asked for the CHIPS Act and related laws, Food for Peace, a full accuracy and currency check, flags on earlier decisions that limit the wiki, a fresh look at the layout, an author section with his resume and email, and a fix for codified links that opened only one section. He then asked that every flagged decision be addressed.
+
+**What changed**
+- Six new entries, each written from the enacted text on GovInfo:
+  - `chips-2021` (Title XCIX, FY2021 NDAA, 134 Stat. 4843; route `both`, from H. Rept. 116-617), `chips-science-2022` (Pub. L. 117-167), `building-chips-2024` (Pub. L. 118-105), `sec5949-chips-2022` (FY2023 NDAA, 136 Stat. 3485; route `senate`, from the CREC statement), `reconciliation-2025` (Pub. L. 119-21);
+  - `food-for-peace-1954` (Pub. L. 83-480, 7 U.S.C. chapter 41, read in GovInfo's 2025 edition).
+  - 9 change records, 14 edges, a `stat_pdfs` row for 139 Stat. 72-401 (the PDF has a cover page, so its first page counts as 71).
+- Codified links (D-035): `R/usc_links.R` writes `data/usc_links.csv`; `code_texts()` and `code_cite_md()` in `R/helpers.R`; the build stops if the file is stale. Two laws GovInfo's Code lacks (`coins-2025`, `graham-sanctions-2026`) link the House's Code by `hand` rows.
+- Errors found and fixed, each against the primary text:
+  - `case-church-1973` cited Sec. 307 of Pub. L. 93-50. The amendment is Sec. 13 of Pub. L. 93-126 (87 Stat. 454, October 18, 1973); the page now covers that and the two July 1 cutoffs (Pub. L. 93-50 sec. 307, Pub. L. 93-52 sec. 108). CRS RL33803 confirms the naming.
+  - `insurrection-1807`: the code link opened a "renumbered" stub in chapter 9A. `hyde-india-2006`: cited to 42 U.S.C. 8001, a housing chapter; it is 22 U.S.C. 8001.
+  - Ten Stat cites moved from an omnibus act's first page to the provision's page (matching `text_links.csv` and the change records), plus `hughes-ryan-1974` (88 Stat. 1804) and `gfa-2019` (133 Stat. 3060).
+  - Wording: Hughes-Ryan's committees (six, then eight); what Holder v. Humanitarian Law Project upheld; "six days apart" for the 1792 militia acts.
+- Status, from primary sources where they exist:
+  - The December 12 stopgap is H.R. 1520 (enrolled text and BILLSTATUS on GovInfo): Division A runs funding to March 19, 2027; Division E extends the DPA to September 30, 2027 (sec. 110), CISA 2015 to March 19, 2027 (sec. 105), and farm bill authorities, including Food for Peace, through September 30, 2027 (sec. 102). No public law number on GovInfo yet.
+  - FY2027 NDAA is H.R. 11244; rule H. Res. 1691 failed December 10, 197 to 224 (BILLSTATUS). Its second rule's failure on December 15 and the cancelled Section 702 vote rest on news reports, and the pages say so.
+  - `graham-sanctions-2026`: Executive Order 14436 set the duties and waived them and most sanctions (91 Fed. Reg. 66627, read in full).
+  - `wpr-1973`: H. Con. Res. 126 agreed to in the House December 10, 213 to 208 (BILLSTATUS). `reserve-mobilization`: Illinois's suit dismissed as moot April 2026 (news). `pda-506`: CRS figure updated to June 30, 2026.
+  - All 33 "Check current status" entries and the nine executive orders were rechecked December 15; `wiki_reviewed` is now 2026-12-15.
+- Layout (D-036): Laws in flux in the top bar; glossary under Study guide; manifest under Reference; home page with a byline and six task-named cards; a "Core" marker and filter on the statute list (80 laws on a unit's core path); the bar folds below 1200px.
+- `about.qmd`: an author section, resume PDF in `assets/`, email, LinkedIn, "How to cite", and an accuracy section that says what the review did and did not check.
+- Flagged decisions (D-037, D-038): version 1 is out of the build and leaves the live site with this publish; an eleventh topic, `economic-security`, with 21 statutes and one case moved to it; D-011 narrowed to yearly funding levels; a build warning for status notes older than 14 days; the objections page says the bill it cites is not law.
+- `institutions.yml`: the Defense Department entry notes Executive Order 14347 (Department of War as a secondary title; 10 U.S.C. 111 unchanged as of Pub. L. 119-154).
+- Build: 219 statute pages, 9 executive order pages, 12 case pages, 28 who's who entries, 12 study units, 466 edges, 799 source links (721 official). All 189 outside links new or changed before the last additions loaded, except Congress.gov, which refuses scripts.
+
+**Why / decisions**
+- A link that redirects is not proof it lands on the right text. Reading each code link's heading is what found the Insurrection Act and Hyde Act errors that the December 14 redirect test passed.
+- News reports had the DPA and CISA dates right, but the stopgap's bill number came only from the White House notice; H.R. 6500, which a search returns first, is the September stopgap.
+- The details of the layout, the bio, the new topic, and its color were Claude's choices under the owner's general requests, and are recorded as open to his review.
+
+**What failed**
+- uscode.house.gov's old `view.xhtml` links return 404; the site is in a "temporary format" with new paths.
+- GovInfo's public law link service answers 302 for laws that do not exist, so it cannot show whether a new law is posted; fetch the HTML and look at its size and text.
+- The first `stat_pdfs` row for Pub. L. 119-21 was off by one page because of the cover page.
+- Editing sources during a render: one check had to be stopped and restarted.
+
+**Open threads**
+- The owner should read the bio on About; one sentence ("He has met the laws in this wiki from both ends...") is Claude's characterization, not from the resume.
+- Not every section number in the roughly 135 older entries has been compared line by line with the primary text; three such errors turned up in this pass. About says so.
+- `Documents/handoff-foreign-affairs-wiki-dec15.md` (beside this repository, not in it) lists the fixes the foreign affairs wiki needs (D-022); that repository is not on this machine.
+- When GovInfo posts H.R. 1520 as a public law: add its number to `continuing-resolutions`, Stat cites to its three change records, and a `stat_pdfs` row.
+- Watch list in `natsec-wiki/CLAUDE_README.md`: the FY2027 NDAA, Section 702, the 48D tax credit's December 31, 2026 cutoff, the Sec. 5949 FAR rule, the farm bill and Food for Peace's home, and the rest.
+- The two House Code links (`coins-2025`, `graham-sanctions-2026`) may break when that site leaves its temporary format.
+- The new topic color was not run through the data-viz validator.
+- Still open from earlier entries: earlier stopgap records for the DPA and CISA 2015, the remaining laws named only in prose, readable-text links for old pages, the owner's review of the December 14 pages.
+
+**Notes for picking this up**
+- A full render takes about six minutes and `check` renders first.
+- `Rscript R/usc_links.R` re-asks GovInfo about every cite (about three minutes) and keeps `hand` rows.
+
 ## 2026-12-14
 
 ### Pages for every changing law, and for seven laws named in prose (committed and published with this entry; D-034, D-030, D-024)

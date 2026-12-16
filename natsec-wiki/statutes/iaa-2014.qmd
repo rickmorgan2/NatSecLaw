@@ -14,7 +14,7 @@ cite: Pub. L. 113-126; 128 Stat. 1390; 50 U.S.C. 3234, 3341
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 113-126, 128 Stat. 1390](https://www.govinfo.gov/link/plaw/113/public/126 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-113publ126/html/PLAW-113publ126.htm#:~:text=Page%20128%20STAT.%201390 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3234, 3341](https://www.govinfo.gov/link/uscode/50/3341?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 113-126, 128 Stat. 1390](https://www.govinfo.gov/link/plaw/113/public/126 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-113publ126/html/PLAW-113publ126.htm#:~:text=Page%20128%20STAT.%201390 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3234](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap44-subchapIX-sec3234.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [3341](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap45-subchapIII-sec3341.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ Its authorizations are long spent; its amendments remain in force.
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3341?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap44-subchapIX-sec3234.htm) list every amendment.
 
 ## Changes it made to other laws
 

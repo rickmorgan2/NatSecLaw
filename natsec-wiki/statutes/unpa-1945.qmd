@@ -14,7 +14,7 @@ cite: Pub. L. 79-264; 59 Stat. 619; 22 U.S.C. 287-287e
 [Use of force]{.topic-badge .topic-use-of-force} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 79-264, 59 Stat. 619](https://www.govinfo.gov/link/statute/59/619 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1090/pdf/COMPS-1090.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 287-287e](https://www.govinfo.gov/link/uscode/22/287?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 79-264, 59 Stat. 619](https://www.govinfo.gov/link/statute/59/619 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1090/pdf/COMPS-1090.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 287-287e](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap7-subchapXVI.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -34,11 +34,11 @@ It sits at the center of the question whether a Security Council resolution can 
 
 In force.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/287?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap7-subchapXVI.htm) list them all.
 
 ::: {.change}
 [1949]{.change-year} [Amended]{.change-action .action-amended} by the [UN Participation Act amendments (1949)](unpa-amendments-1949.qmd), sec. 5 ([63 Stat. 735](https://www.govinfo.gov/link/statute/63/735 "Enacted text on GovInfo, at the page where the section begins"))
@@ -86,7 +86,7 @@ Added section 12, which bars using peacekeeping funds under the act for any oper
 
 ## Where it sits
 
-- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 23 statutes), [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes), and [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Use of force](index.html?topic=use-of-force) (lead topic, 23 statutes), [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes), and [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [CISADA](cisada-2010.qmd), [NDAA (annual)](ndaa-annual.qmd), [EO 13224 (terrorism)](eo-13224.qmd), [UN Participation Act amendments (1949)](unpa-amendments-1949.qmd), [Rhodesian chrome act (1977)](rhodesian-chrome-1977.qmd), [Foreign Relations Auth. (2000-01)](fraa-2000.qmd), [Foreign Relations Auth. (2003)](fraa-2003.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

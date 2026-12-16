@@ -36,7 +36,7 @@ It was the first reauthorization of the [FISA Amendments Act (702)](fisa-amendme
 
 Its extension of Title VII ran to December 31, 2023, and its changes to Section 702 lapsed with Title VII in mid-June 2026 (see the FISA Amendments Act page). Its other provisions, such as the higher penalty for unauthorized removal of classified material (Sec. 202), remain in force. Check current status.
 
-[Last checked December 9, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes it made to other laws
 

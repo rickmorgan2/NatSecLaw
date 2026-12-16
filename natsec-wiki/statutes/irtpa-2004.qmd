@@ -14,7 +14,7 @@ cite: Pub. L. 108-458; 118 Stat. 3638; 50 U.S.C. 3023 et seq.
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 108-458, 118 Stat. 3638](https://www.govinfo.gov/link/plaw/108/public/458 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-108publ458/html/PLAW-108publ458.htm#:~:text=Page%20118%20STAT.%203638 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3023 et seq.](https://www.govinfo.gov/link/uscode/50/3023?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 108-458, 118 Stat. 3638](https://www.govinfo.gov/link/plaw/108/public/458 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-108publ458/html/PLAW-108publ458.htm#:~:text=Page%20118%20STAT.%203638 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3023 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap44.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -36,11 +36,11 @@ The most significant restructuring of intelligence since the [National Security 
 
 In force. Its lone wolf amendment to FISA carried a sunset and lapsed in March 2020.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3023?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap44.htm) list them all.
 
 ::: {.change}
 [2007]{.change-year} [Amended]{.change-action .action-amended} by the [9/11 Commission Act (2007)](911-act-2007.qmd), sec. 801 ([121 Stat. 352](https://www.govinfo.gov/link/statute/121/352 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ53/html/PLAW-110publ53.htm#:~:text=Page%20121%20STAT.%20352 "GovInfo web page, opened where the section begins"))

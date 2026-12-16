@@ -6,8 +6,6 @@ project:
   execute-dir: project
   # regenerate statute, case, and study pages and the manifests from data/ before each render
   pre-render: R/build_pages.R
-  # copy the archived first version into docs/v1
-  post-render: R/post_render.R
   render:
     - "*.qmd"
     - "statutes/*.qmd"
@@ -22,6 +20,8 @@ project:
     # the statute pages' graphs load these directly (no R at render time)
     - "assets/statute-graph.js"
     - "assets/vis/vis-network.min.js"
+    # the author's resume, linked from the About page
+    - "assets/Rick_Morgan_Resume.pdf"
 
 website:
   title: "U.S. National Security Legislation"
@@ -30,12 +30,17 @@ website:
     location: navbar
     type: overlay
   navbar:
+    # seven items and the long title need a wide bar; below 1200px they fold into the menu button
+    collapse-below: xl
     left:
       # the site title links home; the home page says what the guide covers
       - text: "Statutes"
         href: statutes/index.qmd
       - text: "Court cases"
         href: cases/index.qmd
+      # what is expiring, lapsed, or in court: the page staff need most often after the list itself
+      - text: "Laws in flux"
+        href: in-flux.qmd
       - text: "NDAA"
         menu:
           - text: "How the NDAA works"
@@ -52,6 +57,8 @@ website:
             href: study/flashcards.qmd
           - text: "Timeline"
             href: study/timeline.qmd
+          - text: "Glossary"
+            href: study/glossary.qmd
       - text: "Reference"
         menu:
           - text: "Who's who"
@@ -60,23 +67,17 @@ website:
             href: title10-title50.qmd
           - text: "Executive orders and signing statements"
             href: orders-statements.qmd
-          - text: "Laws in flux"
-            href: in-flux.qmd
-          - text: "Glossary"
-            href: study/glossary.qmd
           - text: "Knowledge graph"
             href: graph.qmd
           - text: "Sources"
             href: sources.qmd
-      - text: "About"
-        menu:
-          - text: "About this wiki"
-            href: about.qmd
           - text: "Manifest"
             href: manifest.qmd
+      - text: "About"
+        href: about.qmd
   # one block across the page (styles.scss hides the empty center and right slots)
   page-footer:
-    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE). U.S. government works are public domain. Last updated December 11, 2026."
+    left: "Independent reference project. Not legal advice; check citations against the linked official text. Built with Claude. © 2026 Rick Morgan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code under the [MIT License](https://github.com/rickmorgan2/NatSecLaw/blob/main/LICENSE). U.S. government works are public domain. Last updated December 15, 2026."
 
 format:
   html:

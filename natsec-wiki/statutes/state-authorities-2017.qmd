@@ -14,7 +14,7 @@ cite: Pub. L. 114-323; 130 Stat. 1905; 22 U.S.C. 4010
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 114-323, 130 Stat. 1905](https://www.govinfo.gov/link/plaw/114/public/323 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ323/html/PLAW-114publ323.htm#:~:text=Page%20130%20STAT.%201905 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 4010](https://www.govinfo.gov/link/uscode/22/4010?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 114-323, 130 Stat. 1905](https://www.govinfo.gov/link/plaw/114/public/323 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ323/html/PLAW-114publ323.htm#:~:text=Page%20130%20STAT.%201905 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 4010](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap52-subchapVI-sec4010.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force as amended.
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/4010?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap52-subchapVI-sec4010.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -52,7 +52,7 @@ Added section 610(c): the Secretary may suspend a member whose security clearanc
 
 ## Where it sits
 
-- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Service Act](fsa-1980.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

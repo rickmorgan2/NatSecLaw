@@ -31,7 +31,7 @@ Ended the open-ended emergencies that had accumulated since the 1930s and set pr
 
 [Study note.]{.reading-note-label} Read Secs. 201, 202, and 301: how an emergency is declared, how it lapses unless renewed each year, how Congress can end it by joint resolution, and the duty to name the powers being used. After [INS v. Chadha](../../cases/chadha-1983.qmd), ending one over a veto takes two-thirds of each chamber.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/1255) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-10385/pdf/COMPS-10385.pdf), [current code](https://www.govinfo.gov/link/uscode/50/1601?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nea-1976"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/90/1255) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-10385/pdf/COMPS-10385.pdf), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="nea-1976"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="ieepa-1977"}
@@ -41,7 +41,7 @@ The workhorse of U.S. economic sanctions. After declaring a national emergency o
 
 [Study note.]{.reading-note-label} Read Sec. 202, the threat requirement; Sec. 203, the powers; and Sec. 203(b), the exceptions for personal communications, humanitarian donations, informational materials, and travel. Most sanctions programs are executive orders issued under these sections.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/91/1625) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1079/pdf/COMPS-1079.pdf), [current code](https://www.govinfo.gov/link/uscode/50/1701?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ieepa-1977"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/91/1625) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1079/pdf/COMPS-1079.pdf), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap35.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="ieepa-1977"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="twea-1917"}
@@ -51,7 +51,7 @@ A First World War statute giving the President sweeping control over trade and p
 
 [Study note.]{.reading-note-label} Read Sec. 5(b) for the powers IEEPA later copied, then the 1977 change: TWEA became a wartime statute, though programs in place then could be extended a year at a time.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/40/411) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap53.htm), [current code](https://www.govinfo.gov/link/uscode/50/4305?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="twea-1917"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/40/411) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap53.htm), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap53.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="twea-1917"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="caatsa-2017"}
@@ -61,7 +61,7 @@ A three-part sanctions law aimed at Iran, Russia, and North Korea. Its Russia ti
 
 [Study note.]{.reading-note-label} Read Sec. 216, the procedure for congressional review before Russia sanctions are eased, and Sec. 231, sanctions on significant dealings with Russia's defense and intelligence sectors.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/44), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ44/html/PLAW-115publ44.htm#:~:text=Page%20131%20STAT.%20886), [current code](https://www.govinfo.gov/link/uscode/22/9401?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="caatsa-2017"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/115/public/44), [readable text](https://www.govinfo.gov/content/pkg/PLAW-115publ44/html/PLAW-115publ44.htm#:~:text=Page%20131%20STAT.%20886), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap101.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="caatsa-2017"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="glomag-2016"}
@@ -71,7 +71,7 @@ Authorizes visa bans and asset freezes against foreign individuals and entities 
 
 [Study note.]{.reading-note-label} Note the two grounds, gross violations of human rights and significant corruption, and the executive order that applies a broader standard. Committees may recommend targets, a practical tool for staff.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/328), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202533), [current code](https://www.govinfo.gov/link/uscode/22/10101?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="glomag-2016"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/328), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202533), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap108.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="glomag-2016"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="iran-sanctions-1996"}
@@ -81,7 +81,7 @@ Originally the Iran and Libya Sanctions Act. It pioneered secondary sanctions by
 
 [Study note.]{.reading-note-label} The model of secondary sanctions: penalties on foreign firms investing in Iran's energy sector, chosen from a menu, with waiver authority. Congress has extended its end date several times, most recently to 2031.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/104/public/172), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ172/html/PLAW-104publ172.htm#:~:text=Page%20110%20STAT.%201541), [current code](https://www.govinfo.gov/link/uscode/50/1701?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="iran-sanctions-1996"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/104/public/172), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ172/html/PLAW-104publ172.htm#:~:text=Page%20110%20STAT.%201541), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap35-sec1701.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="iran-sanctions-1996"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-emergencies data-statute="inara-2015"}
@@ -91,7 +91,7 @@ Gives Congress a defined period to review any nuclear agreement with Iran before
 
 [Study note.]{.reading-note-label} Read for the review mechanism: the agreement goes to Congress within five days, statutory sanctions relief is barred during the review period, and compliance is certified every 90 days. Compare CAATSA's review procedure for Russia.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/17), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ17/html/PLAW-114publ17.htm#:~:text=Page%20129%20STAT.%20201), [current code](https://www.govinfo.gov/link/uscode/42/2160e?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="inara-2015"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/114/public/17), [readable text](https://www.govinfo.gov/content/pkg/PLAW-114publ17/html/PLAW-114publ17.htm#:~:text=Page%20129%20STAT.%20201), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap23-divsnA-subchapX-sec2160e.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="inara-2015"> I have read this</label>
 :::
 
 ### Court cases

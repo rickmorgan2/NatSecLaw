@@ -1,7 +1,19 @@
 ---
 title: "About this wiki"
-subtitle: "Who it is for, what it covers, how entries are organized and checked, and how to report an error or cite it."
+subtitle: "Who wrote it, who it is for, what it covers, how entries are organized and checked, and how to report an error or cite it."
 ---
+
+## About the author
+
+Rick Morgan, Ph.D., is an Army combat veteran and political scientist who works on national security, conflict prevention, foreign assistance, and democratic governance. For more than a decade he advised U.S. government decision-makers on conflict, fragile states, and democratic backsliding. He was most recently a senior conflict and stability advisor with FEWS NET, the famine early warning network funded by USAID, and before that a conflict data scientist in USAID's Center for Conflict and Violence Prevention, where he co-led conflict assessments in Liberia and Kosovo and briefed ambassadors and embassy leadership on what they found. Several laws in this wiki ran through that work, among them the [Global Fragility Act](statutes/gfa-2019.qmd) and the [Elie Wiesel Genocide and Atrocities Prevention Act](statutes/wiesel-2018.qmd).
+
+Before USAID he was a postdoctoral research fellow at the Varieties of Democracy (V-Dem) Institute at the University of Gothenburg, where he helped build forecasts of which countries were at risk of democratic breakdown. He holds a Ph.D. in political science from Emory University. His dissertation, based on a field survey in India, found that armed security patrols built civilians' support for the government in one insurgency and eroded it in another.
+
+He served twelve years in the U.S. Army Reserve, from 1999 to 2011, with deployments to Afghanistan, Iraq, and Qatar. In 2007 and 2008 he led a tactical psychological operations team in Kunar Province, Afghanistan, and was awarded the Bronze Star. He has met the laws in this wiki from both ends: as a soldier serving under them, and as an analyst writing for the officials who carry them out.
+
+::: {.contact-links}
+[Résumé (PDF)](assets/Rick_Morgan_Resume.pdf) · [rick.morgan2@gmail.com](mailto:rick.morgan2@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rick-morgan2)
+:::
 
 ## Who it is for
 
@@ -9,7 +21,7 @@ The wiki is open to anyone who wants a guide to U.S. national security law. Stat
 
 ## What it covers
 
-The federal statutes that most shape U.S. national security policy, the appropriations that fund them, and the Supreme Court decisions that define them. The [home page](index.qmd#what-this-guide-covers) describes the ten topics and links to the laws, study units, and cases in each. A law can sit under several topics; the first, its lead topic, sets its color.
+The federal statutes that most shape U.S. national security policy, the appropriations that fund them, and the Supreme Court decisions that define them. The [home page](index.qmd#what-this-guide-covers) describes the eleven topics and links to the laws, study units, and cases in each. A law can sit under several topics; the first, its lead topic, sets its color.
 
 Some entries are single provisions rather than whole acts, where the provision matters more than the act that carried it: 10 U.S.C. 127e, the civilian harm sections of recent defense authorizations, recurring appropriations provisions such as the coup restriction, and the sections that authorize programs such as Foreign Military Financing and IMET. Program entries add a section on funding and administration: the account, the appropriations act, the agency that runs it, and the committees of jurisdiction. They do not track dollar amounts.
 
@@ -17,7 +29,7 @@ Some entries are single provisions rather than whole acts, where the provision m
 
 ## Reading a statute page
 
-Each page has the same parts. A bar under the title gives the law's lead topic, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. GovInfo's copies of laws from before 1995 are scanned pages, marked "scan", so most laws also have a link to text that is easier to read. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for a few laws, what the President said on signing it; for programs, funding and administration; the main changes by later laws, each with the changing law and section, the page where it begins, what it did, and, for a defense authorization, the route it took into the act (GovInfo's notes after each section of the U.S. Code list every amendment); on a law that changed others, the changes it made; the court cases that interpreted it; where it sits (topics, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; its own knowledge graph of those connections, with a link into the full graph; and its other sources. Court case pages follow the same pattern, with the official opinion linked in the bar.
+Each page has the same parts. A bar under the title gives the law's lead topic, status, and layer, then its citations: the public law and Statutes at Large cite, linked to the enacted text, and the U.S. Code cite, linked to the current code, both on GovInfo. A cite to one section opens that section; a cite to a range, such as 50 U.S.C. 1541-1550, opens the whole chapter or subchapter, so every section is on one page. GovInfo's copies of laws from before 1995 are scanned pages, marked "scan", so most laws also have a link to text that is easier to read. Then come a summary that leads with what the law does; key provisions; why the law matters; its current status and the date it was last checked; for a few laws, what the President said on signing it; for programs, funding and administration; the main changes by later laws, each with the changing law and section, the page where it begins, what it did, and, for a defense authorization, the route it took into the act (GovInfo's notes after each section of the U.S. Code list every amendment); on a law that changed others, the changes it made; the court cases that interpreted it; where it sits (topics, layer, what it builds on, code title, era, study units, who is involved); its connections to other entries; its own knowledge graph of those connections, with a link into the full graph; and its other sources. Court case pages follow the same pattern, with the official opinion linked in the bar.
 
 A repealed or superseded law's page names the law that repealed or superseded it, in the notice at the top. Links to repealed and superseded statutes are marked with a dagger (†). Terms with a dotted underline show a definition when you hover over or tap them; all of them are in the [glossary](study/glossary.qmd).
 
@@ -71,15 +83,27 @@ I researched and wrote this wiki with the help of Claude, an AI model made by An
 
 ## Accuracy and limits
 
-Each statute page shows when it was last checked. The wiki was reviewed on November 10, November 24, and December 9, 2026. Citations added or revised in those reviews were checked against the GovInfo text of the U.S. Code, the Statutes at Large, the enacted public laws, and the official opinions in the *United States Reports* or on the Supreme Court's site. Other citations and section numbers were written from reference knowledge and have not each been checked against the primary text.
+Each statute page shows when it was last checked. The whole wiki was reviewed on December 14 and 15, 2026. In that review:
 
-Laws whose status was changing were last rechecked on December 9, 2026. Their status notes end with "Check current status," cite their sources, which for recent events include news reports and Congressional Research Service products, and are collected on [Laws in flux](in-flux.qmd).
+- Every Statutes at Large citation was compared with GovInfo's record of the law at that page, and every public law number and enactment date with GovInfo's.
+- Every link to the U.S. Code was opened to confirm that it leads to the section or chapter cited.
+- Every executive order's citation and status was compared with the Federal Register.
+- Every entry was read again, and statements that raised a question were checked against the enacted text, the U.S. Code, the opinion, or a Congressional Research Service report.
+- Entries added since December 9, 2026, about 80 of them, were written from the enacted text on GovInfo.
+
+Not every section number and description in the older entries has been compared line by line with the primary text. Those entries were written from reference knowledge and corrected where a check found an error.
+
+Laws whose status was changing were last rechecked on December 15, 2026. Their status notes end with "Check current status," cite their sources, which for recent events include news reports and Congressional Research Service products, and are collected on [Laws in flux](in-flux.qmd). A status that rests on a news report says so.
 
 Treat the wiki as a map for finding and relating the law. Before citing a provision in a memo, letter, or bill, confirm it in the official text linked on each page. This is a reference tool and not legal advice.
 
 ## Corrections
 
-To report an error or suggest an addition, open an issue on the project's [GitHub page](https://github.com/rickmorgan2/NatSecLaw/issues). Corrections that point to an official source are the easiest to act on.
+If you find an error, I want to know. Email [rick.morgan2@gmail.com](mailto:rick.morgan2@gmail.com) or open an issue on the project's [GitHub page](https://github.com/rickmorgan2/NatSecLaw/issues). Corrections that point to an official source are the easiest to act on.
+
+## How to cite
+
+Rick Morgan, *U.S. National Security Legislation: A Reference and Study Guide* (2026), https://rickmorgan2.github.io/NatSecLaw/. Give the date you read the page, since entries change as the law does. To cite a law itself, cite the official text linked on its page, not the wiki.
 
 ## License
 

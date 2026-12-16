@@ -101,7 +101,7 @@
   topics: [intelligence]
   layer: provision
   public_law: "93-559"
-  stat: "88 Stat. 1795"
+  stat: "88 Stat. 1804"
   usc: "formerly 22 U.S.C. 2422"
   status: superseded
   status_note: >-
@@ -115,7 +115,7 @@
     important to national security and reported it to Congress.
   provisions:
     - "Required a presidential finding for each covert operation."
-    - "Required a timely report to the appropriate committees, which at the time meant as many as eight."
+    - "Required a timely report to the appropriate committees: six at first, and eight once each chamber had an intelligence committee."
   significance: >-
     It ended plausible presidential deniability for covert action and was the
     first statute to require notice to Congress. The [[intel-oversight-1980]] narrowed
@@ -322,16 +322,19 @@
   stat: "122 Stat. 2436"
   usc: "50 U.S.C. 1881-1881g"
   usc_path: "50/1881a"
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: lapsed
   status_note: >-
     Title VII, including Section 702, lapsed in mid-June 2026 for the first time
     since 2008, after two short extensions in April 2026, a failed Senate vote to
     advance a reauthorization, and a failed House vote on a further extension.
     Collection can continue under court certifications approved in March 2026,
-    reported to run to mid-March 2027. As of December 14, 2026 no reauthorization had
-    been enacted; the House Rules Committee was to take up a two-year extension that
-    day, and in the Senate a shorter extension was blocked by objection.
+    reported to run to mid-March 2027. As of December 15, 2026 no reauthorization had
+    been enacted. A House rule to take up a reauthorization bill (H.R. 11245) together
+    with the defense authorization failed on December 10, 197 to 224; the Rules Committee
+    reported a separate rule for the bill (H. Res. 1700) on December 14, and news reports
+    say the leadership called off the December 15 vote on it. In the Senate a shorter
+    extension was blocked by objection.
     Check current status before relying on this page.
   summary: >-
     Added Title VII to FISA. Section 702 lets the government target non-U.S.
@@ -401,12 +404,13 @@
   public_law: "118-49"
   stat: "138 Stat. 862"
   usc_titles: [50]
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: lapsed
   status_note: >-
     Its two-year reauthorization of Section 702 ran to April 20, 2026. Congress
     passed a 10-day and then a 45-day extension, and the authority lapsed in
-    mid-June 2026. As of December 14, 2026 no reauthorization had been enacted. Check
+    mid-June 2026. As of December 15, 2026 no reauthorization had been enacted; the
+    FISA Amendments Act page describes the pending House bill. Check
     current status before relying on this page.
   summary: >-
     Reauthorized Section 702 for two years, the shortest extension to date, and
@@ -441,16 +445,16 @@
   stat: "129 Stat. 2935"
   usc: "6 U.S.C. 1501-1510"
   usc_path: "6/1501"
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: partly-expired
   status_note: >-
     Running on short extensions. The original ten-year term ended September 30, 2025
     and the law lapsed twice before being extended through September 30, 2026, then
     to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103,
-    Division B, Sec. 2011). News reports say the continuing resolution signed
-    December 12, 2026 extends it to March 19, 2027; its text was not yet on GovInfo
-    to confirm as of December 14. A longer reauthorization was proposed for the
-    fiscal 2027 defense authorization. Check current status.
+    Division B, Sec. 2011), and to March 19, 2027 by the continuing resolution signed
+    December 12, 2026 (H.R. 1520, Division E, Sec. 105; checked against the enrolled
+    bill). A longer reauthorization was proposed for the fiscal 2027 defense
+    authorization. Check current status.
   summary: >-
     Enacted as Division N of the Consolidated Appropriations Act, 2016. It set up
     a voluntary system for companies and the federal government to share cyber
@@ -608,7 +612,7 @@
     In between, Sec. 7902 of the FY2024 [[ndaa-annual|NDAA]] carried Title VII from the
     end of 2023 to April 19, 2024.
   tags: [FISA, Section 702, reauthorization, querying, oversight]
-  checked: "2026-12-09"
+  checked: "2026-12-15"
 
 - id: cisa-act-2018
   title: Cybersecurity and Infrastructure Security Agency Act of 2018

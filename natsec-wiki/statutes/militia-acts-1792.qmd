@@ -14,7 +14,7 @@ cite: 1 Stat. 264; 1 Stat. 271; 10 U.S.C. 246
 [Military at home]{.topic-badge .topic-military-at-home} [Superseded]{.status .status-superseded} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [1 Stat. 264; 1 Stat. 271](https://www.govinfo.gov/link/statute/1/264 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [Wikisource, May 2 act](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/2nd_Congress/1st_Session/Chapter_28 "Text that is easier to read and search"){.cite .cite-link} [Wikisource, May 8 act](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/2nd_Congress/1st_Session/Chapter_33 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 246](https://www.govinfo.gov/link/uscode/10/246?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [1 Stat. 264; 1 Stat. 271](https://www.govinfo.gov/link/statute/1/264 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [Wikisource, May 2 act](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/2nd_Congress/1st_Session/Chapter_28 "Text that is easier to read and search"){.cite .cite-link} [Wikisource, May 8 act](https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/2nd_Congress/1st_Session/Chapter_33 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 246](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap12-sec246.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -22,7 +22,7 @@ cite: 1 Stat. 264; 1 Stat. 271; 10 U.S.C. 246
 This law was **superseded** by sec. 10 of the [Militia Act of 1795](militia-act-1795.qmd) (1795) and sec. 25 of the [Militia Act of 1903](dick-act-1903.qmd) (1903). It is kept for its history and its links to current law. The site-wide switch in the top bar hides repealed and superseded laws from lists, tables, and graphs.
 :::
 
-Two acts passed a week apart. The first let the President call out state militias to repel invasion, suppress insurrection, and enforce federal law. The second required the states to enroll and organize a militia of adult male citizens.
+Two acts passed six days apart. The first let the President call out state militias to repel invasion, suppress insurrection, and enforce federal law. The second required the states to enroll and organize a militia of adult male citizens.
 
 ## Key provisions
 
@@ -38,11 +38,11 @@ This was Congress's first delegation of its militia power, used by Washington in
 
 Superseded in two steps. The Militia Act of 1795 repealed and replaced the calling-forth act (Sec. 10), and the Militia Act of 1903 repealed the Revised Statutes sections that carried forward the 1792 organization of the militia (Sec. 25). The statutory definition of the militia survives at 10 U.S.C. 246.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/10/246?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap12-sec246.htm) list them all.
 
 ::: {.change}
 [1795]{.change-year} [Superseded]{.change-action .action-superseded} by the [Militia Act of 1795](militia-act-1795.qmd), sec. 10 ([1 Stat. 425](https://www.govinfo.gov/link/statute/1/425 "Enacted text on GovInfo, at the page where the section begins"))

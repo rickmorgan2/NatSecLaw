@@ -78,16 +78,16 @@
   stat: "66 Stat. 481"
   usc: "10 U.S.C. 12301-12304b, 12406"
   usc_path: "10/12301"
-  checked: "2026-12-09"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force. On December 23, 2025 the Supreme Court, in Trump v. Illinois, left in
     place an order blocking a National Guard federalization under Section 12406(3),
     reasoning that 'regular forces' in that section likely means the regular
     military. The administration then ended its deployments under that section, and
-    in February 2026 the government asked the district court to dismiss Illinois's
-    suit as moot. The ruling came on an emergency application and did not settle the
-    question on the merits. Check current status.
+    in April 2026 the district court dismissed Illinois's suit as moot, according to
+    news reports. The Supreme Court's ruling came on an emergency application and did
+    not settle the question on the merits. Check current status.
   summary: >-
     The set of Title 10 provisions, descended from the Armed Forces Reserve Act of
     1952 and earlier militia acts, that let the federal government order reserve
@@ -123,7 +123,7 @@
   topics: [use-of-force, intelligence]
   layer: provision
   public_law: "108-375"
-  stat: "118 Stat. 1811"
+  stat: "118 Stat. 2086"
   usc: "10 U.S.C. 127e"
   usc_path: "10/127e"
   status: in-force
@@ -156,7 +156,7 @@
   topics: [use-of-force, intelligence]
   layer: provision
   public_law: "115-232"
-  stat: "132 Stat. 1636"
+  stat: "132 Stat. 2123"
   usc: "10 U.S.C. 394-395"
   usc_path: "10/394"
   status: in-force
@@ -191,7 +191,7 @@
   topics: [military-at-home]
   layer: provision
   public_law: "101-510"
-  stat: "104 Stat. 1485"
+  stat: "104 Stat. 1629"
   usc: "10 U.S.C. 284; 10 U.S.C. 124"
   usc_path: "10/284"
   status: in-force

@@ -63,7 +63,7 @@ links |>
     Status = factor(status_label),
     `Enacted text` = ext_link(enact_link, enact_label),
     `Readable text` = purrr::map_chr(texts, \(x) paste(ext_link(x$url, x$label), collapse = "<br>")),
-    `Current U.S. Code` = ext_link(code_link, code_label),
+    `Current U.S. Code` = purrr::map_chr(code_texts, \(x) paste(ext_link(x$url, x$label), collapse = "<br>")),
     `Other official sources` = purrr::map_chr(id, \(x) {
       s <- src_links |> dplyr::filter(statute_id == x, source_type == "Official government source")
       paste(ext_link(s$url, s$label), collapse = "<br>")

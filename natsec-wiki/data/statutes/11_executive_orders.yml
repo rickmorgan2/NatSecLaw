@@ -11,11 +11,11 @@
   topics: [intelligence]
   layer: order
   fr: "46 Fed. Reg. 59941"
-  checked: "2026-12-10"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force as amended in 2003, 2004, and 2008. A search of the Federal Register on
-    December 10, 2026 found no executive order since January 2025 that amends it.
+    December 15, 2026 found no executive order since January 2025 that amends it.
   summary: >-
     The basic rulebook for the intelligence agencies. President Reagan's order assigns
     each agency its role, limits how agencies may collect and keep information about
@@ -49,10 +49,10 @@
   topics: [intelligence]
   layer: order
   fr: "75 Fed. Reg. 707"
-  checked: "2026-12-10"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
-    In force. A search of the Federal Register on December 10, 2026 found no executive order
+    In force. A search of the Federal Register on December 15, 2026 found no executive order
     since January 2025 that amends or replaces it, and the Information Security Oversight
     Office applied it in an August 2026 notice.
   summary: >-
@@ -86,7 +86,7 @@
   topics: [emergencies]
   layer: order
   fr: "82 Fed. Reg. 60839"
-  checked: "2026-12-10"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force. The national emergency it rests on lapses unless the President renews it each
@@ -123,7 +123,7 @@
   topics: [emergencies]
   layer: order
   fr: "66 Fed. Reg. 49079"
-  checked: "2026-12-11"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force as amended, most importantly by Executive Order 13886 in 2019, which rewrote
@@ -161,10 +161,10 @@
   short: "EO 13603 (defense industry)"
   year: 2012
   enacted: "2012-03-16"
-  topics: [emergencies, organization]
+  topics: [economic-security, emergencies, organization]
   layer: order
   fr: "77 Fed. Reg. 16651"
-  checked: "2026-12-11"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force as amended, most recently on March 13 and September 8, 2026 (Executive Orders
@@ -199,7 +199,7 @@
   topics: [arms-technology]
   layer: order
   fr: "78 Fed. Reg. 16129"
-  checked: "2026-12-11"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force as amended on February 6, 2026 by Executive Order 14383, which gave the State
@@ -232,10 +232,10 @@
   short: "EO 13873 (tech supply chain)"
   year: 2019
   enacted: "2019-05-15"
-  topics: [arms-technology, emergencies]
+  topics: [economic-security, emergencies]
   layer: order
   fr: "84 Fed. Reg. 22689"
-  checked: "2026-12-11"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force. On May 11, 2026 the President continued the national emergency it rests on for
@@ -271,10 +271,10 @@
   topics: [intelligence]
   layer: order
   fr: "87 Fed. Reg. 62283"
-  checked: "2026-12-11"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
-    In force. A search of the Federal Register on December 11, 2026 found no order that amends
+    In force. A search of the Federal Register on December 15, 2026 found no order that amends
     or revokes it.
   summary: >-
     Limits electronic surveillance abroad, for foreigners as well as Americans. President
@@ -304,10 +304,10 @@
   short: "EO 14117 (bulk data)"
   year: 2024
   enacted: "2024-02-28"
-  topics: [arms-technology, emergencies]
+  topics: [economic-security, emergencies]
   layer: order
   fr: "89 Fed. Reg. 15421"
-  checked: "2026-12-11"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force. The Justice Department's rule carrying it out, 28 CFR Part 202, took effect on

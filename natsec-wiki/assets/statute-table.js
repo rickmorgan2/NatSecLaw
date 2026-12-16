@@ -1,6 +1,7 @@
 // Statute list (statutes/index.html): filters, column sorting, and a shareable URL.
 // R/build_pages.R inlines this file into the generated page. Each row carries
-// data-topics (" use-of-force intelligence ", lead first), data-layer, data-status,
+// data-topics (" use-of-force intelligence ", lead first), data-reading ("core" for a law on a
+// study unit's core reading path, else "other"), data-layer, data-status,
 // data-titles (" 10 50 "), data-year, data-name, rank attributes for sorting, and
 // data-tags for search. A law matches a topic filter under any of its topics. The
 // site-wide switch in _includes/site.html hides rows marked .historic-row; this script
@@ -12,6 +13,7 @@
   var rows = Array.prototype.slice.call(tbody.rows);
   var q = document.getElementById("sf-q");
   var sel = {
+    reading: document.getElementById("sf-reading"),
     topic: document.getElementById("sf-topic"),
     layer: document.getElementById("sf-layer"),
     status: document.getElementById("sf-status"),

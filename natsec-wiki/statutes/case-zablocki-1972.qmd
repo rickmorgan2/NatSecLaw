@@ -14,7 +14,7 @@ cite: Pub. L. 92-403; 86 Stat. 619; 1 U.S.C. 112b
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 92-403, 86 Stat. 619](https://www.govinfo.gov/link/statute/86/619 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [1 U.S.C. 112b](https://www.govinfo.gov/link/uscode/1/112b?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 92-403, 86 Stat. 619](https://www.govinfo.gov/link/statute/86/619 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [1 U.S.C. 112b](https://www.govinfo.gov/content/pkg/USCODE-2025-title1/html/USCODE-2025-title1-chap2-sec112b.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -34,11 +34,11 @@ It is the main transparency check on executive agreements, which far outnumber t
 
 In force, substantially rewritten by section 5947 of the FY2023 National Defense Authorization Act (Pub. L. 117-263).
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/1/112b?link-type=html) list them all.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2025-title1/html/USCODE-2025-title1-chap2-sec112b.htm) list them all.
 
 ::: {.change}
 [2022]{.change-year} [Amended]{.change-action .action-amended} by the [FY2023 NDAA](../ndaa-history.qmd#fy2023), sec. 5947 ([136 Stat. 3476](https://www.govinfo.gov/link/statute/136/3476 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-117publ263/html/PLAW-117publ263.htm#:~:text=Page%20136%20STAT.%203476 "GovInfo web page, opened where the section begins"))
@@ -51,7 +51,7 @@ Rewrote 1 U.S.C. 112b: the State Department must send Congress the text of inter
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 76 statutes) and [Use of force](index.html?topic=use-of-force) (23 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 77 statutes) and [Use of force](index.html?topic=use-of-force) (23 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).

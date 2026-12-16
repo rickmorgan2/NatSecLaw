@@ -129,7 +129,7 @@
   short: Export Admin. Amendments (1985)
   year: 1985
   enacted: "1985-07-12"
-  topics: [arms-technology]
+  topics: [economic-security, arms-technology]
   layer: authorizing
   public_law: "99-64"
   stat: "99 Stat. 120"
@@ -332,7 +332,7 @@
   short: Customs and Trade Act (1990)
   year: 1990
   enacted: "1990-08-20"
-  topics: [emergencies]
+  topics: [economic-security]
   layer: authorizing
   public_law: "101-382"
   stat: "104 Stat. 629"
@@ -534,7 +534,7 @@
   short: Uruguay Round Agreements Act
   year: 1994
   enacted: "1994-12-08"
-  topics: [emergencies]
+  topics: [economic-security]
   layer: authorizing
   public_law: "103-465"
   stat: "108 Stat. 4809"
@@ -891,12 +891,12 @@
   stat: "117 Stat. 711"
   usc: "22 U.S.C. 7601 et seq."
   usc_path: "22/7601"
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: partly-expired
   status_note: >-
     The program runs under permanent authorities as long as Congress appropriates funds.
     Several time-limited requirements from its last short-term reauthorization lapsed on
-    March 25, 2025, and no new reauthorization was found as of December 14, 2026. Check
+    March 25, 2025, and no new reauthorization was found as of December 15, 2026. Check
     current status.
   summary: >-
     The law behind the President's Emergency Plan for AIDS Relief (PEPFAR). It authorized a
@@ -980,8 +980,8 @@
   layer: authorizing
   public_law: "109-401"
   stat: "120 Stat. 2726"
-  usc: "42 U.S.C. 8001 et seq."
-  usc_path: "42/8001"
+  usc: "22 U.S.C. 8001 et seq."
+  usc_path: "22/8001"
   checked: "2026-12-14"
   status: in-force
   status_note: In force. Congress approved the U.S.-India agreement for cooperation in 2008, after the conditions of this act were met.
@@ -1434,13 +1434,16 @@
   layer: authorizing
   public_law: "119-103"
   stat: "140 Stat. 987"
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     Cited here as Pub. L. 119-103, the Continuing Appropriations and Extensions Act, 2027,
-    which funded the government through December 11, 2026. A second continuing resolution,
-    signed December 12, 2026, runs through March 19, 2027; its public law number and text
-    were not yet on GovInfo as of December 14. Check current status.
+    which funded the government through December 11, 2026. A second act, the Further
+    Continuing Appropriations, Legislative Branch, Military Construction and Veterans
+    Affairs, and Extensions Act, 2027 (H.R. 1520), signed December 12, 2026, amended it
+    to run through March 19, 2027 and enacted two full-year appropriations acts. Its
+    enrolled text is on GovInfo; its public law number was not yet posted on December 15.
+    Check current status.
   summary: >-
     Laws that keep the government funded when the regular appropriations acts are not
     enacted by the start of the fiscal year, usually at the prior year's rates and for a
@@ -1449,6 +1452,7 @@
   provisions:
     - "Pub. L. 119-103, Division A, the Continuing Appropriations Act, 2027: funding for fiscal year 2027 at the prior year's rates and on its terms."
     - "Division B, Authorizing Extensions: among others, the Defense Production Act (sec. 2004) and the Cybersecurity Information Sharing Act of 2015 (sec. 2011), each to December 11, 2026."
+    - "H.R. 1520 (signed December 12, 2026), Division A: changed the end date in Pub. L. 119-103 to March 19, 2027. Division E: extended the Defense Production Act to September 30, 2027 (sec. 110) and the Cybersecurity Information Sharing Act of 2015 to March 19, 2027 (sec. 105)."
     - "Continuing resolutions generally bar new programs, new production rates, and multiyear procurement not provided for in the prior year, unless an exception is written in."
   significance: >-
     When the [[defense-approps-annual]] or the [[sfops-approps-annual]] is late, this
@@ -1457,6 +1461,8 @@
     [[dpa-1950]] and the [[cisa-2015]] keep running on short deadlines.
   tags: [appropriations, continuing resolution, extensions, shutdown, power of the purse]
   sources:
+    - label: "GovInfo, H.R. 1520, enrolled bill (the continuing resolution signed December 12, 2026)"
+      url: "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm"
     - label: "Government Executive, Government shutdown averted after Senate passes stopgap funding bill (December 2026)"
       url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
     - label: "NBC News, Trump signs short-term funding bill, averting a government shutdown (December 12, 2026)"

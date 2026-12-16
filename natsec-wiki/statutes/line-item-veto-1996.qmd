@@ -47,7 +47,7 @@ Added a Part C letting the President cancel individual spending items and certai
 
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Impoundment Control Act](impoundment-1974.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).

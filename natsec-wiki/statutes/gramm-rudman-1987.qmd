@@ -14,7 +14,7 @@ cite: Pub. L. 100-119; 101 Stat. 754; 2 U.S.C. 684
 [Power of the purse]{.topic-badge .topic-purse} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 100-119, 101 Stat. 754](https://www.govinfo.gov/link/statute/101/754 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [2 U.S.C. 684](https://www.govinfo.gov/link/uscode/2/684?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 100-119, 101 Stat. 754](https://www.govinfo.gov/link/statute/101/754 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [2 U.S.C. 684](https://www.govinfo.gov/content/pkg/USCODE-2025-title2/html/USCODE-2025-title2-chap17B-subchapII-sec684.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ Its deficit targets and sequestration process were replaced by the Budget Enforc
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/2/684?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2025-title2/html/USCODE-2025-title2-chap17B-subchapII-sec684.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -51,7 +51,7 @@ Limited deferrals to three purposes: providing for contingencies, achieving savi
 
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Impoundment Control Act](impoundment-1974.qmd).
 - **Era.** End of the Cold War ([timeline](../study/timeline.qmd)).

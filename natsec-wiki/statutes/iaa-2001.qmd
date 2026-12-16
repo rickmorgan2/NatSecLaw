@@ -14,7 +14,7 @@ cite: Pub. L. 106-567; 114 Stat. 2831; 50 U.S.C. 3355
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 106-567, 114 Stat. 2831](https://www.govinfo.gov/link/plaw/106/public/567 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-106publ567/html/PLAW-106publ567.htm#:~:text=Page%20114%20STAT.%202831 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3355](https://www.govinfo.gov/link/uscode/50/3355?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 106-567, 114 Stat. 2831](https://www.govinfo.gov/link/plaw/106/public/567 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-106publ567/html/PLAW-106publ567.htm#:~:text=Page%20114%20STAT.%202831 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 3355](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap45-subchapIII-A-sec3355.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -38,7 +38,7 @@ Its authorizations are long spent; its amendments and the board it created remai
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3355?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap45-subchapIII-A-sec3355.htm) list every amendment.
 
 ## Changes it made to other laws
 

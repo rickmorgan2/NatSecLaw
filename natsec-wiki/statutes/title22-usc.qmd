@@ -35,7 +35,7 @@ The title of the U.S. Code for diplomacy and foreign assistance. It holds the St
 
 In force. Like Title 50 it is not positive law, so the underlying acts control.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Statutes in this wiki codified here
 
@@ -96,6 +96,7 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 | [Foreign Relations Auth. (2003)](fraa-2003.qmd){.subj} | 2002 | 22 U.S.C. 287e note | In force |
 | [PEPFAR authorization (2003)](pepfar-2003.qmd){.subj} | 2003 | 22 U.S.C. 7601 et seq. | Partly expired |
 | [Millennium Challenge Act](millennium-challenge-2003.qmd){.subj} | 2004 | 22 U.S.C. 7701 et seq. | In force |
+| [Hyde Act (India nuclear)](hyde-india-2006.qmd){.subj} | 2006 | 22 U.S.C. 8001 et seq. | In force |
 | [Consolidated Appropriations (2008)](consolidated-approps-2008.qmd){.subj} | 2007 | 22 U.S.C. 2378d | In force |
 | [Honest Leadership Act (2007)](hloga-2007.qmd){.subj} | 2007 | 22 U.S.C. 616 | In force |
 | [Naval Vessel Transfer Act (2008)](naval-vessel-2008.qmd){.subj} | 2008 | 22 U.S.C. 2776(h) | In force |
@@ -117,10 +118,11 @@ In force. Like Title 50 it is not positive law, so the underlying acts control.
 | [Taiwan Enhanced Resilience Act](tera-2022.qmd){.subj} | 2022 | 22 U.S.C. 3351 et seq. | In force |
 | [State Dept. Authorization (2026)](state-auth-2026.qmd){.subj} | 2025 | 22 U.S.C. 2651a | In force |
 | [Coup restriction (Sec. 7008)](sec7008-coup.qmd){.subj} | 2026 | NA | In force |
+| [Graham sanctions act (2026)](graham-sanctions-2026.qmd){.subj} | 2026 | 22 U.S.C. 10801 et seq. | In force |
 
 ## Where it sits
 
-- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 13 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Constitution and the Code](index.html?topic=foundations) (lead topic, 13 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Code title overview. Not a layer of authority but the shelf where enacted law is filed by subject. Titles 10 and 32 are themselves enacted law; Titles 22 and 50 are compilations. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

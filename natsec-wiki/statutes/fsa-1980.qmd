@@ -14,7 +14,7 @@ cite: Pub. L. 96-465; 94 Stat. 2071; 22 U.S.C. 3901 et seq.
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 96-465, 94 Stat. 2071](https://www.govinfo.gov/link/statute/94/2071 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1077/pdf/COMPS-1077.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 3901 et seq.](https://www.govinfo.gov/link/uscode/22/3901?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 96-465, 94 Stat. 2071](https://www.govinfo.gov/link/statute/94/2071 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1077/pdf/COMPS-1077.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 3901 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap52.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ Chief of mission authority is the legal basis for an ambassador's control over o
 
 In force as amended.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/3901?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap52.htm) list them all.
 
 ::: {.change}
 [1986]{.change-year} [Amended]{.change-action .action-amended} by the [FERS Act (1986)](fers-1986.qmd), Title IV ([100 Stat. 609](https://www.govinfo.gov/link/statute/100/609 "Enacted text on GovInfo, at the page where the section begins"))
@@ -80,7 +80,7 @@ Tightened the rules on suspending members over a lost security clearance or a su
 
 ## Where it sits
 
-- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [FERS Act (1986)](fers-1986.qmd), [Foreign Relations Auth. (2003)](fraa-2003.qmd), [State Dept. Authorities Act (2017)](state-authorities-2017.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

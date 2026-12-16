@@ -1,7 +1,7 @@
 ---
 title: Soviet Nuclear Threat Reduction Act of 1991 (Nunn-Lugar)
 year: 1991
-topic: Arms and technology
+topic: Arms transfers
 layer: Specific authorization
 status: In force
 cite: Pub. L. 102-228; 105 Stat. 1691; 22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq.
@@ -11,10 +11,10 @@ cite: Pub. L. 102-228; 105 Stat. 1691; 22 U.S.C. 2551 note; 50 U.S.C. 3701 et se
 
 :::: {.cite-bar .topic-arms-technology}
 ::: {.cite-badges}
-[Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
+[Arms transfers]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 102-228, 105 Stat. 1691](https://www.govinfo.gov/link/statute/105/1691 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2551 note; 50 U.S.C. 3701 et seq.](https://www.govinfo.gov/link/uscode/22/2551?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 102-228, 105 Stat. 1691](https://www.govinfo.gov/link/statute/105/1691 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2551 note](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap35-subchapI-sec2551.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}; [50 U.S.C. 3701 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap48.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ It helped remove nuclear weapons from Ukraine, Kazakhstan, and Belarus and is th
 
 The program continues as the Defense Department's Cooperative Threat Reduction program, restated in permanent law in the FY2015 defense authorization. Cooperation with Russia itself ended in the 2010s.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2551?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap35-subchapI-sec2551.htm) list them all.
 
 ::: {.change}
 [2007]{.change-year} [Amended]{.change-action .action-amended} by the [9/11 Commission Act (2007)](911-act-2007.qmd), sec. 1811 ([121 Stat. 492](https://www.govinfo.gov/link/statute/121/492 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ53/html/PLAW-110publ53.htm#:~:text=Page%20121%20STAT.%20492 "GovInfo web page, opened where the section begins"))
@@ -59,7 +59,7 @@ Enacted the Department of Defense Cooperative Threat Reduction Act (50 U.S.C. 37
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and nonproliferation](index.html?topic=arms-technology) (lead topic, 45 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [9/11 Commission Act (2007)](911-act-2007.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd), [Title 50 U.S.C.](title50-usc.qmd).
@@ -82,7 +82,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>

@@ -14,7 +14,7 @@ cite: Pub. L. 115-254; 132 Stat. 3485; 22 U.S.C. 9601 et seq.
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 115-254, 132 Stat. 3485](https://www.govinfo.gov/link/plaw/115/public/254 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ254/html/PLAW-115publ254.htm#:~:text=Page%20132%20STAT.%203485 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 9601 et seq.](https://www.govinfo.gov/link/uscode/22/9601?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 115-254, 132 Stat. 3485](https://www.govinfo.gov/link/plaw/115/public/254 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ254/html/PLAW-115publ254.htm#:~:text=Page%20132%20STAT.%203485 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 9601 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap103.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force. Its authorities were to end seven years after enactment; Sec. 8744 of 
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/9601?link-type=html) list them all.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap103.htm) list them all.
 
 ::: {.change}
 [2025]{.change-year} [Extended]{.change-action .action-extended} by the [FY2026 NDAA](../ndaa-history.qmd#fy2026), sec. 8744 ([139 Stat. 1963](https://www.govinfo.gov/content/pkg/PLAW-119publ60/pdf/PLAW-119publ60.pdf#page=1247 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm#:~:text=Page%20139%20STAT.%201963 "GovInfo web page, opened where the section begins"))
@@ -61,7 +61,7 @@ Repealed the sections that created the Overseas Private Investment Corporation a
 
 ## Where it sits
 
-- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd).

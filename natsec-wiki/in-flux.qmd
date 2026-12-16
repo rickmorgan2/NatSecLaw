@@ -19,7 +19,8 @@ flux <- statutes |>
 cat(
   "These ", nrow(flux), " entries were unsettled when they were last checked. Each note below is the current-status note from the statute's own page. ",
   "Treat them as a list of what to confirm, not as current fact: before relying on one, check the official sources linked from its page. ",
-  "The date shows when each entry was last checked.\n\n",
+  "The date shows when each entry was last checked; the oldest check on this page is ", long_date(min(flux$checked)),
+  " and the newest ", long_date(max(flux$checked)), ".\n\n",
   sep = ""
 )
 

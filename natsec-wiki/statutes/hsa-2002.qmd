@@ -14,7 +14,7 @@ cite: Pub. L. 107-296; 116 Stat. 2135; 6 U.S.C. 101 et seq.
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 107-296, 116 Stat. 2135](https://www.govinfo.gov/link/plaw/107/public/296 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-107publ296/html/PLAW-107publ296.htm#:~:text=Page%20116%20STAT.%202135 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [6 U.S.C. 101 et seq.](https://www.govinfo.gov/link/uscode/6/101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 107-296, 116 Stat. 2135](https://www.govinfo.gov/link/plaw/107/public/296 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-107publ296/html/PLAW-107publ296.htm#:~:text=Page%20116%20STAT.%202135 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [6 U.S.C. 101 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2025-title6/html/USCODE-2025-title6-chap1.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ It defined homeland security as a field distinct from defense and intelligence. 
 
 In force as amended.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/6/101?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2025-title6/html/USCODE-2025-title6-chap1.htm) list them all.
 
 ::: {.change}
 [2007]{.change-year} [Amended]{.change-action .action-amended} by the [9/11 Commission Act (2007)](911-act-2007.qmd), secs. 101, 511, and 531 ([121 Stat. 271](https://www.govinfo.gov/link/statute/121/271 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ53/html/PLAW-110publ53.htm#:~:text=Page%20121%20STAT.%20271 "GovInfo web page, opened where the section begins"))

@@ -10,11 +10,12 @@ topic_labels <- c(
   "organization"     = "Defense organization",
   "use-of-force"     = "Use of force",
   "purse"            = "The power of the purse",
-  "emergencies"      = "Emergency and economic powers",
+  "emergencies"      = "Emergency powers and sanctions",
   "intelligence"     = "Intelligence and surveillance",
   "military-at-home" = "The military at home",
   "diplomacy-aid"    = "Diplomacy and foreign assistance",
-  "arms-technology"  = "Arms transfers and technology",
+  "arms-technology"  = "Arms transfers and nonproliferation",
+  "economic-security" = "Economic security and technology",
   "civilian-harm"    = "Civilian harm and protection"
 )
 
@@ -28,12 +29,14 @@ topic_short <- c(
   "intelligence"     = "Intelligence",
   "military-at-home" = "Military at home",
   "diplomacy-aid"    = "Diplomacy and aid",
-  "arms-technology"  = "Arms and technology",
+  "arms-technology"  = "Arms transfers",
+  "economic-security" = "Economic security",
   "civilian-harm"    = "Civilian harm"
 )
 
 # chosen with the data-viz palette validator to keep every pair as far apart as ten
-# hues allow, for normal and red-green color vision; every colored element also
+# hues allow (the eleventh, for economic security, was added December 15, 2026 with a
+# script that maximized its distance from the other ten), for normal and red-green color vision; every colored element also
 # carries its topic in text. Match the $topics map in styles.scss.
 topic_colors <- c(
   "foundations"      = "#44505f",
@@ -45,6 +48,7 @@ topic_colors <- c(
   "military-at-home" = "#713408",
   "diplomacy-aid"    = "#6c4289",
   "arms-technology"  = "#6690bb",
+  "economic-security" = "#ba5a48",
   "civilian-harm"    = "#c54864"
 )
 
@@ -144,7 +148,7 @@ dependency_relations <- c("relies_on", "amends", "enacted_in", "succeeds", "part
 edge_relations <- setdiff(names(relation_labels), "ruled_on")
 
 # date of the last full review; a statute without its own `checked` date was checked then
-wiki_reviewed <- "2026-11-10"
+wiki_reviewed <- "2026-12-15"
 
 # "2026-11-10" as "November 10, 2026"
 long_date <- function(x) {
@@ -464,6 +468,7 @@ plaw_url <- function(public_law) {
 stat_pdfs <- tibble::tribble(
   ~volume, ~first, ~last, ~pdf,
   100L,  992L, 1077L, "STATUTE-100/pdf/STATUTE-100-Pg992.pdf",
+  139L,   71L,  401L, "PLAW-119publ21/pdf/PLAW-119publ21.pdf",
   139L,  717L, 1976L, "PLAW-119publ60/pdf/PLAW-119publ60.pdf",
   140L,  173L,  739L, "PLAW-119publ75/pdf/PLAW-119publ75.pdf",
   140L,  987L, 1010L, "PLAW-119publ103/pdf/PLAW-119publ103.pdf",
@@ -579,7 +584,7 @@ is_official <- function(url) {
 
 # links for one statute row: enacted text first, then the current code, and the readable
 # text (`texts`, a label and URL per row)
-official_links <- function(statutes, text_links = load_text_links()) {
+official_links <- function(statutes, text_links = load_text_links(), usc_links = load_usc_links()) {
   statutes |>
     dplyr::mutate(
       plaw_link  = plaw_url(public_law),
@@ -597,10 +602,43 @@ official_links <- function(statutes, text_links = load_text_links()) {
         (!is.na(stat_link) | dplyr::coalesce(as.integer(stringr::str_extract(fr, "^\\d+")), 99L) < 59L),
       texts = purrr::pmap(list(id, public_law, stat), \(i, law, pg) readable_text(i, law, pg, text_links)),
       code_target = dplyr::if_else(grepl("^formerly", dplyr::coalesce(usc, "")), NA_character_, usc_target(usc, usc_path)),
-      code_link   = usc_url(code_target),
+      # each part of the cite has its own link in data/usc_links.csv: a section, or the page
+      # with the whole chapter or subchapter for a range. Without one, link the first section
+      code_texts  = purrr::pmap(list(id, usc, usc_url(code_target)), \(i, cite, fallback) code_texts(i, cite, fallback, usc_links)),
+      code_link   = purrr::map_chr(code_texts, \(x) if (nrow(x)) x$url[1] else NA_character_),
       code_label  = dplyr::if_else(is.na(code_link), NA_character_,
                                    dplyr::coalesce(usc, paste0("Title ", code_target, ", U.S. Code")))
     )
+}
+
+# where each part of a U.S. Code cite links, written by R/usc_links.R
+load_usc_links <- function(path = "data/usc_links.csv") readr::read_csv(path, col_types = "cccc")
+
+# one statute's Code links, a label and URL per row. The label of a later part gets its
+# title back: "1602-1611" in "28 U.S.C. 1330, 1602-1611" becomes "28 U.S.C. 1602-1611"
+code_texts <- function(id, cite, fallback, usc_links) {
+  rows <- usc_links[usc_links$id == id, ]
+  if (!nrow(rows) || all(is.na(rows$url))) {
+    if (is.na(fallback)) return(tibble::tibble(label = character(0), url = character(0)))
+    return(tibble::tibble(label = dplyr::coalesce(cite, "U.S. Code"), url = fallback))
+  }
+  title <- stringr::str_extract(rows$part, "^\\d+ U\\.S\\.C\\. ")
+  title <- title[cummax(seq_along(title) * !is.na(title))]
+  rows |>
+    dplyr::mutate(label = dplyr::if_else(grepl("U\\.S\\.C\\.", part), part, paste0(title, part))) |>
+    dplyr::filter(!is.na(url)) |>
+    dplyr::select(label, url)
+}
+
+# the cite as shown in the bar under the title, each part linked to its own page
+code_cite_md <- function(id, cite, fallback, tip, usc_links) {
+  rows <- usc_links[usc_links$id == id, ]
+  # GovInfo's edition runs a year or more behind, so a recent law links the House's own Code
+  tip_for <- \(url) if (grepl("uscode.house.gov", url, fixed = TRUE)) "Current U.S. Code, Office of the Law Revision Counsel (official)" else tip
+  link <- \(text, url) if (is.na(url)) paste0("[", text, "]{.cite}") else paste0("[", text, "](", url, " \"", tip_for(url), "\"){.cite .cite-link}")
+  if (!nrow(rows) || all(is.na(rows$url))) return(link(cite, fallback))
+  seps <- c(regmatches(cite, gregexpr("[;,]", cite))[[1]], "")
+  paste0(purrr::map2_chr(rows$part, rows$url, link), seps[seq_len(nrow(rows))], collapse = " ")
 }
 
 # one row per source link: official links derived from citations, then the listed extras
@@ -611,8 +649,9 @@ build_sources <- function(statutes) {
     links |> dplyr::transmute(statute_id = id, label = enact_label, url = enact_link,
                               source_type = dplyr::if_else(is_order, "Order as issued (GovInfo, official)",
                                                            "Enacted text (GovInfo, official)")),
-    links |> dplyr::transmute(statute_id = id, source_type = "Current U.S. Code (GovInfo, official)",
-                              label = code_label, url = code_link),
+    purrr::map2(links$id, links$code_texts, \(i, x) dplyr::mutate(x, statute_id = i, source_type = dplyr::if_else(
+      grepl("uscode.house.gov", url, fixed = TRUE), "Current U.S. Code (House Law Revision Counsel, official)", "Current U.S. Code (GovInfo, official)"))) |>
+      purrr::list_rbind(),
     purrr::map2(links$id, links$texts, \(i, x) dplyr::mutate(x, statute_id = i, source_type = "Readable text")) |>
       purrr::list_rbind()
   ) |>

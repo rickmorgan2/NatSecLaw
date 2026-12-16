@@ -9,7 +9,7 @@
   stat: "87 Stat. 555"
   usc: "50 U.S.C. 1541-1550"
   usc_path: "50/1541"
-  checked: "2026-12-09"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force. Every administration since Nixon has questioned the constitutionality
@@ -21,7 +21,9 @@
     June 23), directing the President under Sec. 5(c) to remove U.S. forces from
     hostilities with Iran. Whether such a concurrent resolution binds the President
     is disputed after INS v. Chadha (1983). Joint resolutions, which would need the
-    President's signature, failed in the Senate in March and September 2026. Check
+    President's signature, failed in the Senate in March and September 2026. On
+    December 10, 2026 the House agreed to another Iran resolution, H. Con. Res. 126, by
+    213 to 208; the Senate referred it to committee the next day. Check
     current status.
   summary: >-
     Passed over President Nixon's veto, the War Powers Resolution is Congress's
@@ -50,6 +52,8 @@
       url: "https://crow.house.gov/news/press-releases"
     - label: "Congress.gov, H.Con.Res. 86, directing the removal of U.S. forces from hostilities with Iran (agreed to June 23, 2026)"
       url: "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/86"
+    - label: "GovInfo, H. Con. Res. 126, bill status (agreed to in the House December 10, 2026)"
+      url: "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres126.xml"
     - label: "GovInfo, H. Con. Res. 86, enrolled text"
       url: "https://www.govinfo.gov/app/details/BILLS-119hconres86enr"
     - label: "NPR, Iran war powers resolution fails in the Senate (September 24, 2026)"

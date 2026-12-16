@@ -1,7 +1,7 @@
 ---
 title: Atomic Energy Act of 1954
 year: 1954
-topic: Arms and technology
+topic: Arms transfers
 layer: Framework statute
 status: In force
 cite: Pub. L. 83-703; 68 Stat. 919; 42 U.S.C. 2011 et seq.
@@ -11,10 +11,10 @@ cite: Pub. L. 83-703; 68 Stat. 919; 42 U.S.C. 2011 et seq.
 
 :::: {.cite-bar .topic-arms-technology}
 ::: {.cite-badges}
-[Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
+[Arms transfers]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 83-703, 68 Stat. 919](https://www.govinfo.gov/link/statute/68/919 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1630/pdf/COMPS-1630.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [42 U.S.C. 2011 et seq.](https://www.govinfo.gov/link/uscode/42/2011?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 83-703, 68 Stat. 919](https://www.govinfo.gov/link/statute/68/919 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1630/pdf/COMPS-1630.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [42 U.S.C. 2011 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap23.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -36,11 +36,11 @@ Every civil nuclear deal, from India in 2008 to current proposals in the Gulf, i
 
 In force as amended, notably by the Nuclear Non-Proliferation Act of 1978 (Pub. L. 95-242).
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/42/2011?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap23.htm) list them all.
 
 ::: {.change}
 [1978]{.change-year} [Amended]{.change-action .action-amended} by the [Nuclear Non-Proliferation Act](nnpa-1978.qmd), secs. 304-308, 401
@@ -58,7 +58,7 @@ Added Sec. 135, congressional review of any agreement with Iran on its nuclear p
 
 ## Where it sits
 
-- **Topic.** [Arms transfers and technology](index.html?topic=arms-technology) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Arms transfers and nonproliferation](index.html?topic=arms-technology) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Iran Nuclear Review Act](inara-2015.qmd), [Nuclear Non-Proliferation Act](nnpa-1978.qmd).
 - **Era.** Building the national security state ([timeline](../study/timeline.qmd)).
@@ -83,7 +83,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#328173"></span>Emergency powers</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>

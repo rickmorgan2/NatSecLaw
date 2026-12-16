@@ -14,7 +14,7 @@ cite: Pub. L. 81-216; 63 Stat. 578; 10 U.S.C. 111, 151
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 81-216, 63 Stat. 578](https://www.govinfo.gov/link/statute/63/578 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 111, 151](https://www.govinfo.gov/link/uscode/10/111?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 81-216, 63 Stat. 578](https://www.govinfo.gov/link/statute/63/578 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [10 U.S.C. 111](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap2-sec111.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [151](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap5-sec151.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ It is the first of three corrections to the [National Security Act](nsa-1947.qmd
 
 In force as carried into Title 10 and revised by the 1958 and 1986 reorganizations.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/10/111?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap2-sec111.htm) list them all.
 
 ::: {.change}
 [1956]{.change-year} [Restated]{.change-action .action-restated} by the 1956 enactment of [Title 10 U.S.C.](title10-usc.qmd)

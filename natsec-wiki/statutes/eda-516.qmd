@@ -1,7 +1,7 @@
 ---
 title: Excess Defense Articles (Foreign Assistance Act, Sec. 516)
 year: 1986
-topic: Arms and technology
+topic: Arms transfers
 layer: Targeted provision
 status: In force
 cite: Pub. L. 99-661; 100 Stat. 3960; 22 U.S.C. 2321j
@@ -11,10 +11,10 @@ cite: Pub. L. 99-661; 100 Stat. 3960; 22 U.S.C. 2321j
 
 :::: {.cite-bar .topic-arms-technology}
 ::: {.cite-badges}
-[Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
+[Arms transfers]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 99-661, 100 Stat. 3960](https://www.govinfo.gov/link/statute/100/3960 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2321j](https://www.govinfo.gov/link/uscode/22/2321j?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 99-661, 100 Stat. 3960](https://www.govinfo.gov/link/statute/100/3960 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [22 U.S.C. 2321j](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partII-sec2321j.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -45,7 +45,7 @@ In force. Added to the Foreign Assistance Act by the FY1987 defense authorizatio
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2321j?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapII-partII-sec2321j.htm) list them all.
 
 ::: {.change}
 [1996]{.change-year} [Amended]{.change-action .action-amended} by the [Security assistance act (1996)](security-assistance-1996.qmd), sec. 104 ([110 Stat. 1424](https://www.govinfo.gov/link/statute/110/1424 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ164/html/PLAW-104publ164.htm#:~:text=Page%20110%20STAT.%201424 "GovInfo web page, opened where the section begins"))
@@ -70,7 +70,7 @@ Added Taiwan to the recipients that get priority for excess articles.
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and nonproliferation](index.html?topic=arms-technology) (lead topic, 45 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd).
 - **Built upon by.** [Taiwan Enhanced Resilience Act](tera-2022.qmd), [Security assistance act (1996)](security-assistance-1996.qmd), [Naval Vessel Transfer Act (2013)](naval-vessel-2013.qmd).
@@ -97,7 +97,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#0191b2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#0191b2"/></svg>part of</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>
@@ -110,6 +110,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 
 The enacted text and current U.S. Code (GovInfo, official) are linked at the top of the page.
 
+- Official government source: [GovInfo, 22 U.S.C. 2321j](https://www.govinfo.gov/link/uscode/22/2321j?link-type=html)
 
 Tags: security assistance, excess defense articles, Title 22
 

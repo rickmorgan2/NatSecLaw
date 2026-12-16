@@ -2,7 +2,7 @@
 
 A Quarto website and study guide for congressional staff and interns: one wiki page per statute and per Supreme Court case, a twelve-unit curriculum, an interactive knowledge graph, a Who's who page, and a Sources page listing everything the wiki draws on. Every statute and case links to its official text.
 
-Version 1 is archived unchanged in `../archive/natsec-wiki-v1/` and published under `v1/`.
+Version 1 is archived unchanged in `../archive/natsec-wiki-v1/`, on the owner's computer only. It is no longer published.
 
 ## Run it locally
 
@@ -29,7 +29,7 @@ Full-text search needs a server, so it does not work when `docs/index.html` is o
 
 On Windows you can also double-click `Open wiki.cmd` at the repo root, which runs the `open` mode.
 
-The built site is not kept on main. `Rscript R/deploy.R publish` copies the `docs/` you built locally, including `docs/v1`, to the `gh-pages` branch, and the workflow `.github/workflows/pages.yml` at the repo root deploys that branch. No R runs on GitHub.
+The built site is not kept on main. `Rscript R/deploy.R publish` copies the `docs/` you built locally to the `gh-pages` branch, and the workflow `.github/workflows/pages.yml` at the repo root deploys that branch. No R runs on GitHub.
 
 One-time setup: on github.com open the repository's Settings, then Pages, and under "Build and deployment" set Source to "GitHub Actions". The site is then live at `https://rickmorgan2.github.io/NatSecLaw/`. Pages on a private repository needs a paid GitHub plan; on a free account the repository must be public.
 
@@ -47,7 +47,6 @@ A GitHub Pages site is public even when it is built from a private repository, u
 | `data/reference_sources.csv`, `data/research_sources.csv` | General references, and sources consulted for this edition. |
 | `R/helpers.R` | Data loading, vocabularies, layers, eras, colors, official link builders. |
 | `R/build_pages.R` | Validates the data, writes the statute, member, and unit pages, the site data, and the manifests. Quarto runs it before every render. |
-| `R/post_render.R` | Copies the archived version 1 into `docs/v1` after a full render. |
 | `R/deploy.R` | Local runner: finds Quarto, installs packages, then opens, previews, renders, serves, checks, zips, or publishes the site. |
 | `R/publish.R` | The `publish` mode: check, commit, copy the build to `gh-pages`, push, and wait for the deploy. |
 | `assets/graph.js` | The knowledge graph's controls (domain focus, layered view, linked table). |

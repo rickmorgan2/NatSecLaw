@@ -52,7 +52,7 @@ The fiscal law that makes the purse enforceable. Federal officials may not spend
 
 [Study note.]{.reading-note-label} Read 31 U.S.C. 1341 and 1342 first: no spending beyond or ahead of an appropriation, and no voluntary services except in emergencies. Together they decide what stops and what continues in a shutdown.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/33/1257) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13.htm), [current code](https://www.govinfo.gov/link/uscode/31/1341?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="antideficiency"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/33/1257) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13.htm), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="antideficiency"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="impoundment-1974"}
@@ -62,7 +62,7 @@ Title X of the Congressional Budget and Impoundment Control Act of 1974. It requ
 
 [Study note.]{.reading-note-label} Read Secs. 1012 and 1013 for the two kinds of impoundment, rescissions and deferrals, and Sec. 1016 for the Comptroller General's power to sue. The disputes since 2025 over pocket rescissions turn on these sections.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/88/332) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap17B.htm), [current code](https://www.govinfo.gov/link/uscode/2/683?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="impoundment-1974"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/88/332) (scan), [readable text](https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap17B.htm), [current code](https://www.govinfo.gov/content/pkg/USCODE-2025-title2/html/USCODE-2025-title2-chap17B.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="impoundment-1974"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="sec8005-transfer"}
@@ -88,11 +88,11 @@ Bars the use of foreign assistance funds to finance assistance directly to the g
 ::: {.reading-card .topic-purse data-statute="case-church-1973"}
 [Case-Church Amendment](../../statutes/case-church-1973.qmd) [1973]{.reading-year} [Lapsed]{.status .status-lapsed} [Targeted provision]{.layer-badge}
 
-The funding cutoff that ended U.S. combat in Indochina. Section 307 of the Second Supplemental Appropriations Act, 1973 barred the use of its funds to support, directly or indirectly, combat by U.S. forces in or over Cambodia, Laos, North Vietnam, and South Vietnam or off their shores, and barred any previously appropriated funds for that purpose after August 15, 1973.
+The funding cutoff that ended U.S. combat in Indochina. Congress enacted it three times in 1973. Two appropriations measures signed on July 1 barred funds for U.S. combat in or over Cambodia, Laos, North Vietnam, and South Vietnam after August 15, 1973. The Case-Church Amendment, Sec. 13 of the Department of State Appropriations Authorization Act of 1973, then made the bar permanent: no funds, past or future, for U.S. forces in hostilities there unless Congress specifically authorizes it.
 
-[Study note.]{.reading-note-label} The clearest case of Congress ending a war through the purse: a dated bar on funds for U.S. combat in or over Indochina.
+[Study note.]{.reading-note-label} The clearest case of Congress ending a war through the purse: a dated bar on funds for U.S. combat in or over Indochina, enacted first in two July 1973 appropriations measures and then, permanently, in the amendment named for Senators Case and Church.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/87/129) (scan), [readable text](https://www.everycrsreport.com/reports/RL33803.html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="case-church-1973"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/87/454) (scan), [readable text](https://www.everycrsreport.com/reports/RL33803.html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="case-church-1973"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-purse data-statute="boland-1982"}
@@ -123,7 +123,7 @@ Core and further readings with the relationships recorded between them. Select a
 
 ```{r}
 source("R/helpers.R")
-unit_ids <- c("defense-approps-annual", "sfops-approps-annual", "antideficiency", "impoundment-1974", "sec8005-transfer", "sec7008-coup", "case-church-1973", "boland-1982", "ndaa-annual", "constitution-war-powers", "sec2808-milcon-1982", "sec284-counterdrug-1990", "cia-act-1949", "deficiency-1906", "general-approps-1951", "title31-1982", "gramm-rudman-1987", "obra-1990", "line-item-veto-1996", "consolidated-approps-2005", "gefta-2019", "defense-approps-2000", "continuing-resolutions")
+unit_ids <- c("defense-approps-annual", "sfops-approps-annual", "antideficiency", "impoundment-1974", "sec8005-transfer", "sec7008-coup", "case-church-1973", "boland-1982", "ndaa-annual", "constitution-war-powers", "sec2808-milcon-1982", "sec284-counterdrug-1990", "cia-act-1949", "deficiency-1906", "general-approps-1951", "title31-1982", "gramm-rudman-1987", "obra-1990", "line-item-veto-1996", "consolidated-approps-2005", "gefta-2019", "defense-approps-2000", "continuing-resolutions", "reconciliation-2025")
 mini_graph(unit_ids, load_statutes(), load_edges(), prefix = "../../statutes/")
 ```
 
@@ -149,6 +149,7 @@ cat(mini_graph_legend(unit_ids, load_statutes(), load_edges()))
 - [Government Employee Fair Treatment Act](../../statutes/gefta-2019.qmd){.subj}: Guarantees back pay to federal employees furloughed or required to work without pay during a lapse in appropriations, for any lapse beginning on or after December 22, 2018.
 - [Defense appropriations (2000)](../../statutes/defense-approps-2000.qmd){.subj}: The annual act funding the Defense Department for fiscal year 2000. Its Title IX let the President waive the nuclear test sanctions imposed on India and Pakistan after their 1998 tests.
 - [Continuing resolutions](../../statutes/continuing-resolutions.qmd){.subj}: Laws that keep the government funded when the regular appropriations acts are not enacted by the start of the fiscal year, usually at the prior year's rates and for a set period.
+- [2025 reconciliation act](../../statutes/reconciliation-2025.qmd){.subj}: The 2025 tax and spending law passed through budget reconciliation. For national security it did three things: Title II appropriated defense money directly, outside the annual appropriations acts; Section 30004 appropriated 1 billion dollars for the Defense Production Act; and Section 70308 raised the semiconductor investment tax credit from 25 to 35 percent.
 
 ## Key terms
 
@@ -225,7 +226,7 @@ It bars obligating or spending more than, or before, Congress appropriates, and 
 ::: {.callout-tip collapse="true" icon="false"}
 ## 3. How did Congress end U.S. combat in Indochina?
 
-With the [Case-Church Amendment](../../statutes/case-church-1973.qmd), a section of a 1973 supplemental appropriations act that barred funds for U.S. combat in or over Cambodia, Laos, North Vietnam, and South Vietnam after August 15, 1973.
+With a funding cutoff. Two appropriations measures signed July 1, 1973 barred funds for U.S. combat in or over Cambodia, Laos, North Vietnam, and South Vietnam after August 15, 1973, and the [Case-Church Amendment](../../statutes/case-church-1973.qmd), enacted that October, made the bar permanent unless Congress authorized otherwise.
 :::
 
 ::: {.callout-tip collapse="true" icon="false"}

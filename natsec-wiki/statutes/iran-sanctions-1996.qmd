@@ -14,7 +14,7 @@ cite: Pub. L. 104-172; 110 Stat. 1541; 50 U.S.C. 1701 note
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 104-172, 110 Stat. 1541](https://www.govinfo.gov/link/plaw/104/public/172 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ172/html/PLAW-104publ172.htm#:~:text=Page%20110%20STAT.%201541 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1701 note](https://www.govinfo.gov/link/uscode/50/1701?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 104-172, 110 Stat. 1541](https://www.govinfo.gov/link/plaw/104/public/172 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ172/html/PLAW-104publ172.htm#:~:text=Page%20110%20STAT.%201541 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [50 U.S.C. 1701 note](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap35-sec1701.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -39,7 +39,7 @@ In force through December 31, 2031. Sec. 201 of the Lindsey O. Graham Sanctionin
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/1701?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap35-sec1701.htm) list them all.
 
 ::: {.change}
 [2006]{.change-year} [Amended]{.change-action .action-amended} by the [Iran Freedom Support Act (2006)](ifsa-2006.qmd), secs. 203-205 ([120 Stat. 1346](https://www.govinfo.gov/link/statute/120/1346 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-109publ293/html/PLAW-109publ293.htm#:~:text=Page%20120%20STAT.%201346 "GovInfo web page, opened where the section begins"))
@@ -78,7 +78,7 @@ Extended the act from December 31, 2026 to December 31, 2031.
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Iran Sanctions Extension Act](isa-extension-2016.qmd), [Graham sanctions act (2026)](graham-sanctions-2026.qmd), [CISADA](cisada-2010.qmd), [Iran Freedom Support Act (2006)](ifsa-2006.qmd), [Iran Threat Reduction Act (2012)](itrshra-2012.qmd).
 - **Codified in.** [Title 50 U.S.C.](title50-usc.qmd).

@@ -14,7 +14,7 @@ cite: Pub. L. 114-328; 130 Stat. 2533; 22 U.S.C. 10101 et seq.
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 114-328, 130 Stat. 2533](https://www.govinfo.gov/link/plaw/114/public/328 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202533 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 10101 et seq.](https://www.govinfo.gov/link/uscode/22/10101?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 114-328, 130 Stat. 2533](https://www.govinfo.gov/link/plaw/114/public/328 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ328/html/PLAW-114publ328.htm#:~:text=Page%20130%20STAT.%202533 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 10101 et seq.](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap108.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ It generalized the Russia-specific Sergei Magnitsky Act of 2012 and has been cop
 
 In force. Its original six-year sunset was removed in 2022 by Sec. 6 of the Suspending Normal Trade Relations with Russia and Belarus Act (Pub. L. 117-110).
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/10101?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap108.htm) list them all.
 
 ::: {.change}
 [2016]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2017 NDAA](../ndaa-history.qmd#fy2017), secs. 1261-1265 ([130 Stat. 2533](https://www.govinfo.gov/link/statute/130/2533 "Enacted text on GovInfo, at the page where the section begins"))
@@ -59,7 +59,7 @@ Repealed Sec. 1265, the act's six-year sunset, making the sanctions program perm
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [IEEPA](ieepa-1977.qmd), [NDAA (annual)](ndaa-annual.qmd).
 - **Built upon by.** [Russia-Belarus trade act (2022)](russia-belarus-ntr-2022.qmd), [EO 13818 (human rights)](eo-13818.qmd).

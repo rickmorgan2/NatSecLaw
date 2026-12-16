@@ -35,11 +35,11 @@ Transfer and reprogramming rules are how the Appropriations Committees keep the 
 
 Re-enacted each year in the Defense appropriations act; cited here as enacted for fiscal year 2026. The continuing resolutions for fiscal year 2027 (Pub. L. 119-103, through December 11, 2026, and a second one signed December 12, 2026, through March 19, 2027) carry it forward on the prior year's terms. Check current status.
 
-[Last checked December 14, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Defense appropriations (annual)](defense-approps-annual.qmd).
 - **Codified in.** [Title 10 U.S.C.](title10-usc.qmd).

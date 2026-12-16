@@ -14,7 +14,7 @@ cite: Pub. L. 93-344; 88 Stat. 332; 2 U.S.C. 681-688
 [Power of the purse]{.topic-badge .topic-purse} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 93-344, 88 Stat. 332](https://www.govinfo.gov/link/statute/88/332 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [2 U.S.C. ch. 17B (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap17B.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [2 U.S.C. 681-688](https://www.govinfo.gov/link/uscode/2/683?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 93-344, 88 Stat. 332](https://www.govinfo.gov/link/statute/88/332 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [2 U.S.C. ch. 17B (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap17B.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [2 U.S.C. 681-688](https://www.govinfo.gov/content/pkg/USCODE-2025-title2/html/USCODE-2025-title2-chap17B.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -36,11 +36,11 @@ Passed after the Nixon administration withheld billions in appropriated funds, t
 
 In force and contested. In July 2025 Congress enacted a rescission bill the President proposed under the act (Rescissions Act of 2025, Pub. L. 119-28), which cancelled foreign assistance and other funds. In August 2025 the President proposed rescinding further foreign assistance funds so late in the fiscal year that they would expire before the 45-day period ran out, a so-called pocket rescission. GAO has said the act does not permit this; in September 2025 the Supreme Court, on an emergency application (No. 25A269), allowed the funds to be withheld while litigation continued, without deciding whether pocket rescissions are lawful. In September 2026 the President sent a second pocket rescission, of about 810 million dollars, and GAO again said it was unlawful. Check current status.
 
-[Last checked December 9, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/2/683?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2025-title2/html/USCODE-2025-title2-chap17B.htm) list them all.
 
 ::: {.change}
 [1987]{.change-year} [Amended]{.change-action .action-amended} by the [Gramm-Rudman reaffirmation (1987)](gramm-rudman-1987.qmd), secs. 206-207 ([101 Stat. 785](https://www.govinfo.gov/link/statute/101/785 "Enacted text on GovInfo, at the page where the section begins"))
@@ -71,7 +71,7 @@ Closed a route to impoundment. Since 1950 the executive branch had been able to 
 
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [Gramm-Rudman reaffirmation (1987)](gramm-rudman-1987.qmd), [Line Item Veto Act](line-item-veto-1996.qmd).
 - **Era.** Vietnam, Watergate, and reassertion ([timeline](../study/timeline.qmd)).

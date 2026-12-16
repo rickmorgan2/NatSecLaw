@@ -29,13 +29,13 @@ Ended normal trade relations with Russia and Belarus in April 2022, applying the
 
 ## Why it matters
 
-Its trade sections act as sanctions through tariffs, outside the [IEEPA](ieepa-1977.qmd) framework. Its last section made the [Global Magnitsky Act](glomag-2016.qmd) permanent, so that sanctions program no longer needs renewal. The [Graham sanctions act (2026)](graham-sanctions-2026.qmd) later added duties on Russian goods well above column 2 rates.
+Its trade sections act as sanctions through tariffs, outside the [IEEPA](ieepa-1977.qmd) framework. Its last section made the [Global Magnitsky Act](glomag-2016.qmd) permanent, so that sanctions program no longer needs renewal. The [Graham sanctions act (2026)](graham-sanctions-2026.qmd) later called for duties on Russian goods well above column 2 rates, which the President waived when he carried the act out.
 
 ## Current status
 
 In force as enacted. Sec. 4 lets the President restore normal tariff rates for either country for up to a year at a time after a certification to Congress; whether any certification has been made was not checked for this entry. Check current status.
 
-[Last checked December 9, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes it made to other laws
 
@@ -48,7 +48,7 @@ Repealed Sec. 1265, the act's six-year sunset, making the sanctions program perm
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency powers and sanctions](index.html?topic=emergencies) (lead topic, 45 statutes) and [Economic security and technology](index.html?topic=economic-security) (21 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Global Magnitsky Act](glomag-2016.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

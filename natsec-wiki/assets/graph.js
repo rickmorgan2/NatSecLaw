@@ -349,7 +349,7 @@ function (el, x) {
   // Each layer is a band; its statutes wrap into rows sorted by lead topic, then year.
   var LAYER_NAMES = { 0: "Constitution", 1: "Framework statutes", 2: "Specific authorizations", 3: "Targeted provisions", 4: "Executive orders", 5: "U.S. Code titles", 6: "Supreme Court cases" };
   var TOPIC_ORDER = ["foundations", "organization", "use-of-force", "purse", "emergencies", "intelligence",
-    "military-at-home", "diplomacy-aid", "arms-technology", "civilian-harm"];
+    "military-at-home", "diplomacy-aid", "arms-technology", "economic-security", "civilian-harm"];
   var COL_W = 250, ROW_H = 100, BAND_GAP = 170;
   // fewer, taller columns on a phone so the labels stay readable at full width
   function cols() { return isPhone() ? 3 : 7; }

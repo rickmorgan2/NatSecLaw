@@ -1,7 +1,7 @@
 ---
 title: Symington and Glenn Amendments
 year: 1976
-topic: Arms and technology
+topic: Arms transfers
 layer: Targeted provision
 status: In force
 cite: 22 U.S.C. 2799aa, 2799aa-1
@@ -11,10 +11,10 @@ cite: 22 U.S.C. 2799aa, 2799aa-1
 
 :::: {.cite-bar .topic-arms-technology}
 ::: {.cite-badges}
-[Arms and technology]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
+[Arms transfers]{.topic-badge .topic-arms-technology} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Codified (readable text)]{.cite-label} [22 U.S.C. 2799aa, 2799aa-1](https://www.govinfo.gov/link/uscode/22/2799aa?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Codified (readable text)]{.cite-label} [22 U.S.C. 2799aa](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapX-sec2799aa.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [2799aa-1](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapX-sec2799aa-1.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -34,11 +34,11 @@ The Glenn sanctions were triggered against both India and Pakistan after their 1
 
 In force as Sections 101 and 102 of the Arms Export Control Act, where they were moved from the Foreign Assistance Act in 1994.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2799aa?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap39-subchapX-sec2799aa.htm) list them all.
 
 ::: {.change}
 [1976]{.change-year} [Enacted]{.change-action .action-enacted} in the [Arms Export Control Act](aeca-1976.qmd), sec. 305 ([90 Stat. 755](https://www.govinfo.gov/link/statute/90/755 "Enacted text on GovInfo, at the page where the section begins"))
@@ -79,7 +79,7 @@ Added Secs. 669 and 670, cutting off aid to countries that transfer or receive n
 
 ## Where it sits
 
-- **Topics.** [Arms transfers and technology](index.html?topic=arms-technology) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Arms transfers and nonproliferation](index.html?topic=arms-technology) (lead topic, 45 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [Arms Export Control Act](aeca-1976.qmd).
 - **Built upon by.** [Proliferation Prevention Act](nppa-1994.qmd), [Security Assistance Act (1977)](isa-1977.qmd), [Defense appropriations (2000)](defense-approps-2000.qmd).
@@ -108,7 +108,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>

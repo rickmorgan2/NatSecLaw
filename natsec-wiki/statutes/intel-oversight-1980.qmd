@@ -14,7 +14,7 @@ cite: Pub. L. 96-450; 94 Stat. 1975; 50 U.S.C. 3091-3093
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 96-450, 94 Stat. 1975](https://www.govinfo.gov/link/statute/94/1975 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [50 U.S.C. 3091-3093](https://www.govinfo.gov/link/uscode/50/3091?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 96-450, 94 Stat. 1975](https://www.govinfo.gov/link/statute/94/1975 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Codified (readable text)]{.cite-label} [50 U.S.C. 3091-3093](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap44-subchapIII.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -34,11 +34,11 @@ This is the standing legal basis for congressional intelligence oversight. It cu
 
 In force as strengthened by the Intelligence Authorization Act for Fiscal Year 1991 (Pub. L. 102-88) after Iran-Contra.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/50/3091?link-type=html) list them all.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap44-subchapIII.htm) list them all.
 
 ::: {.change}
 [1991]{.change-year} [Amended]{.change-action .action-amended} by the [Intelligence Authorization Act, FY1991](iaa-1991.qmd), sec. 602 ([105 Stat. 441](https://www.govinfo.gov/link/statute/105/441 "Enacted text on GovInfo, at the page where the section begins"))

@@ -14,7 +14,7 @@ cite: Pub. L. 108-447; 118 Stat. 2809; 31 U.S.C. 1351
 [Power of the purse]{.topic-badge .topic-purse} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 108-447, 118 Stat. 2809](https://www.govinfo.gov/link/plaw/108/public/447 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-108publ447/html/PLAW-108publ447.htm#:~:text=Page%20118%20STAT.%202809 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [31 U.S.C. 1351](https://www.govinfo.gov/link/uscode/31/1351?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 108-447, 118 Stat. 2809](https://www.govinfo.gov/link/plaw/108/public/447 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-108publ447/html/PLAW-108publ447.htm#:~:text=Page%20118%20STAT.%202809 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [31 U.S.C. 1351](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII-sec1351.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -37,7 +37,7 @@ Its appropriations expired with fiscal year 2005; its amendment to the Antidefic
 
 ## Changes by later laws
 
-No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/31/1351?link-type=html) list every amendment.
+No major changes are recorded here. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleII-chap13-subchapIII-sec1351.htm) list every amendment.
 
 ## Changes it made to other laws
 
@@ -50,7 +50,7 @@ Required agencies to send the Comptroller General a copy of each violation repor
 
 ## Where it sits
 
-- **Topic.** [The power of the purse](index.html?topic=purse) (25 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [The power of the purse](index.html?topic=purse) (26 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Antideficiency Act](antideficiency.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).

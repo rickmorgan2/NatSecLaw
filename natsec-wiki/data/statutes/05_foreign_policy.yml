@@ -123,7 +123,7 @@
   short: Section 232 (trade)
   year: 1962
   enacted: "1962-10-11"
-  topics: [emergencies]
+  topics: [economic-security, emergencies]
   layer: provision
   public_law: "87-794"
   stat: "76 Stat. 872"
@@ -173,8 +173,9 @@
     - "Also restricted federal habeas corpus review, a domestic matter outside this wiki's scope."
   significance: >-
     Designation is a foreign policy decision with criminal law consequences
-    inside the United States, upheld by the Supreme Court in Holder v.
-    Humanitarian Law Project (2010). It was broadened by the [[patriot-2001]] and
+    inside the United States. The Supreme Court upheld the material support ban
+    against a First Amendment challenge in Holder v. Humanitarian Law Project
+    (2010). It was broadened by the [[patriot-2001]] and
     works in parallel with terrorism sanctions under [[eo-13224|Executive Order 13224]] and
     [[ieepa-1977]].
   tags: [counterterrorism, terrorist designations, material support, criminal law]

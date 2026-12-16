@@ -39,9 +39,9 @@ It decides what is secret; statutes deal with the consequences. The [Espionage A
 
 ## Current status
 
-In force. A search of the Federal Register on December 10, 2026 found no executive order since January 2025 that amends or replaces it, and the Information Security Oversight Office applied it in an August 2026 notice.
+In force. A search of the Federal Register on December 15, 2026 found no executive order since January 2025 that amends or replaces it, and the Information Security Oversight Office applied it in an August 2026 notice.
 
-[Last checked December 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Where it sits
 
@@ -68,7 +68,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#44505f"></span>Constitution and Code</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#44505f"></span>Constitution and Code</span> <span class="legend-item"><span class="swatch" style="background:#2c5dae"></span>Intelligence</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#208042" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#208042"/></svg>relies on</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>

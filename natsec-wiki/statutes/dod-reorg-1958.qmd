@@ -14,7 +14,7 @@ cite: Pub. L. 85-599; 72 Stat. 514; 10 U.S.C. 113, 162, 164
 [Defense organization]{.topic-badge .topic-organization} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 85-599, 72 Stat. 514](https://www.govinfo.gov/link/statute/72/514 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [10 U.S.C. ch. 6 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 113, 162, 164](https://www.govinfo.gov/link/uscode/10/162?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 85-599, 72 Stat. 514](https://www.govinfo.gov/link/statute/72/514 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [10 U.S.C. ch. 6 (GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6.htm "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 113](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap2-sec113.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [162](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6-sec162.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}, [164](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap6-sec164.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ It is the missing step between the [National Security Act](nsa-1947.qmd) and the
 
 In force as carried forward and strengthened by the 1986 reorganization. The core command provisions today are 10 U.S.C. 113 (Secretary of Defense), 162 (chain of command and assignment of forces), and 164 (combatant commanders).
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/10/162?link-type=html) list them all.
+This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap2-sec113.htm) list them all.
 
 ::: {.change}
 [1986]{.change-year} [Amended]{.change-action .action-amended} by the [Goldwater-Nichols Act](goldwater-nichols-1986.qmd), sec. 211 ([100 Stat. 1011](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg992.pdf#page=20 "Enacted text on GovInfo, at the page where the section begins"))

@@ -41,11 +41,11 @@ It shows how most sanctions work: a statute sets the policy, an emergency declar
 
 In force. The national emergency it rests on lapses unless the President renews it each year; on November 30, 2026 the President continued it for another year (91 Fed. Reg. 79459).
 
-[Last checked December 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or cover a subject that no statute does. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Global Magnitsky Act](glomag-2016.qmd), [IEEPA](ieepa-1977.qmd), [National Emergencies Act](nea-1976.qmd).
 - **Era.** Sanctions, cyber, and great powers ([timeline](../study/timeline.qmd)).

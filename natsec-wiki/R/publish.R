@@ -97,10 +97,6 @@ publish_site <- function(root, msg = NA_character_, dry_run = FALSE, render = fu
   source(file.path(root, "R", "check_site.R"))
   check_site(root)
   docs <- file.path(root, "docs")
-  if (!dir.exists(file.path(docs, "v1"))) {
-    stop("docs/v1 is missing (no ../archive/ on this computer?); publishing would drop version 1 from the site.",
-         call. = FALSE)
-  }
 
   # 2. commit the sources (double quotes in the message would break the git command line)
   if (!dry_run && length(pending)) {

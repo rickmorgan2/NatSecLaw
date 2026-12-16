@@ -6,6 +6,7 @@
 source("R/helpers.R")
 
 statutes <- load_statutes()
+usc_links <- load_usc_links()
 edges    <- load_edges()
 members  <- load_members()
 units    <- load_units()
@@ -48,6 +49,12 @@ if (!all(pair_ok)) message("Changes without an edge: ", paste(changes$by[!pair_o
 
 # public laws cited in entry text that are not entries themselves (NDAAs are covered by the
 # NDAA page): a to-do list for the rule that a law which changed an entry is in the wiki
+# a status note that says "Check current status" goes stale fast: name the ones last
+# checked more than two weeks ago, so they are rechecked before the next publish
+stale <- statutes[grepl("Check current status", statutes$status_note) & as.Date(statutes$checked) < Sys.Date() - 14, ]
+if (nrow(stale)) message("Laws in flux last checked more than 14 days ago (recheck before publishing): ",
+                         paste0(stale$id, " (", stale$checked, ")", collapse = ", "))
+
 cited <- stringr::str_extract_all(paste(statutes$status_note, statutes$summary, statutes$significance,
                                         purrr::map_chr(statutes$provisions, paste, collapse = " ")),
                                   "Pub[.] L[.] [0-9]+-[0-9]+") |> unlist() |> unique()
@@ -87,6 +94,11 @@ stopifnot(
   "topics.yml points to unknown unit" = all(unlist(purrr::map(topics, "units")) %in% purrr::map_chr(units, "id")),
   "[[wiki link]] in topics.yml to unknown id" = all(wiki_ids(purrr::map_chr(topics, "summary")) %in% c(statutes$id, cases$id)),
   "text_links.csv points to unknown statute" = all(load_text_links()$id %in% statutes$id),
+  "usc_links.csv points to unknown statute" = all(usc_links$id %in% statutes$id),
+  # a changed `usc` cite needs its links rebuilt: Rscript R/usc_links.R
+  "usc_links.csv is out of date; run Rscript R/usc_links.R" = all(purrr::map_lgl(
+    which(!is.na(statutes$usc) & !grepl("^formerly", statutes$usc) & statutes$layer != "code"),
+    \(i) identical(usc_links$part[usc_links$id == statutes$id[i]], trimws(strsplit(statutes$usc[i], "[;,]")[[1]])))),
   "executive order without a Federal Register cite" = all(!is.na(statutes$fr[statutes$is_order])),
   "signing statement without text or a link" =
     all(purrr::map_lgl(purrr::compact(statutes$signing), \(x) all(c("text", "url") %in% names(x)))) &&
@@ -126,7 +138,7 @@ if (length(uncovered)) message("Not in any study unit: ", paste(uncovered, colla
 
 short_of <- stats::setNames(statutes$short, statutes$id)
 sources  <- build_sources(statutes)
-links    <- official_links(statutes)
+links    <- official_links(statutes, usc_links = usc_links)
 
 # helpers for page text --------------------------------------------------------
 
@@ -490,8 +502,9 @@ header_md <- function(s, l) {
     readable,
     # with no other readable text, a linked section of the current Code is it; the pages for
     # whole Code titles link to a contents list, so they do not say so
-    law_md(if (nrow(texts) || is.na(l$code_link) || !is.na(s$code_title)) "Codified" else "Codified (readable text)",
-           s$usc, l$code_link, "Current U.S. Code on GovInfo (official)")
+    if (!is.na(s$usc) && nzchar(s$usc)) cite_group(
+      if (nrow(texts) || is.na(l$code_link) || !is.na(s$code_title)) "Codified" else "Codified (readable text)",
+      code_cite_md(s$id, s$usc, l$code_link, "Current U.S. Code on GovInfo (official)", usc_links))
   )
   c(
     paste0(":::: {.cite-bar .topic-", s$topic, "}"),
@@ -543,7 +556,7 @@ page_md <- function(s, l) {
   )
 
   # link each document once: the bar's links first, then change cards, then sources
-  seen <- new_seen(c(l$enact_link, l$code_link, l$texts[[1]]$url))
+  seen <- new_seen(c(l$enact_link, l$code_texts[[1]]$url, l$texts[[1]]$url))
   changes_part <- c(changes_md(s, l, seen), changes_made_md(s, seen))
   sources_part <- sources_md(s, l, seen)
 
@@ -641,9 +654,15 @@ topic_cell <- purrr::map2_chr(statutes$topic, statutes$topics, \(lead, all) {
          if (length(also)) paste0("<span class=\"sf-also\">also ", esc(paste(topic_short[also], collapse = ", ")), "</span>"))
 })
 
+# a core reading is on some study unit's reading path; the rest are the laws that changed
+# them, the related laws, and the further reading
+core_ids <- unique(unlist(purrr::map(units, "core")))
+reading <- dplyr::if_else(statutes$id %in% core_ids, "core", "other")
+
 rows <- paste0(
   "<tr data-statute=\"", statutes$id, "\" data-topics=\" ", purrr::map_chr(statutes$topics, paste, collapse = " "),
-  " \" data-layer=\"", statutes$layer,
+  " \" data-reading=\"", reading,
+  "\" data-layer=\"", statutes$layer,
   "\" data-status=\"", statutes$status, "\" data-titles=\" ", purrr::map_chr(code_nums, paste, collapse = " "), " \"",
   " data-year=\"", statutes$year, "\" data-name=\"", esc(tolower(statutes$title)), "\"",
   " data-topic-rank=\"", match(statutes$topic, names(topic_labels)), "\"",
@@ -651,6 +670,7 @@ rows <- paste0(
   " data-status-rank=\"", match(statutes$status, names(status_labels)), "\"",
   " data-tags=\"", esc(purrr::map_chr(statutes$tags, paste, collapse = " ")), "\">",
   "<td class=\"sf-name\"><a href=\"", statutes$id, ".html\">", esc(statutes$title), "</a>",
+  dplyr::if_else(reading == "core", "<span class=\"sf-core\" title=\"On a study unit's core reading path\">Core</span>", ""),
   "<span class=\"sf-sum\">", esc(plain_wiki(first_sentence(statutes$summary), statutes)), "</span></td>",
   "<td class=\"sf-year\">", statutes$year, "</td>",
   "<td class=\"sf-topic\">", topic_cell, "</td>",
@@ -665,7 +685,7 @@ write_if_changed(c(
   "---",
   "title: \"Statutes\"",
   paste0("subtitle: \"All ", sum(!statutes$is_order), " laws in the wiki, and ", sum(statutes$is_order),
-         " executive orders that carry out those laws or fill gaps they leave, each with its bottom line. Filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
+         " executive orders that carry out those laws or fill gaps they leave, each with its bottom line. Start with the core readings, or filter by topic, layer, status, or U.S. Code title, or search by name, citation, or subject.\""),
   "toc: false",
   "page-layout: full",
   "---",
@@ -676,6 +696,8 @@ write_if_changed(c(
   "<div class=\"statute-filters\" role=\"search\">",
   "<label for=\"sf-q\" class=\"sf-search\">Search",
   "<input type=\"search\" id=\"sf-q\" placeholder=\"Name, citation, or subject\" autocomplete=\"off\"></label>",
+  select_md("reading", "Show", "All laws", c("core", "other"), c("Core readings", "Amending and related laws"),
+            count_in(reading, c("core", "other"))),
   select_md("topic", "Topic", "All topics", names(topic_labels), topic_labels, topic_counts),
   select_md("layer", "Layer", "All layers", names(layer_labels), layer_labels, count_in(statutes$layer, names(layer_labels))),
   select_md("status", "Status", "All statuses", names(status_labels), status_labels, count_in(statutes$status, names(status_labels))),
@@ -698,7 +720,7 @@ write_if_changed(c(
   "</script>",
   "```",
   "",
-  "**About this list.** *Year* is the year a law was enacted, which can differ from the year in its title: the Millennium Challenge Act of 2003 and the Elie Wiesel Genocide and Atrocities Prevention Act of 2018 were signed into law in January 2004 and January 2019. Laws marked with a dagger (†) have been repealed or superseded. The [layers](../study/index.qmd#the-authority-stack) place each law between the Constitution and a single code section; the [home page](../index.qmd#what-this-guide-covers) says what each topic covers. A law can have several topics: the first, its lead topic, sets its color, and the topic filter finds it under any of them.",
+  "**About this list.** Laws marked *Core* are on the core reading path of a [study unit](../study/index.qmd); the rest are the laws that amended them, related laws, and further reading. *Year* is the year a law was enacted, which can differ from the year in its title: the Millennium Challenge Act of 2003 and the Elie Wiesel Genocide and Atrocities Prevention Act of 2018 were signed into law in January 2004 and January 2019. Laws marked with a dagger (†) have been repealed or superseded. The [layers](../study/index.qmd#the-authority-stack) place each law between the Constitution and a single code section; the [home page](../index.qmd#what-this-guide-covers) says what each topic covers. A law can have several topics: the first, its lead topic, sets its color, and the topic filter finds it under any of them.",
   ""
 ), "statutes/index.qmd")
 

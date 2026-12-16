@@ -74,7 +74,7 @@
   stat: "112 Stat. 2681-761"
   usc: "22 U.S.C. 6501 et seq."
   usc_path: "22/6501"
-  checked: "2026-12-09"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force. In 2025 the administration moved USAID's remaining functions into the
@@ -113,7 +113,7 @@
   stat: "118 Stat. 211"
   usc: "22 U.S.C. 7701 et seq."
   usc_path: "22/7701"
-  checked: "2026-12-14"
+  checked: "2026-12-15"
   status: in-force
   status_note: >-
     In force. The Millennium Challenge Corporation continues to operate. A 2025
@@ -153,7 +153,7 @@
   topics: [diplomacy-aid]
   layer: authorizing
   public_law: "116-94"
-  stat: "133 Stat. 2534"
+  stat: "133 Stat. 3060"
   usc: "22 U.S.C. 9801 et seq."
   usc_path: "22/9801"
   status: partly-expired
@@ -482,7 +482,7 @@
   topics: [emergencies]
   layer: authorizing
   public_law: "116-92"
-  stat: "133 Stat. 1198"
+  stat: "133 Stat. 2291"
   usc: "22 U.S.C. 8791 note"
   status: repealed
   status_note: >-
@@ -569,7 +569,7 @@
   short: Russia-Belarus trade act (2022)
   year: 2022
   enacted: "2022-04-08"
-  topics: [emergencies]
+  topics: [emergencies, economic-security]
   layer: authorizing
   public_law: "117-110"
   stat: "136 Stat. 1159"
@@ -591,10 +591,11 @@
   significance: >-
     Its trade sections act as sanctions through tariffs, outside the [[ieepa-1977]]
     framework. Its last section made the [[glomag-2016]] permanent, so that sanctions
-    program no longer needs renewal. The [[graham-sanctions-2026]] later added duties
-    on Russian goods well above column 2 rates.
+    program no longer needs renewal. The [[graham-sanctions-2026]] later called for
+    duties on Russian goods well above column 2 rates, which the President waived when
+    he carried the act out.
   tags: [Russia, Belarus, trade, tariffs, sanctions, Global Magnitsky]
-  checked: "2026-12-09"
+  checked: "2026-12-15"
 
 - id: graham-sanctions-2026
   title: Lindsey O. Graham Sanctioning Russia and Iran Act of 2026
@@ -604,13 +605,17 @@
   topics: [emergencies]
   layer: authorizing
   public_law: "119-111"
+  # not yet in GovInfo's U.S. Code; data/usc_links.csv links the House's Code by hand
+  usc: "22 U.S.C. 10801 et seq."
   stat: "140 Stat. 1026"
   status: in-force
   status_note: >-
     Signed September 18, 2026, as Division A of Pub. L. 119-111. The division ends five
     years after enactment (Sec. 203), except the Iran Sanctions Act extension in
-    Sec. 201. How the Russia sanctions and duties have been carried out was not checked
-    for this entry. Check current status.
+    Sec. 201. Executive Order 14436 (October 16, 2026) set the act's duties and, in the
+    same order, waived them and most of the act's sanctions under Sec. 115, on a
+    certification to Congress that a waiver is in the national interest; sanctions
+    under the earlier Russia emergency orders were left in place. Check current status.
   summary: >-
     Requires sanctions on the Russian government and those who support it, duties on
     Russian goods and on countries that buy Russian oil or gas, and extends the Iran
@@ -630,14 +635,17 @@
     [[iran-sanctions-1996]] in force past its 2026 end date. It builds on the
     [[russia-belarus-ntr-2022]].
   tags: [Russia, Iran, sanctions, tariffs, secondary sanctions, Ukraine]
-  checked: "2026-12-09"
+  sources:
+    - label: "Federal Register, Executive Order 14436, Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 (October 16, 2026)"
+      url: "https://www.govinfo.gov/link/fr/91/66627"
+  checked: "2026-12-15"
 
 - id: trade-act-1974
   title: Trade Act of 1974
   short: Trade Act of 1974
   year: 1975
   enacted: "1975-01-03"
-  topics: [emergencies]
+  topics: [economic-security, emergencies]
   layer: framework
   public_law: "93-618"
   stat: "88 Stat. 1978"
@@ -704,7 +712,7 @@
   short: 1988 trade act
   year: 1988
   enacted: "1988-08-23"
-  topics: [emergencies, arms-technology]
+  topics: [economic-security, emergencies]
   layer: authorizing
   public_law: "100-418"
   stat: "102 Stat. 1107"
@@ -733,3 +741,63 @@
     [[ieepa-1977|IEEPA]] and the [[twea-1917]]. Its changes to the [[trade-act-1974]] are the
     Section 301 process used against foreign trade practices today.
   tags: [trade, CFIUS, Exon-Florio, informational materials, Section 301, export controls, currency]
+
+- id: food-for-peace-1954
+  title: Food for Peace Act (Agricultural Trade Development and Assistance Act of 1954)
+  short: Food for Peace Act
+  year: 1954
+  enacted: "1954-07-10"
+  topics: [diplomacy-aid]
+  layer: framework
+  public_law: "83-480"
+  stat: "68 Stat. 454"
+  usc: "7 U.S.C. 1691 et seq."
+  checked: "2026-12-15"
+  status: in-force
+  status_note: >-
+    In force, on extensions. Sec. 408 bars new agreements after December 31, 2023; that
+    date has been carried forward by extensions of the 2018 farm bill, most recently to
+    December 11, 2026 (Pub. L. 119-103, Division B, Sec. 2003) and then through September
+    30, 2027 by the general farm bill extension in the continuing resolution signed
+    December 12, 2026 (H.R. 1520, Division E, Sec. 102). The act assigns Title II to the
+    Administrator of USAID. After that agency was wound down in 2025 the State Department
+    ran the program, and in December 2025 the Agriculture Department took it over for a
+    year under an interagency agreement, according to the House Agriculture Committee. A
+    permanent transfer needs legislation; the House farm bill would make one, and no new
+    farm bill had been enacted as of December 15, 2026. Check current status.
+  summary: >-
+    The main U.S. food aid law, long known as Public Law 480. It sends American farm
+    commodities abroad in three ways: sales on easy credit terms (Title I), donations for
+    emergencies and for development projects (Title II), and grants to governments
+    (Title III). Title II, which works through the World Food Program and private relief
+    groups, is the part recent appropriations acts fund. Congress renamed the act the
+    Food for Peace Act in 2008.
+  provisions:
+    - "Sec. 2 (7 U.S.C. 1691): the policy is to use U.S. agricultural productivity to promote foreign policy by enhancing food security in the developing world, including to combat hunger and to prevent conflicts."
+    - "Title I (7 U.S.C. 1701): the Secretary of Agriculture may finance sales of commodities to developing countries and private entities on credit or for local currency."
+    - "Title II (7 U.S.C. 1721-1722): the Administrator provides commodities for famine and other emergencies and for nonemergency programs, through governments, the World Food Program and other international organizations, and private and nonprofit groups; commodities may be distributed directly or sold."
+    - "Sec. 204 (7 U.S.C. 1724): at least 2.5 million metric tons a year under Title II, of which 1.875 million tons for nonemergency programs, unless the Administrator waives the minimums."
+    - "Title V (7 U.S.C. 1737): the Farmer-to-Farmer Program, which sends American volunteers to advise farmers abroad."
+    - "Sec. 408 (7 U.S.C. 1736b): no new agreements after a set date, which each farm bill and extension moves."
+  significance: >-
+    It is foreign aid written by the agriculture committees. The act is reauthorized in
+    the farm bill and funded in the agriculture appropriations act, not the
+    [[sfops-approps-annual|State-foreign operations act]], and it has always served two
+    aims: feeding people abroad and moving American crops. That is the source of its
+    standing arguments, over how much aid must be U.S.-grown and shipped on U.S. vessels
+    and how much may be bought near the crisis. It sits beside the development and
+    disaster assistance of the [[faa-1961]]. It began in 1954 as a way to dispose of farm surpluses and was
+    recast as Food for Peace in the 1960s. The closing of USAID, which the
+    [[farra-1998]] page describes, left the act naming an administrator whose agency no
+    longer runs it, and moved the question of who should run food aid into the farm bill.
+  tags: [food aid, humanitarian assistance, Public Law 480, farm bill, USAID, Agriculture Department]
+  funding:
+    account: "Food for Peace Title II Grants"
+    where: "the agriculture appropriations act"
+    agency: "the Agriculture Department since December 2025, under an interagency agreement; the act names the Administrator of USAID"
+    committees: "authorizing, House Agriculture and Senate Agriculture, Nutrition, and Forestry, with House Foreign Affairs and Senate Foreign Relations; appropriations, the House and Senate agriculture subcommittees"
+  sources:
+    - label: "House Committee on Agriculture, Food for Peace background paper (2026)"
+      url: "https://agriculture.house.gov/uploadedfiles/final_2026_ffp_onepager.pdf"
+    - label: "GovInfo, H.R. 1520, enrolled bill (the continuing resolution signed December 12, 2026)"
+      url: "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm"

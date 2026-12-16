@@ -42,11 +42,11 @@ It reaches further than the other terrorism list. Designation as a foreign terro
 
 In force as amended, most importantly by Executive Order 13886 in 2019, which rewrote section 1. The President renewed the national emergency it rests on for another year on September 11, 2026 (91 Fed. Reg. 58805).
 
-[Last checked December 11, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Executive order. The President's written directions for using powers that the Constitution or a statute grants. They bind the executive branch, and a later President can change or revoke them without Congress. Only a few have pages: those that carry out a law here, or cover a subject that no statute does. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [IEEPA](ieepa-1977.qmd), [National Emergencies Act](nea-1976.qmd), [UN Participation Act](unpa-1945.qmd).
 - **Era.** After September 11 ([timeline](../study/timeline.qmd)).

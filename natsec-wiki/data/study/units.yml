@@ -438,12 +438,13 @@
       The fiscal 2026 act added a national security waiver.
     case-church-1973: >-
       The clearest case of Congress ending a war through the purse: a dated bar on funds
-      for U.S. combat in or over Indochina.
+      for U.S. combat in or over Indochina, enacted first in two July 1973 appropriations
+      measures and then, permanently, in the amendment named for Senators Case and Church.
     boland-1982: >-
       Compare the drafting across the series: the 1982 bar turned on purpose, funds 'for
       the purpose of' overthrowing Nicaragua's government, while the 1984 version barred
       any direct or indirect support by the agencies involved in intelligence activities.
-  further: [ndaa-annual, constitution-war-powers, sec2808-milcon-1982, sec284-counterdrug-1990, cia-act-1949, deficiency-1906, general-approps-1951, title31-1982, gramm-rudman-1987, obra-1990, line-item-veto-1996, consolidated-approps-2005, gefta-2019, defense-approps-2000, continuing-resolutions]
+  further: [ndaa-annual, constitution-war-powers, sec2808-milcon-1982, sec284-counterdrug-1990, cia-act-1949, deficiency-1906, general-approps-1951, title31-1982, gramm-rudman-1987, obra-1990, line-item-veto-1996, consolidated-approps-2005, gefta-2019, defense-approps-2000, continuing-resolutions, reconciliation-2025]
   cases: [train-v-ny-1975]
   terms:
     - term: Authorization
@@ -543,7 +544,7 @@
     - q: What does the Antideficiency Act prohibit, and why does it matter in a shutdown?
       a: It bars obligating or spending more than, or before, Congress appropriates, and accepting voluntary services. When appropriations lapse, agencies must stop work except where law allows it, such as emergencies involving the safety of human life or the protection of property. See [[antideficiency]].
     - q: How did Congress end U.S. combat in Indochina?
-      a: With the [[case-church-1973]], a section of a 1973 supplemental appropriations act that barred funds for U.S. combat in or over Cambodia, Laos, North Vietnam, and South Vietnam after August 15, 1973.
+      a: With a funding cutoff. Two appropriations measures signed July 1, 1973 barred funds for U.S. combat in or over Cambodia, Laos, North Vietnam, and South Vietnam after August 15, 1973, and the [[case-church-1973]], enacted that October, made the bar permanent unless Congress authorized otherwise.
     - q: What happens to funds the President proposes to rescind?
       a: Under the [[impoundment-1974]], the President sends Congress a special message and may withhold the funds for 45 days of continuous session; they must then be released unless Congress has enacted a rescission bill. A proposal sent late in the fiscal year, a pocket rescission, can let the funds expire, which GAO has said the act does not permit.
   issues:
@@ -1154,7 +1155,7 @@
       Read for the policy that preventing atrocities is a national security interest,
       and for the annual report to Congress on atrocity risks and the government's
       response.
-  further: [sec7008-coup, pda-506, millennium-challenge-2003, farra-1998, state-basic-1956, fsa-1980, state-auth-1983, state-auth-2026, nunn-lugar-1991, mutual-security-1951, smith-mundt-1948, fraa-1972, faa-1973, faa-1974, idfaa-1975, isa-1978, foreign-missions-1982, fers-1986, foreign-ops-approps-1990, foreign-ops-approps-1991, fraa-1994, foreign-ops-approps-1997, foreign-ops-approps-1998, fraa-2000, fraa-2003, pepfar-2003, consolidated-approps-2008, consolidated-approps-2012, consolidated-approps-2022, build-act-2018, state-authorities-2017]
+  further: [sec7008-coup, pda-506, millennium-challenge-2003, food-for-peace-1954, farra-1998, state-basic-1956, fsa-1980, state-auth-1983, state-auth-2026, nunn-lugar-1991, mutual-security-1951, smith-mundt-1948, fraa-1972, faa-1973, faa-1974, idfaa-1975, isa-1978, foreign-missions-1982, fers-1986, foreign-ops-approps-1990, foreign-ops-approps-1991, fraa-1994, foreign-ops-approps-1997, foreign-ops-approps-1998, fraa-2000, fraa-2003, pepfar-2003, consolidated-approps-2008, consolidated-approps-2012, consolidated-approps-2022, build-act-2018, state-authorities-2017]
   pages: [{label: "Title 10 and Title 50: neighboring titles", href: "../../title10-title50.qmd#neighboring-titles"}]
   terms:
     - term: Security cooperation
@@ -1273,7 +1274,7 @@
       future, the commitment to make defensive arms available, and the requirement to
       maintain U.S. capacity to resist coercion. Arms sales to Taiwan go through the
       AECA like other sales.
-  further: [coins-2025, pda-506, usai-2016, tera-2022, eda-516, aeca-amendments-1986, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978, eo-13637, eo-13873, eo-14117, nppa-1994, isa-1977, isa-1979, isdca-1981, eaaa-1985, isdca-1985, antiterrorism-arms-1989, cbw-1991, security-assistance-1996, security-assistance-2000, energy-policy-2005, hyde-india-2006, naval-vessel-2008, security-cooperation-2010, naval-vessel-2013, eaa-1979]
+  further: [coins-2025, chips-2021, chips-science-2022, sec5949-chips-2022, building-chips-2024, pda-506, usai-2016, tera-2022, eda-516, aeca-amendments-1986, leahy-laws, dpa-1950, nunn-lugar-1991, sec232-1962, nnpa-1978, eo-13637, eo-13873, eo-14117, nppa-1994, isa-1977, isa-1979, isdca-1981, eaaa-1985, isdca-1985, antiterrorism-arms-1989, cbw-1991, security-assistance-1996, security-assistance-2000, energy-policy-2005, hyde-india-2006, naval-vessel-2008, security-cooperation-2010, naval-vessel-2013, eaa-1979]
   terms:
     - term: Congressional notification
       definition: >-

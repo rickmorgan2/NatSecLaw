@@ -14,7 +14,7 @@ cite: Pub. L. 114-113; 129 Stat. 2935; 6 U.S.C. 1501-1510
 [Intelligence]{.topic-badge .topic-intelligence} [Partly expired]{.status .status-partly-expired} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 114-113, 129 Stat. 2935](https://www.govinfo.gov/link/plaw/114/public/113 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ113/html/PLAW-114publ113.htm#:~:text=Page%20129%20STAT.%202935 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [6 U.S.C. 1501-1510](https://www.govinfo.gov/link/uscode/6/1501?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 114-113, 129 Stat. 2935](https://www.govinfo.gov/link/plaw/114/public/113 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-114publ113/html/PLAW-114publ113.htm#:~:text=Page%20129%20STAT.%202935 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [6 U.S.C. 1501-1510](https://www.govinfo.gov/content/pkg/USCODE-2025-title6/html/USCODE-2025-title6-chap6-subchapI.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -33,18 +33,25 @@ Not to be confused with the 2018 law that created the agency with the same initi
 
 ## Current status
 
-Running on short extensions. The original ten-year term ended September 30, 2025 and the law lapsed twice before being extended through September 30, 2026, then to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103, Division B, Sec. 2011). News reports say the continuing resolution signed December 12, 2026 extends it to March 19, 2027; its text was not yet on GovInfo to confirm as of December 14. A longer reauthorization was proposed for the fiscal 2027 defense authorization. Check current status.
+Running on short extensions. The original ten-year term ended September 30, 2025 and the law lapsed twice before being extended through September 30, 2026, then to December 11, 2026 by the fall 2026 continuing resolution (Pub. L. 119-103, Division B, Sec. 2011), and to March 19, 2027 by the continuing resolution signed December 12, 2026 (H.R. 1520, Division E, Sec. 105; checked against the enrolled bill). A longer reauthorization was proposed for the fiscal 2027 defense authorization. Check current status.
 
-[Last checked December 14, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-This is the main change, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/6/1501?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2025-title6/html/USCODE-2025-title6-chap6-subchapI.htm) list them all.
 
 ::: {.change}
 [2026]{.change-year} [Extended]{.change-action .action-extended} by the [Continuing resolutions](continuing-resolutions.qmd), secs. Div. B, sec. 2011 ([140 Stat. 1001](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf#page=15 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm#:~:text=Page%20140%20STAT.%201001 "GovInfo web page, opened where the section begins"))
 
 Pub. L. 119-103 extended the act (sec. 111(a)) from September 30, 2026 to December 11, 2026.
+
+:::
+
+::: {.change}
+[2026]{.change-year} [Extended]{.change-action .action-extended} by the [Continuing resolutions](continuing-resolutions.qmd), secs. Div. E, sec. 105
+
+The continuing resolution signed December 12, 2026 (H.R. 1520) extended the act (sec. 111(a)) from December 11, 2026 to March 19, 2027.
 
 :::
 

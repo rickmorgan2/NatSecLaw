@@ -14,7 +14,7 @@ cite: Pub. L. 75-583; 52 Stat. 631; 22 U.S.C. 611-621
 [Intelligence]{.topic-badge .topic-intelligence} [In force]{.status .status-in-force} [Framework statute]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted (scan)]{.cite-label} [Pub. L. 75-583, 52 Stat. 631](https://www.govinfo.gov/link/statute/52/631 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1448/pdf/COMPS-1448.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 611-621](https://www.govinfo.gov/link/uscode/22/611?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted (scan)]{.cite-label} [Pub. L. 75-583, 52 Stat. 631](https://www.govinfo.gov/link/statute/52/631 "Enacted text on GovInfo (official), as page images"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo, as amended (PDF)](https://www.govinfo.gov/content/pkg/COMPS-1448/pdf/COMPS-1448.pdf "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [22 U.S.C. 611-621](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap11-subchapII.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ Written to expose Nazi propaganda before the Second World War and refocused on l
 
 In force. Enforcement priorities have shifted with each recent administration.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/611?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap11-subchapII.htm) list them all.
 
 ::: {.change}
 [1942]{.change-year} [Amended]{.change-action .action-amended} by the [FARA amendments (1942)](fara-amendments-1942.qmd), [56 Stat. 248](https://www.govinfo.gov/link/statute/56/248 "Enacted text on GovInfo, at the page where the law begins")
@@ -71,7 +71,7 @@ Required registration statements to be filed electronically and the Attorney Gen
 
 ## Where it sits
 
-- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (76 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Intelligence and surveillance](index.html?topic=intelligence) (lead topic, 51 statutes) and [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (77 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Framework statute. Standing laws that create institutions or general procedures other laws and executive actions plug into, such as the National Security Act, the War Powers Resolution, IEEPA, and FISA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Built upon by.** [FARA amendments (1942)](fara-amendments-1942.qmd), [FARA amendments (1966)](fara-amendments-1966.qmd), [Lobbying Disclosure Act](lda-1995.qmd), [Honest Leadership Act (2007)](hloga-2007.qmd).
 - **Codified in.** [Title 22 U.S.C.](title22-usc.qmd).

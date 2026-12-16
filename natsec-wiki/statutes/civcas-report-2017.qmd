@@ -14,7 +14,7 @@ cite: Pub. L. 115-91; 131 Stat. 1572; 10 U.S.C. 113 note
 [Civilian harm]{.topic-badge .topic-civilian-harm} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 115-91, 131 Stat. 1572](https://www.govinfo.gov/link/plaw/115/public/91 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm#:~:text=Page%20131%20STAT.%201572 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 113 note](https://www.govinfo.gov/link/uscode/10/113?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 115-91, 131 Stat. 1572](https://www.govinfo.gov/link/plaw/115/public/91 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm#:~:text=Page%20131%20STAT.%201572 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [10 U.S.C. 113 note](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap2-sec113.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -36,11 +36,11 @@ It is the main public accounting of civilian harm from U.S. operations and the d
 
 In force. Amended by the defense authorizations for FY2019, FY2020, FY2023, and FY2025. The current text sets the reporting requirement to expire on December 31, 2030.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/10/113?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap2-sec113.htm) list them all.
 
 ::: {.change}
 [2017]{.change-year} [Enacted]{.change-action .action-enacted} in the [FY2018 NDAA](../ndaa-history.qmd#fy2018), sec. 1057 ([131 Stat. 1572](https://www.govinfo.gov/link/statute/131/1572 "Enacted text on GovInfo, at the page where the section begins"))

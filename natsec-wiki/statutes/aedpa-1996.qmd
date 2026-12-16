@@ -14,7 +14,7 @@ cite: Pub. L. 104-132; 110 Stat. 1214; 8 U.S.C. 1189; 18 U.S.C. 2339B
 [Emergency powers]{.topic-badge .topic-emergencies} [In force]{.status .status-in-force} [Specific authorization]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Enacted]{.cite-label} [Pub. L. 104-132, 110 Stat. 1214](https://www.govinfo.gov/link/plaw/104/public/132 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ132/html/PLAW-104publ132.htm#:~:text=Page%20110%20STAT.%201214 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [8 U.S.C. 1189; 18 U.S.C. 2339B](https://www.govinfo.gov/link/uscode/8/1189?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Enacted]{.cite-label} [Pub. L. 104-132, 110 Stat. 1214](https://www.govinfo.gov/link/plaw/104/public/132 "Enacted text on GovInfo (official)"){.cite .cite-link}]{.cite-group} [[Readable text]{.cite-label} [GovInfo web page](https://www.govinfo.gov/content/pkg/PLAW-104publ132/html/PLAW-104publ132.htm#:~:text=Page%20110%20STAT.%201214 "Text that is easier to read and search"){.cite .cite-link}]{.cite-group} [[Codified]{.cite-label} [8 U.S.C. 1189](https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap12-subchapII-partII-sec1189.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}; [18 U.S.C. 2339B](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap113B-sec2339B.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -29,17 +29,17 @@ Passed after the Oklahoma City bombing. Its national security significance lies 
 
 ## Why it matters
 
-Designation is a foreign policy decision with criminal law consequences inside the United States, upheld by the Supreme Court in Holder v. Humanitarian Law Project (2010). It was broadened by the [USA PATRIOT Act](patriot-2001.qmd) and works in parallel with terrorism sanctions under [Executive Order 13224](eo-13224.qmd) and [IEEPA](ieepa-1977.qmd).
+Designation is a foreign policy decision with criminal law consequences inside the United States. The Supreme Court upheld the material support ban against a First Amendment challenge in Holder v. Humanitarian Law Project (2010). It was broadened by the [USA PATRIOT Act](patriot-2001.qmd) and works in parallel with terrorism sanctions under [Executive Order 13224](eo-13224.qmd) and [IEEPA](ieepa-1977.qmd).
 
 ## Current status
 
 In force as amended.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/8/1189?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap12-subchapII-partII-sec1189.htm) list them all.
 
 ::: {.change}
 [2001]{.change-year} [Amended]{.change-action .action-amended} by the [USA PATRIOT Act](patriot-2001.qmd), sec. 805 ([115 Stat. 377](https://www.govinfo.gov/link/statute/115/377 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm#:~:text=Page%20115%20STAT.%20377 "GovInfo web page, opened where the section begins"))
@@ -70,7 +70,7 @@ Added the first terrorism exception, 28 U.S.C. 1605(a)(7): a foreign state desig
 
 ## Where it sits
 
-- **Topic.** [Emergency and economic powers](index.html?topic=emergencies) (50 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topic.** [Emergency powers and sanctions](index.html?topic=emergencies) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Specific authorization. Laws aimed at a particular conflict, country, program, or problem. Most work through a framework statute: an AUMF through the War Powers Resolution, a sanctions act through IEEPA. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [FSIA](fsia-1976.qmd).
 - **Built upon by.** [USA PATRIOT Act](patriot-2001.qmd), [IRTPA](irtpa-2004.qmd), [JASTA](jasta-2016.qmd).

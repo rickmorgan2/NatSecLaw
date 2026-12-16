@@ -54,7 +54,7 @@ Revived section 3 of Title I of the 1917 act as originally enacted, undoing the 
 
 ## Where it sits
 
-- **Topics.** [Emergency and economic powers](index.html?topic=emergencies) (lead topic, 50 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Emergency powers and sanctions](index.html?topic=emergencies) (lead topic, 45 statutes) and [Intelligence and surveillance](index.html?topic=intelligence) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Espionage Act](espionage-1917.qmd).
 - **Era.** Interwar years and the Second World War ([timeline](../study/timeline.qmd)).

@@ -14,7 +14,7 @@ cite: 22 U.S.C. 2378d; 10 U.S.C. 362
 [Diplomacy and aid]{.topic-badge .topic-diplomacy-aid} [In force]{.status .status-in-force} [Targeted provision]{.layer-badge}
 :::
 ::: {.cite-law}
-[[Codified (readable text)]{.cite-label} [22 U.S.C. 2378d; 10 U.S.C. 362](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
+[[Codified (readable text)]{.cite-label} [22 U.S.C. 2378d](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapIII-partI-sec2378d.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}; [10 U.S.C. 362](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partI-chap16-subchapVI-sec362.htm "Current U.S. Code on GovInfo (official)"){.cite .cite-link}]{.cite-group}
 :::
 ::::
 
@@ -35,11 +35,11 @@ They operate at the level of the unit, which lets the United States keep working
 
 In force. The State Department version is Section 620M of the Foreign Assistance Act; the Defense Department version was made permanent in Title 10 in 2014.
 
-[Last checked November 10, 2026.]{.checked}
+[Last checked December 15, 2026.]{.checked}
 
 ## Changes by later laws
 
-These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/link/uscode/22/2378d?link-type=html) list them all.
+These are the main changes, not every amendment. The notes after each section in [GovInfo's U.S. Code](https://www.govinfo.gov/content/pkg/USCODE-2024-title22/html/USCODE-2024-title22-chap32-subchapIII-partI-sec2378d.htm) list them all.
 
 ::: {.change}
 [1996]{.change-year} [Enacted]{.change-action .action-enacted} in the [Foreign ops appropriations (1997)](foreign-ops-approps-1997.qmd), Title II, International Narcotics Control heading ([110 Stat. 3009-133](https://www.govinfo.gov/app/details/STATUTE-110 "Enacted text on GovInfo, at the page where the section begins"), [readable text](https://www.govinfo.gov/content/pkg/PLAW-104publ208/html/PLAW-104publ208.htm#:~:text=Page%20110%20STAT.%203009%2D133 "GovInfo web page, opened where the section begins"))
@@ -96,7 +96,7 @@ Reached aid whose final users are not known in advance. The State Department mus
 
 ## Where it sits
 
-- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 76 statutes), [Civilian harm and protection](index.html?topic=civilian-harm) (19 statutes), and [Arms transfers and technology](index.html?topic=arms-technology) (51 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
+- **Topics.** [Diplomacy and foreign assistance](index.html?topic=diplomacy-aid) (lead topic, 77 statutes), [Civilian harm and protection](index.html?topic=civilian-harm) (19 statutes), and [Arms transfers and nonproliferation](index.html?topic=arms-technology) (45 statutes). Each link lists the statutes under that topic; see also [what each topic covers](../index.qmd#what-this-guide-covers).
 - **Layer.** Targeted provision. Single sections that grant a narrow authority, impose a condition, or require a report, often enacted in a defense authorization. Small in text, often decisive in practice. ([How the layers work](../study/index.qmd#the-authority-stack))
 - **Builds on.** [Foreign Assistance Act](faa-1961.qmd), [Foreign ops appropriations (1997)](foreign-ops-approps-1997.qmd).
 - **Built upon by.** [NDAA (annual)](ndaa-annual.qmd), [Foreign ops appropriations (1998)](foreign-ops-approps-1998.qmd), [Consolidated Appropriations (2008)](consolidated-approps-2008.qmd), [Consolidated Appropriations (2012)](consolidated-approps-2012.qmd), [Consolidated Appropriations (2022)](consolidated-approps-2022.qmd).
@@ -128,7 +128,7 @@ This law, every law and court case linked to it, and the links among them. Selec
 <div class="statute-graph"></div>
 <p class="graph-pick" aria-live="polite">Select a law for a link to its page, or a line to see why two laws connect.</p>
 <div class="graph-legend mini-legend">
-<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms and technology</span> <span class="legend-item"><span class="swatch" style="background:#c54864"></span>Civilian harm</span></div>
+<div><strong>Lead topic (color)</strong><span class="legend-item"><span class="swatch" style="background:#b28324"></span>Defense organization</span> <span class="legend-item"><span class="swatch" style="background:#6c4289"></span>Diplomacy and aid</span> <span class="legend-item"><span class="swatch" style="background:#6690bb"></span>Arms transfers</span> <span class="legend-item"><span class="swatch" style="background:#c54864"></span>Civilian harm</span></div>
 <div><strong>Status (shape)</strong><span class="legend-item"><span class="shape shape-dot"></span>In force</span> <span class="legend-item"><span class="shape shape-square"></span>Partly expired or lapsed</span></div>
 <div><strong>Relationship (arrow)</strong><span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#3363f2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#3363f2"/></svg>amends</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#e850c4" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#e850c4"/></svg>constrains</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#7512b7" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#7512b7"/></svg>enacted in</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H38" stroke="#0191b2" stroke-width="4"/><path d="M34 1L53 9L34 17Z" fill="#0191b2"/></svg>part of</span> <span class="legend-item"><svg class="rel-arrow" viewBox="0 0 54 18" aria-hidden="true"><path d="M1 9H53" stroke="#a3abb5" stroke-width="4" stroke-dasharray="9 6"/></svg>related to</span></div>
 </div>

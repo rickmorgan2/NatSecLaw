@@ -31,7 +31,7 @@ Created a judicial process for foreign intelligence surveillance inside the Unit
 
 [Study note.]{.reading-note-label} Read Title I's core requirement: probable cause, found by the Foreign Intelligence Surveillance Court, that the target is a foreign power or an agent of one. Then note the later titles for physical searches, pen registers, and business records, added in the 1990s.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/statute/92/1783) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1449/pdf/COMPS-1449.pdf), [current code](https://www.govinfo.gov/link/uscode/50/1801?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-1978"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/statute/92/1783) (scan), [readable text](https://www.govinfo.gov/content/pkg/COMPS-1449/pdf/COMPS-1449.pdf), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap36.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-1978"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="patriot-2001"}
@@ -51,7 +51,7 @@ Added Title VII to FISA. Section 702 lets the government target non-U.S. persons
 
 [Study note.]{.reading-note-label} Read Sec. 702 for how programmatic collection differs from an individual order: annual certifications approved by the court, with targeting, minimization, and querying procedures, aimed at non-U.S. persons reasonably believed to be abroad. Then check its status: it lapsed in mid-June 2026.
 
-[Read it: [enacted text](https://www.govinfo.gov/link/plaw/110/public/261), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm#:~:text=Page%20122%20STAT.%202436), [current code](https://www.govinfo.gov/link/uscode/50/1881a?link-type=html)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-amendments-2008"> I have read this</label>
+[Read it: [enacted text](https://www.govinfo.gov/link/plaw/110/public/261), [readable text](https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm#:~:text=Page%20122%20STAT.%202436), [current code](https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap36-subchapVI.htm)]{.reading-links} <label class="read-check"><input type="checkbox" data-read="fisa-amendments-2008"> I have read this</label>
 :::
 
 ::: {.reading-card .topic-intelligence data-statute="usa-freedom-2015"}
