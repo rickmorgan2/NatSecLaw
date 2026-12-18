@@ -24,7 +24,7 @@ cat(
   "arms and aids other countries, imposes sanctions, protects its technology, and pays for all of it. ",
   "Each law has a page that leads with what it does, cites it precisely, says whether it is still in force, ",
   "and links to the official text.\n\n",
-  "[By [Rick Morgan, Ph.D.](about.qmd#about-the-author) Reviewed ", long_date(wiki_reviewed),
+  "[By [Rick Morgan](https://www.linkedin.com/in/rick-morgan2). Reviewed ", long_date(wiki_reviewed),
   ". [What was checked, and how](about.qmd#accuracy-and-limits).]{.byline}\n\n",
   sep = ""
 )

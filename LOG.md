@@ -4,6 +4,23 @@ Work log, newest first. One `### <task>` entry per unit of work under each date.
 
 ---
 
+## 2026-12-18
+
+### Author bio removed, repository linked (committed and published with this entry; D-036)
+
+**Task:** The owner asked to remove all his biographical information from the site, leaving his name linked to his LinkedIn profile.
+
+**What changed**
+- `about.qmd`: the author section is one line, "This wiki is written and maintained by Rick Morgan", linked to LinkedIn. The three-paragraph bio, the resume link, and the email (also in Corrections) are gone; corrections go through GitHub issues.
+- The author line also links the GitHub repository, at the owner's request.
+- `index.qmd`: the byline links LinkedIn instead of the About section.
+- `assets/Rick_Morgan_Resume.pdf` deleted, with its `_quarto.yml` resource line and the `.contact-links` style.
+- Kept: his name in "How this was made", "How to cite", the license, and the footer.
+
+**Open threads**
+- The resume PDF and email stay in the git history of `main` and `gh-pages` and in any copies made while they were live. Removing them from history would need a force push the owner has not asked for.
+- Earlier threads as in the December 15 entries.
+
 ## 2026-12-15
 
 ### Bio edits, and code-link gaps the second audit left (committed and published with this entry; D-035)

@@ -323,7 +323,8 @@ One entry per decision, newest at the bottom. Status is one of Accepted, Propose
   - The home page opens with one paragraph, a byline with the review date, and eight task-named cards ("Look up a law", "See what is changing"), then the topics.
   - About opens with an author section (third person), a link to the resume PDF in `assets/`, the owner's email and LinkedIn, and gains "How to cite". Its accuracy section says what the December 14 and 15 review checked and what it did not.
   - Six entries were added at the owner's request: `chips-2021`, `chips-science-2022`, `building-chips-2024`, `sec5949-chips-2022`, and `reconciliation-2025` for the CHIPS Act and related laws, and `food-for-peace-1954`.
-- **Consequences:** The owner's email and resume are on the public site once it is published. The CHIPS pages state the dollar amounts the 2022 act appropriated, which D-011 would bar if read strictly; they are statutory figures, not annual levels. `wiki_reviewed` is now December 15, 2026, so pages without their own `checked` date show that date.
+- **Changed 2026-12-18:** at the owner's request the author section is now one line, his name linked to LinkedIn; the bio, resume PDF, and email were removed from the site, and the home page byline links LinkedIn.
+- **Consequences:** The resume and email were public from December 15 to 18, 2026; they remain in the git history of `main` and `gh-pages`. The CHIPS pages state the dollar amounts the 2022 act appropriated, which D-011 would bar if read strictly; they are statutory figures, not annual levels. `wiki_reviewed` is now December 15, 2026, so pages without their own `checked` date show that date.
 
 ## D-037: Stop publishing version 1
 

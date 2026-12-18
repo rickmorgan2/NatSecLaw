@@ -20,8 +20,6 @@ project:
     # the statute pages' graphs load these directly (no R at render time)
     - "assets/statute-graph.js"
     - "assets/vis/vis-network.min.js"
-    # the author's resume, linked from the About page
-    - "assets/Rick_Morgan_Resume.pdf"
 
 website:
   title: "U.S. National Security Legislation"
